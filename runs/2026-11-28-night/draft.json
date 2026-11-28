@@ -1,0 +1,142 @@
+{
+  "hook": {
+    "cap": "Tata Steel ko APL Apollo ke open offer ke liye 8 December tak ka time mil gaya. Aur BPCL ne ₹1,26,656 crore ka naya refinery plan approve kar diya!",
+    "head": ["TONIGHT'S", "BIG STORIES"],
+    "kicker": "28 Nov · 9 PM brief",
+    "scene": {"type": "icons", "items": [
+      {"icon": "handshake", "label": "TATA STEEL DEAL"},
+      {"icon": "oil_drum", "label": "BPCL REFINERY"},
+      {"icon": "classical_building", "label": "SEBI PLAN"}]}
+  },
+  "stories": [
+    {
+      "id": "tata",
+      "tag": "TATA STEEL × APL",
+      "headline": "More time for APL offer",
+      "cap": "SEBI ne Tata Steel ko APL Apollo Tubes ka statement publish karne ke liye 8 December tak ka time diya hai. Pehle deadline 1 December thi. Open offer mein 26% stake tak khareedne ka plan hai.",
+      "beats": [
+        {"at": null, "head": ["MORE TIME", "TILL 8 DEC"], "kicker": "Tata Steel × APL Apollo", "tone": "neutral",
+         "note": "The regulator gave Tata Steel *extra time* to publish its *public statement* for the offer.",
+         "scene": {"type": "clip", "image": "tata_steel", "label": "TATA STEEL"}},
+        {"at": "Pehle deadline", "head": ["1 DEC", "→ 8 DEC"], "kicker": "New deadline", "tone": "neutral",
+         "note": "The earlier deadline was *1 December*, and it has now moved to *8 December.*",
+         "scene": {"type": "compare", "icon": "calendar", "left": {"label": "EARLIER", "value": "1 DEC", "tone": "down"}, "right": {"label": "NOW", "value": "8 DEC", "tone": "up"}}},
+        {"at": "Open offer mein", "head": ["OFFER FOR", "26% STAKE"], "kicker": "Open offer", "tone": "neutral",
+         "note": "Tata Steel plans to buy *up to 26%* of APL Apollo Tubes through an *open offer.*",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "TATA STEEL"}, "to": {"icon": "office_building", "label": "APL APOLLO"}, "chip": "UP TO 26%"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Sebi grants Tata Steel extension till Dec 8 for APL Apollo Tubes open offer", "link": "https://www.business-standard.com/markets/news/sebi-grants-tata-steel-extension-till-dec-8-for-apl-apollo-tubes-open-offer-126112701221_1.html"},
+        {"publisher": "Mint", "title": "Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday?", "link": "https://www.livemint.com/market/stock-market-news/why-tata-steel-and-apl-apollo-tubes-shares-will-remain-in-focus-on-monday-check-targets-key-levels-11795868983933.html"}
+      ],
+      "summary": {"emoji": "🤝", "line": "SEBI gave Tata Steel until 8 December to publish its statement for the offer to buy up to 26% of APL Apollo Tubes."}
+    },
+    {
+      "id": "tatasons",
+      "tag": "TATA SONS",
+      "headline": "Tata board meets Monday",
+      "cap": "Bombay High Court ne Tata Trusts ko interim relief nahi diya. Tata Sons ka board meeting 30 November ko hogi, lekin final court order sabse upar rahega. Tata Sons ne caveat bhi file kiya hai.",
+      "beats": [
+        {"at": null, "head": ["NO RELIEF", "FOR TRUSTS"], "kicker": "Tata Sons row", "tone": "down",
+         "note": "The court *refused interim relief* to the two Tata trusts that wanted the meeting *stopped.*",
+         "scene": {"type": "clip", "image": "bombay_house", "label": "BOMBAY HOUSE"}},
+        {"at": "Tata Sons ka", "head": ["BOARD MEET", "30 NOV"], "kicker": "Meeting goes ahead", "tone": "neutral",
+         "note": "The meeting can go on, but any decision stays *subject to the court's final order.*",
+         "scene": {"type": "bignum", "icon": "calendar", "value": "30 NOV", "tone": "neutral", "label": "TATA SONS BOARD MEETING"}},
+        {"at": "Tata Sons ne", "head": ["READY FOR", "AN APPEAL"], "kicker": "Legal move", "tone": "neutral",
+         "note": "A *caveat* means Tata Sons will be *heard first* if the trusts appeal in the High Court or Supreme Court.",
+         "scene": {"type": "icons", "items": [{"icon": "scroll", "label": "CAVEAT FILED"}, {"icon": "balance_scale", "label": "COURT HEARING"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Tata Sons files caveats in Bombay HC, SC ahead of November 30 board meet", "link": "https://www.business-standard.com/companies/news/tata-sons-caveat-bombay-high-court-supreme-court-tata-trusts-board-meeting-126112800254_1.html"},
+        {"publisher": "Mint", "title": "Tata Sons files caveats in Bombay HC, SC ahead of possible Tata trusts' appeal", "link": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Tata Sons files caveats after Bombay HC refuses relief to Tata trusts' plea", "link": "https://www.thehindubusinessline.com/companies/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753773.ece"}
+      ],
+      "summary": {"emoji": "⚖️", "line": "Bombay HC gave no interim relief to the Tata trusts, so the Tata Sons board meets on 30 November, subject to the final court order."}
+    },
+    {
+      "id": "sebi",
+      "tag": "SEBI",
+      "headline": "A separate pre-IPO market",
+      "cap": "SEBI ek alag exchange ka plan dekh raha hai, jahan IPO se pehle ke shares trade honge. Consultation paper jaldi aayega. Yeh platform sirf IPO ki taiyari wali companies ke liye hoga.",
+      "beats": [
+        {"at": null, "head": ["A NEW", "EXCHANGE?"], "kicker": "SEBI considers", "tone": "neutral",
+         "note": "The regulator is weighing a *separate platform* to trade shares *before an IPO.*",
+         "scene": {"type": "clip", "image": "sebi_bhavan", "label": "SEBI BHAVAN"}},
+        {"at": "Consultation paper", "head": ["PAPER", "COMING SOON"], "kicker": "Next step", "tone": "neutral",
+         "note": "SEBI chief Tuhin Kanta Pandey said a *consultation paper* will be released *soon.*",
+         "scene": {"type": "icons", "items": [{"icon": "scroll", "label": "CONSULTATION PAPER"}, {"icon": "megaphone", "label": "SOON"}], "arrows": true}},
+        {"at": "Yeh platform", "head": ["ONLY FOR", "IPO-BOUND"], "kicker": "Limited scope", "tone": "neutral",
+         "note": "It would cover only *companies preparing for an IPO*, not all unlisted companies.",
+         "scene": {"type": "icons", "items": [{"icon": "office_building", "label": "IPO-BOUND FIRMS"}, {"icon": "shield", "label": "MORE OVERSIGHT"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Sebi weighs separate trading platform for shares of companies eyeing IPOs", "link": "https://www.business-standard.com/markets/news/sebi-weighs-separate-trading-platform-for-shares-of-companies-eyeing-ipos-126112800679_1.html"},
+        {"publisher": "Mint", "title": "SEBI planning new exchange for pre-IPO shares; consultation paper soon?", "link": "https://www.livemint.com/market/stock-market-news/sebi-planning-a-new-exchange-for-pre-ipo-shares-consultation-paper-to-be-released-soon-says-chairman-tuhin-kanta-11795865814182.html"}
+      ],
+      "summary": {"emoji": "🏛️", "line": "SEBI is considering a separate trading platform only for shares of companies preparing for an IPO, with a consultation paper due soon."}
+    },
+    {
+      "id": "bpcl",
+      "tag": "BPCL",
+      "headline": "BPCL's big refinery bet",
+      "cap": "BPCL ke board ne Andhra Pradesh mein ₹1,26,656 crore ka naya refinery aur petrochemical complex approve kiya hai. Isme 9 MMTPA capacity ki refinery hogi. Plan July 2032 tak commercial operations ka hai, lekin government approvals baaki hain.",
+      "beats": [
+        {"at": null, "head": ["₹1,26,656 CR", "REFINERY"], "kicker": "BPCL board approves", "tone": "up",
+         "note": "The new *refinery and petrochemical complex* will come up at *Ramayapatnam* in Andhra Pradesh.",
+         "scene": {"type": "flow", "from": {"icon": "bank", "label": "BPCL BOARD"}, "to": {"icon": "factory", "label": "ANDHRA COMPLEX"}, "chip": "₹1,26,656 CR"}},
+        {"at": "Isme 9", "head": ["9 MMTPA", "REFINERY"], "kicker": "Refinery size", "tone": "up",
+         "note": "The complex has a *9 MMTPA refinery* plus an ethylene cracker and *petrochemical units.*",
+         "scene": {"type": "bignum", "icon": "oil_drum", "value": "9 MMTPA", "tone": "up", "label": "NEW REFINERY CAPACITY"}},
+        {"at": "Plan July", "head": ["READY BY", "JULY 2032?"], "kicker": "Condition", "tone": "neutral",
+         "note": "Operations are targeted for *July 2032*, but it still needs *government and regulatory approvals.*",
+         "scene": {"type": "icons", "items": [{"icon": "check_mark_button", "label": "APPROVALS"}, {"icon": "hourglass_done", "label": "JULY 2032"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "BPCL approves ₹1.27 trillion refinery-petrochemical complex in Andhra", "link": "https://www.business-standard.com/companies/news/bpcl-approves-1-27-trillion-refinery-petrochemical-complex-in-andhra-126112800562_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "BPCL approves ₹1.27 lakh crore Andhra Refinery, targets July 2032", "link": "https://www.thehindubusinessline.com/companies/bpcl-approves-127-lakh-crore-andhra-refinery-targets-july-2032-for-commercial-operations/article71754048.ece"}
+      ],
+      "summary": {"emoji": "🛢️", "line": "BPCL's board approved a ₹1,26,656 crore refinery and petrochemical complex in Andhra Pradesh, targeted for July 2032."}
+    },
+    {
+      "id": "bisleri",
+      "tag": "BISLERI",
+      "headline": "Bisleri water test dispute",
+      "cap": "FSSAI ne Bisleri ke West Bengal sample mein coliform bacteria milne par prosecution sanction kiya hai. Company ne woh batch recall kar diya tha. Bisleri ka kehna hai ki do independent labs ne sample theek paya, aur woh review maang rahi hai.",
+      "beats": [
+        {"at": null, "head": ["BACTERIA", "FOUND?"], "kicker": "FSSAI action", "tone": "down",
+         "note": "The food regulator says a West Bengal sample had *coliform bacteria* and has approved *prosecution.*",
+         "scene": {"type": "icons", "items": [{"icon": "magnifying_glass_tilted_left", "label": "FSSAI TEST"}, {"icon": "warning", "label": "UNSAFE SAMPLE"}], "arrows": true}},
+        {"at": "Company ne", "head": ["BATCH", "RECALLED"], "kicker": "Batch PB201", "tone": "neutral",
+         "note": "The company says it *recalled* the batch after the regulator barred its sale on *12 August.*",
+         "scene": {"type": "icons", "items": [{"icon": "package", "label": "BATCH PB201"}, {"icon": "cross_mark", "label": "SALE BARRED"}], "arrows": true}},
+        {"at": "Bisleri ka", "head": ["TWO LABS", "SAY OK"], "kicker": "Company's side", "tone": "up",
+         "note": "Bisleri says *two independent labs* found the sample fine and wants FSSAI to *review the difference.*",
+         "scene": {"type": "compare", "icon": "balance_scale", "left": {"label": "FSSAI LABS", "value": "UNSAFE", "tone": "down"}, "right": {"label": "BISLERI LABS", "value": "PASSED", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Bisleri seeks FSSAI review over conflicting test results for Bengal batch", "link": "https://www.business-standard.com/companies/news/bisleri-fssai-review-coliform-bacteria-west-bengal-water-batch-126112800322_1.html"},
+        {"publisher": "Mint", "title": "Bisleri contradicts coliform bacteria findings in West Bengal water sample", "link": "https://www.livemint.com/companies/news/bisleri-contradicts-coliform-bacteria-findings-in-west-bengal-water-sample-seeks-fssai-review-what-did-company-say-11795858958639.html"},
+        {"publisher": "Hindu BusinessLine", "title": "FSSAI sanctions prosecution against Bisleri over bacteria-positive sample", "link": "https://www.thehindubusinessline.com/companies/fssai-sanctions-prosecution-against-bisleri-over-bacteria-positive-sample/article71753820.ece"}
+      ],
+      "summary": {"emoji": "💧", "line": "FSSAI approved prosecution over a Bisleri West Bengal sample with coliform bacteria; the company disputes it, citing two independent labs."}
+    }
+  ],
+  "outro": {"cap": "Yeh sirf information ke liye hai, investment advice nahi. Milte hain next time, StickBiz Brief par."},
+  "ticker": [
+    "SEBI gives Tata Steel till 8 December for APL Apollo offer statement",
+    "Tata Sons board to meet 30 November after no court relief for trusts",
+    "SEBI weighs separate exchange for pre-IPO shares",
+    "BPCL clears ₹1,26,656 crore Andhra refinery complex",
+    "Bisleri disputes FSSAI bacteria finding, cites two labs"
+  ],
+  "titles": [
+    "🔥 BPCL's ₹1,26,656 Cr Refinery + Tata Sons Board Showdown",
+    "📢 Tata Steel–APL Apollo Deadline Extended | SEBI Pre-IPO Plan",
+    "⚖️ Tata Sons Board Meets Monday | Bisleri Water Row Explained"
+  ],
+  "thumbnail_texts": ["TATA BOARD SHOWDOWN", "₹1,26,656 CR PLAN", "BISLERI LAB ROW"],
+  "pinned_comment": "Which story are you following most closely tonight, Tata Sons or BPCL's refinery? 👇",
+  "tags": "stock market news,tata sons,tata steel,apl apollo tubes,sebi,pre ipo trading,bpcl,andhra pradesh refinery,bisleri,fssai,india business news,hinglish news,stickbiz brief",
+  "description_intro": "📈 Tata Sons board meet, Tata Steel's APL Apollo offer, SEBI's pre-IPO platform, BPCL's mega refinery and the Bisleri test row, all in 80 seconds! 🇮🇳"
+}
