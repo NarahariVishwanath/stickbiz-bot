@@ -1,0 +1,526 @@
+{
+ "title": "📈 FPI Record ₹1.54 Lakh Cr in November! Why Now? | StickBiz Brief | 29 Nov 2026",
+ "voice_provider": "elevenlabs",
+ "look": "explainer",
+ "elevenlabs": {
+  "voice_id": "dloMvYEKtYloiwx06kR4",
+  "voice_name": "Bhavesh - Indian English & Hindi",
+  "model": "eleven_v3",
+  "language_code": "hi",
+  "tempo": 1.15,
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  }
+ },
+ "date_label": "29 NOV 2026 · 9 PM",
+ "ticker": [
+  "Foreign investors put a record ₹1.54 lakh crore into Indian shares in November",
+  "Nvidia's Huang returns as CEO and faces US lawmakers",
+  "BAT to sell its full 6.3% ITC Hotels stake in a $246 mn block deal",
+  "SEBI considers a separate platform for pre-IPO shares",
+  "India's Russian crude imports slip to 1.65 million barrels a day"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 1.2
+ },
+ "quote": {
+  "text": "Do tomorrow's work today, and today's work now.",
+  "by": "Kabir",
+  "hi": "काल करे सो आज कर, आज करे सो अब।",
+  "by_hi": "कबीर"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Foreign money floods in",
+   "broll": "hook",
+   "cap": "₹1.54 lakh crore, aur woh bhi sirf 1 mahine mein! Foreign investors India mein itna paisa kyun laye?",
+   "tts": "[excited] one point five four lakh crore rupees, aur woh bhi sirf एक mahine mein! Foreign investors India mein itna paisa kyun laye?",
+   "beats": [
+    {
+     "head": [
+      "₹1.54 LAKH CR",
+      "IN ONE MONTH?"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "₹1.54L CR",
+      "icon": "money_bag",
+      "tone": "up",
+      "label": "FOREIGN INFLOW RECORD",
+      "tape": "BIG STORY · FPI RECORD"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "fpi",
+   "tag": "FPI RECORD",
+   "headline": "Foreign money floods in",
+   "broll": "stocks",
+   "cap": "Foreign investors ne November mein Indian shares mein record ₹1.54 lakh crore daale. Wajah hai AI stocks ki global sell-off aur Indian companies ki strong earnings. India November mein duniya ka best market raha.",
+   "tts": "[excited] Foreign investors ne November mein Indian shares mein record one point five four lakh crore rupees daale. Wajah hai AI stocks ki global sell-off aur Indian companies ki strong earnings. India November mein duniya ka best market raha.",
+   "beats": [
+    {
+     "head": [
+      "RECORD",
+      "₹1.54 LAKH CR"
+     ],
+     "kicker": "Foreign investors return",
+     "tone": "up",
+     "note": "Foreign investors put in the *highest-ever monthly amount* into Indian shares in *November.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "bank",
+       "label": "FOREIGN FUNDS"
+      },
+      "to": {
+       "icon": "chart_increasing",
+       "label": "INDIAN SHARES"
+      },
+      "chip": "₹1.54 LAKH CR"
+     }
+    },
+    {
+     "head": [
+      "WHY THE",
+      "U-TURN?"
+     ],
+     "kicker": "Two reasons",
+     "tone": "neutral",
+     "note": "A *global sell-off in AI stocks* and *strong earnings* of Indian companies brought them back.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "label": "AI STOCKS FALL"
+       },
+       {
+        "icon": "office_building",
+        "label": "STRONG EARNINGS"
+       },
+       {
+        "icon": "chart_increasing",
+        "label": "INFLOWS TO INDIA"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Wajah hai"
+    },
+    {
+     "head": [
+      "NO.1 MARKET",
+      "IN THE WORLD"
+     ],
+     "kicker": "November scorecard",
+     "tone": "up",
+     "note": "India was the *best-performing equity market* in the world in November.",
+     "scene": {
+      "type": "clip",
+      "image": "nse",
+      "label": "INDIA: BEST MARKET IN NOVEMBER",
+      "credit": "Photo: 312user · CC BY-SA 4.0"
+     },
+     "at": "India November"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "FPIs make record ₹1.54 lakh cr investment in Indian equities in Nov",
+     "link": "https://www.thehindubusinessline.com/markets/fpis-make-record-rs-154-lakh-cr-investment-in-indian-equities-in-nov/article71757024.ece"
+    }
+   ]
+  },
+  {
+   "id": "nvidia",
+   "tag": "NVIDIA CEO",
+   "headline": "Huang faces Congress",
+   "broll": "stocks",
+   "cap": "Nvidia ke CEO Jensen Huang sirf 11 din baad wapas CEO ban gaye. Ab unhe US Congress ke sawalon ka saamna karna hai. Investors ko AI trade par abhi bhi doubt hai.",
+   "tts": "[excited] Nvidia ke CEO Jensen Huang sirf ग्यारह din baad wapas CEO ban gaye. Ab unhe US Congress ke sawalon ka saamna karna hai. Investors ko AI trade par abhi bhi doubt hai.",
+   "beats": [
+    {
+     "head": [
+      "HUANG IS",
+      "BACK IN 11 DAYS"
+     ],
+     "kicker": "Nvidia comeback",
+     "tone": "neutral",
+     "note": "Huang was *reinstated as CEO* just *11 days* after he had resigned.",
+     "scene": {
+      "type": "clip",
+      "image": "huang",
+      "label": "NVIDIA CEO JENSEN HUANG",
+      "credit": "Photo: Anders Eidesvik · CC BY 4.0"
+     }
+    },
+    {
+     "head": [
+      "NOW COMES",
+      "CONGRESS"
+     ],
+     "kicker": "Heat in Washington",
+     "tone": "down",
+     "note": "Lawmakers want answers on *alleged AI chip smuggling to China* and *national security risks.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI CHIPS"
+       },
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "CONGRESS PROBE"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Ab unhe"
+    },
+    {
+     "head": [
+      "AI TRADE",
+      "STILL SHAKY"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "Relief at his return is there, but investors still *doubt the AI boom* and its *heavy financing.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "warning",
+      "value": "DOUBTS",
+      "tone": "down",
+      "label": "REMAIN OVER THE AI TRADE"
+     },
+     "at": "Investors ko"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Chips, China, espionage: Nvidia CEO Jensen Huang to face scrutiny from US Congress",
+     "link": "https://economictimes.indiatimes.com/news/international/world-news/chips-china-espionage-nvidia-ceo-jensen-huang-to-face-scrutiny-from-us-congress/articleshow/136258202.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Wall St Week Ahead-Volatile stock market confronts jobs data, rate view as next tests",
+     "link": "https://www.livemint.com/market/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-11795960894762.html"
+    }
+   ]
+  },
+  {
+   "id": "bat",
+   "tag": "BAT × ITC HOTELS",
+   "headline": "BAT exits ITC Hotels",
+   "broll": "stocks",
+   "cap": "British American Tobacco ITC Hotels mein apna poora 6.3% stake bech rahi hai. Yeh block deal $246 million ka hai. Floor price ₹175 hai, jo Friday ke close se 5.2% kam hai.",
+   "tts": "[excited] British American Tobacco ITC Hotels mein apna poora six point three percent stake bech rahi hai. Yeh block deal दो सौ छियालीस million डॉलर ka hai. Floor price एक सौ पचहत्तर रुपये hai, jo Friday ke close se five point two percent kam hai.",
+   "beats": [
+    {
+     "head": [
+      "BAT SELLS",
+      "ENTIRE 6.3%"
+     ],
+     "kicker": "Full exit",
+     "tone": "neutral",
+     "note": "British American Tobacco is *leaving ITC Hotels completely* by selling its *remaining stake.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "briefcase",
+       "label": "BAT"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "ITC HOTELS"
+      },
+      "chip": "6.3% STAKE"
+     }
+    },
+    {
+     "head": [
+      "$246 MILLION",
+      "BLOCK DEAL"
+     ],
+     "kicker": "Deal size",
+     "tone": "neutral",
+     "note": "A *block deal* is a big one-time share sale. This one has a floor price of *₹175 a share.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "dollar_banknote",
+      "value": "$246 MN",
+      "tone": "neutral",
+      "label": "BLOCK DEAL VALUE"
+     },
+     "at": "Yeh block deal"
+    },
+    {
+     "head": [
+      "5.2% BELOW",
+      "FRIDAY CLOSE"
+     ],
+     "kicker": "Discount",
+     "tone": "down",
+     "note": "The floor price is *5.2% lower* than Friday's close, so the sale is at a *discount.*",
+     "scene": {
+      "type": "compare",
+      "icon": "receipt",
+      "left": {
+       "label": "FLOOR PRICE",
+       "value": "₹175",
+       "tone": "down"
+      },
+      "right": {
+       "label": "DISCOUNT",
+       "value": "5.2%",
+       "tone": "down"
+      }
+     },
+     "at": "Floor price ₹175"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Exclusive: BAT to sell entire 6.3% stake in ITC Hotels in $246 mn deal",
+     "link": "https://www.livemint.com/companies/news/bat-to-sell-entire-stake-in-itc-hotels-246-million-block-deal-11795939382059.html"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "BAT to sell 6.3% stake in ITC Hotels via block deal",
+     "link": "https://www.business-standard.com/companies/news/bat-to-sell-6-3-stake-in-itc-hotels-via-block-deal-worth-2-288-crore-126112900659_1.html"
+    }
+   ]
+  },
+  {
+   "id": "sebi",
+   "tag": "SEBI PRE-IPO",
+   "headline": "SEBI eyes pre-IPO market",
+   "broll": "stocks",
+   "cap": "SEBI pre-IPO shares ke liye alag trading platform consider kar raha hai. Yeh platform sirf un companies ke liye hoga jo IPO laane wali hain. Consultation paper jaldi aayega.",
+   "tts": "[excited] SEBI pre-IPO shares ke liye alag trading platform consider kar raha hai. Yeh platform sirf un companies ke liye hoga jo IPO laane wali hain. Consultation paper jaldi aayega.",
+   "beats": [
+    {
+     "head": [
+      "A NEW MARKET",
+      "FOR PRE-IPO?"
+     ],
+     "kicker": "SEBI's idea",
+     "tone": "neutral",
+     "note": "SEBI wants to bring *rules and oversight* to the *pre-IPO share market.*",
+     "scene": {
+      "type": "clip",
+      "image": "sebi_bhavan",
+      "label": "SEBI CONSIDERS A SEPARATE PLATFORM",
+      "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+     }
+    },
+    {
+     "head": [
+      "ONLY FOR",
+      "IPO-BOUND FIRMS"
+     ],
+     "kicker": "Not all unlisted shares",
+     "tone": "neutral",
+     "note": "It will *not cover all unlisted companies*, only those *planning an IPO.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "NEW PLATFORM"
+       },
+       {
+        "icon": "rocket",
+        "label": "IPO-BOUND FIRMS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Yeh platform sirf"
+    },
+    {
+     "head": [
+      "PAPER",
+      "COMING SOON"
+     ],
+     "kicker": "Next step",
+     "tone": "neutral",
+     "note": "SEBI's chairman said a *consultation paper* will be released *soon* for public views.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "CONSULTATION PAPER"
+       },
+       {
+        "icon": "classical_building",
+        "label": "SEBI"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Consultation paper"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SEBI weighs separate trading platform for pre-IPO shares",
+     "link": "https://www.thehindubusinessline.com/markets/sebi-weighs-separate-trading-platform-for-pre-ipo-shares/article71757396.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "SEBI planning new exchange for pre-IPO shares; consultation paper soon?",
+     "link": "https://www.livemint.com/market/stock-market-news/sebi-planning-a-new-exchange-for-pre-ipo-shares-consultation-paper-to-be-released-soon-says-chairman-tuhin-kanta-11795865814182.html"
+    }
+   ]
+  },
+  {
+   "id": "oil",
+   "tag": "RUSSIAN OIL",
+   "headline": "India trims Russian crude",
+   "broll": "stocks",
+   "cap": "India ka Russian oil import November mein gir kar lagbhag 1.65 million barrels per day reh gaya. July mein yeh 2.8 mbd ke peak par tha. Saudi Arabia aur Iraq se supply improve ho rahi hai.",
+   "tts": "[excited] India ka Russian oil import November mein gir kar lagbhag one point six five million barrels per day reh gaya. July mein yeh two point eight mbd ke peak par tha. Saudi Arabia aur Iraq se supply improve ho rahi hai.",
+   "beats": [
+    {
+     "head": [
+      "RUSSIAN OIL",
+      "1.65 MILLION"
+     ],
+     "kicker": "Barrels a day",
+     "tone": "down",
+     "note": "Imports fell from a *July peak* of about 2.8 mbd (million barrels a day).",
+     "scene": {
+      "type": "compare",
+      "icon": "oil_drum",
+      "left": {
+       "label": "JULY PEAK",
+       "value": "2.8 mbd",
+       "tone": "up"
+      },
+      "right": {
+       "label": "NOVEMBER",
+       "value": "1.65 million",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "WEST ASIA",
+      "IS BACK"
+     ],
+     "kicker": "Why the shift",
+     "tone": "neutral",
+     "note": "*Saudi and Iraqi supply is recovering*, and Russian *discounts have narrowed.*",
+     "scene": {
+      "type": "clip",
+      "video": "shipping_containers",
+      "label": "SUPPLY FLOWS RECOVER",
+      "credit": "Video: Pexels"
+     },
+     "at": "Saudi Arabia aur"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
+     "link": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "India's Russian oil imports slide as West Asia supplies recover",
+     "link": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. काल करे सो आज कर, आज करे सो अब। कबीर.",
+   "tts": "[excited] Aaj ka thought of the day. काल करे सो आज कर, आज करे सो अब। कबीर.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Record FPI inflow. Huang ki wapsi. BAT ka ITC Hotels se exit. SEBI ka pre-IPO plan. Russian oil import kam. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "[excited] Quick recap. Record FPI inflow. Huang ki wapsi. BAT ka ITC Hotels se exit. SEBI ka pre-IPO plan. Russian oil import kam. Yeh sirf information ke liye hai, investment advice nahi.",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "money_bag",
+        "text": "Record ₹1.54 lakh cr foreign inflow"
+       },
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "text": "Huang back as CEO, Congress probe next"
+       },
+       {
+        "icon": "office_building",
+        "text": "BAT exits ITC Hotels: $246 mn deal"
+       },
+       {
+        "icon": "classical_building",
+        "text": "SEBI eyes a pre-IPO trading platform"
+       },
+       {
+        "icon": "oil_drum",
+        "text": "Russian oil imports: 1.65 million bpd"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}
