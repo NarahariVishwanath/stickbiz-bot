@@ -24,7 +24,8 @@ def main(slot, date):
           "anything else = a change request in plain words (e.g. *make the hook punchier*, *drop the Wipro story*).", "",
           ("⚡ Manual run: posts as soon as it is ready after your OK (about 5 minutes)." if now else
            f"⏰ Posts at {CONFIG['slots'][slot]['post']} IST after your OK (up to {CONFIG['max_late_minutes']} min late is allowed)."), "",
-          "### 🎬 Script (voice)", "", f"**Hook:** {d['hook']['cap']}", ""]
+          "### 🎬 Script (voice)", "",
+          f"**⚡ Cold open:** {d['hook']['cap']}  ·  slam: **{(d['hook'].get('scene') or {}).get('value', '')}**", ""]
     for s in d["stories"]:
         pubs = sorted({r["publisher"] for r in s["sources"]})
         md += [f"**{s['tag']} — {s['headline']}** · _{len(pubs)} sources: {', '.join(pubs)}_", "", s["cap"], ""]
@@ -34,7 +35,10 @@ def main(slot, date):
             note = b.get("note", "").replace("*", "**")
             md.append(f"- 🖼️ *{sc}* · **{head}** — {note}")
         md.append("")
-    md += [f"**Outro:** {d['outro']['cap']}", "", "### 📺 Titles", ""] + [f"{i}. {t}" for i, t in enumerate(d["titles"], 1)]
+    rc = d.get("recap") or {}
+    md += ["**💬 Quote of the day:** read in Hindi (added automatically)", "",
+           f"**🔁 Quick recap:** {rc.get('cap', '')} *(+ disclaimer)*", ""] + \
+          [f"- {it.get('text', '')}" for it in rc.get("items") or []] + ["", "### 📺 Titles", ""] + [f"{i}. {t}" for i, t in enumerate(d["titles"], 1)]
     md += ["", f"**Pinned comment:** {d['pinned_comment']}", "", f"**Tags:** {d['tags']}", "", checks]
     if kit.get("description"):
         md += ["", "<details><summary>Full description</summary>", "", "```", kit["description"], "```", "", "</details>"]

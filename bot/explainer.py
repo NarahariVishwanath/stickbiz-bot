@@ -217,7 +217,49 @@ def sc_clip(layer, d, sc, lt, tone):
         d.text((x0 + 18, y0 + 14), sc["credit"], font=R.SEMI(20), fill=(255, 255, 255, 200))
 
 
+def glow_pill(layer, cx, cy, w, h, text, fill, lt, phase=0.0):
+    """A pill button with a soft halo that breathes."""
+    g = 0.5 + 0.5 * math.sin(lt * 2 * math.pi / 1.4 + phase)
+    m = 90
+    halo = Image.new("RGBA", (int(w + 2 * m), int(h + 2 * m)), (0, 0, 0, 0))
+    ImageDraw.Draw(halo).rounded_rectangle([m - 6 - 18 * g, m - 6 - 18 * g, m + w + 6 + 18 * g, m + h + 6 + 18 * g], radius=int(h / 2 + 20),
+                                           fill=fill + (int(150 + 105 * g),))
+    halo = halo.filter(ImageFilter.GaussianBlur(24))
+    layer.alpha_composite(halo, (int(cx - w / 2 - m), int(cy - h / 2 - m)))
+    layer.alpha_composite(halo, (int(cx - w / 2 - m), int(cy - h / 2 - m)))      # twice = brighter glow
+    s = 1 + 0.04 * g
+    d = ImageDraw.Draw(layer, "RGBA")
+    d.rounded_rectangle([cx - w * s / 2, cy - h * s / 2, cx + w * s / 2, cy + h * s / 2], radius=int(h * s / 2), fill=fill)
+    R.text_c(d, cx, cy - 0.34 * h * s, text, R.BLACK(int(0.5 * h * s)), (255, 255, 255))
+
+
+def sc_quote_cta(layer, d, sc, lt, tone):
+    """The quote of the day, read aloud, big and centred; SUBSCRIBE + FOLLOW glow underneath."""
+    q = R.SCRIPT.get("quote") or {}
+    k = ease(lt / 0.5)
+    x0, y0, W = 80, 200, 920
+    f = R.SEMI(58)
+    lines = R.wrap(d, f"“{q.get('text', '')}”", f, W - 100)
+    H = 130 + 76 * len(lines) + 100
+    d.rounded_rectangle([x0, y0, x0 + W, y0 + H], radius=40, fill=(10, 14, 22, int(225 * k)), outline=GOLD + (int(150 * k),), width=3)
+    R.text_c(d, 540, y0 + 38, "THOUGHT OF THE DAY", R.BLACK(38), GOLD)
+    for i, ln in enumerate(lines):
+        ki = ease((lt - 0.3 - 0.45 * i) / 0.4)
+        if ki > 0:
+            R.text_c(d, 540, y0 + 112 + 76 * i + int(16 * (1 - ki)), ln, f, (246, 249, 252))
+    if lt > 0.3 + 0.45 * len(lines):
+        R.text_c(d, 540, y0 + 122 + 76 * len(lines), "— " + q.get("by", ""), R.SEMI(40), (150, 205, 200))
+    yb = y0 + H + 110
+    if lt > 0.6:
+        glow_pill(layer, 300, yb, 400, 112, "SUBSCRIBE", (230, 33, 23), lt)
+        glow_pill(layer, 780, yb, 400, 112, "FOLLOW", (214, 41, 118), lt, phase=math.pi)
+        d2 = ImageDraw.Draw(layer, "RGBA")
+        R.text_c(d2, 540, yb + 92, "Daily market news  ·  8 AM  ·  4 PM  ·  9 PM", R.SEMI(34), SOFT)
+
+
 def sc_outro(layer, d, sc, lt, tone):
+    if R.SCRIPT.get("cold_open"):
+        return sc_quote_cta(layer, d, sc, lt, tone)
     q = R.SCRIPT.get("quote") or {}
     if q:
         k = ease(lt / 0.5)
@@ -237,7 +279,75 @@ def sc_outro(layer, d, sc, lt, tone):
     R.text_c(d, 540, cy - 40 * pulse, "SUBSCRIBE", R.BLACK(64 * pulse), (255, 255, 255))
 
 
-SCENES = {"flow": sc_flow, "compare": sc_compare, "bignum": sc_bignum, "icons": sc_icons, "clip": sc_clip, "outro": sc_outro}
+def sc_hook(layer, d, sc, lt, tone):
+    """Cold open: tape sweeps in, the icon pops, the big number SLAMS in with a shockwave and sparks."""
+    col = {"up": (46, 220, 150), "down": (255, 90, 100)}.get(sc.get("tone", tone), GOLD)
+    # tape
+    k = ease((lt - 0.05) / 0.3)
+    if k > 0:
+        tape = sc.get("tape", "BIG STORY")
+        f = R.BLACK(44)
+        tw = d.textlength(tape, font=f) + 90
+        band = Image.new("RGBA", (int(tw), 84), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(band)
+        bd.rounded_rectangle([0, 0, tw - 1, 83], radius=14, fill=(225, 30, 45, 245))
+        bd.text((45, 14), tape, font=f, fill=(255, 255, 255))
+        band = band.rotate(4, expand=True, resample=Image.BICUBIC)
+        x = int(-band.width + (540 - band.width / 2 + band.width) * k)
+        layer.alpha_composite(band, (x, 205))
+    # icon behind the number
+    put_icon(layer, sc.get("icon", "fire"), 540, 470, 300, pop(lt, 0.15), glow=col)
+    # number slam
+    T0, TI = 0.3, 0.52                       # starts / hits
+    if lt > T0:
+        k = min(1.0, (lt - T0) / (TI - T0))
+        s = 1 + 1.7 * (1 - ease(k))
+        val = sc.get("value", "")
+        f = HEADF(250 * s)
+        while d.textlength(val, font=f) > 980 * s and f.size > 90:
+            f = HEADF(f.size - 10)
+        a = int(255 * min(1.0, k * 1.6))
+        R.text_c(d, 548, 712, val, f, (0, 0, 0, int(a * 0.55)))
+        R.text_c(d, 540, 700, val, f, col + (a,))
+    if lt > TI:                              # shockwave + sparks
+        q = (lt - TI) / 0.55
+        if q < 1:
+            r = 120 + 520 * ease(q)
+            d.ellipse([540 - r, 830 - r * 0.55, 540 + r, 830 + r * 0.55], outline=col + (int(200 * (1 - q)),), width=int(10 * (1 - q)) + 2)
+            for i in range(16):
+                ang = i / 16 * 2 * math.pi + 0.2
+                r0, r1 = 180 + 380 * ease(q), 230 + 460 * ease(q)
+                d.line([540 + r0 * math.cos(ang), 820 + r0 * math.sin(ang) * 0.7, 540 + r1 * math.cos(ang), 820 + r1 * math.sin(ang) * 0.7],
+                       fill=GOLD + (int(230 * (1 - q)),), width=6)
+    if sc.get("label") and lt > 0.8:
+        label(d, 540, 960, sc["label"], 46, (240, 244, 248))
+
+
+def sc_recap(layer, d, sc, lt, tone):
+    """Quick recap: one row per story pops in while the host reads it, with a tick."""
+    items = sc.get("items", [])[:5]
+    n = max(1, len(items))
+    dur = max(2.0, sc.get("_dur", 8.0) - 0.6)
+    R.text_c(d, 540, 205, "QUICK RECAP", R.BLACK(58), GOLD)
+    if lt > 0.4:
+        R.text_c(d, 540, 300 + n * 126 + 18, "For information only · not investment advice", R.SEMI(30), SOFT)
+    for i, it in enumerate(items):
+        k = pop(lt, 0.25 + i * dur / n, 0.35)
+        if k <= 0:
+            continue
+        y = 300 + i * 126
+        x0, x1 = 70, 1010
+        dx = int(60 * (1 - min(1.0, k)))
+        d.rounded_rectangle([x0 + dx, y, x1 + dx, y + 108], radius=26, fill=(10, 14, 22, 225), outline=(255, 255, 255, 50), width=2)
+        put_icon(layer, it.get("icon", "check_mark_button"), x0 + 70 + dx, y + 54, 92, min(1.0, k))
+        txt = it.get("text", "")
+        f = R.fit(d, txt, R.BOLD, 40, 680)
+        d.text((x0 + 135 + dx, y + 30), txt, font=f, fill=(244, 248, 250))
+        if lt > 0.25 + i * dur / n + 0.35:
+            put_icon(layer, "check_mark_button", x1 - 52 + dx, y + 54, 64, pop(lt, 0.25 + i * dur / n + 0.35, 0.3))
+
+
+SCENES = {"hook": sc_hook, "recap": sc_recap, "flow": sc_flow, "compare": sc_compare, "bignum": sc_bignum, "icons": sc_icons, "clip": sc_clip, "outro": sc_outro}
 
 
 def chips_block(d, chips, x, lt):
@@ -260,15 +370,18 @@ def chips_block(d, chips, x, lt):
 
 # ---------------------------------------------------------------- host: in for the headlines, out for the news, back at the end
 SEG_T = {s["id"]: (s["start"], s["end"]) for s in R.TL["segments"]}
-STORY_IDS = [s["id"] for s in R.SEGS if s["id"] not in ("hook", "outro")]
+STORY_IDS = [s["id"] for s in R.SEGS if s["id"] not in ("hook", "outro", "recap")]
 T_NEWS = SEG_T[STORY_IDS[0]][0] if STORY_IDS else 1e9          # first story starts
-T_OUTRO = SEG_T.get("outro", (1e9, 1e9))[0]
+T_OUTRO = min(SEG_T.get("recap", (1e9, 1e9))[0], SEG_T.get("outro", (1e9, 1e9))[0])   # host comes back here
+COLD = bool(R.SCRIPT.get("cold_open"))
 HOST_X, OUTRO_X = 300, 540
 OFF_R = FW + 260
 
 
 def host_state(t):
     """(x, walking, facing_left, visible). Fixed spot during the hook; walks off for the news; back for the outro."""
+    if COLD and t < T_OUTRO - 0.6:
+        return OFF_R, False, False, False
     if t < T_NEWS - 0.2:
         if t < 1.1:
             return -220 + (HOST_X + 220) * ease(t / 1.1), True, False, True
@@ -403,7 +516,7 @@ TICK_Y = 122                 # just below the StickBiz Brief / SUBSCRIBE bar
 
 
 def scroller(fr, t):
-    items = R.SCRIPT.get("ticker") or [s.get("headline", "") for s in R.SEGS if s["id"] not in ("hook", "outro")]
+    items = R.SCRIPT.get("ticker") or [s.get("headline", "") for s in R.SEGS if s["id"] not in ("hook", "outro", "recap")]
     d = ImageDraw.Draw(fr, "RGBA")
     d.rectangle([0, TICK_Y, FW, TICK_Y + 70], fill=(6, 8, 14, 235))
     d.line([0, TICK_Y, FW, TICK_Y], fill=GOLD + (200,), width=3)
@@ -421,7 +534,10 @@ def scroller(fr, t):
 
 # ---------------------------------------------------------------- frame
 def headline(fr, beat, seg, lt, y0, big=150):
-    d = ImageDraw.Draw(fr, "RGBA")
+    if lt <= 0:
+        return
+    ov = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
     head = beat.get("head") or [seg.get("headline", "").upper(), ""]
     kick = beat.get("kicker") or seg.get("tag", "")
     k = ease(lt / 0.35)
@@ -443,6 +559,7 @@ def headline(fr, beat, seg, lt, y0, big=150):
         tw = d.textlength(ln, font=f)
         d.text((FW / 2 - tw / 2 + 4, y + 52 + i * (big - 12) + 5), ln, font=f, fill=(0, 0, 0, int(a * 0.5)))
         d.text((FW / 2 - tw / 2, y + 52 + i * (big - 12)), ln, font=f, fill=col + (a,))
+    fr.alpha_composite(ov)
 
 
 def topbar(fr, t):
@@ -474,14 +591,42 @@ def scaled(layer, k, anchor_y=150, dy=0):
     return out
 
 
+def teaser(fr, lt):
+    others = [s for s in R.SEGS if s["id"] not in ("hook", "outro", "recap")][1:]
+    if not others or lt < 1.1:
+        return
+    d = ImageDraw.Draw(fr, "RGBA")
+    k = ease((lt - 1.1) / 0.4)
+    y = 1250 + int(30 * (1 - k))
+    w = 860
+    d.rounded_rectangle([540 - w / 2, y, 540 + w / 2, y + 150], radius=34, fill=(10, 14, 22, int(225 * k)), outline=GOLD + (int(170 * k),), width=3)
+    R.text_c(d, 540, y + 14, f"+{len(others)} MORE STORIES · STAY TILL THE END", R.BOLD(32), GOLD + (int(255 * k),))
+    xs = [540 + (i - (len(others) - 1) / 2) * 150 for i in range(len(others))]
+    for i, (s, x) in enumerate(zip(others, xs)):
+        name = "red_question_mark"
+        for b in s.get("beats") or []:
+            ic = b.get("scene") or {}
+            nm = ic.get("icon") or (ic.get("items") or [{}])[0].get("icon") or (ic.get("from") or {}).get("icon")
+            if nm:
+                name = nm
+                break
+        q = pop(lt, 1.3 + 0.15 * i, 0.3)
+        if q > 0:
+            im = icon(name, int(78 * min(1.2, q)))
+            fr.alpha_composite(im, (int(x - im.width / 2), int(y + 108 - im.height / 2)))
+
+
 def explainer_frame(t):
     si = R.seg_at(t)
     seg = R.SEGS[si]
     bi, beat, bstart = R.beat_at(si, t)
     lt = t - bstart
-    news = seg["id"] not in ("hook", "outro")
+    news = seg["id"] not in ("hook", "outro", "recap")
+    cold = COLD and seg["id"] == "hook"
+    if seg["id"] == "recap":
+        beat = dict(beat, head=beat.get("head") or ["THAT'S", "THE NEWS"], kicker="IN 15 SECONDS")
     if seg["id"] == "outro":
-        beat = dict(beat, scene={"type": "outro"}, head=beat.get("head") or ["SEE YOU", "NEXT TIME"], kicker="STICKBIZ BRIEF")
+        beat = dict(beat, scene={"type": "outro"}, head=["THOUGHT OF", "THE DAY"] if COLD else (beat.get("head") or ["SEE YOU", "NEXT TIME"]), kicker="STICKBIZ BRIEF")
     tone = beat.get("tone", "neutral")
     fr = moving_bg(tone, t)
     if lt < 0.35 and bi > 0:
@@ -492,10 +637,24 @@ def explainer_frame(t):
     layer = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
     sc = beat.get("scene") or {"type": "icons", "items": [{"icon": "red_question_mark", "label": ""}]}
+    if sc.get("type") == "recap":
+        sc = dict(sc, _dur=R.TL["segments"][si]["end"] - R.TL["segments"][si]["start"])
+    if cold:
+        lt = t                                  # the cold open starts with the video, not the voice
     SCENES.get(sc.get("type"), sc_icons)(layer, d, sc, lt, tone)
     if beat.get("chips"):
         chips_block(d, beat["chips"], FW - 230, lt)
-    if news:                                   # whole screen for the explanation
+    if cold:                                   # cold open: full screen, shake on the slam, white flash, teaser
+        sh = 0.0
+        if 0.52 < lt < 0.95:
+            sh = 16 * math.sin(lt * 95) * (1 - (lt - 0.52) / 0.43)
+        fr.alpha_composite(scaled(layer, 1.12 + 0.06 * ease((lt - 0.9) / 5.0), 150, int(sh)))
+        teaser(fr, lt)
+        headline(fr, beat, seg, max(0.0, lt - 0.7), 1480, 145)
+        scroller(fr, t)
+        if lt < 0.28:
+            fr.alpha_composite(Image.new("RGBA", (FW, FH), (255, 255, 255, int(235 * (1 - lt / 0.28)))))
+    elif news:                                 # whole screen for the explanation
         fr.alpha_composite(scaled(layer, 1.12, 150, 10))
         starts = R.beat_starts(si) if seg.get("beats") else [bstart]
         bend = starts[bi + 1] if bi + 1 < len(starts) else R.TL["segments"][si]["end"]

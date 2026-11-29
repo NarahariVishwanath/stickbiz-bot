@@ -92,8 +92,32 @@ def main():
     icons = {p.stem for p in (MEDIA / "icons").glob("*.png")}
     if not 3 <= len(d.get("stories", [])) <= 6:
         block.append(f"Need 3-6 stories, got {len(d.get('stories', []))}.")
-    if not (d["hook"].get("scene") and d["hook"].get("head")):
-        block.append("hook needs a scene and a head.")
+    hk = d.get("hook") or {}
+    hs = hk.get("scene") or {}
+    if hs.get("type") != "hook" or not hs.get("value") or len(hk.get("head") or []) != 2:
+        block.append("hook needs head (2 lines) and scene {type: hook, value, icon, tone, label, tape}.")
+    if hs.get("icon") and hs["icon"] not in icons:
+        block.append(f"[hook] unknown icon {hs['icon']!r}.")
+    if len(str(hs.get("value", ""))) > 12:
+        warn.append(f"[hook] slam number is long: {hs.get('value')!r}")
+    rc = d.get("recap") or {}
+    if not rc.get("cap", "").lower().startswith("quick recap"):
+        block.append("recap.cap must start with 'Quick recap.'")
+    if len(rc.get("items") or []) != len(d.get("stories", [])):
+        block.append(f"recap needs one item per story ({len(rc.get('items') or [])} items, {len(d.get('stories', []))} stories).")
+    for it in rc.get("items") or []:
+        if it.get("icon") not in icons:
+            block.append(f"[recap] unknown icon {it.get('icon')!r}.")
+        if len(it.get("text", "")) > 48:
+            warn.append(f"[recap] row is long ({len(it.get('text', ''))} chars): {it.get('text')!r}")
+    # every number in the hook and the recap must also be in the stories (those are fact-checked)
+    story_text = " ".join(s["cap"] + " " + " ".join(beat_text(b) for b in s["beats"]) for s in d["stories"])
+    story_nums = {n.replace(",", "") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", story_text)}
+    extra = " ".join([hk.get("cap", ""), " ".join(hk.get("head") or []), scene_text(hs), hs.get("tape", ""),
+                      rc.get("cap", "")] + [it.get("text", "") for it in rc.get("items") or []])
+    for n in re.findall(r"\d[\d,]*(?:\.\d+)?", extra):
+        if n.replace(",", "") not in story_nums:
+            block.append(f"[hook/recap] number {n} is not in any story — use the same figures as the stories.")
     for s in d["stories"]:
         sid = s.get("id", "?")
         pubs = {FC.publisher(r["publisher"]) for r in s.get("sources", [])}
@@ -161,6 +185,9 @@ def main():
 
     # 3. own words
     texts = [("hook", d["hook"]["cap"])] + [(s["id"], s["cap"]) for s in d["stories"]] + \
+            [("recap", (d.get("recap") or {}).get("cap", ""))] + \
+            [("recap row", it.get("text", "")) for it in (d.get("recap") or {}).get("items") or []] + \
+            [("hook headline", " ".join(d["hook"].get("head") or []) + " . " + scene_text(d["hook"].get("scene")))] + \
             [(s["id"] + " headline", " ".join(b.get("head", []))) for s in d["stories"] for b in s["beats"]] + \
             [(s["id"] + " note", b.get("note", "").replace("*", "")) for s in d["stories"] for b in s["beats"]] + \
             [("title", t) for t in d["titles"]] + [(s["id"] + " summary", s["summary"]["line"]) for s in d["stories"]]
@@ -179,7 +206,7 @@ def main():
                 break
 
     # 4. SEBI + no story counting
-    for where, t in texts + [("pinned", d.get("pinned_comment", "")), ("outro", d["outro"]["cap"])]:
+    for where, t in texts + [("pinned", d.get("pinned_comment", ""))]:
         for p in SEBI:
             m = re.search(p, t, re.I)
             if m:
@@ -197,9 +224,9 @@ def main():
             block.append(f"[{where}] spells a number in words (“{m.group(0)}”) — write digits (e.g. 5 lakh, 3 mahine).")
 
     # 5. length
-    chars = sum(len(x) for _, x in texts[:len(d["stories"]) + 1]) + len(d["outro"]["cap"])
-    if not 650 <= chars <= 1500:
-        block.append(f"Spoken text is {chars} characters; aim for 900-1,250 (60-80 s).")
+    chars = sum(len(x) for _, x in texts[:len(d["stories"]) + 2]) + 160     # + the quote and the disclaimer
+    if not 800 <= chars <= 1650:
+        block.append(f"Spoken text is about {chars} characters; aim for 1,100-1,450 (70-90 s).")
 
     md = ["## Automatic checks", "", f"**{'❌ BLOCKED' if block else '✅ PASSED'}** — {len(block)} blocking, {len(warn)} warnings, "
           f"{sum(1 for c in claims if c['status'] == 'supported')} facts confirmed in 2+ publishers", ""]

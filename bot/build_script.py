@@ -37,6 +37,9 @@ def media_list():
     return rows
 
 
+DISCLAIMER = "Yeh sirf information ke liye hai, investment advice nahi."
+
+
 def quote_of_the_day(now, slot):
     """A famous quote for the side card, rotating by date and slot (never investment advice)."""
     qs = json.loads((ROOT / "quotes.json").read_text(encoding="utf-8"))
@@ -107,10 +110,11 @@ def build(slot):
         return sc
 
     h = d["hook"]
-    segs = [{"id": "hook", "tag": "TODAY'S TOP NEWS", "headline": " · ".join(s["headline"] for s in d["stories"][:2])[:60],
+    hsc = scene(h.get("scene"))
+    segs = [{"id": "hook", "tag": "BIG STORY", "headline": d["stories"][0]["headline"][:60],
              "broll": "hook", "cap": h["cap"], "tts": spoken(h["cap"]),
-             "beats": [{"head": (h.get("head") or ["TODAY'S", "BIG STORIES"])[:2], "kicker": h.get("kicker", ""), "tone": "neutral",
-                        "scene": scene(h.get("scene"))}], "refs": []}]
+             "beats": [{"head": (h.get("head") or ["TODAY'S", "BIG STORY"])[:2], "kicker": h.get("kicker", ""),
+                        "tone": hsc.get("tone", "neutral"), "scene": hsc}], "refs": []}]
     for s in d["stories"]:
         beats = []
         for b in s["beats"]:
@@ -123,14 +127,22 @@ def build(slot):
             beats.append(bb)
         segs.append({"id": s["id"], "tag": s["tag"][:24], "headline": s["headline"][:30], "broll": "stocks",
                      "cap": s["cap"], "tts": spoken(s["cap"]), "beats": beats, "refs": s["sources"]})
-    segs.append({"id": "outro", "tag": "STICKBIZ BRIEF", "headline": "See you next time", "broll": "outro",
-                 "cap": d["outro"]["cap"], "tts": spoken(d["outro"]["cap"]),
-                 "beats": [{"head": ["SEE YOU", "NEXT TIME"], "kicker": "StickBiz Brief", "tone": "neutral"}], "refs": []})
+    # quote of the day, read in Hindi, while SUBSCRIBE / FOLLOW glow; then the host's quick recap + disclaimer
+    quote = quote_of_the_day(now, slot)
+    qcap = f"Aaj ka thought of the day. {quote.get('hi') or quote['text']} {quote.get('by_hi') or quote['by']}."
+    segs.append({"id": "outro", "tag": "STICKBIZ BRIEF", "headline": "Thought of the day", "broll": "outro",
+                 "cap": qcap, "tts": "[excited] " + qcap,
+                 "beats": [{"head": ["THOUGHT OF", "THE DAY"], "kicker": "StickBiz Brief", "tone": "neutral"}], "refs": []})
+    rc = d["recap"]
+    rcap = rc["cap"].rstrip() + " " + DISCLAIMER
+    segs.append({"id": "recap", "tag": "QUICK RECAP", "headline": "Quick recap", "broll": "outro", "cap": rcap, "tts": spoken(rcap),
+                 "beats": [{"head": ["THAT'S", "THE NEWS"], "kicker": "In 15 seconds", "tone": "neutral",
+                            "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []})
     slot_time = {"am": "8 AM", "pm": "4 PM", "night": "9 PM"}[slot]
     script = {"title": f"{d['titles'][0]} | StickBiz Brief | {now:%d %b %Y}", "voice_provider": "elevenlabs", "look": "explainer",
               "elevenlabs": CONFIG["elevenlabs"], "date_label": f"{now:%d %b %Y}".upper() + f" · {slot_time}",
               "ticker": d.get("ticker", [])[:8], "captions": False, "gap": 0.35, "lead_in": 0.8, "music": CONFIG["music"],
-              "quote": quote_of_the_day(now, slot), "segments": segs}
+              "quote": quote, "cold_open": True, "segments": segs}
     (RUN / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # publishing kit
@@ -191,7 +203,7 @@ def build(slot):
            ["", "TAGS:", kit["tags"], "", "PINNED COMMENT:", kit["pinned_comment"], "", "=" * 40, "DESCRIPTION:", ""]
     (RUN / "description.txt").write_text("\n".join(head) + desc, encoding="utf-8")
     chars = sum(len(g["tts"]) for g in segs)
-    print(f"script.json: {len(segs) - 2} stories, {chars} voice chars (~{chars / 18:.0f}s); description {len(desc)} chars")
+    print(f"script.json: {len(segs) - 3} stories, {chars} voice chars (~{chars / 18:.0f}s); description {len(desc)} chars")
 
 
 if __name__ == "__main__":

@@ -11,7 +11,7 @@ icons and clips you may use). Write `run/draft.json` exactly in the format at th
   confident, fast — but never hype a stock.
 
 ## Language — what is Hinglish and what stays English
-- **Hinglish (Roman letters, no Devanagari):** every `cap` (hook, story voice lines, outro). Write it the way a young
+- **Hinglish (Roman letters, no Devanagari):** every `cap` (hook, story voice lines, recap). Write it the way a young
   Mumbai/Delhi anchor talks: Hindi for grammar and joining words (hai, ka, ki, mein, se, ne, aur, lekin, kyunki,
   ab, aaj, kal, yeh, woh, hua, raha, gaya, karega), English for common words people already say in English
   (market, Sensex, Nifty, close, record, profit, loss, deal, plan, approve, propose, tariff, growth, company,
@@ -22,7 +22,20 @@ icons and clips you may use). Write `run/draft.json` exactly in the format at th
   `summary`, `pinned_comment`, `description_intro`, `tags` stay in simple English, so search and auto-translate work.
   The `note` explains the same idea as the Hinglish line, in English.
 - `at` must still be the EXACT first 2–3 words of a sentence in the Hinglish `cap`.
-- Length: 60–80 seconds spoken. 4–5 stories (3 only if the news is thin). Total `cap` text about 900–1,250 characters.
+- Length: 70–90 seconds in total. 4–5 stories (3 only if the news is thin). The story `cap`s together about 800–1,100
+  characters; the hook about 80–120; the recap about 120–200.
+
+## Structure (approved 29 Nov 2026 — keep it exactly)
+1. **Cold open (`hook`)** — NO host, NO "aaj ki top news". The video starts straight on the MOST HYPED story with an
+   animated number slam. `hook.cap` = 1–2 punchy Hinglish lines that make people NEED the answer (a big number + a
+   question or a twist), e.g. "₹28,000 crore ki mega deal, aur ab SEBI ki nazar! Tata Steel ke saath kya ho raha hai?"
+   It teases ONLY the first story and must not give the answer away.
+2. **The news** — stories ordered by HYPE (most dramatic / biggest number / most viewers affected first). The first
+   story is the one the hook teased, and its first sentence follows on naturally from the hook.
+3. **Quote of the Day** — added by the code (read in Hindi). Do not write it.
+4. **Quick recap (`recap`)** — the host is back. `recap.cap` starts with "Quick recap." then ONE short Hinglish line per
+   story in the same order. `recap.items`: one row per story, same order, `{"icon": "<slug>", "text": "English, max 44 characters, with the key number"}`.
+   The disclaimer is appended by the code. Do not write an outro.
 
 ## Picking stories (double verification — the most important rule)
 - Use ONLY facts stated in the research pack articles. Never use your own knowledge for facts, figures or dates.
@@ -32,7 +45,8 @@ icons and clips you may use). Write `run/draft.json` exactly in the format at th
 - This applies to EVERYTHING on screen too: headlines, notes, chips and scene values.
 - India first: Indian market/close, policy, regulators, big Indian companies. Then at most 1–2 global stories
   that matter to Indian viewers.
-- Follow the slot focus line at the top of the research pack (e.g. the 4 PM slot always leads with the Sensex/Nifty close).
+- Follow the slot focus line at the top of the research pack (e.g. the 4 PM slot always covers the Sensex/Nifty close).
+  The close does not have to be first: order by hype, unless the close itself is the biggest story.
 - Skip celebrity, games, gadgets and anything without a money/markets angle.
 
 ## Writing (own words — never copy)
@@ -44,8 +58,11 @@ icons and clips you may use). Write `run/draft.json` exactly in the format at th
 - Figures ALWAYS as digits with symbols, never as words: ₹11,000 crore, $1.7 billion, 1.8%, 4 December, 14 countries,
   3 mahine. Use "crore"/"lakh" for rupees. (The voice step turns digits into spoken Hindi numbers automatically —
   "ग्यारह हज़ार करोड़ रुपये", "twelve point six percent" (decimals in English, whole numbers in Hindi) — so never spell numbers out yourself.)
-- The hook (`hook.cap`, Hinglish): 2 short sentences, about 5–7 seconds, teasing the 2 biggest stories with a strong number.
-- Outro `cap` exactly: "Yeh sirf information ke liye hai, investment advice nahi. Milte hain next time, StickBiz Brief par."
+- The hook (`hook.cap`, Hinglish): see Structure. About 5–7 seconds. Every number in the hook and the recap must
+  also be in the stories (same value), so the facts check covers it.
+- The hook `scene` is always `{"type": "hook", "value": "₹28,000 CR", "icon": "<slug>", "tone": "up|down|neutral",
+  "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}`: `value` is the big number that slams in
+  (max ~10 characters, CAPITALS), `label` max 28 characters, `tape` max 26 characters. `hook.head` is 2 lines like a story beat.
 
 ## SEBI rules (we are NOT a SEBI-registered adviser)
 - No buy/sell/hold/accumulate calls, no "should invest", no target prices, stop-losses or entry levels.
@@ -56,8 +73,9 @@ icons and clips you may use). Write `run/draft.json` exactly in the format at th
 - Avoid single-stock share prices unless the story is about that move; index levels are fine.
 
 ## The look: full-screen explainer scenes
-The host opens the hook, walks off, and the news plays as full-screen animated explainers (like
-infographic finance reels), then he returns for the outro. Every beat (on-screen moment) is one scene.
+The video opens cold on the biggest story (animated number slam), the news plays as full-screen animated
+explainers (like infographic finance reels), then the host walks in for the quote and the quick recap.
+Every beat (on-screen moment) is one scene.
 
 - **Beats:** one per sentence (or two short sentences). The first beat of a story has `"at": null`; every other
   beat's `"at"` is the EXACT first 2–3 words of the sentence where it starts (must appear verbatim in `cap`).
@@ -97,9 +115,10 @@ overwrite `run/draft.json`.
 ## Format of run/draft.json
 ```json
 {
-  "hook": {"cap": "...", "head": ["TONIGHT'S", "BIG STORIES"], "kicker": "26 Nov · 9 PM brief",
-           "scene": {"type": "icons", "items": [{"icon": "magnifying_glass_tilted_left", "label": "SEBI CHECK"},
-                                                 {"icon": "ship", "label": "TARIFF EDGE"}, {"icon": "warning", "label": "FOOD LABELS"}]}},
+  "hook": {"cap": "₹28,000 crore ki mega deal, aur ab SEBI ki nazar! Tata Steel ke saath kya ho raha hai?",
+           "head": ["₹28,000 CR DEAL", "SEBI WATCHING?"], "kicker": "Tonight's big story",
+           "scene": {"type": "hook", "value": "₹28,000 CR", "icon": "magnifying_glass_tilted_left", "tone": "down",
+                     "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}},
   "stories": [
     {"id": "tata", "tag": "TATA STEEL × APL", "headline": "own words, max 26 chars",
      "cap": "Hinglish sentence one. Hinglish sentence two.",
@@ -114,7 +133,9 @@ overwrite `run/draft.json`.
                  {"publisher": "Mint", "title": "...", "link": "https://..."}],
      "summary": {"emoji": "🏛️", "line": "own-words one-liner with the key facts"}}
   ],
-  "outro": {"cap": "Yeh sirf information ke liye hai, investment advice nahi. Milte hain next time, StickBiz Brief par."},
+  "recap": {"cap": "Quick recap. Tata aur APL deal par SEBI ki nazar. US tariff mein India ko edge. ...",
+            "items": [{"icon": "magnifying_glass_tilted_left", "text": "SEBI eyes the ₹28,000 cr Tata–APL deal"},
+                      {"icon": "ship", "text": "US tariff plan: India 17%, rivals 18–20%"}]},
   "ticker": ["SEBI may examine the Tata Steel–APL Apollo deal", "..."],
   "titles": ["...", "...", "..."], "thumbnail_texts": ["...", "...", "..."],
   "pinned_comment": "...", "tags": "...,stickbiz brief",
