@@ -1,0 +1,123 @@
+{
+  "hook": {
+    "cap": "Tata Group mein do badi khabrein! ₹28,000 crore ki deal par sawal, aur 30 November ko Tata Sons ki board meeting.",
+    "head": ["TATA GROUP", "IN FOCUS"],
+    "kicker": "29 Nov · Morning brief",
+    "scene": {"type": "icons", "items": [
+      {"icon": "magnifying_glass_tilted_left", "label": "DEAL UNDER FIRE"},
+      {"icon": "scroll", "label": "BOARD MEET"},
+      {"icon": "bar_chart", "label": "DATA CENTRES"}]}
+  },
+  "stories": [
+    {
+      "id": "tatasteel", "tag": "TATA STEEL × APL", "headline": "Tata-APL deal faces doubts",
+      "cap": "Tata Steel aur APL Apollo ki ₹28,000 crore ki deal par sawal uth gaye hain. Proxy advisors ka kehna hai ki deal do hisson mein banayi gayi, taaki related-party rules se bacha ja sake. Tata Steel ab structure mein badlav check kar rahi hai.",
+      "beats": [
+        {"at": null, "head": ["₹28,000 CR", "DEAL DOUBTS"], "kicker": "Tata Steel × APL Apollo", "tone": "down",
+         "note": "APL Apollo is buying two Tata Steel units, and the deal is *funded by debt.*",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "TATA STEEL UNITS"}, "to": {"icon": "office_building", "label": "APL APOLLO"}, "chip": "₹28,000 CR"}},
+        {"at": "Proxy advisors ka", "head": ["TWO PARTS,", "ONE DEAL?"], "kicker": "Proxy advisors' view", "tone": "down",
+         "note": "Advisors say the *two-step structure* helps the deal *avoid related-party rules.*",
+         "scene": {"type": "icons", "items": [{"icon": "scroll", "label": "TWO-PART DEAL"}, {"icon": "balance_scale", "label": "RELATED-PARTY RULES"}], "arrows": true}},
+        {"at": "Tata Steel ab", "head": ["TERMS MAY", "CHANGE"], "kicker": "What next", "tone": "neutral",
+         "note": "After investor pushback, Tata Steel is *looking at changes* to the deal structure.",
+         "scene": {"type": "clip", "image": "tata_steel", "label": "TATA STEEL"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Proxy advisors urge Sebi intervention over related-party concerns in Tata Steel-APL Apollo deal", "link": "https://www.livemint.com/companies/proxy-advisors-flag-related-party-concerns-in-tata-steel-apl-apollo-transaction-11795704764028.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Tata Steel-APL Apollo: Reading between the deal lines", "link": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/tata-steel-apl-apollo-reading-between-the-deal-lines/article71751425.ece"}
+      ],
+      "summary": {"emoji": "🏭", "line": "Proxy advisors question the ₹28,000 crore Tata Steel–APL Apollo deal structure, and Tata Steel is reviewing possible changes."}
+    },
+    {
+      "id": "tatasons", "tag": "TATA SONS", "headline": "Tata Sons board meets Monday",
+      "cap": "Tata Sons ki board meeting 30 November ko hogi, kyunki Bombay High Court ne rok lagane se mana kar diya. Tata Trusts, jinke paas 66% hissa hai, Chandrasekaran ke teesre term ko challenge kar rahe hain.",
+      "beats": [
+        {"at": null, "head": ["NO COURT", "BREAK FOR TRUSTS"], "kicker": "Tata Sons board meet", "tone": "neutral",
+         "note": "The court refused to stop the meeting, but any decision stays *subject to its final order.*",
+         "scene": {"type": "clip", "image": "bombay_house", "label": "BOMBAY HOUSE"}},
+        {"at": "Tata Trusts", "head": ["66% OWNER", "VS CHAIRMAN"], "kicker": "The Tata row", "tone": "down",
+         "note": "The trusts challenge the *third term* of Chandrasekaran; RBI has also asked for *Tata Sons' listing.*",
+         "scene": {"type": "bignum", "icon": "balance_scale", "value": "66%", "tone": "neutral", "label": "TATA TRUSTS' STAKE IN TATA SONS"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Tata Sons files caveats in Bombay HC, SC ahead of November 30 board meet", "link": "https://www.business-standard.com/companies/news/tata-sons-caveat-bombay-high-court-supreme-court-tata-trusts-board-meeting-126112800254_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Tata Sons files caveats after Bombay HC refuses relief to Tata trusts' plea", "link": "https://www.thehindubusinessline.com/companies/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753773.ece"},
+        {"publisher": "Mint", "title": "Tata Sons files caveats in Bombay HC, SC ahead of possible Tata trusts' appeal over board meeting", "link": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html"}
+      ],
+      "summary": {"emoji": "🏛️", "line": "The Bombay High Court did not stop the 30 November Tata Sons board meeting; Tata Trusts, with 66%, are contesting Chandrasekaran's third term."}
+    },
+    {
+      "id": "discom", "tag": "POWER UTILITIES", "headline": "States plan power IPOs",
+      "cap": "Maharashtra apni discom MSEDCL ko March tak list karna chahta hai. Assam, Haryana aur Gujarat bhi apni power companies ko list karne ka plan bana rahe hain.",
+      "beats": [
+        {"at": null, "head": ["POWER FIRM", "IPO BY MARCH?"], "kicker": "Maharashtra's plan", "tone": "up",
+         "note": "Maharashtra wants its *power distribution company* MSEDCL *listed by March.*",
+         "scene": {"type": "flow", "from": {"icon": "high_voltage", "label": "MSEDCL"}, "to": {"icon": "bar_chart", "label": "STOCK MARKET"}, "chip": "BY MARCH"}},
+        {"at": "Assam, Haryana", "head": ["MORE STATES", "JOIN IN"], "kicker": "Listing wave", "tone": "up",
+         "note": "These states are *considering listing* their own *power utilities* as well.",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "ASSAM"}, {"icon": "classical_building", "label": "HARYANA"}, {"icon": "classical_building", "label": "GUJARAT"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Discom monetisation: Assam, Haryana & Gujarat mull listing power utilities", "link": "https://www.thehindubusinessline.com/news/national/discom-monetisation-assam-haryana-gujarat-mull-listing-power-utilities/article71755015.ece"},
+        {"publisher": "Business Standard", "title": "Gujarat, Haryana, Assam eye listing of state-owned power utilities", "link": "https://www.business-standard.com/industry/news/after-maharashtra-haryana-gujarat-chhattisgarh-assam-keen-to-list-power-utilities-126112800806_1.html"}
+      ],
+      "summary": {"emoji": "⚡", "line": "Maharashtra aims to list MSEDCL by March, and Assam, Haryana and Gujarat are also looking at listing power utilities."}
+    },
+    {
+      "id": "datacentre", "tag": "DATA CENTRES", "headline": "Data centres go bigger",
+      "cap": "India mein data centres ka pipeline badhkar 80 facilities ka ho gaya hai, Knight Frank ke mutabik. Ab 55% projects 50 MW se bade hain, aur Mumbai 42.5% pipeline ke saath sabse aage hai.",
+      "beats": [
+        {"at": null, "head": ["80 DATA", "CENTRES COMING"], "kicker": "Knight Frank study", "tone": "up",
+         "note": "The Q3 2026 pipeline has *grown* to *80 facilities*, says a Knight Frank study.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "80", "tone": "up", "label": "DATA CENTRES IN PIPELINE"}},
+        {"at": "Ab 55% projects", "head": ["BIGGER IS", "THE TREND"], "kicker": "Size and city", "tone": "up",
+         "note": "Facilities above *50 MW* are now most of the pipeline, and *Mumbai leads* the cities.",
+         "scene": {"type": "clip", "video": "ai_datacenter", "label": "DATA CENTRE CAMPUS"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "India's data centre expansion shifts to larger facilities: Knight Frank", "link": "https://www.business-standard.com/industry/news/india-s-data-centre-expansion-shifts-to-larger-facilities-knight-frank-126112800762_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "India's data centre pipeline rises 14.3% to 80 facilities in Q3 2026: Knight Frank", "link": "https://www.thehindubusinessline.com/info-tech/indias-data-centre-pipeline-rises-143-to-80-facilities-in-q3-2026-knight-frank/article71753907.ece"}
+      ],
+      "summary": {"emoji": "🖥️", "line": "India's data centre pipeline grew to 80 facilities, with 55% above 50 MW and Mumbai holding 42.5%."}
+    },
+    {
+      "id": "openai", "tag": "OPENAI × APPLE", "headline": "OpenAI hits back at Apple",
+      "cap": "OpenAI ne Apple par counter-suit kiya hai aur trade secrets churane ka aarop lagaya hai. Uska kehna hai ki Apple suppliers ko OpenAI ke devices par kaam karne se rok raha hai. Apple ne yeh aarop mana kar diye hain.",
+      "beats": [
+        {"at": null, "head": ["OPENAI SUES", "APPLE BACK"], "kicker": "Tech legal fight", "tone": "neutral",
+         "note": "Apple sued OpenAI in *July*; now OpenAI has *filed its own claims* in a California court.",
+         "scene": {"type": "compare", "icon": "balance_scale", "left": {"label": "APPLE", "value": "SUED IN JULY", "tone": "neutral"}, "right": {"label": "OPENAI", "value": "COUNTERSUED", "tone": "neutral"}}},
+        {"at": "Uska kehna hai", "head": ["SUPPLIER", "PRESSURE?"], "kicker": "OpenAI's claim", "tone": "down",
+         "note": "OpenAI says Apple *discouraged hardware suppliers* from working on its upcoming devices.",
+         "scene": {"type": "icons", "items": [{"icon": "office_building", "label": "APPLE"}, {"icon": "factory", "label": "SUPPLIERS"}, {"icon": "mobile_phone", "label": "OPENAI DEVICES"}], "arrows": true}},
+        {"at": "Apple ne yeh", "head": ["APPLE SAYS", "NOT TRUE"], "kicker": "Apple's reply", "tone": "neutral",
+         "note": "Apple calls the claims a *transparent attempt to distract* from its own case.",
+         "scene": {"type": "icons", "items": [{"icon": "cross_mark", "label": "CLAIMS DENIED"}]}}
+      ],
+      "sources": [
+        {"publisher": "CNBC", "title": "OpenAI countersues Apple for stealing trade secrets", "link": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html"},
+        {"publisher": "The Guardian", "title": "OpenAI countersues Apple for allegedly stealing trade secrets", "link": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"},
+        {"publisher": "BBC", "title": "OpenAI counter-sues Apple over alleged theft of trade secrets", "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"}
+      ],
+      "summary": {"emoji": "⚖️", "line": "OpenAI countersued Apple over trade secrets and supplier pressure; Apple denies the claims."}
+    }
+  ],
+  "outro": {"cap": "Yeh sirf information ke liye hai, investment advice nahi. Milte hain next time, StickBiz Brief par."},
+  "ticker": [
+    "Proxy advisors question ₹28,000 crore Tata Steel–APL Apollo deal",
+    "Tata Sons board meets 30 November after court declines to intervene",
+    "Maharashtra aims to list power utility MSEDCL by March",
+    "India's data centre pipeline grows to 80 facilities",
+    "OpenAI countersues Apple over trade secrets"
+  ],
+  "titles": [
+    "🔥 Tata Steel–APL ₹28,000 Cr Deal Under Fire | Morning Brief",
+    "📰 Tata Sons Board Meet 30 Nov + Power Utility IPOs ⚡",
+    "🖥️ India Data Centres Hit 80 + Tata Deal Row | StickBiz"
+  ],
+  "thumbnail_texts": ["TATA DEAL DOUBTS", "TATA SONS MEET", "₹28,000 CR ROW"],
+  "pinned_comment": "Which story matters most to you today: the Tata deal row or states listing power companies? Tell us below 👇",
+  "tags": "tata steel,apl apollo,tata sons,tata trusts,chandrasekaran,msedcl,discom listing,data centre india,knight frank,openai,apple,stock market news,hinglish news,stickbiz brief",
+  "description_intro": "☀️ Your quick morning market brief: Tata deal doubts, the Tata Sons board meet, power utility listings and more! 📈"
+}
