@@ -18,3 +18,7 @@ client_secret*.json
 *.apps.googleusercontent.com.json
 run_c/
 run_h/
+run_co/
+run_t2/
+run_bunty/
+run_raunak/
