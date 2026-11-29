@@ -508,7 +508,7 @@ def main():
             chunks.append(" ".join(cur))
         total_c = sum(len(c) for c in chunks)
         sent = words.get("sentences") if isinstance(words, dict) else None
-        csents = [x for x in __import__("re").split(r"(?<=[.!?])\s+", s["cap"].strip()) if x]
+        csents = [x for x in __import__("re").split(r"(?<=[.!?।])\s+", s["cap"].strip()) if x]
         if sent and len(sent) == len(csents):
             # exact per-sentence sync: chunk each caption sentence inside its spoken span
             out = []
@@ -535,6 +535,8 @@ def main():
                 place(fx, chime() * (1.3 if s["id"] == "outro" else 1.0), t - 0.3)
             t += d + gap
             continue
+        if isinstance(words, dict):          # sentence timings that did not line up with the caption: spread evenly
+            words = [(a0, a1) for a0, a1 in (words.get("sentences") or [])]
         if words:
             wt = np.array([w0 for w0, _ in words] + [d])
             fr = np.linspace(0, 1, len(wt))
