@@ -1,26 +1,476 @@
 [
- {"text": "An investment in knowledge pays the best interest.", "by": "Benjamin Franklin"},
- {"text": "Arise, awake, and stop not till the goal is reached.", "by": "Swami Vivekananda"},
- {"text": "Well done is better than well said.", "by": "Benjamin Franklin"},
- {"text": "Dream is not that which you see while sleeping, it is something that does not let you sleep.", "by": "A. P. J. Abdul Kalam"},
- {"text": "Knowledge is power.", "by": "Francis Bacon"},
- {"text": "Small opportunities are often the beginning of great enterprises.", "by": "Demosthenes"},
- {"text": "Beware of little expenses; a small leak will sink a great ship.", "by": "Benjamin Franklin"},
- {"text": "A man is but the product of his thoughts. What he thinks, he becomes.", "by": "Mahatma Gandhi"},
- {"text": "It does not matter how slowly you go, as long as you do not stop.", "by": "Confucius"},
- {"text": "The best time to plant a tree was 20 years ago. The second best time is now.", "by": "Proverb"},
- {"text": "If you want to shine like the sun, first burn like the sun.", "by": "A. P. J. Abdul Kalam"},
- {"text": "Strength does not come from physical capacity. It comes from an indomitable will.", "by": "Mahatma Gandhi"},
- {"text": "Patience is bitter, but its fruit is sweet.", "by": "Jean-Jacques Rousseau"},
- {"text": "The secret of getting ahead is getting started.", "by": "Mark Twain"},
- {"text": "Take up one idea. Make that one idea your life.", "by": "Swami Vivekananda"},
- {"text": "Energy and persistence conquer all things.", "by": "Benjamin Franklin"},
- {"text": "Learning never exhausts the mind.", "by": "Leonardo da Vinci"},
- {"text": "Excellence is a continuous process and not an accident.", "by": "A. P. J. Abdul Kalam"},
- {"text": "An ounce of practice is worth more than tons of preaching.", "by": "Mahatma Gandhi"},
- {"text": "Well begun is half done.", "by": "Aristotle"},
- {"text": "Opportunities multiply as they are seized.", "by": "Sun Tzu"},
- {"text": "Do not wait to strike till the iron is hot; make it hot by striking.", "by": "W. B. Yeats"},
- {"text": "Live as if you were to die tomorrow. Learn as if you were to live forever.", "by": "Mahatma Gandhi"},
- {"text": "Continuous effort, not strength or intelligence, is the key to unlocking our potential.", "by": "Winston Churchill"}
+ {
+  "text": "An investment in knowledge pays the best interest.",
+  "by": "Benjamin Franklin",
+  "hi": "ज्ञान में किया गया निवेश, सबसे अच्छा ब्याज देता है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "Arise, awake, and stop not till the goal is reached.",
+  "by": "Swami Vivekananda",
+  "hi": "उठो, जागो, और तब तक मत रुको, जब तक लक्ष्य न मिल जाए।",
+  "by_hi": "स्वामी विवेकानंद"
+ },
+ {
+  "text": "Well done is better than well said.",
+  "by": "Benjamin Franklin",
+  "hi": "अच्छा कहने से बेहतर है, अच्छा करना।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "Dream is not that which you see while sleeping, it is something that does not let you sleep.",
+  "by": "A. P. J. Abdul Kalam",
+  "hi": "सपना वो नहीं जो आप सोते हुए देखते हैं, सपना वो है जो आपको सोने नहीं देता।",
+  "by_hi": "ए. पी. जे. अब्दुल कलाम"
+ },
+ {
+  "text": "Knowledge is power.",
+  "by": "Francis Bacon",
+  "hi": "ज्ञान ही शक्ति है।",
+  "by_hi": "फ्रांसिस बेकन"
+ },
+ {
+  "text": "Small opportunities are often the beginning of great enterprises.",
+  "by": "Demosthenes",
+  "hi": "छोटे अवसर ही अक्सर बड़े कामों की शुरुआत होते हैं।",
+  "by_hi": "डेमोस्थनीज़"
+ },
+ {
+  "text": "Beware of little expenses; a small leak will sink a great ship.",
+  "by": "Benjamin Franklin",
+  "hi": "छोटे खर्चों से सावधान रहो, एक छोटा सा छेद बड़े जहाज़ को भी डुबा देता है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "A man is but the product of his thoughts. What he thinks, he becomes.",
+  "by": "Mahatma Gandhi",
+  "hi": "इंसान अपने विचारों से ही बनता है, वह जैसा सोचता है, वैसा ही बन जाता है।",
+  "by_hi": "महात्मा गांधी"
+ },
+ {
+  "text": "It does not matter how slowly you go, as long as you do not stop.",
+  "by": "Confucius",
+  "hi": "इससे फर्क नहीं पड़ता कि आप कितना धीरे चलते हैं, बस रुकना नहीं है।",
+  "by_hi": "कन्फ्यूशियस"
+ },
+ {
+  "text": "The best time to plant a tree was 20 years ago. The second best time is now.",
+  "by": "Proverb",
+  "hi": "पेड़ लगाने का सबसे अच्छा समय बीस साल पहले था, दूसरा सबसे अच्छा समय आज है।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "If you want to shine like the sun, first burn like the sun.",
+  "by": "A. P. J. Abdul Kalam",
+  "hi": "अगर सूरज की तरह चमकना है, तो पहले सूरज की तरह जलना सीखो।",
+  "by_hi": "ए. पी. जे. अब्दुल कलाम"
+ },
+ {
+  "text": "Strength does not come from physical capacity. It comes from an indomitable will.",
+  "by": "Mahatma Gandhi",
+  "hi": "ताकत शरीर से नहीं, अटूट इच्छाशक्ति से आती है।",
+  "by_hi": "महात्मा गांधी"
+ },
+ {
+  "text": "Patience is bitter, but its fruit is sweet.",
+  "by": "Jean-Jacques Rousseau",
+  "hi": "धैर्य कड़वा होता है, लेकिन उसका फल मीठा होता है।",
+  "by_hi": "ज्यां-जैक्स रूसो"
+ },
+ {
+  "text": "The secret of getting ahead is getting started.",
+  "by": "Mark Twain",
+  "hi": "आगे बढ़ने का राज़ है, शुरुआत करना।",
+  "by_hi": "मार्क ट्वेन"
+ },
+ {
+  "text": "Take up one idea. Make that one idea your life.",
+  "by": "Swami Vivekananda",
+  "hi": "एक विचार लो, और उसी विचार को अपनी ज़िंदगी बना लो।",
+  "by_hi": "स्वामी विवेकानंद"
+ },
+ {
+  "text": "Energy and persistence conquer all things.",
+  "by": "Benjamin Franklin",
+  "hi": "मेहनत और लगन, हर चीज़ पर जीत दिलाती है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "Learning never exhausts the mind.",
+  "by": "Leonardo da Vinci",
+  "hi": "सीखने से दिमाग कभी नहीं थकता।",
+  "by_hi": "लियोनार्डो दा विंची"
+ },
+ {
+  "text": "Excellence is a continuous process and not an accident.",
+  "by": "A. P. J. Abdul Kalam",
+  "hi": "उत्कृष्टता एक लगातार चलने वाली प्रक्रिया है, कोई इत्तेफ़ाक नहीं।",
+  "by_hi": "ए. पी. जे. अब्दुल कलाम"
+ },
+ {
+  "text": "An ounce of practice is worth more than tons of preaching.",
+  "by": "Mahatma Gandhi",
+  "hi": "थोड़ा सा अभ्यास, ढेर सारे उपदेश से ज़्यादा कीमती है।",
+  "by_hi": "महात्मा गांधी"
+ },
+ {
+  "text": "Well begun is half done.",
+  "by": "Aristotle",
+  "hi": "अच्छी शुरुआत, आधा काम पूरा कर देती है।",
+  "by_hi": "अरस्तू"
+ },
+ {
+  "text": "Opportunities multiply as they are seized.",
+  "by": "Sun Tzu",
+  "hi": "मौके पकड़ने से, मौके बढ़ते जाते हैं।",
+  "by_hi": "सुन त्ज़ू"
+ },
+ {
+  "text": "Do not wait to strike till the iron is hot; make it hot by striking.",
+  "by": "W. B. Yeats",
+  "hi": "लोहा गरम होने का इंतज़ार मत करो, चोट मार-मारकर उसे गरम करो।",
+  "by_hi": "डब्ल्यू. बी. येट्स"
+ },
+ {
+  "text": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+  "by": "Mahatma Gandhi",
+  "hi": "ऐसे जियो जैसे कल मरना है, ऐसे सीखो जैसे हमेशा जीना है।",
+  "by_hi": "महात्मा गांधी"
+ },
+ {
+  "text": "Continuous effort, not strength or intelligence, is the key to unlocking our potential.",
+  "by": "Winston Churchill",
+  "hi": "लगातार मेहनत ही, हमारी असली क्षमता को खोलने की चाबी है।",
+  "by_hi": "विंस्टन चर्चिल"
+ },
+ {
+  "text": "You have a right to your work, but never to its fruits.",
+  "by": "Bhagavad Gita",
+  "hi": "कर्म करना तुम्हारा अधिकार है, उसके फल पर नहीं।",
+  "by_hi": "भगवद गीता"
+ },
+ {
+  "text": "Yoga is skill in action.",
+  "by": "Bhagavad Gita",
+  "hi": "कर्म में कुशलता ही योग है।",
+  "by_hi": "भगवद गीता"
+ },
+ {
+  "text": "Truth alone triumphs.",
+  "by": "Mundaka Upanishad",
+  "hi": "सत्य की ही जीत होती है।",
+  "by_hi": "मुण्डक उपनिषद"
+ },
+ {
+  "text": "The world is one family.",
+  "by": "Maha Upanishad",
+  "hi": "पूरी दुनिया एक परिवार है।",
+  "by_hi": "महा उपनिषद"
+ },
+ {
+  "text": "Do tomorrow's work today, and today's work now.",
+  "by": "Kabir",
+  "hi": "काल करे सो आज कर, आज करे सो अब।",
+  "by_hi": "कबीर"
+ },
+ {
+  "text": "Slowly, slowly, O mind, everything happens in its own time.",
+  "by": "Kabir",
+  "hi": "धीरे-धीरे रे मना, धीरे सब कुछ होय।",
+  "by_hi": "कबीर"
+ },
+ {
+  "text": "Drop by drop, the ocean fills.",
+  "by": "Hindi proverb",
+  "hi": "बूँद-बूँद से सागर भरता है।",
+  "by_hi": "हिंदी कहावत"
+ },
+ {
+  "text": "Work is worship.",
+  "by": "Proverb",
+  "hi": "काम ही पूजा है।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "Health is wealth.",
+  "by": "Proverb",
+  "hi": "स्वास्थ्य ही सबसे बड़ा धन है।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "Where there is a will, there is a way.",
+  "by": "Proverb",
+  "hi": "जहाँ चाह, वहाँ राह।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "Rome was not built in a day.",
+  "by": "Proverb",
+  "hi": "रोम एक दिन में नहीं बना था।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "Practice makes perfect.",
+  "by": "Proverb",
+  "hi": "अभ्यास से ही इंसान परफेक्ट बनता है।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "Necessity is the mother of invention.",
+  "by": "Proverb",
+  "hi": "ज़रूरत ही आविष्कार की जननी है।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "Measure twice, cut once.",
+  "by": "Proverb",
+  "hi": "दो बार नापो, एक बार काटो।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "Honesty is the best policy.",
+  "by": "Proverb",
+  "hi": "ईमानदारी सबसे अच्छी नीति है।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "A penny saved is a penny earned.",
+  "by": "Proverb",
+  "hi": "बचाया हुआ पैसा, कमाया हुआ पैसा है।",
+  "by_hi": "कहावत"
+ },
+ {
+  "text": "Slow and steady wins the race.",
+  "by": "Aesop",
+  "hi": "धीरे और लगातार चलने वाला ही रेस जीतता है।",
+  "by_hi": "ईसप"
+ },
+ {
+  "text": "Little drops of water make the mighty ocean.",
+  "by": "Julia Carney",
+  "hi": "पानी की छोटी-छोटी बूँदें ही विशाल सागर बनाती हैं।",
+  "by_hi": "जूलिया कार्नी"
+ },
+ {
+  "text": "Time is money.",
+  "by": "Benjamin Franklin",
+  "hi": "समय ही पैसा है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "Lost time is never found again.",
+  "by": "Benjamin Franklin",
+  "hi": "खोया हुआ समय, फिर कभी वापस नहीं मिलता।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "Diligence is the mother of good luck.",
+  "by": "Benjamin Franklin",
+  "hi": "मेहनत ही अच्छी किस्मत की माँ है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "Early to bed and early to rise makes a man healthy, wealthy and wise.",
+  "by": "Benjamin Franklin",
+  "hi": "जल्दी सोना और जल्दी उठना, इंसान को सेहतमंद, अमीर और समझदार बनाता है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "Content makes poor men rich; discontent makes rich men poor.",
+  "by": "Benjamin Franklin",
+  "hi": "संतोष गरीब को भी अमीर बना देता है, और असंतोष अमीर को भी गरीब।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "He that is good for making excuses is seldom good for anything else.",
+  "by": "Benjamin Franklin",
+  "hi": "जो बहाने बनाने में माहिर है, वह शायद ही किसी और काम में माहिर होता है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ {
+  "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+  "by": "Thomas Edison",
+  "hi": "प्रतिभा में एक हिस्सा प्रेरणा है, और निन्यानवे हिस्से मेहनत।",
+  "by_hi": "थॉमस एडिसन"
+ },
+ {
+  "text": "Knowing is not enough; we must apply. Willing is not enough; we must do.",
+  "by": "Johann Wolfgang von Goethe",
+  "hi": "सिर्फ जानना काफी नहीं, उसे अपनाना होगा। सिर्फ चाहना काफी नहीं, करना होगा।",
+  "by_hi": "गेटे"
+ },
+ {
+  "text": "The journey of a thousand miles begins with one step.",
+  "by": "Lao Tzu",
+  "hi": "हज़ार मील का सफ़र भी, एक कदम से शुरू होता है।",
+  "by_hi": "लाओ त्ज़ू"
+ },
+ {
+  "text": "Real knowledge is to know the extent of one's ignorance.",
+  "by": "Confucius",
+  "hi": "असली ज्ञान यह जानना है कि हम कितना नहीं जानते।",
+  "by_hi": "कन्फ्यूशियस"
+ },
+ {
+  "text": "The superior man is modest in his speech, but exceeds in his actions.",
+  "by": "Confucius",
+  "hi": "महान इंसान बोलने में विनम्र होता है, पर करने में सबसे आगे।",
+  "by_hi": "कन्फ्यूशियस"
+ },
+ {
+  "text": "The roots of education are bitter, but the fruit is sweet.",
+  "by": "Aristotle",
+  "hi": "शिक्षा की जड़ें कड़वी होती हैं, पर उसका फल मीठा होता है।",
+  "by_hi": "अरस्तू"
+ },
+ {
+  "text": "The unexamined life is not worth living.",
+  "by": "Socrates",
+  "hi": "जिस जीवन को परखा न जाए, वह जीने लायक नहीं।",
+  "by_hi": "सुकरात"
+ },
+ {
+  "text": "Character is destiny.",
+  "by": "Heraclitus",
+  "hi": "चरित्र ही भाग्य है।",
+  "by_hi": "हेराक्लिटस"
+ },
+ {
+  "text": "No man ever steps in the same river twice.",
+  "by": "Heraclitus",
+  "hi": "कोई भी इंसान एक ही नदी में दो बार कदम नहीं रखता।",
+  "by_hi": "हेराक्लिटस"
+ },
+ {
+  "text": "Wealth consists not in having great possessions, but in having few wants.",
+  "by": "Epictetus",
+  "hi": "असली दौलत ज़्यादा चीज़ें होने में नहीं, कम चाहतें होने में है।",
+  "by_hi": "एपिक्टेटस"
+ },
+ {
+  "text": "First say to yourself what you would be; and then do what you have to do.",
+  "by": "Epictetus",
+  "hi": "पहले खुद से कहो कि तुम क्या बनना चाहते हो, फिर वह करो जो करना ज़रूरी है।",
+  "by_hi": "एपिक्टेटस"
+ },
+ {
+  "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+  "by": "Seneca",
+  "hi": "हमारे पास समय कम नहीं है, हम बस उसका बहुत सारा हिस्सा बर्बाद कर देते हैं।",
+  "by_hi": "सेनेका"
+ },
+ {
+  "text": "Waste no more time arguing what a good man should be. Be one.",
+  "by": "Marcus Aurelius",
+  "hi": "अच्छा इंसान कैसा हो, इस पर बहस में समय मत गँवाओ। बस अच्छे इंसान बनो।",
+  "by_hi": "मार्कस ऑरेलियस"
+ },
+ {
+  "text": "The happiness of your life depends upon the quality of your thoughts.",
+  "by": "Marcus Aurelius",
+  "hi": "आपकी ज़िंदगी की खुशी, आपके विचारों की क्वालिटी पर निर्भर करती है।",
+  "by_hi": "मार्कस ऑरेलियस"
+ },
+ {
+  "text": "He who has a why to live can bear almost any how.",
+  "by": "Friedrich Nietzsche",
+  "hi": "जिसके पास जीने की वजह है, वह लगभग हर मुश्किल सह सकता है।",
+  "by_hi": "फ्रेडरिक नीत्शे"
+ },
+ {
+  "text": "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+  "by": "Albert Einstein",
+  "hi": "ज़िंदगी साइकिल चलाने जैसी है, बैलेंस बनाए रखना है तो चलते रहना होगा।",
+  "by_hi": "अल्बर्ट आइंस्टीन"
+ },
+ {
+  "text": "Imagination is more important than knowledge.",
+  "by": "Albert Einstein",
+  "hi": "कल्पना, ज्ञान से भी ज़्यादा ज़रूरी है।",
+  "by_hi": "अल्बर्ट आइंस्टीन"
+ },
+ {
+  "text": "Strive not to be a success, but rather to be of value.",
+  "by": "Albert Einstein",
+  "hi": "सिर्फ सफल बनने की कोशिश मत करो, बल्कि काम का इंसान बनने की कोशिश करो।",
+  "by_hi": "अल्बर्ट आइंस्टीन"
+ },
+ {
+  "text": "Education is the most powerful weapon which you can use to change the world.",
+  "by": "Nelson Mandela",
+  "hi": "शिक्षा सबसे ताकतवर हथियार है, जिससे आप दुनिया बदल सकते हैं।",
+  "by_hi": "नेल्सन मंडेला"
+ },
+ {
+  "text": "The only way to do great work is to love what you do.",
+  "by": "Steve Jobs",
+  "hi": "बेहतरीन काम करने का एक ही तरीका है, जो करते हो उससे प्यार करो।",
+  "by_hi": "स्टीव जॉब्स"
+ },
+ {
+  "text": "Stay hungry, stay foolish.",
+  "by": "Steve Jobs",
+  "hi": "भूखे रहो, नादान रहो, यानी सीखते रहो।",
+  "by_hi": "स्टीव जॉब्स"
+ },
+ {
+  "text": "The secret of success is constancy to purpose.",
+  "by": "Benjamin Disraeli",
+  "hi": "सफलता का राज़ है, अपने लक्ष्य पर टिके रहना।",
+  "by_hi": "बेंजामिन डिज़रायली"
+ },
+ {
+  "text": "Courage is grace under pressure.",
+  "by": "Ernest Hemingway",
+  "hi": "दबाव में भी शांत रहना ही असली हिम्मत है।",
+  "by_hi": "अर्नेस्ट हेमिंग्वे"
+ },
+ {
+  "text": "Never give in, never, never, never.",
+  "by": "Winston Churchill",
+  "hi": "कभी हार मत मानो, कभी नहीं, कभी नहीं।",
+  "by_hi": "विंस्टन चर्चिल"
+ },
+ {
+  "text": "Patience and diligence, like faith, remove mountains.",
+  "by": "William Penn",
+  "hi": "धैर्य और मेहनत, विश्वास की तरह, पहाड़ भी हटा देते हैं।",
+  "by_hi": "विलियम पेन"
+ },
+ {
+  "text": "All the powers in the universe are already ours.",
+  "by": "Swami Vivekananda",
+  "hi": "ब्रह्मांड की सारी शक्तियाँ पहले से ही हमारे अंदर हैं।",
+  "by_hi": "स्वामी विवेकानंद"
+ },
+ {
+  "text": "Truth can be stated in a thousand different ways, yet each one can be true.",
+  "by": "Swami Vivekananda",
+  "hi": "सच को हज़ार तरीकों से कहा जा सकता है, और फिर भी हर तरीका सच हो सकता है।",
+  "by_hi": "स्वामी विवेकानंद"
+ },
+ {
+  "text": "Where the mind is without fear and the head is held high.",
+  "by": "Rabindranath Tagore",
+  "hi": "जहाँ मन बिना डर के हो, और सिर ऊँचा हो।",
+  "by_hi": "रवीन्द्रनाथ टैगोर"
+ },
+ {
+  "text": "You can't cross the sea merely by standing and staring at the water.",
+  "by": "Rabindranath Tagore",
+  "hi": "सिर्फ खड़े होकर पानी को देखते रहने से, समंदर पार नहीं होता।",
+  "by_hi": "रवीन्द्रनाथ टैगोर"
+ },
+ {
+  "text": "Let us sacrifice our today so that our children can have a better tomorrow.",
+  "by": "A. P. J. Abdul Kalam",
+  "hi": "आइए अपना आज कुर्बान करें, ताकि हमारे बच्चों का कल बेहतर हो।",
+  "by_hi": "ए. पी. जे. अब्दुल कलाम"
+ },
+ {
+  "text": "Freedom is never dear at any price. It is the breath of life.",
+  "by": "Mahatma Gandhi",
+  "hi": "आज़ादी किसी भी कीमत पर महँगी नहीं, यह जीवन की साँस है।",
+  "by_hi": "महात्मा गांधी"
+ }
 ]

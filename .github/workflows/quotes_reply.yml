@@ -1,0 +1,62 @@
+# Your reply on a "💬 New quotes" issue: OK (add all), "drop 3 7" (add the rest), SKIP (add none).
+name: Quotes - your reply
+on:
+  issue_comment:
+    types: [created]
+
+permissions: {contents: write, issues: write}
+
+jobs:
+  reply:
+    if: ${{ contains(github.event.issue.labels.*.name, 'quotes-review') && github.event.comment.user.login == github.repository_owner && github.event.issue.state == 'open' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONIOENCODING: utf-8
+      GH_TOKEN: ${{ github.token }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      ISSUE: ${{ github.event.issue.number }}
+      COMMENT: ${{ github.event.comment.body }}
+      BODY: ${{ github.event.issue.body }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the reply
+        id: r
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import os, re
+          c = os.environ["COMMENT"].strip().lower()
+          b = re.search(r"branch=(\S+)", os.environ["BODY"])
+          print("branch=" + (b.group(1) if b else ""))
+          w = re.sub(r"[^a-z]", "", c)
+          if w in ("ok", "okay", "yes", "approve", "approved", "add"):
+              print("cmd=ok\ndrop=")
+          elif w in ("skip", "no", "cancel"):
+              print("cmd=skip\ndrop=")
+          elif c.startswith(("drop", "remove", "skip ")):
+              print("cmd=ok\ndrop=" + " ".join(re.findall(r"\d+", c)))
+          else:
+              print("cmd=unknown\ndrop=")
+          EOF
+      - name: Add them
+        if: steps.r.outputs.cmd == 'ok'
+        run: |
+          git fetch -q origin "${{ steps.r.outputs.branch }}"
+          mkdir -p run
+          git show "origin/${{ steps.r.outputs.branch }}:run/new_quotes.json" > run/new_quotes.json
+          python3 bot/quotes_check.py merge ${{ steps.r.outputs.drop }} | tee msg.txt
+          git config user.name "stickbiz-bot"; git config user.email "actions@users.noreply.github.com"
+          git add quotes.json
+          git commit -q -m "Add approved quotes ($(cat msg.txt))"
+          git push -q origin HEAD:main
+          git push -q origin --delete "${{ steps.r.outputs.branch }}" || true
+          gh issue comment "$ISSUE" -b "✅ $(cat msg.txt)"
+          gh issue close "$ISSUE"
+      - name: Skip
+        if: steps.r.outputs.cmd == 'skip'
+        run: |
+          git push -q origin --delete "${{ steps.r.outputs.branch }}" || true
+          gh issue comment "$ISSUE" -b "⏭️ Skipped — no quotes added."; gh issue close "$ISSUE"
+      - name: Not understood
+        if: steps.r.outputs.cmd == 'unknown'
+        run: gh issue comment "$ISSUE" -b "🤔 Reply **OK**, **drop 3 7** (numbers to leave out) or **SKIP**."
