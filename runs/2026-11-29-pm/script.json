@@ -1,0 +1,539 @@
+{
+ "title": "📈 FPIs Pour Record 1.54 Lakh Cr Into India in November | StickBiz Brief | 29 Nov 2026",
+ "voice_provider": "elevenlabs",
+ "look": "explainer",
+ "elevenlabs": {
+  "voice_id": "dloMvYEKtYloiwx06kR4",
+  "voice_name": "Bhavesh - Indian English & Hindi",
+  "model": "eleven_v3",
+  "language_code": "hi",
+  "tempo": 1.15,
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  }
+ },
+ "date_label": "29 NOV 2026 · 4 PM",
+ "ticker": [
+  "Foreign investors pour a record 1.54 lakh crore rupees into Indian equities in November",
+  "India demands record $1.2 billion in back taxes from Volkswagen",
+  "Russian oil imports slip to 1.65 million bpd as refiners diversify",
+  "GAIL seeks 50:50 partner for 5 MW data centre"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 1.2
+ },
+ "quote": {
+  "text": "The world is one family.",
+  "by": "Maha Upanishad",
+  "hi": "पूरी दुनिया एक परिवार है।",
+  "by_hi": "महा उपनिषद"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Record foreign inflow",
+   "broll": "hook",
+   "cap": "1.54 lakh crore rupaye! Foreign investors ne ek hi mahine mein India mein itna paisa daal diya. Aakhir kyun?",
+   "tts": "[excited] one point five four lakh crore rupaye! Foreign investors ne ek hi mahine mein India mein itna paisa daal diya. Aakhir kyun?",
+   "beats": [
+    {
+     "head": [
+      "1.54 LAKH CR",
+      "IN ONE MONTH?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "1.54 LAKH",
+      "icon": "money_with_wings",
+      "tone": "up",
+      "label": "FPI INFLOW · NOVEMBER",
+      "tape": "BIG STORY · FPI RECORD"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "fpi",
+   "tag": "FPI RECORD",
+   "headline": "Record foreign inflow",
+   "broll": "stocks",
+   "cap": "Foreign investors, yaani FPIs, ne November mein record 1.54 lakh crore rupaye India ke shares mein daale. Pichla record sirf ₹60,358 crore ka tha. September aur October mein ₹35,861 crore aur ₹34,843 crore nikle the. AI stocks ki sell-off aur strong earnings ne FPIs ko wapas kheencha.",
+   "tts": "[excited] Foreign investors, yaani FPIs, ne November mein record one point five four lakh crore rupaye India ke shares mein daale. Pichla record sirf साठ हज़ार तीन सौ अट्ठावन करोड़ रुपये ka tha. September aur October mein पैंतीस हज़ार आठ सौ इकसठ करोड़ रुपये aur चौंतीस हज़ार आठ सौ तैंतालीस करोड़ रुपये nikle the. AI stocks ki sell-off aur strong earnings ne FPIs ko wapas kheencha.",
+   "beats": [
+    {
+     "head": [
+      "1.54 LAKH CR",
+      "IN NOVEMBER"
+     ],
+     "kicker": "Foreign money returns",
+     "tone": "up",
+     "note": "Foreign portfolio investors put in the *highest monthly amount ever* into Indian equities.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "dollar_banknote",
+       "label": "FOREIGN INVESTORS"
+      },
+      "to": {
+       "icon": "chart_increasing",
+       "label": "INDIAN EQUITIES"
+      },
+      "chip": "1.54 LAKH CR"
+     }
+    },
+    {
+     "head": [
+      "OLD RECORD",
+      "₹60,358 CR"
+     ],
+     "kicker": "Record smashed",
+     "tone": "up",
+     "note": "The *old record* was set in *November 2020*, and this month has already gone past it.",
+     "scene": {
+      "type": "compare",
+      "icon": "crown",
+      "left": {
+       "label": "OLD RECORD",
+       "value": "₹60,358 CR",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "NOV 2026",
+       "value": "1.54 LAKH CR",
+       "tone": "up"
+      }
+     },
+     "at": "Pichla record"
+    },
+    {
+     "head": [
+      "FIRST, THEY",
+      "PULLED OUT"
+     ],
+     "kicker": "Before November",
+     "tone": "down",
+     "note": "In *September and October*, foreign investors were *net sellers* of Indian shares.",
+     "scene": {
+      "type": "compare",
+      "icon": "down_arrow",
+      "left": {
+       "label": "SEPTEMBER",
+       "value": "-₹35,861 CR",
+       "tone": "down"
+      },
+      "right": {
+       "label": "OCTOBER",
+       "value": "-₹34,843 CR",
+       "tone": "down"
+      }
+     },
+     "at": "September aur"
+    },
+    {
+     "head": [
+      "WHY THEY",
+      "CAME BACK"
+     ],
+     "kicker": "The reasons",
+     "tone": "neutral",
+     "note": "A *global sell-off in AI stocks* and *strong earnings growth* of Indian companies pulled money in.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "label": "AI SELL-OFF"
+       },
+       {
+        "icon": "chart_increasing",
+        "label": "INDIA EARNINGS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "AI stocks"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Markets",
+     "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "FPIs make record ₹1.54 lakh cr investment in Indian equities in Nov",
+     "link": "https://www.thehindubusinessline.com/markets/fpis-make-record-rs-154-lakh-cr-investment-in-indian-equities-in-nov/article71757024.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
+     "link": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html"
+    }
+   ]
+  },
+  {
+   "id": "vw",
+   "tag": "VOLKSWAGEN TAX",
+   "headline": "Volkswagen's $1.2 bn tax row",
+   "broll": "stocks",
+   "cap": "India ne Volkswagen se record $1.2 billion ka back tax maanga hai. Tax authorities ke mutabiq VW ne car parts alag shipments mein mangaye aur sirf 10% tariff diya. Complete car kits par 30% se 35% duty lagti hai. VW ne kaha ki rivals bhi yahi karte hain, lekin India ne is claim ko misleading bataya. Mumbai ki court Monday ko tay karegi ki 12 saal ki imports ki jaanch sahi hai ya nahi.",
+   "tts": "[excited] India ne Volkswagen se record one point two billion dollars ka back tax maanga hai. Tax authorities ke mutabiq VW ne car parts alag shipments mein mangaye aur sirf दस percent tariff diya. Complete car kits par तीस percent se पैंतीस percent duty lagti hai. VW ne kaha ki rivals bhi yahi karte hain, lekin India ne is claim ko misleading bataya. Mumbai ki court Monday ko tay karegi ki बारह saal ki imports ki jaanch sahi hai ya nahi.",
+   "beats": [
+    {
+     "head": [
+      "$1.2 BILLION",
+      "TAX DEMAND"
+     ],
+     "kicker": "Volkswagen in India",
+     "tone": "down",
+     "note": "It is the *biggest-ever import tariff demand* in India's history.",
+     "scene": {
+      "type": "bignum",
+      "icon": "receipt",
+      "value": "$1.2 BN",
+      "tone": "down",
+      "label": "BACK TAX DEMANDED"
+     }
+    },
+    {
+     "head": [
+      "PARTS SENT",
+      "SEPARATELY"
+     ],
+     "kicker": "What the tax office says",
+     "tone": "down",
+     "note": "Authorities say VW brought in *parts in separate shipments* and paid *only 10% tariff.*",
+     "scene": {
+      "type": "clip",
+      "video": "shipping_containers",
+      "label": "CAR PARTS IMPORTS",
+      "credit": "Video: Pexels"
+     },
+     "at": "Tax authorities ke"
+    },
+    {
+     "head": [
+      "10% PAID",
+      "VS 30–35%"
+     ],
+     "kicker": "The duty gap",
+     "tone": "down",
+     "note": "Complete car kits attract *30% to 35% duty*, so the gap is the *heart of the case.*",
+     "scene": {
+      "type": "compare",
+      "icon": "automobile",
+      "left": {
+       "label": "VW PAID",
+       "value": "10%",
+       "tone": "up"
+      },
+      "right": {
+       "label": "CAR KIT DUTY",
+       "value": "30–35%",
+       "tone": "down"
+      }
+     },
+     "at": "Complete car"
+    },
+    {
+     "head": [
+      "VW DENIES,",
+      "INDIA DISAGREES"
+     ],
+     "kicker": "Rivals dragged in",
+     "tone": "neutral",
+     "note": "VW says *rivals follow the same practice*, but India calls that claim *misleading.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "automobile",
+        "label": "VW"
+       },
+       {
+        "icon": "balance_scale",
+        "label": "RIVALS?"
+       },
+       {
+        "icon": "cross_mark",
+        "label": "INDIA: MISLEADING"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "VW ne kaha"
+    },
+    {
+     "head": [
+      "COURT RULES",
+      "MONDAY"
+     ],
+     "kicker": "What's next",
+     "tone": "neutral",
+     "note": "The Mumbai court will decide if *scrutinising 12 years* of imports is *justified.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "balance_scale",
+        "label": "MUMBAI COURT"
+       },
+       {
+        "icon": "calendar",
+        "label": "MONDAY"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Mumbai ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "India says VWs claim rivals import car parts the same way is misleading",
+     "link": "https://www.livemint.com/companies/india-says-vws-claim-rivals-import-car-parts-the-same-way-is-misleading-11795936865271.html"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "India rejects Volkswagen's defence involving rivals in $1.2 bn tax row",
+     "link": "https://www.business-standard.com/industry/news/india-rejects-volkswagen-s-defence-involving-rivals-in-1-2-bn-tax-row-126112900287_1.html"
+    }
+   ]
+  },
+  {
+   "id": "oil",
+   "tag": "RUSSIAN OIL",
+   "headline": "Russian oil imports fall",
+   "broll": "stocks",
+   "cap": "Russian crude import November mein ghatkar 1.65 million barrels per day reh gaya. Narrower discounts aur high freight costs ki wajah se refiners doosre suppliers ki taraf ja rahe hain. Lekin Kpler ke mutabiq India Russian oil poori tarah nahi chhodega.",
+   "tts": "[excited] Russian crude import November mein ghatkar one point six five million barrels per day reh gaya. Narrower discounts aur high freight costs ki wajah se refiners doosre suppliers ki taraf ja rahe hain. Lekin Kpler ke mutabiq India Russian oil poori tarah nahi chhodega.",
+   "beats": [
+    {
+     "head": [
+      "RUSSIAN OIL",
+      "IMPORTS DROP"
+     ],
+     "kicker": "India's crude mix",
+     "tone": "down",
+     "note": "Imports fell sharply from the *mid-year peak*, as per data from *Kpler.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "1.65 million",
+      "tone": "down",
+      "label": "BARRELS PER DAY, NOV"
+     }
+    },
+    {
+     "head": [
+      "LESS SAVING,",
+      "MORE COST"
+     ],
+     "kicker": "Why refiners shift",
+     "tone": "neutral",
+     "note": "*Narrower discounts* and *high freight costs* cut the advantage of Russian crude.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "ship",
+        "label": "HIGH FREIGHT"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "NEW SUPPLIERS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Narrower discounts"
+    },
+    {
+     "head": [
+      "NOT QUITTING",
+      "RUSSIAN OIL"
+     ],
+     "kicker": "Balanced approach",
+     "tone": "neutral",
+     "note": "Kpler says refiners are *commercially driven* and *will not leave Russian crude entirely.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "balance_scale",
+        "label": "STILL IN THE MIX"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Lekin Kpler"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
+     "link": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "India's Russian oil imports slide as West Asia supplies recover, refiners diversify crude sourcing",
+     "link": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "India's Russian oil imports, refiners diversify",
+     "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/articleshow/136259788.cms"
+    }
+   ]
+  },
+  {
+   "id": "gail",
+   "tag": "GAIL DATA CENTRE",
+   "headline": "GAIL eyes data centres",
+   "broll": "stocks",
+   "cap": "State-run GAIL ab data centre business mein aa rahi hai. Woh 50:50 joint venture partner dhoondh rahi hai. Pehla facility kam se kam 5 MW ka hoga, Haryana ke Faridabad mein.",
+   "tts": "[excited] State-run GAIL ab data centre business mein aa rahi hai. Woh पचास: पचास joint venture partner dhoondh rahi hai. Pehla facility kam se kam पाँच MW ka hoga, Haryana ke Faridabad mein.",
+   "beats": [
+    {
+     "head": [
+      "GAS COMPANY",
+      "GOES DIGITAL"
+     ],
+     "kicker": "New business",
+     "tone": "up",
+     "note": "The state-run gas major wants to *diversify beyond gas*, into *digital infrastructure.*",
+     "scene": {
+      "type": "clip",
+      "video": "ai_datacenter",
+      "label": "DATA CENTRE PLAN",
+      "credit": "Video: Pexels"
+     }
+    },
+    {
+     "head": [
+      "50:50",
+      "JOINT VENTURE"
+     ],
+     "kicker": "Looking for a partner",
+     "tone": "neutral",
+     "note": "The partner will bring *data centre experience* and share the venture *equally.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "GAIL"
+      },
+      "to": {
+       "icon": "handshake",
+       "label": "JV PARTNER"
+      },
+      "chip": "50:50"
+     },
+     "at": "Woh 50:50"
+    },
+    {
+     "head": [
+      "FIRST SITE:",
+      "5 MW, HARYANA"
+     ],
+     "kicker": "Faridabad",
+     "tone": "neutral",
+     "note": "The plan starts with a *facility of at least 5 MW* at the *Chhainsa site.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "high_voltage",
+      "value": "5 MW",
+      "tone": "up",
+      "label": "FARIDABAD, HARYANA"
+     },
+     "at": "Pehla facility"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "GAIL plans data centre foray, seeks 50:50 JV partner for 5 MW Haryana facility",
+     "link": "https://www.thehindubusinessline.com/companies/gail-plans-data-centre-foray-seeks-5050-jv-partner-for-5-mw-haryana-facility/article71757025.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Gail plans data centre foray, seeks partner for 5 MW facility in Haryana",
+     "link": "https://www.business-standard.com/companies/news/gail-plans-data-centre-foray-seeks-partner-for-5-mw-facility-in-haryana-126112900163_1.html"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. पूरी दुनिया एक परिवार है। महा उपनिषद.",
+   "tts": "[excited] Aaj ka thought of the day. पूरी दुनिया एक परिवार है। महा उपनिषद.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. FPIs ne record 1.54 lakh crore rupaye daale. Volkswagen par $1.2 billion ka tax case. Russian oil import ghatkar 1.65 million barrels per day. GAIL ka 5 MW data centre plan. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "[excited] Quick recap. FPIs ne record one point five four lakh crore rupaye daale. Volkswagen par one point two billion dollars ka tax case. Russian oil import ghatkar one point six five million barrels per day. GAIL ka पाँच MW data centre plan. Yeh sirf information ke liye hai, investment advice nahi.",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "money_with_wings",
+        "text": "FPIs put in a record 1.54 lakh cr"
+       },
+       {
+        "icon": "receipt",
+        "text": "VW faces $1.2 bn tax demand"
+       },
+       {
+        "icon": "oil_drum",
+        "text": "Russian oil falls to 1.65 million bpd"
+       },
+       {
+        "icon": "high_voltage",
+        "text": "GAIL plans a 5 MW data centre"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}
