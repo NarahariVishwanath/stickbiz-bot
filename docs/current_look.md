@@ -1,3 +1,31 @@
+# Current look of StickBiz Brief Shorts (Story Map fusion, from 2 Dec 2026)
+
+Renderer: `bot/storymap.py` (chosen by config.json "look"/"look_from"; produce.yml runs bot/<look>.py). Built to keep
+viewers to the last story by fusing an explainer-trader style (roadmap, chapters, flat data drawings, captions, payoff)
+with an editorial-poster style (kinetic narration type, black-and-white subjects, one red accent).
+
+- Cold open: number slam, then TODAY'S MAP — a red line with one stop per story, "N STORIES · STAY TILL THE END",
+  our CC0 3D man at stop 1.
+- Progress map strip under the top bar (replaces the ticker): "2/5", ticked stops, the man runs to the next stop.
+- Each story opens with a stamp: "STORY 02 OF 05" + the story name in huge condensed type (Anton).
+- Every beat picks a page by what it says (bot/flatdata.py `is_data`):
+  - data beats -> flat dotted-cream page: blue spaced caps over huge Anton caps; seesaw (compare), dot grid (big
+    number), line-art buildings with a crate riding a red line (money flow), numbered step cards ending in a red box,
+    calendar cards for dates; the mascot stands beside the drawing as presenter;
+  - story beats -> dark poster page (bot/editorial.py): script kicker, the note as phrase pairs (small words + giant
+    lowercase line), numbers in red boxes, red underlines, black-and-white subjects, faint giant background word.
+- A red line draws from the beat counter into each scene; "NEXT >" tease of the next story in its last 1.4 s.
+- Spoken Hinglish captions in a white box at the bottom, the word being said underlined in red.
+- Quote of the Day: still the mascot screen (bot/explainer.py). Recap: "map complete" — each story ticked, the man
+  at the finish flag, "FOLLOW · 8 AM · 4 PM · 9 PM".
+- Fonts (OFL): Anton, Poppins, Great Vibes, Space Mono, Bebas Neue. Sprites: Fluent Emoji 3D (MIT), Quaternius
+  "Animated Human" (CC0) run/idle/fall frames in media/toons/runner3d.
+- Tags/hashtags: bot/trend_tags.py ranks the script's tags by today's Google Trends India, the most-covered business
+  headlines and YouTube's most-watched Indian news (only related terms are added); first 3 hashtags = hottest story tags.
+
+---
+Previous look (explainer v6, until 1 Dec 2026):
+
 # Current look of StickBiz Brief Shorts (explainer v6 — headline on top + cartoon skits, 30 Nov 2026)
 
 - 1080×1920, 70–90 s, Hinglish voice since 28 Nov (ElevenLabs "Bhavesh", language hi, numbers spoken in Hindi, excited tag, tempo 1.15); on-screen text in English, warm 112 BPM music bed.

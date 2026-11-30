@@ -13,5 +13,8 @@
  "numbers_spoken_in": "hi",
  "music": {"style": "warm", "bpm": 112, "level": 1.2},
  "holdings": [],
- "post_to": {"youtube": true, "instagram": true}
+ "post_to": {"youtube": true, "instagram": true},
+  "look": "storymap",
+  "_look_note": "Story Map fusion look (bot/storymap.py) from look_from on; before that the explainer look",
+  "look_from": "2026-12-02"
 }

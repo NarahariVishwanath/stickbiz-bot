@@ -139,7 +139,9 @@ def build(slot):
                  "beats": [{"head": ["THAT'S", "THE NEWS"], "kicker": "In 15 seconds", "tone": "neutral",
                             "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []})
     slot_time = {"am": "8 AM", "pm": "4 PM", "night": "9 PM"}[slot]
-    script = {"title": f"{d['titles'][0]} | StickBiz Brief | {now:%d %b %Y}", "voice_provider": "elevenlabs", "look": "explainer",
+    # renderer: the Story Map fusion look from config "look_from" on (produce.yml runs bot/<look>.py)
+    look = CONFIG.get("look", "explainer") if now.date().isoformat() >= CONFIG.get("look_from", "0000") else "explainer"
+    script = {"title": f"{d['titles'][0]} | StickBiz Brief | {now:%d %b %Y}", "voice_provider": "elevenlabs", "look": look,
               "elevenlabs": CONFIG["elevenlabs"], "date_label": f"{now:%d %b %Y}".upper() + f" · {slot_time}",
               "ticker": d.get("ticker", [])[:8], "captions": False, "gap": 0.35, "lead_in": 0.8, "music": CONFIG["music"],
               "quote": quote, "cold_open": True, "segments": segs}
@@ -202,6 +204,12 @@ def build(slot):
     head = ["TITLE (pick one):"] + [f"{i}. {x}" for i, x in enumerate(kit["titles"], 1)] + \
            ["", "TAGS:", kit["tags"], "", "PINNED COMMENT:", kit["pinned_comment"], "", "=" * 40, "DESCRIPTION:", ""]
     (RUN / "description.txt").write_text("\n".join(head) + desc, encoding="utf-8")
+    try:                                    # tags + hashtags ranked by today's most searched / covered / watched news
+        import trend_tags
+        trend_tags.RUN = RUN
+        trend_tags.apply()
+    except Exception as e:
+        print("trend tags skipped:", e)
     chars = sum(len(g["tts"]) for g in segs)
     print(f"script.json: {len(segs) - 3} stories, {chars} voice chars (~{chars / 18:.0f}s); description {len(desc)} chars")
 
