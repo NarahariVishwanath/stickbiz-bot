@@ -9,14 +9,55 @@ Runs entirely on GitHub Actions — your PC can stay off.
 |---|---|---|
 | Wake up, wait for the news cut-off | `slot.yml` | 19:50 → 20:20 |
 | Trend Scout + open the full articles | `bot/research.py` | 20:20 |
-| Claude writes the script in its own words (`prompts/write_script.md`) | `bot/write.py` | ~20:25 |
+| Claude writes the script in its own words (`prompts/write_script.md`) | `bot/write.py` → `bot/ai.py` | ~20:25 |
 | Code checks: every number/date in 2+ publishers, no copied wording, SEBI words, format | `bot/checks.py` | ~20:35 |
+| Script + publishing kit; tags/hashtags ranked by what is trending (see below) | `bot/build_script.py`, `bot/trend_tags.py` | ~20:38 |
 | **ntfy: "please review"** + a GitHub issue with the full script | `bot/review.py` | **~20:40** |
 | You reply on the issue: `OK` / `SKIP` / `STOP` / *your changes in plain words* | `review.yml` | — |
 | Voice (ElevenLabs, Bhavesh), render on 4 Windows machines, join | `produce.yml` | +5–8 min |
 | **ntfy: preview link** (reply `STOP` to cancel) | | |
+| Tags/hashtags refreshed from what is trending at posting time | `bot/trend_tags.py refresh` | 21:00 |
 | Post at the slot time (up to 30 min late is allowed), report links | `produce.yml` | 21:00 |
+
 No reply by 20 minutes after the slot time = nothing is posted.
+
+**Writer:** Claude only (Claude Code headless, your subscription via `CLAUDE_CODE_OAUTH_TOKEN`). The Gemini option was
+removed on 30 Nov 2026.
+
+## The look
+`config.json` → `"look"` picks the renderer and `"look_from"` the first day it is used; `produce.yml` runs
+`bot/<look>.py`. Full description: [`docs/current_look.md`](docs/current_look.md).
+
+| Look | Renderer | Used |
+|---|---|---|
+| **Story Map** (default) | `bot/storymap.py` + `bot/flatdata.py` + `bot/editorial.py` | from 2 Dec 2026 |
+| Explainer v6 | `bot/explainer.py` (+ `bot/bg_gags.py` skits) | before that; still draws the Quote of the Day |
+
+Story Map in one line: a roadmap of today's stories up front, a progress map with a little 3D man running to the next
+story, chapter stamps, data beats on flat explainer pages (seesaw, dot grid, buildings + crate, step cards, calendar
+cards, the mascot presenting), story beats on dark poster pages (kinetic narration type), a red thread through every
+scene, "NEXT >" teasers, spoken Hinglish captions and a "map complete" recap — all aimed at keeping viewers to the end.
+
+Preview any look on a finished run: `cd bot && STICKBIZ_OUT=../run STICKBIZ_SCRIPT=../run/script.json python storymap.py preview 3 10 25`
+(`part k n` renders one of n parts, as the workflow does).
+
+## Tags and hashtags
+`bot/trend_tags.py` re-ranks the tags Claude wrote by what is hot **right now**: Google Trends India, the most-covered
+business headlines (Google News; ET Markets + Mint feeds if it refuses) and YouTube's most-watched Indian news
+(publish step only, it needs the YouTube login). It runs when the script is built (your review shows a `TRENDING:` line
+with the reason for each tag) and again just before upload. Trending terms are added only when they share a name or
+topic with the day's stories — unrelated trends are never used (misleading tags break YouTube's spam policy). The first
+3 hashtags (shown above the title) are the hottest story tags, then the fixed core set
+`#StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief`. If a source is down, the post still goes out.
+
+## Other workflows
+| Workflow | Schedule | What it does |
+|---|---|---|
+| `quotes_refresh.yml` / `quotes_reply.yml` | 1st of every 2nd month | Claude proposes 20 verified Quote-of-the-Day lines (with Hindi); you reply `OK` / `drop 3 7` / `SKIP` |
+| `style_scout.yml` | Sundays 10:30 IST | Studies catchy finance reels + your links on the pinned "📌 Style references" issue and proposes 1–3 look upgrades (ideas only, nothing changes) |
+| `instagram_refresh.yml` | Mondays 10:00 IST | Renews the Instagram token |
+| `instagram_check.yml`, `youtube_test.yml` | on demand | Connection tests |
+| `cleanup.yml` | Sundays 02:00 IST | Deletes old preview releases, old per-slot state on the `runs` branch and old run records |
 
 ## One-time setup
 1. **GitHub repository** — create a new **public** repo (unlimited free Actions minutes; secrets stay
@@ -36,7 +77,19 @@ No reply by 20 minutes after the slot time = nothing is posted.
    You get the ntfy review message; reply `SKIP` the first time, then try a real `OK`.
 
 ## Changing things
-- `config.json`: slot times, news cut-offs, late limit, voice, music, your **holdings** (adds a disclosure line).
-- `prompts/write_script.md`: the writing rules (tone, length, SEBI, own words).
+- `config.json`: slot times, news cut-offs, late limit, voice, music, **look** / `look_from`, your **holdings**
+  (adds a disclosure line).
+- `prompts/write_script.md`: the writing rules (tone, length, SEBI, own words). In each beat's `note`, the phrases in
+  `*stars*` become the giant words / red boxes on screen.
 - `media/`: add clips (`media/videos/<slug>.mp4`) or photos (`media/images/<slug>.jpg`) and a line in
   `media/credits.json`. Claude picks visuals from this library.
+- New moves for the 3D man: `tools/render_runner_sprites.py` renders any action of the CC0 model in Blender to
+  `media/toons/runner3d/` (run once on a PC; the frames are committed).
+
+## Licences of bundled media
+| What | Licence |
+|---|---|
+| 3D icons and skit sprites (`media/icons`, `media/toons`) | Microsoft Fluent Emoji — MIT |
+| 3D man (`media/toons/runner3d`) | "Animated Human" by Quaternius — CC0 1.0 |
+| Fonts (`media/fonts`): Anton, Poppins, Great Vibes, Space Mono, Bebas Neue | SIL Open Font License 1.1 |
+| Photos / clips (`media/images`, `media/videos`) | per file in `media/credits.json`; credited in every description |
