@@ -1,0 +1,136 @@
+{
+  "hook": {
+    "cap": "Noel Tata ki dissent ke baad bhi Tata Sons ka IPO plan aage badha! RBI ki 11 December ki deadline se pehle ab kya hoga?",
+    "head": ["TATA SONS", "IPO DRAMA?"],
+    "kicker": "Tonight's big story",
+    "scene": {"type": "hook", "value": "11 DEC", "icon": "calendar", "tone": "down", "label": "TATA SONS × RBI DEADLINE", "tape": "BIG STORY · TATA SONS"}
+  },
+  "stories": [
+    {
+      "id": "tata",
+      "tag": "TATA SONS LISTING",
+      "headline": "Tata Sons board backs listing",
+      "cap": "Tata Sons ke board ne listing plan RBI ko bhejne ki approval de di. Chairman N Chandrasekaran ke casting vote se faisla hua, aur Noel Tata ki dissent record hui. Board ne Tata Trusts ka alternative plan reject kar diya. RBI ki deadline 11 December hai. Lekin sab Bombay High Court ke order par depend karta hai, aur Tata Trusts ke paas lagbhag 66% stake hai.",
+      "beats": [
+        {"at": null, "head": ["TATA SONS", "GOING PUBLIC?"], "kicker": "Board decision", "tone": "neutral",
+         "note": "The board approved *sending a listing plan* to the *Reserve Bank of India.*",
+         "scene": {"type": "clip", "image": "bombay_house", "label": "BOMBAY HOUSE"}},
+        {"at": "Chairman N Chandrasekaran", "head": ["CASTING", "VOTE DECIDES"], "kicker": "How it passed", "tone": "neutral",
+         "note": "The chairman used his *casting vote*, and Noel Tata's *dissent was recorded.*",
+         "scene": {"type": "icons", "items": [{"icon": "balance_scale", "label": "CASTING VOTE"}, {"icon": "ballot_box_with_ballot", "label": "DISSENT NOTED"}], "arrows": false}},
+        {"at": "Board ne Tata", "head": ["TRUSTS' PLAN", "REJECTED"], "kicker": "Alternative plan", "tone": "down",
+         "note": "The board called the Trusts' restructuring plan *not business viable* and *hard to carry out.*",
+         "scene": {"type": "icons", "items": [{"icon": "clipboard", "label": "TRUSTS' PLAN"}, {"icon": "cross_mark", "label": "REJECTED"}], "arrows": true}},
+        {"at": "RBI ki deadline", "head": ["RBI CLOCK", "IS TICKING"], "kicker": "Regulator deadline", "tone": "down",
+         "note": "The RBI wants Tata Sons to *comply by 11 December*, including *listing.*",
+         "scene": {"type": "bignum", "icon": "calendar", "value": "11 DEC", "tone": "down", "label": "RBI DEADLINE"}},
+        {"at": "Lekin sab", "head": ["COURT CAN", "STILL UNDO IT"], "kicker": "The catch", "tone": "down",
+         "note": "Everything stays *subject to the Bombay High Court*, and the Trusts hold *about 66%.*",
+         "scene": {"type": "bignum", "icon": "balance_scale", "value": "66%", "tone": "neutral", "label": "TATA TRUSTS STAKE"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Casting vote makes a comeback, Tata Sons votes for IPO plan", "link": "https://www.livemint.com/companies/casting-vote-makes-a-comeback-tata-sons-votes-for-ipo-plan-plan-11796046821848.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Tata Sons board clears IPO roadmap despite Noel Tata's dissent ahead of Dec 11 RBI deadline", "link": "https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-roadmap-despite-noel-tatas-dissent-ahead-of-december-11-rbi-deadline/article71761525.ece"}
+      ],
+      "summary": {"emoji": "🏛️", "line": "Tata Sons' board backed a listing plan for the RBI using a casting vote; the RBI deadline is 11 December and the court case continues."}
+    },
+    {
+      "id": "gdp",
+      "tag": "Q2 GDP",
+      "headline": "GDP beats at 7.9%",
+      "cap": "India ki economy ne Q2 mein 7.9% growth di, jo pichhli quarter ke 7.8% se zyada hai. Manufacturing 9.3% badhi, aur investment mein 10.4% growth aayi. Lekin agriculture sirf 2.1% badhi, pichhli quarter mein 3.6% thi. Prime Minister Modi ne ise momentous bataya.",
+      "beats": [
+        {"at": null, "head": ["GDP SPEEDS UP", "TO 7.9%"], "kicker": "July–September quarter", "tone": "up",
+         "note": "Growth rose from *7.8%* in the previous quarter to *7.9%.*",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "7.9%", "tone": "up", "label": "Q2 GDP GROWTH"}},
+        {"at": "Manufacturing 9.3% badhi", "head": ["FACTORIES &", "INVESTMENT UP"], "kicker": "What drove it", "tone": "up",
+         "note": "*Manufacturing* and *investment demand* led the growth.",
+         "scene": {"type": "compare", "icon": "factory", "left": {"label": "MANUFACTURING", "value": "9.3%", "tone": "up"}, "right": {"label": "INVESTMENT", "value": "10.4%", "tone": "up"}}},
+        {"at": "Lekin agriculture sirf", "head": ["FARMS", "SLOW DOWN"], "kicker": "The weak spot", "tone": "down",
+         "note": "Farm output grew *just 2.1%*, down from *3.6%* in the previous quarter.",
+         "scene": {"type": "compare", "icon": "seedling", "left": {"label": "THIS QUARTER", "value": "2.1%", "tone": "down"}, "right": {"label": "LAST QUARTER", "value": "3.6%", "tone": "neutral"}}},
+        {"at": "Prime Minister Modi", "head": ["PM MODI:", "MOMENTOUS"], "kicker": "Government reaction", "tone": "up",
+         "note": "The PM said India remains a *global bright spot* and *reforms will continue.*",
+         "scene": {"type": "icons", "items": [{"icon": "megaphone", "label": "PM MODI"}, {"icon": "up_arrow", "label": "REFORMS CONTINUE"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "7.9% Q2 GDP growth reinforces India's position as a global bright spot: PM", "link": "https://www.business-standard.com/economy/news/momentous-7-9-q2-gdp-growth-shows-india-scaling-new-heights-pm-modi-126113000856_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Q2 GDP Growth Surprises on the Upside at 7.9 Per Cent", "link": "https://www.thehindubusinessline.com/economy/economy-grows-79-in-q2-fy27/article71760756.ece"},
+        {"publisher": "Economic Times", "title": "PM Modi hails India's 7.9% Q2 GDP growth", "link": "https://economictimes.indiatimes.com/news/india/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27/articleshow/136293866.cms"}
+      ],
+      "summary": {"emoji": "📈", "line": "India's economy grew 7.9% in July–September, with manufacturing up 9.3% and farm output slowing to 2.1%."}
+    },
+    {
+      "id": "bat",
+      "tag": "BAT × ITC HOTELS",
+      "headline": "BAT fully exits ITC Hotels",
+      "cap": "British American Tobacco ne ITC Hotels ka poora stake bech diya. Aakhri 6.3% stake block deal mein gaya, net proceeds ₹2,340 crore. BAT ka kehna hai ki yeh paisa debt kam karne mein lagega. ITC Ltd 39.85% stake ke saath sabse bada shareholder hai.",
+      "beats": [
+        {"at": null, "head": ["BAT QUITS", "ITC HOTELS"], "kicker": "Full exit", "tone": "neutral",
+         "note": "BAT no longer holds *any direct stake* in ITC Hotels.",
+         "scene": {"type": "icons", "items": [{"icon": "office_building", "label": "ITC HOTELS"}, {"icon": "cross_mark", "label": "BAT EXITS"}], "arrows": true}},
+        {"at": "Aakhri 6.3% stake", "head": ["LAST 6.3%", "SOLD"], "kicker": "Block deal", "tone": "neutral",
+         "note": "The final stake was sold to *institutional investors* through an *accelerated book-building* deal.",
+         "scene": {"type": "flow", "from": {"icon": "briefcase", "label": "BAT"}, "to": {"icon": "bank", "label": "INVESTORS"}, "chip": "₹2,340 CR"}},
+        {"at": "BAT ka kehna", "head": ["CASH FOR", "LESS DEBT"], "kicker": "Why it sold", "tone": "up",
+         "note": "BAT said the stake was *not strategic* and the money will help *cut its debt.*",
+         "scene": {"type": "icons", "items": [{"icon": "money_bag", "label": "SALE PROCEEDS"}, {"icon": "down_arrow", "label": "LESS DEBT"}], "arrows": true}},
+        {"at": "ITC Ltd 39.85%", "head": ["ITC LTD STAYS", "THE BIGGEST"], "kicker": "Who remains", "tone": "neutral",
+         "note": "*ITC Ltd* remains the *largest shareholder* in ITC Hotels.",
+         "scene": {"type": "bignum", "icon": "office_building", "value": "39.85%", "tone": "neutral", "label": "ITC LTD STAKE"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "BAT completes exit from ITC Hotels: Debt reduction, deal value explained", "link": "https://www.business-standard.com/companies/news/bat-completes-exit-from-itc-hotels-debt-reduction-deal-value-explained-126113000400_1.html"},
+        {"publisher": "Mint", "title": "British American Tobacco sells remaining 6.3% stake in ITC Hotels through block deal", "link": "https://www.livemint.com/companies/news/british-american-tobacco-sells-remaining-6-3-stake-in-itc-hotels-through-block-deal-11796040787478.html"},
+        {"publisher": "Hindu BusinessLine", "title": "BAT sells remaining 6.28% stake in ITC Hotels via block trade for ₹2,340 crore", "link": "https://www.thehindubusinessline.com/companies/bat-sells-remaining-628-stake-in-itc-hotels-via-block-trade-for-2340-crore/article71760528.ece"}
+      ],
+      "summary": {"emoji": "🏨", "line": "BAT sold its last 6.3% of ITC Hotels for about ₹2,340 crore and will use the money to reduce debt."}
+    },
+    {
+      "id": "rupee",
+      "tag": "RUPEE",
+      "headline": "Rupee's best month in 8 years",
+      "cap": "Rupee ne November mein 8 saal ka sabse achha monthly performance diya. Foreign inflows aayi aur oil ke daam kam hue. Saath hi RBI ne rupee ko badhne diya.",
+      "beats": [
+        {"at": null, "head": ["RUPEE'S BEST", "MONTH IN 8 YRS"], "kicker": "November", "tone": "up",
+         "note": "The rupee had its *strongest monthly run* in *eight years.*",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "8 YRS", "tone": "up", "label": "BEST MONTH FOR RUPEE"}},
+        {"at": "Foreign inflows aayi", "head": ["MONEY IN,", "OIL DOWN"], "kicker": "What helped", "tone": "up",
+         "note": "*Foreign inflows* came in and *oil prices eased*, which supported the rupee.",
+         "scene": {"type": "icons", "items": [{"icon": "dollar_banknote", "label": "FOREIGN INFLOWS"}, {"icon": "oil_drum", "label": "LOWER OIL"}], "arrows": false}},
+        {"at": "Saath hi RBI", "head": ["RBI LETS", "IT RISE"], "kicker": "Central bank", "tone": "neutral",
+         "note": "The *RBI* allowed the rupee to *strengthen* instead of holding it back.",
+         "scene": {"type": "icons", "items": [{"icon": "bank", "label": "RBI"}, {"icon": "up_arrow", "label": "RUPEE RISES"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Rupee posts biggest single-day gain in seven weeks, best month in 8 years", "link": "https://www.business-standard.com/economy/news/rupee-posts-biggest-single-day-gain-in-seven-weeks-best-month-in-8-years-126113001157_1.html"},
+        {"publisher": "Economic Times Markets", "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"}
+      ],
+      "summary": {"emoji": "💱", "line": "The rupee had its best month in eight years, helped by foreign inflows and lower oil prices."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Tata Sons board ne listing plan RBI ko bheja. GDP 7.9% rahi. BAT ITC Hotels se poori tarah bahar. Rupee ka 8 saal ka best month.",
+    "items": [
+      {"icon": "office_building", "text": "Tata Sons backs listing; RBI deadline 11 Dec"},
+      {"icon": "chart_increasing", "text": "India's Q2 GDP grows 7.9%"},
+      {"icon": "money_bag", "text": "BAT exits ITC Hotels, sells last 6.3%"},
+      {"icon": "dollar_banknote", "text": "Rupee logs its best month in 8 years"}
+    ]
+  },
+  "ticker": [
+    "Tata Sons board backs a listing plan for the RBI; deadline 11 December",
+    "India's economy grows 7.9% in the July–September quarter",
+    "BAT sells last 6.3% of ITC Hotels for ₹2,340 crore",
+    "Rupee ends November with its best month in 8 years"
+  ],
+  "titles": [
+    "Tata Sons IPO plan moves ahead 🏛️ RBI deadline 11 Dec",
+    "India GDP 7.9% in Q2 📈 What drove the growth?",
+    "BAT exits ITC Hotels 🏨 Rupee's best month in 8 yrs 💱"
+  ],
+  "thumbnail_texts": ["TATA SONS IPO?", "GDP BEATS: 7.9%", "BAT EXITS ITC"],
+  "pinned_comment": "Tata Sons' listing plan faces the RBI deadline and a court case. How do you think this ends? 🤔",
+  "tags": "tata sons,tata sons ipo,noel tata,rbi,india gdp,q2 gdp,gdp growth,itc hotels,bat,rupee,indian rupee,stock market news,business news india,market news,stickbiz brief",
+  "description_intro": "🔥 Tata Sons' listing drama, India's 7.9% GDP, BAT's ITC Hotels exit and the rupee's big month — tonight's market wrap! 📊"
+}
