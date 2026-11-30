@@ -10,12 +10,13 @@ Each beat in script.json carries:
   "scene": {"type": "flow"|"compare"|"bignum"|"icons"|"clip", ...}, optional "chips": [[label, value, tone], ...]
 Run exactly like render2.py (same env vars):  python explainer.py preview 3 10 20 | full | part k n
 """
-import math, sys
+import math, random, sys, zlib
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 import numpy as np
 import render2 as R
 from character import draw_presenter
+import bg_gags
 
 FW, FH, FPS = R.FW, R.FH, R.FPS
 MEDIA = R.HERE.parent / "media"
@@ -27,6 +28,10 @@ STAGE_Y0, STAGE_Y1 = 170, 1060          # where the graphics live
 FLOOR = 1505                            # the mascot's feet
 HEAD_Y = 1540                           # headline block top
 MASCOT_SCALE = 0.74
+# news + cold open (30 Nov): headline at the top under the ticker, animation below it, explanation card at the foot
+TOP_HEAD_Y = 212                        # headline block top (just under the TOP NEWS ticker)
+SCENE_DY = 370                          # scene layer pushed down to sit under the headline
+FOOT_Y = 1490                           # explanation card / teaser top
 
 
 def HEADF(s):
@@ -447,7 +452,7 @@ def moving_bg(tone, t):
 
 
 # ---------------------------------------------------------------- explanation note + news scroller
-def note_card(fr, text, lt, y, dur=4.0):
+def note_card(fr, text, lt, y, dur=4.0, x0=70, x1=FW - 70, size=40):
     """Explanation card. Words wrapped in *stars* are key words: they get a gold marker swipe, one after
     another while the line is read (each also pops slightly), so the eye keeps moving through the card."""
     if not text:
@@ -456,7 +461,7 @@ def note_card(fr, text, lt, y, dur=4.0):
     k = ease((lt - 0.4) / 0.4)
     if k <= 0:
         return
-    f, fb = R.SEMI(40), R.BLACK(40)
+    f, fb = R.SEMI(size), R.BLACK(size)
     # tokens: (word, is_key, key_index)
     toks, key_i, inkey = [], 0, False
     for w in text.split():
@@ -470,7 +475,7 @@ def note_card(fr, text, lt, y, dur=4.0):
             key_i += 1
     nkeys = max(1, key_i)
     # wrap with the right font per word
-    maxw, sp = FW - 220, d.textlength(" ", font=f)
+    maxw, sp = (x1 - x0) - 80, d.textlength(" ", font=f)
     lines, cur, cw = [], [], 0
     for tok in toks:
         tw = d.textlength(tok[0], font=fb if tok[1] else f)
@@ -480,9 +485,8 @@ def note_card(fr, text, lt, y, dur=4.0):
     if cur:
         lines.append(cur)
     lines = lines[:3]
-    lh = 56
+    lh = int(size * 1.4)
     h = 34 + lh * len(lines)
-    x0, x1 = 70, FW - 70
     yy = y + int(24 * (1 - k))
     d.rounded_rectangle([x0, yy, x1, yy + h], radius=24, fill=(8, 12, 20, int(210 * k)), outline=(255, 255, 255, int(40 * k)), width=2)
     d.rounded_rectangle([x0, yy, x0 + 12, yy + h], radius=6, fill=GOLD + (int(255 * k),))
@@ -503,13 +507,42 @@ def note_card(fr, text, lt, y, dur=4.0):
         for ki, (gx0, gx1) in groups.items():
             m = ease((lt - (0.9 + span * ki / nkeys)) / 0.35)
             if m > 0:
-                d.rounded_rectangle([gx0 - 8, ty + 2, gx0 - 8 + (gx1 - gx0 + 16) * m, ty + 50], radius=10, fill=GOLD + (int(255 * k),))
+                d.rounded_rectangle([gx0 - 8, ty + 2, gx0 - 8 + (gx1 - gx0 + 16) * m, ty + 2 + int(size * 1.2)], radius=10, fill=GOLD + (int(255 * k),))
         for x, word, key, ki, tw in pos:
             if key:
                 m = ease((lt - (0.9 + span * ki / nkeys)) / 0.35)
-                d.text((x, ty), word, font=fb, fill=((20, 16, 6) if m > 0.6 else GOLD) + (int(255 * k),))
+                gx0, gx1 = groups[ki]
+                covered = m > 0 and gx0 - 8 + (gx1 - gx0 + 16) * m >= x + tw / 2   # marker has passed this word's middle
+                d.text((x, ty), word, font=fb, fill=((20, 16, 6) if covered else GOLD) + (int(255 * k),))
             else:
                 d.text((x, ty), word, font=f, fill=(232, 238, 244, int(255 * k)))
+
+
+NEWS_K = 1.04                # news scene size (a bit smaller than before so the pop-up note fits beside it)
+
+
+def popup_note(fr, text, lt, dur, key, stype):
+    """The explanation as a small tilted sticker that pops up somewhere new on every beat (30 Nov): below the
+    animation on the left, centre or right, or in the gap under the headline when the scene leaves room there.
+    The spot, tilt and slide-in side come from the beat id, so a re-render gives the same video."""
+    if not text or lt < 0.4:
+        return
+    rnd = random.Random(zlib.crc32(key.encode()))
+    W = 760
+    slots = [(40, 1322), ((FW - W) // 2, 1322), (FW - 40 - W, 1322)]
+    if stype == "icons":
+        slots += [(40, 560), (FW - 40 - W, 560)]
+    x, y = rnd.choice(slots)
+    ang = rnd.choice((-1, 1)) * rnd.uniform(1.5, 3.5)
+    side = rnd.choice((-1, 1))
+    can = Image.new("RGBA", (W + 20, 260), (0, 0, 0, 0))
+    note_card(can, text, lt, 10, dur, 10, W + 10, 32)
+    bb = can.getbbox()
+    if not bb:
+        return
+    k = ease((lt - 0.4) / 0.4)
+    card = can.crop((0, 0, W + 20, bb[3] + 6)).rotate(ang, expand=True, resample=Image.BICUBIC)
+    fr.alpha_composite(card, (int(x - 10 + side * 90 * (1 - k)), int(y)))
 
 
 TICK_Y = 122                 # just below the StickBiz Brief / SUBSCRIBE bar
@@ -597,7 +630,7 @@ def teaser(fr, lt):
         return
     d = ImageDraw.Draw(fr, "RGBA")
     k = ease((lt - 1.1) / 0.4)
-    y = 1250 + int(30 * (1 - k))
+    y = FOOT_Y + 90 + int(30 * (1 - k))
     w = 860
     d.rounded_rectangle([540 - w / 2, y, 540 + w / 2, y + 150], radius=34, fill=(10, 14, 22, int(225 * k)), outline=GOLD + (int(170 * k),), width=3)
     R.text_c(d, 540, y + 14, f"+{len(others)} MORE STORIES · STAY TILL THE END", R.BOLD(32), GOLD + (int(255 * k),))
@@ -614,6 +647,11 @@ def teaser(fr, lt):
         if q > 0:
             im = icon(name, int(78 * min(1.2, q)))
             fr.alpha_composite(im, (int(x - im.width / 2), int(y + 108 - im.height / 2)))
+
+
+def _tone_at(t):
+    si = R.seg_at(max(0.0, t))
+    return R.beat_at(si, max(0.0, t))[1].get("tone", "neutral")
 
 
 def explainer_frame(t):
@@ -633,6 +671,8 @@ def explainer_frame(t):
         pb = (seg.get("beats") or [{}])[bi - 1]
         if pb.get("tone", "neutral") != tone:
             fr = Image.blend(moving_bg(pb.get("tone", "neutral"), t), fr, ease(lt / 0.35))
+    if news or cold:                           # funny stick-figure skit along the bottom, behind everything
+        bg_gags.draw_gags(fr, tone, t, R.BLACK, tone_at=_tone_at)
     topbar(fr, t)
     layer = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
@@ -648,18 +688,18 @@ def explainer_frame(t):
         sh = 0.0
         if 0.52 < lt < 0.95:
             sh = 16 * math.sin(lt * 95) * (1 - (lt - 0.52) / 0.43)
-        fr.alpha_composite(scaled(layer, 1.12 + 0.06 * ease((lt - 0.9) / 5.0), 150, int(sh)))
+        fr.alpha_composite(scaled(layer, 1.12 + 0.06 * ease((lt - 0.9) / 5.0), 150, SCENE_DY + int(sh)))
         teaser(fr, lt)
-        headline(fr, beat, seg, max(0.0, lt - 0.7), 1480, 145)
+        headline(fr, beat, seg, max(0.0, lt - 0.7), TOP_HEAD_Y, 145)
         scroller(fr, t)
         if lt < 0.28:
             fr.alpha_composite(Image.new("RGBA", (FW, FH), (255, 255, 255, int(235 * (1 - lt / 0.28)))))
     elif news:                                 # whole screen for the explanation
-        fr.alpha_composite(scaled(layer, 1.12, 150, 10))
+        fr.alpha_composite(scaled(layer, NEWS_K, 150, SCENE_DY - 15))
         starts = R.beat_starts(si) if seg.get("beats") else [bstart]
         bend = starts[bi + 1] if bi + 1 < len(starts) else R.TL["segments"][si]["end"]
-        note_card(fr, beat.get("note", ""), lt, 1200, bend - bstart)
-        headline(fr, beat, seg, lt, 1480, 145)
+        popup_note(fr, beat.get("note", ""), lt, bend - bstart, f"{seg['id']}-{bi}", sc.get("type"))
+        headline(fr, beat, seg, lt, TOP_HEAD_Y, 145)
         scroller(fr, t)
         draw_host(fr, t)                       # only while walking off at the start of the news
     else:
