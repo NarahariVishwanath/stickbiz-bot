@@ -25,6 +25,31 @@ ANTON = lambda s: E.F("Anton-Regular", s)
 MAP_Y0, MAP_Y1 = 112, 214        # the progress map strip (replaces the ticker)
 CAP_Y = 1606                     # spoken-word caption box
 E.CY = 1236                      # subjects a little higher so the captions fit under them
+# all on-screen text in Poppins (SIL OFL) - the top bar and the quote screen used Windows' Segoe UI before 1 Dec 2026
+R.BLACK = lambda s: E.F("Poppins-ExtraBold", s)
+R.BOLD = lambda s: E.F("Poppins-Bold", s)
+R.SEMI = lambda s: E.F("Poppins-SemiBold", s)
+
+
+def topbar(fr, t, theme="dark"):
+    """The explainer top bar in Poppins; the date is dark on light pages (it was light grey on cream)."""
+    d = ImageDraw.Draw(fr, "RGBA")
+    d.rounded_rectangle([34, 40, 330, 104], radius=32, fill=(0, 0, 0, 170))
+    f = R.BLACK(34)
+    x = 58
+    for word, col in (("Stick", (255, 255, 255)), ("Biz", (46, 211, 160)), ("Brief", (255, 255, 255))):
+        d.text((x, 72), word, font=f, fill=col, anchor="lm")
+        x += d.textlength(word, font=f) + (8 if word == "Biz" else 0)
+    p = 1 + 0.05 * max(0.0, math.sin(t * 2 * math.pi / 2.6)) ** 6
+    w, h = 250 * p, 64 * p
+    cx, cy = FW - 34 - 125, 72
+    d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], radius=int(h / 2), fill=(230, 33, 23))
+    d.text((cx, cy), "SUBSCRIBE", font=R.BLACK(30 * p), fill=(255, 255, 255), anchor="mm")
+    dl = R.SCRIPT.get("date_label", "")
+    if dl:
+        d.text((FW / 2 + 10, 72), dl, font=R.SEMI(26), fill=(48, 44, 38) if theme == "light" else (200, 214, 226), anchor="mm")
+
+
 THEMES["light"] = {"bg": (236, 231, 220), "glow": (244, 240, 231), "ink": (22, 20, 18), "sub": (112, 106, 96), "line": (0, 0, 0)}
 
 
@@ -279,7 +304,7 @@ def recap_frame(t, si, seg):
             d.line([(cx - 11, cy), (cx - 3, cy + 9), (cx + 12, cy - 9)], fill=(255, 255, 255), width=5)
     if lt > dur + 0.4:
         d.text((FW / 2, 1520), "FOLLOW · 8 AM · 4 PM · 9 PM", font=ANTON(58), fill=th["ink"] + (255,), anchor="mm")
-    X.topbar(fr, t)
+    topbar(fr, t, theme)
     map_strip(fr, t, len(NEWS) - 1, len(NEWS), finished=lt > 1.2)
     caption(fr, si, t)
     return E.grain(fr, t)
@@ -348,7 +373,7 @@ def story_frame(t):
         cur = NEWS_IDX[seg["id"]]
         done = cur
         caption(fr, si, t)
-    X.topbar(fr, t)
+    topbar(fr, t, theme)
     map_strip(fr, t, cur, done)
     if cold and lt < 0.25:
         fr.alpha_composite(Image.new("RGBA", (FW, FH), (255, 255, 255, int(230 * (1 - lt / 0.25)))))
