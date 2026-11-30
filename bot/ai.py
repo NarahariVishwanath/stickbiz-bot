@@ -12,7 +12,7 @@ The prompts in prompts/*.md and every code check stay the same whichever AI writ
 CLI (used by the workflows):
     python bot/ai.py --task prompts/add_quotes.md --in quotes.json --out run/new_quotes.json --web --json
 """
-import argparse, json, os, re, subprocess, sys, urllib.request
+import argparse, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
@@ -79,7 +79,21 @@ def gemini_generate(text, web=False, json_out=False):
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                                  json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": key})
     print(f"gemini ({model}): working…", flush=True)
-    r = json.loads(urllib.request.urlopen(req, timeout=900).read())
+    waits = g.get("retry_waits", [20, 60, 120, 180])     # Google's "busy" errors (429/500/503/504) usually clear in a minute or two
+    for n in range(len(waits) + 1):
+        try:
+            r = json.loads(urllib.request.urlopen(req, timeout=900).read())
+            break
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or n == len(waits):
+                raise
+            print(f"gemini: HTTP {e.code} (Google busy) - retry {n + 1}/{len(waits)} in {waits[n]}s", flush=True)
+            time.sleep(waits[n])
+        except (urllib.error.URLError, TimeoutError) as e:
+            if n == len(waits):
+                raise
+            print(f"gemini: network error ({e}) - retry {n + 1}/{len(waits)} in {waits[n]}s", flush=True)
+            time.sleep(waits[n])
     cands = r.get("candidates") or []
     if not cands:
         raise SystemExit(f"gemini returned no answer: {json.dumps(r)[:600]}")
@@ -135,7 +149,7 @@ def run_task(task, inputs, out_path, web=False, json_out=False, max_turns=40):
         except (SystemExit, Exception) as e:
             print(f"::warning::Gemini failed ({e}) — Claude writes this run instead", flush=True)
             try:                                    # tell the owner on the phone (best effort)
-                subprocess.run([sys.executable, str(ROOT / "bot" / "notify.py"), "StickBiz: Gemini failed, Claude wrote instead",
+                subprocess.run([sys.executable, str(ROOT / "bot" / "notify.py"), "StickBiz: Gemini down - Claude is writing this Short (still on time)",
                                 str(e)[:300], "--tags", "warning"], cwd=ROOT, timeout=30)
             except Exception:
                 pass
