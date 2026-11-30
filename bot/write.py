@@ -1,5 +1,5 @@
-"""Run Claude Code (headless) to write or revise run/draft.json, then the code checks.
-If the checks block, Claude gets one automatic fix round with the exact problems.
+"""Run the writer AI (config "writer": claude or gemini, see ai.py) to write or revise run/draft.json, then the code checks.
+If the checks block, the AI gets one automatic fix round with the exact problems.
 
     python bot/write.py <slot> [--feedback "reviewer's request"]
 Needs the `claude` CLI (npm i -g @anthropic-ai/claude-code) and CLAUDE_CODE_OAUTH_TOKEN.
@@ -13,17 +13,14 @@ RUN = Path(os.environ.get("STICKBIZ_RUN", ROOT / "run"))
 PROMPT = (ROOT / "prompts" / "write_script.md").read_text(encoding="utf-8")
 
 
+sys.path.insert(0, str(Path(__file__).parent))
+import ai
+
+
 def claude(task):
-    cmd = ["claude", "-p", task, "--allowedTools", "Read,Write,Edit,Glob,Grep", "--permission-mode", "acceptEdits",
-           "--max-turns", "40", "--output-format", "text"]
-    model = os.environ.get("CLAUDE_MODEL", "").strip()
-    if model:
-        cmd += ["--model", model]
-    print("claude: writing…", flush=True)
-    r = subprocess.run(cmd, cwd=ROOT, text=True, capture_output=True, encoding="utf-8", timeout=1500, shell=(os.name == "nt"))
-    print((r.stdout or "")[-1500:], (r.stderr or "")[-800:], flush=True)
-    if r.returncode != 0:
-        raise SystemExit(f"claude exited with {r.returncode}")
+    """Named for history: runs whichever writer config.json picks (Claude Code or Gemini)."""
+    ins = [RUN / "research.md", RUN / "media.md", RUN / "feedback.md"]
+    ai.run_task(task, [str(p) for p in ins if p.exists()], str(RUN / "draft.json"), json_out=True, max_turns=40)
 
 
 def run_checks():

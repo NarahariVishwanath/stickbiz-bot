@@ -19,6 +19,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       FOCUS: ${{ inputs.note }}
     steps:
       - uses: actions/checkout@v4
@@ -40,14 +41,11 @@ jobs:
           { echo "# Saved references (newest first)"; echo;
             gh issue view "$N" --comments --json comments -q '.comments | reverse | .[] | "- " + .createdAt[0:10] + ": " + (.body | gsub("\n"; " "))'; } > run/refs.md
           cat run/refs.md
-      - name: Claude researches and writes the ideas
+      - name: The writer AI researches and writes the ideas
         run: |
-          TASK="$(cat prompts/style_scout.md)"
-          if [ -n "$FOCUS" ]; then TASK="$TASK
-
-          The owner asked to focus on: $FOCUS"; fi
-          claude -p "$TASK" --allowedTools "Read,Write,WebSearch,WebFetch,Bash(curl:*),Bash(mkdir:*)" \
-                 --permission-mode acceptEdits --max-turns 60 --output-format text | tail -20
+          EXTRA=""; if [ -n "$FOCUS" ]; then EXTRA="The owner asked to focus on: $FOCUS"; fi
+          python3 bot/ai.py --task prompts/style_scout.md --extra "$EXTRA" --in run/refs.md --in docs/current_look.md \
+                 --out run/style_ideas.md --web --max-turns 60 | tail -20
           test -s run/style_ideas.md
       - name: Post the ideas + notify
         run: |

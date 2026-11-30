@@ -17,16 +17,16 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: "22"}
       - run: npm install -g -s @anthropic-ai/claude-code
-      - name: Claude finds and checks new quotes
+      - name: The writer AI finds and checks new quotes
         run: |
           mkdir -p run
-          claude -p "$(cat prompts/add_quotes.md)" --allowedTools "Read,Write,WebSearch,WebFetch" \
-                 --permission-mode acceptEdits --max-turns 80 --output-format text | tail -5
+          python3 bot/ai.py --task prompts/add_quotes.md --in quotes.json --out run/new_quotes.json --web --json --max-turns 80 | tail -5
           python3 bot/quotes_check.py check
       - name: Keep the proposal on a branch + open the review issue
         run: |
