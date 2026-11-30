@@ -1,0 +1,59 @@
+# One-off: post a Short that was made on the PC (pushed to a post/* branch with post/final.mp4 + kit.json).
+# Posts to YouTube + Instagram with the usual secrets, sends the ntfy result, then deletes the branch.
+name: Post a PC-made Short
+on:
+  push:
+    branches: ["post/**"]
+
+permissions: {contents: write}
+env:
+  PYTHONIOENCODING: utf-8
+  GH_TOKEN: ${{ github.token }}
+  NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - name: Put the files where the uploaders expect them
+        run: mkdir -p run && cp post/final.mp4 post/kit.json post/description.txt run/
+      - name: Public link for Instagram (GitHub release)
+        id: rel
+        run: |
+          TAG="short-pc-${GITHUB_REF_NAME//\//-}-${{ github.run_id }}"
+          gh release create "$TAG" run/final.mp4 run/description.txt --title "Short (made on PC) ${GITHUB_REF_NAME}" --notes "Posted from a PC-made Short" --latest=false --target "${{ github.sha }}"
+          echo "url=${{ github.server_url }}/${{ github.repository }}/releases/download/$TAG/final.mp4" >> "$GITHUB_OUTPUT"
+      - name: Post to YouTube
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python bot/upload_youtube.py run/final.mp4
+      - name: Post to Instagram
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python bot/upload_instagram.py "${{ steps.rel.outputs.url }}"
+      - name: Report
+        if: always()
+        run: |
+          python - <<'PY' > report.md
+          import json
+          from pathlib import Path
+          r = lambda f: json.loads(Path(f).read_text()) if Path(f).exists() else {}
+          yt, ig = r("run/youtube.json"), r("run/instagram.json")
+          print(f"YouTube: {yt.get('url', 'FAILED - see the run log')}" + (" (PRIVATE until the API audit: make it public in Studio)" if yt.get("privacy") == "private" else ""))
+          print(f"Instagram: {ig.get('url', 'FAILED - see the run log')}")
+          PY
+          cat report.md
+          python bot/notify.py "StickBiz: PC-made Short posted" report.md --click "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" --tags white_check_mark
+      - name: Delete the temporary branch
+        if: always()
+        run: git push origin --delete "${GITHUB_REF_NAME}" || true
