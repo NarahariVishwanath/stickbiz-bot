@@ -1,0 +1,152 @@
+{
+  "hook": {
+    "cap": "₹28,000 crore ki mega deal par shareholders ka gussa! 1 December ko Tata Steel ka board kya faisla lega?",
+    "head": ["₹28,000 CR DEAL", "INVESTORS UPSET?"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "₹28,000 CR", "icon": "magnifying_glass_tilted_left", "tone": "down",
+              "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}
+  },
+  "stories": [
+    {
+      "id": "tata",
+      "tag": "TATA STEEL × APL",
+      "headline": "Tata Steel board meets",
+      "cap": "Tata Steel ka board 1 December ko meeting karega. ₹28,000 crore ki APL Apollo deal par shareholders ko debt aur fairness ki tension hai. SEBI bhi deal study kar raha hai, aur open offer ka deadline 8 December tak badh gaya hai.",
+      "beats": [
+        {"at": null, "head": ["BOARD MEETS", "1 DECEMBER"], "kicker": "Tata Steel × APL Apollo", "tone": "neutral",
+         "note": "The board will look at *feedback from stakeholders* and decide on *measures* to answer their worries.",
+         "scene": {"type": "clip", "image": "tata_steel", "label": "TATA STEEL BOARD · 1 DEC"}},
+        {"at": "₹28,000 crore ki", "head": ["DEBT AND", "FAIRNESS?"], "kicker": "Investor worries", "tone": "down",
+         "note": "Investors and proxy advisers ask if *APL Apollo carries too much debt* and if *minority shareholders* are treated fairly.",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "TATA STEEL BUSINESSES"},
+                   "to": {"icon": "office_building", "label": "APL APOLLO"}, "chip": "₹28,000 CR"}},
+        {"at": "SEBI bhi deal", "head": ["SEBI LOOKS,", "DEADLINE 8 DEC"], "kicker": "Regulator steps in", "tone": "neutral",
+         "note": "SEBI is *studying the deal* and gave *more time* for the open offer statement, from 1 December to 8 December.",
+         "scene": {"type": "compare", "icon": "calendar",
+                   "left": {"label": "OLD DEADLINE", "value": "1 DEC", "tone": "down"},
+                   "right": {"label": "NEW DEADLINE", "value": "8 DEC", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Tata Steel board to weigh changes to APL Apollo deal; open offer extended", "link": "https://www.livemint.com/companies/news/tata-steel-board-to-weigh-changes-to-apl-apollo-deal-open-offer-extended-11795968567282.html"},
+        {"publisher": "Business Standard", "title": "Tata Steel board to meet on December 1 amid concerns over APL Apollo deal", "link": "https://www.business-standard.com/companies/news/tata-steel-board-to-meet-on-december-1-amid-concerns-over-apl-apollo-deal-126112900770_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Tata Steel board to review stakeholder feedback on APL Apollo deal on Dec 1", "link": "https://www.thehindubusinessline.com/companies/tata-steel-board-to-review-stakeholder-feedback-on-apl-apollo-deal-on-dec-1/article71758384.ece"}
+      ],
+      "summary": {"emoji": "🏭", "line": "Tata Steel's board meets on 1 December on investor concerns over the ₹28,000 crore APL Apollo deal; SEBI extended the open offer deadline to 8 December."}
+    },
+    {
+      "id": "sp",
+      "tag": "SP GROUP × TATA SONS",
+      "headline": "SP Group wants buyback",
+      "cap": "SP Group ne Tata Sons se ₹25,000 crore ka buyback maanga hai. Group ke paas Tata Sons ke 18% shares hain. Woh capital reduction nahi chahta, kyunki usmein tribunal ki lambi process lagti hai.",
+      "beats": [
+        {"at": null, "head": ["₹25,000 CR", "BUYBACK ASK"], "kicker": "Tata Sons shares", "tone": "neutral",
+         "note": "SP Group wants to turn *part of its shares* into cash, and prefers a *buyback by Tata Sons.*",
+         "scene": {"type": "flow", "from": {"icon": "briefcase", "label": "SP GROUP"},
+                   "to": {"icon": "bank", "label": "TATA SONS"}, "chip": "₹25,000 CR"}},
+        {"at": "Group ke paas", "head": ["18% STAKE", "IN TATA SONS"], "kicker": "Second-largest holder", "tone": "neutral",
+         "note": "SP Group holds *18%* of Tata Sons and needs *money quickly* to handle its debt.",
+         "scene": {"type": "bignum", "icon": "money_bag", "value": "18%", "tone": "neutral", "label": "SP GROUP STAKE IN TATA SONS"}},
+        {"at": "Woh capital reduction", "head": ["NO TO", "CAPITAL CUT"], "kicker": "Why not", "tone": "down",
+         "note": "A capital reduction needs *tribunal approval* and many steps, so it is *slow and uncertain.*",
+         "scene": {"type": "icons", "items": [{"icon": "scroll", "label": "CAPITAL CUT"}, {"icon": "hourglass_done", "label": "LONG PROCESS"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "SP Group presses for ₹25,000 crore buyback, rejects Tata Sons capital reset", "link": "https://www.business-standard.com/companies/news/sp-group-presses-for-25-000-crore-buyback-rejects-tata-sons-capital-reset-126112900758_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "SP Group backs share buyback for liquidity, opposes capital reduction plan", "link": "https://www.thehindubusinessline.com/companies/sp-group-backs-share-buyback-for-liquidity-opposes-capital-reduction-plan/article71758170.ece"}
+      ],
+      "summary": {"emoji": "💼", "line": "SP Group, with an 18% stake in Tata Sons, asks for a ₹25,000 crore buyback and rejects a slower capital reduction route."}
+    },
+    {
+      "id": "bat",
+      "tag": "BAT × ITC HOTELS",
+      "headline": "BAT exits ITC Hotels",
+      "cap": "British American Tobacco ITC Hotels ka poora 6.3% stake bech rahi hai. Block deal $246 million, yaani ₹2,288 crore ka hai, floor price ₹175 per share. Yeh Friday ke close se 5.2% kam hai.",
+      "beats": [
+        {"at": null, "head": ["BAT EXITS", "ITC HOTELS"], "kicker": "Last 6.3% stake", "tone": "neutral",
+         "note": "BAT plans to sell its *entire remaining stake* in the hotel company through a *block deal.*",
+         "scene": {"type": "flow", "from": {"icon": "briefcase", "label": "BAT"},
+                   "to": {"icon": "office_building", "label": "ITC HOTELS"}, "chip": "6.3% STAKE"}},
+        {"at": "Block deal $246", "head": ["$246 MILLION", "₹2,288 CR"], "kicker": "Deal size", "tone": "neutral",
+         "note": "The *floor price* for the block deal is *₹175 per share.*",
+         "scene": {"type": "bignum", "icon": "money_bag", "value": "₹2,288 CR", "tone": "neutral", "label": "BLOCK DEAL VALUE"}},
+        {"at": "Yeh Friday ke", "head": ["5.2% BELOW", "FRIDAY CLOSE"], "kicker": "Discount", "tone": "down",
+         "note": "The floor price is *5.2% lower* than the *closing price on Friday.*",
+         "scene": {"type": "compare", "icon": "chart_decreasing",
+                   "left": {"label": "FRIDAY CLOSE", "value": "₹184.60", "tone": "neutral"},
+                   "right": {"label": "FLOOR PRICE", "value": "₹175", "tone": "down"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "BAT to sell 6.3% stake in ITC Hotels via block deal worth ₹2,288 crore", "link": "https://www.business-standard.com/companies/news/bat-to-sell-6-3-stake-in-itc-hotels-via-block-deal-worth-2-288-crore-126112900659_1.html"},
+        {"publisher": "Mint", "title": "Exclusive: BAT to sell entire 6.3% stake in ITC Hotels in $246 mn deal", "link": "https://www.livemint.com/companies/news/bat-to-sell-entire-stake-in-itc-hotels-246-million-block-deal-11795939382059.html"},
+        {"publisher": "Hindu BusinessLine", "title": "BAT to sell remaining 6.28% stake in ITC Hotels through block deal", "link": "https://www.thehindubusinessline.com/companies/bat-to-sell-remaining-628-stake-in-itc-hotels-through-block-deal/article71758296.ece"}
+      ],
+      "summary": {"emoji": "🏨", "line": "BAT plans to sell its last 6.3% in ITC Hotels for about $246 million (₹2,288 crore) at a ₹175 floor price, 5.2% below Friday's close."}
+    },
+    {
+      "id": "rbi",
+      "tag": "RBI POLICY",
+      "headline": "RBI hike expected",
+      "cap": "RBI ki policy 4 December ko aa rahi hai, aur zyada economists 25 bps repo rate hike expect kar rahe hain. Kuch economists 50 bps hike bhi dekh rahe hain.",
+      "beats": [
+        {"at": null, "head": ["RBI HIKE", "ON 4 DEC?"], "kicker": "Policy week", "tone": "down",
+         "note": "Rising *inflation* is why most poll participants see the RBI *lifting its key rate* by *25 bps.*",
+         "scene": {"type": "clip", "image": "rbi", "label": "RBI POLICY · 4 DEC"}},
+        {"at": "Kuch economists 50", "head": ["25 OR 50", "BPS?"], "kicker": "Experts divided", "tone": "neutral",
+         "note": "A *few economists* think the RBI could go for a *bigger 50 bps hike.*",
+         "scene": {"type": "compare", "icon": "bank",
+                   "left": {"label": "MAJORITY", "value": "25 BPS", "tone": "neutral"},
+                   "right": {"label": "SOME", "value": "50 BPS", "tone": "down"}}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "businessline poll: RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone", "link": "https://www.thehindubusinessline.com/money-and-banking/businessline-poll-rbi-seen-raising-repo-rate-by-25-bps-on-dec-4-as-inflation-breaches-comfort-zone/article71754303.ece"},
+        {"publisher": "Economic Times", "title": "25 or 50 bps? Experts divided on RBI's next rate move", "link": "https://economictimes.indiatimes.com/news/economy/policy/experts-poll-majority-feels-rbi-to-tighten-repo-by-25-bps-some-expect-50-bps-hike/articleshow/136265066.cms"}
+      ],
+      "summary": {"emoji": "🏦", "line": "Most economists expect the RBI to raise the repo rate by 25 bps on 4 December, while some see a 50 bps hike."}
+    },
+    {
+      "id": "opec",
+      "tag": "OPEC+ OIL",
+      "headline": "OPEC+ holds quotas",
+      "cap": "OPEC+ 2027 ki pehli quarter mein oil production quotas unchanged rakhega. Iran war aur Iraq ke capacity dispute ke beech agle saal surplus ka risk bhi hai.",
+      "beats": [
+        {"at": null, "head": ["OPEC+ KEEPS", "QUOTAS SAME"], "kicker": "First quarter of 2027", "tone": "neutral",
+         "note": "The group has an *agreement in principle* to leave oil output targets *unchanged.*",
+         "scene": {"type": "icons", "items": [{"icon": "oil_drum", "label": "OIL OUTPUT"}, {"icon": "check_mark_button", "label": "UNCHANGED"}], "arrows": true}},
+        {"at": "Iran war aur", "head": ["WAR, DISPUTES", "AND SURPLUS"], "kicker": "Why it matters", "tone": "down",
+         "note": "The *Iran war* hits Gulf exports, *Iraq* disputes its capacity limit and a *supply surplus* may come next year.",
+         "scene": {"type": "icons", "items": [{"icon": "warning", "label": "IRAN WAR"}, {"icon": "balance_scale", "label": "CAPACITY DISPUTE"}, {"icon": "chart_decreasing", "label": "SURPLUS RISK"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Opec+ to keep oil production quotas unchanged in early 2027, say delegates", "link": "https://www.business-standard.com/world-news/opec-to-keep-oil-production-quotas-unchanged-in-early-2027-say-delegates-126112900386_1.html"},
+        {"publisher": "Economic Times", "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist", "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms"}
+      ],
+      "summary": {"emoji": "🛢️", "line": "OPEC+ agrees in principle to keep oil quotas unchanged for early 2027 amid the Iran war and capacity rifts."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Tata Steel ka board 1 December ko APL deal par baat karega. SP Group ko ₹25,000 crore ka buyback chahiye. BAT ITC Hotels se exit kar rahi hai. RBI 4 December ko policy dega. OPEC+ quotas unchanged rakhega.",
+    "items": [
+      {"icon": "factory", "text": "Tata Steel board meets 1 Dec on ₹28,000 cr deal"},
+      {"icon": "briefcase", "text": "SP Group seeks ₹25,000 cr Tata Sons buyback"},
+      {"icon": "office_building", "text": "BAT sells 6.3% of ITC Hotels, ₹2,288 cr"},
+      {"icon": "bank", "text": "RBI policy 4 Dec: 25 bps hike expected"},
+      {"icon": "oil_drum", "text": "OPEC+ keeps oil quotas unchanged"}
+    ]
+  },
+  "ticker": [
+    "Tata Steel board to discuss investor concerns on APL Apollo deal on 1 Dec",
+    "SP Group wants ₹25,000 crore Tata Sons buyback",
+    "BAT to sell 6.3% of ITC Hotels for ₹2,288 crore",
+    "Economists expect 25 bps RBI repo hike on 4 Dec",
+    "OPEC+ set to hold oil quotas steady in early 2027"
+  ],
+  "titles": [
+    "Tata Steel ₹28,000 Cr Deal: Board Meets 1 Dec 🔥",
+    "RBI Policy 4 Dec + BAT Exits ITC Hotels 📊",
+    "Tata Steel, SP Group, RBI: Today's Market News 🇮🇳"
+  ],
+  "thumbnail_texts": ["TATA DEAL TWIST", "₹28,000 CR DEAL", "RBI HIKE 4 DEC?"],
+  "pinned_comment": "Which story matters most to you today: the Tata Steel deal or the RBI policy? 👇",
+  "tags": "tata steel,apl apollo,sebi,sp group,tata sons,bat,itc hotels,rbi policy,repo rate,opec,share market news,hinglish news,stock market today,stickbiz brief",
+  "description_intro": "⚡ Tata Steel's ₹28,000 crore deal under investor fire, SP Group's ₹25,000 crore ask, BAT exits ITC Hotels and RBI policy week! 🇮🇳📈"
+}
