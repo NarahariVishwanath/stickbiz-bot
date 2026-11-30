@@ -1,4 +1,4 @@
-"""Run the writer AI (config "writer": claude or gemini, see ai.py) to write or revise run/draft.json, then the code checks.
+"""Run Claude (see ai.py) to write or revise run/draft.json, then the code checks.
 If the checks block, the AI gets one automatic fix round with the exact problems.
 
     python bot/write.py <slot> [--feedback "reviewer's request"]
@@ -18,7 +18,7 @@ import ai
 
 
 def claude(task):
-    """Named for history: runs whichever writer config.json picks (Claude Code or Gemini)."""
+    """Claude writes run/draft.json from the research pack (see ai.py)."""
     ins = [RUN / "research.md", RUN / "media.md", RUN / "feedback.md"]
     ai.run_task(task, [str(p) for p in ins if p.exists()], str(RUN / "draft.json"), json_out=True, max_turns=40)
 
