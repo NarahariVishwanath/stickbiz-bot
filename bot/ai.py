@@ -39,12 +39,37 @@ def run_claude(task, web=False, max_turns=40):
 
 
 # ---------------------------------------------------------------- Gemini API
+def gemini_models(key):
+    """Model IDs this key can use for generateContent (e.g. 'gemini-2.5-pro')."""
+    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": key})
+    ms = json.loads(urllib.request.urlopen(req, timeout=60).read()).get("models", [])
+    return [m["name"].split("/", 1)[1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
+
+
+def resolve_model(name, key):
+    """Accept the display name people copy from AI Studio ('Gemini 3.8 Flash') as well as the ID ('gemini-3.8-flash')."""
+    want = re.sub(r"\s+", "-", name.strip().lower()).replace("models/", "")
+    try:
+        ids = gemini_models(key)
+    except Exception as e:
+        print(f"gemini: could not list models ({e}); trying {want!r}", flush=True)
+        return want
+    if want in ids:
+        return want
+    near = [i for i in ids if i.startswith(want)] or [i for i in ids if all(w in i for w in want.split("-"))]
+    near = sorted(near, key=lambda i: (("preview" in i or "exp" in i), len(i)))   # stable first, then the shortest
+    if near:
+        print(f"gemini: model {name!r} -> {near[0]!r}", flush=True)
+        return near[0]
+    raise SystemExit(f"gemini model {name!r} not found. Models this key can use: {', '.join(i for i in ids if i.startswith('gemini'))}")
+
+
 def gemini_generate(text, web=False, json_out=False):
     g = CONFIG.get("gemini", {})
-    model = os.environ.get("GEMINI_MODEL") or g.get("model", "gemini-2.5-pro")
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise SystemExit("writer is 'gemini' but the GEMINI_API_KEY secret is not set")
+    model = resolve_model(os.environ.get("GEMINI_MODEL") or g.get("model", "gemini-2.5-pro"), key)
     body = {"contents": [{"role": "user", "parts": [{"text": text}]}],
             "generationConfig": {"temperature": g.get("temperature", 0.7), "maxOutputTokens": g.get("max_output_tokens", 32768)}}
     if web:
@@ -104,9 +129,17 @@ def run_gemini(task, inputs, out_path, web=False, json_out=False):
 def run_task(task, inputs, out_path, web=False, json_out=False, max_turns=40):
     """Do one writing task with the configured AI. Claude reads/writes files itself; Gemini gets them pasted in."""
     if writer() == "gemini":
-        run_gemini(task, inputs, out_path, web, json_out)
-    else:
-        run_claude(task, web, max_turns)
+        try:
+            run_gemini(task, inputs, out_path, web, json_out)
+            return
+        except (SystemExit, Exception) as e:
+            print(f"::warning::Gemini failed ({e}) — Claude writes this run instead", flush=True)
+            try:                                    # tell the owner on the phone (best effort)
+                subprocess.run([sys.executable, str(ROOT / "bot" / "notify.py"), "StickBiz: Gemini failed, Claude wrote instead",
+                                str(e)[:300], "--tags", "warning"], cwd=ROOT, timeout=30)
+            except Exception:
+                pass
+    run_claude(task, web, max_turns)
 
 
 if __name__ == "__main__":
