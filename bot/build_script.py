@@ -178,8 +178,14 @@ def build(slot):
             page = (c.get("page") or "").replace("https://", "")
             # attribution licences (CC BY / BY-SA) always keep their link; others only when there is room
             keep = page and (links_in_credits or lic.upper().startswith("CC BY"))
-            out.append(f"• {name}: {who}, {lic}" + (f" — {page}" if keep else ""))
+            # CC licences: say that we changed it (crop, black & white, text/graphics on top)
+            edited = " (edited)" if lic.upper().startswith("CC") else ""
+            out.append(f"• {name}: {who}, {lic}{edited}" + (f" — {page}" if keep else ""))
+        if any(cred.get(k, {}).get("license", "").upper().startswith("CC") for k in used):
+            out.append("• Edited = cropped, black & white, text/graphics added; CC BY-SA photos stay under their CC BY-SA licence.")
         out.append("• 3D icons: Microsoft Fluent Emoji (MIT License)")
+        if look == "storymap":
+            out.append("• 3D character: \"Animated Human\" by Quaternius (CC0)")
         out += ["", f"📌 Disclosure: I hold shares of {', '.join(hold)}." if hold else
                 "📌 Disclosure: I do not hold shares of any company mentioned in this video.", "",
                 "⚠️ For educational purposes only. Not investment advice. I am not a SEBI-registered advisor. "

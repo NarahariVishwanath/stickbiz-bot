@@ -92,4 +92,10 @@ topic with the day's stories — unrelated trends are never used (misleading tag
 | 3D icons and skit sprites (`media/icons`, `media/toons`) | Microsoft Fluent Emoji — MIT |
 | 3D man (`media/toons/runner3d`) | "Animated Human" by Quaternius — CC0 1.0 |
 | Fonts (`media/fonts`): Anton, Poppins, Great Vibes, Space Mono, Bebas Neue | SIL Open Font License 1.1 |
-| Photos / clips (`media/images`, `media/videos`) | per file in `media/credits.json`; credited in every description |
+| Photos / clips (`media/images`, `media/videos`) | per file in `media/credits.json` (CC BY / BY-SA / Pexels / CC0 / public domain — no NC or ND); credited in every description, CC ones marked "(edited)" with what was changed |
+| Background music | generated in code (`bot/build_audio.py`), no third-party track |
+| Top-bar text (`bot/render2.py`) | Segoe UI from the Windows render machines; only the rendered pixels are published, never the font file |
+| Voice | ElevenLabs — commercial use needs a paid ElevenLabs plan |
+
+Adding media: only CC0, public domain, CC BY, CC BY-SA, Pexels or Pixabay — never NC (non-commercial) or ND (no edits),
+because every photo gets cropped, recoloured and overlaid.
