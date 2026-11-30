@@ -1,0 +1,159 @@
+{
+  "hook": {
+    "cap": "₹28,000 crore ki mega deal par shareholders ka bawal! 1 December ko board meeting mein kya hoga?",
+    "head": ["₹28,000 CR DEAL", "INVESTORS ANGRY?"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "₹28,000 CR", "icon": "warning", "tone": "down",
+              "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}
+  },
+  "stories": [
+    {
+      "id": "tata",
+      "tag": "TATA STEEL × APL",
+      "headline": "Tata–APL deal backlash",
+      "cap": "Tata Steel aur APL Apollo ki ₹28,000 crore ki deal par shareholders naraz hain. Promoters ka 26.6% stake Tata Steel kharid rahi hai. Ab 1 December ko APL Apollo ka board feedback par charcha karega. Is khabar par APL Apollo ka share aaj 5% upar gaya.",
+      "beats": [
+        {"at": null, "head": ["INVESTORS", "UNHAPPY?"], "kicker": "Tata Steel × APL Apollo", "tone": "down",
+         "note": "Shareholders, including *minority investors*, have sent *feedback* on the ₹28,000 crore deal.",
+         "scene": {"type": "icons", "items": [{"icon": "office_building", "label": "APL APOLLO"}, {"icon": "warning", "label": "INVESTOR BACKLASH"}], "arrows": true}},
+        {"at": "Promoters ka", "head": ["TATA BUYS", "26.6% STAKE"], "kicker": "Deal leg one", "tone": "neutral",
+         "note": "Tata Steel will take the *entire promoter stake* of 26.6% in APL Apollo for *₹15,510 crore.*",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "TATA STEEL"}, "to": {"icon": "office_building", "label": "APL APOLLO"}, "chip": "26.6%"}},
+        {"at": "Ab 1 December", "head": ["BOARD MEETS", "1 DECEMBER"], "kicker": "What happens next", "tone": "neutral",
+         "note": "The board will *consider the feedback* and decide the *way forward* on the deal.",
+         "scene": {"type": "clip", "image": "bombay_house", "label": "TATA GROUP"}},
+        {"at": "Is khabar par", "head": ["APL SHARE", "UP 5%"], "kicker": "Market reaction", "tone": "up",
+         "note": "The stock gained for a *third session in a row* after a *steep fall* following the deal.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "5%", "tone": "up", "label": "APL APOLLO SHARE"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal", "link": "https://www.business-standard.com/markets/news/apl-apollo-tubes-shares-gain-5-as-board-to-deliberate-on-tata-steel-deal-126113000555_1.html"},
+        {"publisher": "Mint", "title": "Tata Steel board to weigh changes to APL Apollo deal; open offer extended", "link": "https://www.livemint.com/companies/news/tata-steel-board-to-weigh-changes-to-apl-apollo-deal-open-offer-extended-11795968567282.html"}
+      ],
+      "summary": {"emoji": "🏭", "line": "Shareholders have pushed back on the ₹28,000 crore Tata Steel–APL Apollo deal; APL Apollo's board meets on 1 December."}
+    },
+    {
+      "id": "market",
+      "tag": "MARKETS",
+      "headline": "Banks lift Sensex",
+      "cap": "Sensex mein aaj badi tezi aayi. Record foreign investor inflows ne market ko sahara diya. Subah Bank Nifty bhi 1.19% upar chal raha tha.",
+      "beats": [
+        {"at": null, "head": ["SENSEX", "BIG REBOUND"], "kicker": "Dalal Street today", "tone": "up",
+         "note": "Banking stocks led the *rebound* on Monday after a *fall* on Friday.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "1.19%", "tone": "up", "label": "BANK NIFTY GAIN"}},
+        {"at": "Record foreign", "head": ["FOREIGN MONEY", "IS BACK"], "kicker": "Why it rose", "tone": "up",
+         "note": "*Record foreign inflows* in November helped lift *banks and heavyweight stocks.*",
+         "scene": {"type": "flow", "from": {"icon": "dollar_banknote", "label": "FOREIGN INVESTORS"}, "to": {"icon": "bank", "label": "INDIAN BANKS"}, "chip": "RECORD INFLOW"}},
+        {"at": "Subah Bank", "head": ["BANK NIFTY", "UP 1.19%"], "kicker": "Banks lead", "tone": "up",
+         "note": "*Eleven of 12* bank stocks were up in the morning, ahead of the *RBI meeting.*",
+         "scene": {"type": "clip", "image": "bse", "label": "DALAL STREET"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Bull trend on Dalal Street! Sensex rises 1200 points", "link": "https://www.livemint.com/market/stock-market-news/bull-trend-on-dalal-street-sensex-rises-1200-points-nifty-near-26k-why-is-market-rising-today-3-reasons-to-explain-11796028241277.html"},
+        {"publisher": "Hindu BusinessLine", "title": "ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings", "link": "https://www.thehindubusinessline.com/markets/stock-markets/icici-bank-axis-bank-lead-bank-nifty-higher-ahead-of-rbi-fed-policy-meetings/article71759768.ece"},
+        {"publisher": "Business Standard", "title": "Sensex zooms 1200 pts intraday as bank stocks, record FII flows drive gains", "link": "https://www.business-standard.com/markets/news/apl-apollo-tubes-shares-gain-5-as-board-to-deliberate-on-tata-steel-deal-126113000555_1.html"}
+      ],
+      "summary": {"emoji": "📈", "line": "Sensex rebounded sharply as banks and record foreign inflows drove a rebound."}
+    },
+    {
+      "id": "rbi",
+      "tag": "RBI POLICY",
+      "headline": "RBI meet: rate hike eyed",
+      "cap": "RBI ka policy faisla 4 December ko aayega. Market ko repo rate mein 25 basis points ki hike ki ummeed hai. Real estate developers ko lagta hai ki rate 5.50% par hi rahega. US Fed ka faisla 9 December ko hai, wahan bhi 25 basis points ki hike ki baat ho rahi hai.",
+      "beats": [
+        {"at": null, "head": ["RBI DECIDES", "4 DECEMBER"], "kicker": "Policy day", "tone": "neutral",
+         "note": "The RBI's *rate decision* is due on *4 December*, and markets are watching closely.",
+         "scene": {"type": "clip", "image": "rbi", "label": "RBI, MUMBAI"}},
+        {"at": "Market ko", "head": ["RATE HIKE", "EXPECTED?"], "kicker": "What markets expect", "tone": "down",
+         "note": "Many expect a *25 basis point* hike, after the RBI *raised* the repo rate to *5.50%* in October.",
+         "scene": {"type": "bignum", "icon": "up_arrow", "value": "25 BPS", "tone": "down", "label": "EXPECTED HIKE"}},
+        {"at": "Real estate", "head": ["HOLD AT", "5.50%?"], "kicker": "A different view", "tone": "neutral",
+         "note": "Real estate developers say *stable rates* would *support housing demand.*",
+         "scene": {"type": "icons", "items": [{"icon": "house", "label": "HOUSING"}, {"icon": "balance_scale", "label": "STEADY RATES"}], "arrows": true}},
+        {"at": "US Fed", "head": ["US FED", "9 DECEMBER"], "kicker": "Global cue", "tone": "neutral",
+         "note": "The *US Federal Reserve* decides on *9 December*, and a *25 basis point* hike is priced in.",
+         "scene": {"type": "clip", "image": "fed_eccles", "label": "US FEDERAL RESERVE"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings", "link": "https://www.thehindubusinessline.com/markets/stock-markets/icici-bank-axis-bank-lead-bank-nifty-higher-ahead-of-rbi-fed-policy-meetings/article71759768.ece"},
+        {"publisher": "Mint", "title": "HDFC Bank shares: Bank Nifty jumps ahead of RBI MPC meeting", "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-buy-or-sell-up-26-in-one-month-bank-nifty-major-jumps-1-5-ahead-of-rbi-mpc-meeting-11796024252894.html"}
+      ],
+      "summary": {"emoji": "🏦", "line": "RBI decides on 4 December; a 25 basis point hike is widely expected, and the US Fed follows on 9 December."}
+    },
+    {
+      "id": "bat",
+      "tag": "BAT × ITC HOTELS",
+      "headline": "BAT exits ITC Hotels",
+      "cap": "British American Tobacco ne ITC Hotels ka bacha hua 6.3% stake bech diya. December mein bhi usne 9% stake becha tha. Company paisa debt kam karne ke liye use karegi. Is khabar par ITC Hotels ka share 7% upar gaya.",
+      "beats": [
+        {"at": null, "head": ["BAT QUITS", "ITC HOTELS"], "kicker": "Full exit", "tone": "neutral",
+         "note": "BAT sold its *remaining 6.3% stake* in a *block deal*, ending its direct holding.",
+         "scene": {"type": "flow", "from": {"icon": "briefcase", "label": "BAT"}, "to": {"icon": "office_building", "label": "INVESTORS"}, "chip": "6.3% STAKE"}},
+        {"at": "December mein", "head": ["9% SOLD", "LAST DECEMBER"], "kicker": "Leg one", "tone": "neutral",
+         "note": "It had already sold a *9% stake* in *December,* after ITC demerged its hotel business.",
+         "scene": {"type": "compare", "icon": "hourglass_done", "left": {"label": "DEC SALE", "value": "9%", "tone": "neutral"}, "right": {"label": "NOW", "value": "6.3%", "tone": "neutral"}}},
+        {"at": "Company paisa", "head": ["CASH FOR", "LESS DEBT"], "kicker": "Why it sold", "tone": "neutral",
+         "note": "BAT says the proceeds will help *reduce its debt.*",
+         "scene": {"type": "icons", "items": [{"icon": "money_bag", "label": "PROCEEDS"}, {"icon": "down_arrow", "label": "LOWER DEBT"}], "arrows": true}},
+        {"at": "Is khabar par", "head": ["ITC HOTELS", "UP 7%"], "kicker": "Market reaction", "tone": "up",
+         "note": "The stock *jumped about 7%* on the day of the sale.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "7%", "tone": "up", "label": "ITC HOTELS SHARE"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "BAT sells remaining 6.28% stake in ITC Hotels via block trade", "link": "https://www.thehindubusinessline.com/companies/bat-sells-remaining-628-stake-in-itc-hotels-via-block-trade-for-2340-crore/article71760528.ece"},
+        {"publisher": "Business Standard", "title": "BAT completes exit from ITC Hotels: Debt reduction, deal value explained", "link": "https://www.business-standard.com/companies/news/bat-completes-exit-from-itc-hotels-debt-reduction-deal-value-explained-126113000400_1.html"},
+        {"publisher": "Mint", "title": "ITC Hotels shares jump 7% as BAT eyes full exit via block deal", "link": "https://www.livemint.com/market/itc-hotels-shares-jump-7-as-bat-eyes-full-exit-via-rs-2-288-cr-block-deal-stock-up-28-in-6-months-buy-sell-or-hold-11796011495374.html"}
+      ],
+      "summary": {"emoji": "🏨", "line": "British American Tobacco sold its last 6.3% stake in ITC Hotels to cut debt; the stock rose about 7%."}
+    },
+    {
+      "id": "msedcl",
+      "tag": "MSEDCL IPO",
+      "headline": "Power utility IPO soon",
+      "cap": "Maharashtra ki bijli company MSEDCL jald IPO ke papers file kar sakti hai. Isse $1 billion tak raise ho sakte hain. Poora issue offer for sale hoga, jismein parent MSEB Holding lagbhag 10% stake bechegi. Details badal bhi sakti hain.",
+      "beats": [
+        {"at": null, "head": ["$1 BILLION", "POWER IPO?"], "kicker": "IPO watch", "tone": "up",
+         "note": "The Maharashtra power distributor may *file IPO papers* as early as *this week.*",
+         "scene": {"type": "bignum", "icon": "high_voltage", "value": "$1 BN", "tone": "up", "label": "POSSIBLE IPO SIZE"}},
+        {"at": "Poora issue", "head": ["10% STAKE", "ON SALE"], "kicker": "How it works", "tone": "neutral",
+         "note": "It is *fully an offer for sale* by parent *MSEB Holding,* so no fresh shares.",
+         "scene": {"type": "flow", "from": {"icon": "classical_building", "label": "MSEB HOLDING"}, "to": {"icon": "briefcase", "label": "NEW INVESTORS"}, "chip": "~10%"}},
+        {"at": "Details badal", "head": ["PLAN CAN", "STILL CHANGE"], "kicker": "Not final", "tone": "neutral",
+         "note": "People familiar say *size, valuation and timing* could still *change.*",
+         "scene": {"type": "icons", "items": [{"icon": "hourglass_done", "label": "TIMING"}, {"icon": "scroll", "label": "DETAILS"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Maharashtra power utility MSEDCL likely to file $1 bn IPO papers this week", "link": "https://www.business-standard.com/markets/ipo/maharashtra-power-utility-msedcl-likely-to-file-1-bn-ipo-papers-this-week-126113000316_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "MSEDCL plans to file for IPO of up to $1 billion", "link": "https://www.thehindubusinessline.com/markets/msedcl-plans-to-file-for-ipo-of-up-to-1-billion/article71759992.ece"},
+        {"publisher": "Economic Times Markets", "title": "India's richest state said to file $1 billion utility IPO soon", "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms"}
+      ],
+      "summary": {"emoji": "⚡", "line": "Maharashtra's power utility MSEDCL may file for an IPO of up to $1 billion, with MSEB Holding selling about 10%."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Tata–APL deal par board meeting 1 December ko. Sensex mein badi tezi. RBI ka faisla 4 December ko. BAT ITC Hotels se bahar. MSEDCL ka $1 billion IPO aa sakta hai.",
+    "items": [
+      {"icon": "warning", "text": "Tata–APL ₹28,000 cr deal: board meets 1 Dec"},
+      {"icon": "chart_increasing", "text": "Sensex rebounds on bank rally"},
+      {"icon": "bank", "text": "RBI decides 4 Dec; 25 bps hike expected"},
+      {"icon": "briefcase", "text": "BAT sells last 6.3% of ITC Hotels"},
+      {"icon": "high_voltage", "text": "MSEDCL may file $1 bn IPO this week"}
+    ]
+  },
+  "ticker": [
+    "Investors push back on ₹28,000 cr Tata Steel–APL Apollo deal",
+    "Sensex rebounds sharply as banks rally",
+    "RBI policy on 4 Dec: 25 bps hike widely expected",
+    "BAT sells remaining 6.3% in ITC Hotels",
+    "Maharashtra's MSEDCL eyes $1 bn IPO"
+  ],
+  "titles": [
+    "₹28,000 Cr Tata–APL Deal Backlash: What Next? 🔥",
+    "Sensex Rebounds Big! RBI Policy 4 Dec 📈",
+    "BAT Exits ITC Hotels + MSEDCL $1 Bn IPO News ⚡"
+  ],
+  "thumbnail_texts": ["TATA–APL BACKLASH", "SENSEX REBOUNDS", "RBI 4 DEC HIKE?"],
+  "pinned_comment": "Which story surprised you most today: the Tata–APL deal backlash or the Sensex rally? 👇",
+  "tags": "tata steel,apl apollo,sensex today,nifty,rbi policy,repo rate,itc hotels,bat,msedcl ipo,stock market news,share market hindi,india business news,stickbiz brief",
+  "description_intro": "🔥 Tata–APL deal backlash, Sensex's big rebound, RBI policy countdown and more in 90 seconds! 📊"
+}
