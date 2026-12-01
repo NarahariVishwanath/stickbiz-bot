@@ -1,0 +1,489 @@
+{
+ "title": "🔥 Tata Sons IPO Clash: Board Says Yes, Noel Tata Says No | StickBiz Brief | 01 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "storymap",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"
+ },
+ "date_label": "01 DEC 2026 · 4 PM",
+ "ticker": [
+  "Tata Sons board backs IPO plan; RBI deadline is 11 December",
+  "Sensex ends 538 points lower, Nifty at 25,893",
+  "RBI rate decision due 4 December, US Fed on 9 December",
+  "SEBI pushes REITs and InvITs, now ₹10.5 lakh crore in assets"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.75,
+  "duck": 0.85
+ },
+ "quote": {
+  "text": "Where there is a will, there is a way.",
+  "by": "Proverb",
+  "hi": "जहाँ चाह, वहाँ राह।",
+  "by_hi": "कहावत"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tata board backs IPO plan",
+   "broll": "hook",
+   "cap": "Tata Sons ke IPO plan par board ka bada faisla, aur Noel Tata ka virodh! 11 December ki RBI deadline se pehle ab kya hoga?",
+   "tts": "Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध! ग्यारह December की RBI deadline से पहले अब क्या होगा?",
+   "beats": [
+    {
+     "head": [
+      "TATA SONS IPO",
+      "CLASH BEGINS"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "11 DEC",
+      "icon": "hourglass_done",
+      "tone": "down",
+      "label": "TATA SONS × RBI DEADLINE",
+      "tape": "BIG STORY · TATA SONS"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "tata",
+   "tag": "TATA SONS IPO",
+   "headline": "Tata board backs IPO plan",
+   "broll": "stocks",
+   "cap": "Tata Sons board ne IPO plan RBI ko bhejne ka faisla kiya. Chandrasekaran ke casting vote se plan pass hua, aur Noel Tata ne virodh kiya. Tata Trusts ke paas 66% hissa hai, aur court mein sunwai January mein hogi. RBI ki deadline 11 December hai.",
+   "tts": "Tata Sons board ने IPO plan RBI को भेजने का फ़ैसला किया. Chandrasekaran के casting vote से plan पास हुआ, और Noel Tata ने विरोध किया. Tata Trusts के पास छियासठ percent हिस्सा है, और court में सुनवाई January में होगी. RBI की deadline ग्यारह December है.",
+   "beats": [
+    {
+     "head": [
+      "IPO PLAN",
+      "GOES TO RBI"
+     ],
+     "kicker": "Tata Sons board",
+     "tone": "neutral",
+     "note": "The board agreed to send its *listing plan* to the *Reserve Bank of India.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "briefcase",
+       "label": "TATA SONS BOARD"
+      },
+      "to": {
+       "icon": "bank",
+       "label": "RBI"
+      },
+      "chip": "IPO PLAN"
+     }
+    },
+    {
+     "head": [
+      "CASTING VOTE",
+      "DECIDES IT"
+     ],
+     "kicker": "Board split",
+     "tone": "down",
+     "note": "The chairman's *casting vote* pushed the plan through, while *Noel Tata opposed* it.",
+     "scene": {
+      "type": "clip",
+      "image": "bombay_house",
+      "label": "BOMBAY HOUSE, MUMBAI",
+      "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
+     },
+     "at": "Chandrasekaran ke casting"
+    },
+    {
+     "head": [
+      "TRUSTS HOLD",
+      "66%"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "Tata Trusts hold about *66%* of Tata Sons, and a *court hearing* is due in *January.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "balance_scale",
+      "value": "66%",
+      "tone": "down",
+      "label": "TATA TRUSTS STAKE"
+     },
+     "at": "Tata Trusts ke"
+    },
+    {
+     "head": [
+      "RBI DEADLINE",
+      "11 DECEMBER"
+     ],
+     "kicker": "Clock is ticking",
+     "tone": "down",
+     "note": "Tata Sons has to give the regulator its *listing roadmap* by *11 December.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "11 DECEMBER"
+       },
+       {
+        "icon": "classical_building",
+        "label": "RBI DEADLINE"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "RBI ki deadline"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC",
+     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+     "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Casting vote makes a comeback, Tata Sons votes for IPO plan",
+     "link": "https://www.livemint.com/companies/casting-vote-makes-a-comeback-tata-sons-votes-for-ipo-plan-plan-11796046821848.html"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Tata Sons approves ₹29,000 cr capital infusion, ₹23,000 cr for Air India",
+     "link": "https://www.business-standard.com/companies/news/tata-sons-approves-29-000-cr-capital-infusion-23-000-cr-for-air-india-126120100417_1.html"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "tag": "SENSEX · NIFTY",
+   "headline": "Market slips after rally",
+   "broll": "stocks",
+   "cap": "Sensex 538 points neeche close hua, aur Nifty 25,893 par. November ki zabardast rally ke baad investors ne profit book kiya. IT aur auto shares dabaav mein rahe, aur rupee 8 mahine ke high par pahunch gaya.",
+   "tts": "Sensex पाँच सौ अड़तीस points नीचे close हुआ, और Nifty पच्चीस हज़ार आठ सौ तिरानवे पर. November की ज़बरदस्त rally के बाद investors ने profit book किया. IT और auto shares दबाव में रहे, और rupee आठ महीने के high पर पहुँच गया.",
+   "beats": [
+    {
+     "head": [
+      "SENSEX DOWN",
+      "538 POINTS"
+     ],
+     "kicker": "Market close",
+     "tone": "down",
+     "note": "Both indices ended lower, with the *Nifty at 25,893.*",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_decreasing",
+      "left": {
+       "label": "SENSEX",
+       "value": "-538 PTS",
+       "tone": "down"
+      },
+      "right": {
+       "label": "NIFTY CLOSE",
+       "value": "25,893",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "PROFIT",
+      "BOOKING"
+     ],
+     "kicker": "After the rally",
+     "tone": "neutral",
+     "note": "Investors cashed in after *November's strong rally*, the best month since *March 2020.*",
+     "scene": {
+      "type": "clip",
+      "image": "dalal",
+      "label": "DALAL STREET",
+      "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+     },
+     "at": "November ki zabardast"
+    },
+    {
+     "head": [
+      "IT, AUTO DRAG",
+      "RUPEE RISES"
+     ],
+     "kicker": "Sector moves",
+     "tone": "neutral",
+     "note": "*IT and auto stocks* were under pressure, but the *rupee hit an 8-month high.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "IT WEAK"
+       },
+       {
+        "icon": "automobile",
+        "label": "AUTO WEAK"
+       },
+       {
+        "icon": "dollar_banknote",
+        "label": "RUPEE 8-MO HIGH"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "IT aur auto"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893",
+     "link": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Closing Bell: Sensex ends 538 pts lower, Nifty slips below 25,900",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex, Nifty trade lower at midday as IT, auto stocks drag; rupee at 8-month high",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-trade-lower-at-midday-as-it-auto-stocks-drag-rupee-at-8-month-high/article71764263.ece"
+    }
+   ]
+  },
+  {
+   "id": "rbi",
+   "tag": "RBI · FED",
+   "headline": "Two big rate events ahead",
+   "broll": "stocks",
+   "cap": "Ab sabki nazar RBI policy par hai, jo 4 December ko aayegi. 25 basis points ke rate hike ki ummeed hai, lekin bada hike market ko hila sakta hai. Uske baad 9 December ko US Fed ka faisla aayega.",
+   "tts": "अब सबकी नज़र RBI policy पर है, जो चार December को आएगी. पच्चीस basis points के rate hike की उम्मीद है, लेकिन बड़ा hike market को हिला सकता है. उसके बाद नौ December को US Fed का फ़ैसला आएगा.",
+   "beats": [
+    {
+     "head": [
+      "RBI POLICY",
+      "4 DECEMBER"
+     ],
+     "kicker": "Key event",
+     "tone": "neutral",
+     "note": "Investors are waiting for the *RBI's rate decision* on *4 December.*",
+     "scene": {
+      "type": "clip",
+      "image": "rbi",
+      "label": "RESERVE BANK OF INDIA",
+      "credit": "Photo: Sailko · CC BY 3.0"
+     }
+    },
+    {
+     "head": [
+      "25 BPS HIKE",
+      "EXPECTED"
+     ],
+     "kicker": "The risk",
+     "tone": "down",
+     "note": "A *25 bps hike* is expected, but a *bigger move* could hurt rate-sensitive stocks.",
+     "scene": {
+      "type": "bignum",
+      "icon": "up_arrow",
+      "value": "25 BPS",
+      "tone": "down",
+      "label": "EXPECTED RATE HIKE"
+     },
+     "at": "25 basis points"
+    },
+    {
+     "head": [
+      "THEN THE",
+      "US FED"
+     ],
+     "kicker": "9 December",
+     "tone": "neutral",
+     "note": "The *US Fed decides on 9 December*, and markets expect another *rate hike.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "bank",
+       "label": "RBI · 4 DEC"
+      },
+      "to": {
+       "icon": "classical_building",
+       "label": "US FED · 9 DEC"
+      },
+      "chip": "RATE WEEK"
+     },
+     "at": "Uske baad"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Stock Market Today: ₹2.3 lakh crore wiped out! Sensex down 789 pts, Nifty below 26,000 after Nov rally",
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-today-rs-2-3-lakh-crore-wiped-out-sensex-down-789-pts-nifty-below-26-000-after-nov-rally-5-reasons-11796106013638.html"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893",
+     "link": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex, Nifty trade lower at midday as IT, auto stocks drag; rupee at 8-month high",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-trade-lower-at-midday-as-it-auto-stocks-drag-rupee-at-8-month-high/article71764263.ece"
+    }
+   ]
+  },
+  {
+   "id": "reit",
+   "tag": "SEBI · REITs",
+   "headline": "SEBI pushes REITs, InvITs",
+   "broll": "stocks",
+   "cap": "SEBI ab sarkar aur PSUs ke saath mil kar REITs aur InvITs ko badhava de raha hai. In dono ke assets ₹10.5 lakh crore tak pahunch gaye hain. Maksad hai ki purane assets se paisa nikalkar naye infrastructure mein lagaya jaye.",
+   "tts": "SEBI अब सरकार और PSUs के साथ मिलकर REITs और InvITs को बढ़ावा दे रहा है. इन दोनों के assets ten point five lakh crore rupees तक पहुँच गए हैं. मक़सद है कि पुराने assets से पैसा निकालकर नए infrastructure में लगाया जाए.",
+   "beats": [
+    {
+     "head": [
+      "SEBI BACKS",
+      "REITs, InvITs"
+     ],
+     "kicker": "Regulator push",
+     "tone": "up",
+     "note": "SEBI is working with the *government and PSUs* to spread these *investment trusts.*",
+     "scene": {
+      "type": "clip",
+      "image": "sebi_bhavan",
+      "label": "SEBI BHAVAN",
+      "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+     }
+    },
+    {
+     "head": [
+      "₹10.5 LAKH CR",
+      "ASSETS"
+     ],
+     "kicker": "Size of the sector",
+     "tone": "up",
+     "note": "Together, these trusts now manage assets worth *₹10.5 lakh crore.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "building_construction",
+      "value": "₹10.5L CR",
+      "tone": "up",
+      "label": "REIT + InvIT ASSETS"
+     },
+     "at": "In dono"
+    },
+    {
+     "head": [
+      "OLD ASSETS",
+      "FUND NEW ONES"
+     ],
+     "kicker": "The idea",
+     "tone": "up",
+     "note": "The goal is *capital recycling*: free up money from *existing assets* for new projects.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "OLD ASSETS"
+      },
+      "to": {
+       "icon": "construction",
+       "label": "NEW PROJECTS"
+      },
+      "chip": "CAPITAL RECYCLING"
+     },
+     "at": "Maksad hai"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Sebi engaging govt, PSUs to promote Reits, InvITs for asset monetisation",
+     "link": "https://www.business-standard.com/finance/news/sebi-engaging-govt-psus-to-promote-reits-invits-for-asset-monetisation-126120100583_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SEBI plans faster REIT, InvIT listings to aid asset monetisation",
+     "link": "https://www.thehindubusinessline.com/markets/sebi-plans-faster-reit-invit-listings-to-aid-asset-monetisation/article71764705.ece"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. जहाँ चाह, वहाँ राह। कहावत.",
+   "tts": "आज का Thought of the Day. जहाँ चाह, वहाँ राह। कहावत.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Tata Sons IPO par 11 December ki deadline. Sensex 538 points neeche. RBI policy 4 December ko. REITs aur InvITs ke assets ₹10.5 lakh crore. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "Quick recap. Tata Sons IPO पर ग्यारह December की deadline. Sensex पाँच सौ अड़तीस points नीचे. RBI policy चार December को. REITs और InvITs के assets ten point five lakh crore rupees. यह सिर्फ़ information के लिए है, investment advice नहीं।",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "hourglass_done",
+        "text": "Tata Sons IPO: RBI deadline 11 Dec"
+       },
+       {
+        "icon": "chart_decreasing",
+        "text": "Sensex ends 538 points lower"
+       },
+       {
+        "icon": "bank",
+        "text": "RBI policy on 4 Dec, 25 bps expected"
+       },
+       {
+        "icon": "building_construction",
+        "text": "REIT, InvIT assets at ₹10.5 lakh cr"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}
