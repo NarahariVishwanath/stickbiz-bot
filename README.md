@@ -33,6 +33,9 @@ presence lift, light compression) and music that steps further back under speech
   `bot/hindi_numbers.py`). Example: `Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध!`
 - `bot/checks.py` blocks a draft whose `voice` is missing, has a different sentence count or different numbers from its
   `cap`, or is not mostly Devanagari. Old drafts without `voice` are spoken from the caption.
+- **Length: ~90 s.** The prompt budgets the `voice` texts (hook 70–95 characters, stories 650–850 together, recap
+  90–140); `bot/checks.py` estimates the finished length from the spoken text (~15.5 characters/second): over 93 s
+  warns, over 100 s sends the draft back to Claude to shorten.
 
 ## The look
 `config.json` → `"look"` picks the renderer and `"look_from"` the first day it is used; `produce.yml` runs

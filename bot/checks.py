@@ -248,10 +248,20 @@ def main():
         if m:
             block.append(f"[{where}] spells a number in words (“{m.group(0)}”) — write digits (e.g. 5 lakh, 3 mahine).")
 
-    # 5. length
-    chars = sum(len(x) for _, x in texts[:len(d["stories"]) + 2]) + 160     # + the quote and the disclaimer
-    if not 800 <= chars <= 1650:
-        block.append(f"Spoken text is about {chars} characters; aim for 1,100-1,450 (70-90 s).")
+    # 5. length - estimated from what is actually spoken (numbers expanded), ~90 s target since 1 Dec 2026.
+    # Shyam at speed 1.12 says ~15.5 characters a second; + ~115 chars for the quote and disclaimer, + ~4.5 s of gaps.
+    from hindi_numbers import speak_numbers
+    parts = [hk, rc] + d.get("stories", [])
+    spoken_chars = sum(len(speak_numbers(p.get("voice") or p.get("cap", ""), lang="hi")) for p in parts) + 115
+    est = spoken_chars / 15.5 + 4.5
+    if est > 100:
+        block.append(f"Too long: about {est:.0f} s ({spoken_chars} spoken characters). Aim for ~90 s - cut each story to "
+                     f"2-4 short sentences (all story voice texts together 650-850 characters).")
+    elif est > 93:
+        warn.append(f"A bit long: about {est:.0f} s - aim for ~90 s.")
+    elif est < 60:
+        block.append(f"Too short: about {est:.0f} s ({spoken_chars} spoken characters).")
+    notes.append(f"Estimated length: about {est:.0f} s")
 
     md = ["## Automatic checks", "", f"**{'❌ BLOCKED' if block else '✅ PASSED'}** — {len(block)} blocking, {len(warn)} warnings, "
           f"{sum(1 for c in claims if c['status'] == 'supported')} facts confirmed in 2+ publishers", ""]

@@ -37,8 +37,11 @@ sound from one video to the next, so the hook, every story and the recap each ge
 - Example — `cap`: "Tata Sons ke IPO plan par board ka bada faisla, aur Noel Tata ka virodh! 11 December ki RBI
   deadline se pehle ab kya hoga?" → `voice`: "Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध!
   11 December की RBI deadline से पहले अब क्या होगा?"
-- Length: 70–90 seconds in total. 4–5 stories (3 only if the news is thin). The story `cap`s together about 800–1,100
-  characters; the hook about 80–120; the recap about 120–200.
+- Length: about **90 seconds** in total (owner, 1 Dec 2026: shorter is better for watching to the end). 4 stories
+  (3 if the news is thin, 5 only if every story is short). Budget for the `voice` texts:
+  hook 70–95 characters; all story `voice`s together 650–850 characters, no single story over ~220; recap 90–140.
+  That means 2–4 short sentences per story: the fact, the number, why it matters — cut background and repetition.
+  `checks.py` estimates the finished length from the `voice` texts: over ~93 s is a warning, over 100 s is sent back.
 
 ## Structure (approved 29 Nov 2026 — keep it exactly)
 1. **Cold open (`hook`)** — NO host, NO "aaj ki top news". The video starts straight on the MOST HYPED story with an
@@ -49,7 +52,7 @@ sound from one video to the next, so the hook, every story and the recap each ge
    story is the one the hook teased, and its first sentence follows on naturally from the hook.
 3. **Quote of the Day** — added by the code (read in Hindi). Do not write it.
 4. **Quick recap (`recap`)** — the host is back. `recap.cap` starts with "Quick recap." then ONE short Hinglish line per
-   story in the same order. `recap.items`: one row per story, same order, `{"icon": "<slug>", "text": "English, max 44 characters, with the key number"}`.
+   story in the same order (about 5–7 words each, with the key number). `recap.items`: one row per story, same order, `{"icon": "<slug>", "text": "English, max 44 characters, with the key number"}`.
    The disclaimer is appended by the code. Do not write an outro.
 
 ## Picking stories (double verification — the most important rule)
