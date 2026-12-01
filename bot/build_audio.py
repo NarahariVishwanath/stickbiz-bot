@@ -37,6 +37,18 @@ async def tts(text, rate, mp3):
     return words
 
 
+# 1 Dec 2026 (owner's voice A/B): voice clarity - cut rumble and mud, lift presence + air, gentle compression
+CLEAR_CHAIN = ("highpass=f=80,equalizer=f=250:t=q:w=1.2:g=-2.5,equalizer=f=3500:t=q:w=1.0:g=3.5,"
+               "highshelf=f=9000:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2")
+
+
+def voice_chain(tempo, cfg):
+    parts = [f"atempo={tempo:.3f}"] if abs(tempo - 1) > 1e-3 else []
+    if cfg.get("clear", False):
+        parts.append(CLEAR_CHAIN)
+    return ",".join(parts) or None
+
+
 def decode(path, tempo=1.0, chain=None):
     import imageio_ffmpeg
     ff = imageio_ffmpeg.get_ffmpeg_exe()
@@ -183,6 +195,8 @@ def load_eleven_voice():
     clips = []
     for k, seg in enumerate(SEGS):
         text = seg["tts"]
+        if cfg["model"] != "eleven_v3":                 # only v3 understands [excited]-style tags; v2 would read them out
+            text = re.sub(r"\[[^\]]*\]\s*", "", text).strip()
         req_cfg = {k2: v for k2, v in cfg.items() if k2 != "tempo"}   # tempo is applied locally: no re-voicing
         key = hashlib.sha1(json.dumps([text, req_cfg], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
         mp3, meta = vdir / f"{seg['id']}_{key}.mp3", vdir / f"{seg['id']}_{key}.json"
@@ -192,9 +206,9 @@ def load_eleven_voice():
                 body["language_code"] = cfg["language_code"]
             if cfg["model"] != "eleven_v3":          # v3 does not take neighbouring text
                 if k > 0:
-                    body["previous_text"] = SEGS[k - 1]["tts"]
+                    body["previous_text"] = re.sub(r"\[[^\]]*\]\s*", "", SEGS[k - 1]["tts"])
                 if k + 1 < len(SEGS):
-                    body["next_text"] = SEGS[k + 1]["tts"]
+                    body["next_text"] = re.sub(r"\[[^\]]*\]\s*", "", SEGS[k + 1]["tts"])
             r = eleven(f"/v1/text-to-speech/{cfg['voice_id']}/with-timestamps?output_format=mp3_44100_128", body, "POST")
             mp3.write_bytes(base64.b64decode(r["audio_base64"]))
             meta.write_text(json.dumps(r.get("alignment") or r.get("normalized_alignment"), ensure_ascii=False),
@@ -205,7 +219,7 @@ def load_eleven_voice():
         m = len(st)
         tmap = lambda i: (st[min(m - 1, int(i * m / max(1, len(text))))], en[min(m - 1, int(i * m / max(1, len(text))))])
         tempo = float(cfg.get("tempo", 1.0))   # pitch-preserving speed-up (ffmpeg atempo); v3 has no speed setting
-        a = decode(mp3, tempo)
+        a = decode(mp3, tempo, chain=voice_chain(tempo, cfg))
         idx = np.where(np.abs(a) > 0.01)[0]
         lead = idx[0] / SR if len(idx) else 0.0
         a = a[idx[0]: idx[-1] + 1] if len(idx) else a
@@ -563,7 +577,7 @@ def main():
     bed = pick_music(dur)   # script "music": {"style": "energy"|"calm", "bpm", "level"} or {"file": ...}
     # duck the music under the voice
     v_env = np.convolve(np.abs(voice), np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
-    duck = 1 - 0.6 * np.clip(v_env * 12, 0, 1)
+    duck = 1 - float(SCRIPT.get("music", {}).get("duck", 0.6)) * np.clip(v_env * 12, 0, 1)   # config: how far music steps back
     fade = np.minimum(1, np.arange(n) / (0.5 * SR)) * np.minimum(1, (n - np.arange(n)) / (1.0 * SR))
     mix = voice * 1.0 + fx * 0.8 + bed * duck * fade * 0.9
     mix = mix / max(1e-6, np.max(np.abs(mix))) * 0.92

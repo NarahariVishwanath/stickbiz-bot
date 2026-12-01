@@ -38,6 +38,7 @@ def media_list():
 
 
 DISCLAIMER = "Yeh sirf information ke liye hai, investment advice nahi."
+DISCLAIMER_VOICE = "यह सिर्फ़ information के लिए है, investment advice नहीं।"   # spoken form (Devanagari, terms in English)
 
 
 def quote_of_the_day(now, slot):
@@ -59,11 +60,22 @@ def write_media_md():
     print(f"{len(icon_list())} icons, {len(media_list())} clips/photos listed")
 
 
+def say(obj, extra_cap="", extra_voice=""):
+    """What the voice reads. Since 1 Dec 2026 the draft carries a `voice` text next to each `cap`: the same sentences
+    with Hindi in Devanagari and names/terms in English letters, so every word is pronounced the same way every time.
+    Old drafts without it fall back to the Hinglish caption."""
+    v = (obj.get("voice") or "").strip()
+    if not v:
+        return spoken((obj["cap"].rstrip() + " " + extra_cap).strip())
+    t = speak_numbers((v.rstrip() + " " + extra_voice).strip(), lang=CONFIG.get("numbers_spoken_in", "hi"))
+    return re.sub(r"\bpts\b", "points", t)
+
+
 def spoken(cap):
     lang = CONFIG.get("numbers_spoken_in", "en")
     t = speak_numbers(cap, lang=lang)
     if lang == "hi":
-        return "[excited] " + re.sub(r"pts", "points", t)
+        return "[excited] " + re.sub(r"\bpts\b", "points", t)
     # "is four December" -> "is the fourth of December"
     t = re.sub(r"\b((?:twenty|thirty)-)?(" + "|".join(ORD) + r") (" + "|".join(MONTHS) + r")\b",
                lambda m: "the " + (m.group(1) or "") + ORD[m.group(2)] + " of " + m.group(3), t)
@@ -112,7 +124,7 @@ def build(slot):
     h = d["hook"]
     hsc = scene(h.get("scene"))
     segs = [{"id": "hook", "tag": "BIG STORY", "headline": d["stories"][0]["headline"][:60],
-             "broll": "hook", "cap": h["cap"], "tts": spoken(h["cap"]),
+             "broll": "hook", "cap": h["cap"], "tts": say(h),
              "beats": [{"head": (h.get("head") or ["TODAY'S", "BIG STORY"])[:2], "kicker": h.get("kicker", ""),
                         "tone": hsc.get("tone", "neutral"), "scene": hsc}], "refs": []}]
     for s in d["stories"]:
@@ -126,16 +138,17 @@ def build(slot):
                 bb["chips"] = b["chips"][:3]
             beats.append(bb)
         segs.append({"id": s["id"], "tag": s["tag"][:24], "headline": s["headline"][:30], "broll": "stocks",
-                     "cap": s["cap"], "tts": spoken(s["cap"]), "beats": beats, "refs": s["sources"]})
+                     "cap": s["cap"], "tts": say(s), "beats": beats, "refs": s["sources"]})
     # quote of the day, read in Hindi, while SUBSCRIBE / FOLLOW glow; then the host's quick recap + disclaimer
     quote = quote_of_the_day(now, slot)
     qcap = f"Aaj ka thought of the day. {quote.get('hi') or quote['text']} {quote.get('by_hi') or quote['by']}."
     segs.append({"id": "outro", "tag": "STICKBIZ BRIEF", "headline": "Thought of the day", "broll": "outro",
-                 "cap": qcap, "tts": "[excited] " + qcap,
+                 "cap": qcap, "tts": ("[excited] " + qcap) if not quote.get("hi") else
+                 f"आज का Thought of the Day. {quote['hi']} {quote.get('by_hi') or quote['by']}.",
                  "beats": [{"head": ["THOUGHT OF", "THE DAY"], "kicker": "StickBiz Brief", "tone": "neutral"}], "refs": []})
     rc = d["recap"]
     rcap = rc["cap"].rstrip() + " " + DISCLAIMER
-    segs.append({"id": "recap", "tag": "QUICK RECAP", "headline": "Quick recap", "broll": "outro", "cap": rcap, "tts": spoken(rcap),
+    segs.append({"id": "recap", "tag": "QUICK RECAP", "headline": "Quick recap", "broll": "outro", "cap": rcap, "tts": say(rc, DISCLAIMER, DISCLAIMER_VOICE),
                  "beats": [{"head": ["THAT'S", "THE NEWS"], "kicker": "In 15 seconds", "tone": "neutral",
                             "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []})
     slot_time = {"am": "8 AM", "pm": "4 PM", "night": "9 PM"}[slot]

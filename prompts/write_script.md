@@ -22,6 +22,21 @@ icons and clips you may use). Write `run/draft.json` exactly in the format at th
   `summary`, `pinned_comment`, `description_intro`, `tags` stay in simple English, so search and auto-translate work.
   The `note` explains the same idea as the Hinglish line, in English.
 - `at` must still be the EXACT first 2–3 words of a sentence in the Hinglish `cap`.
+
+## `voice` — exactly what the presenter SAYS (since 1 Dec 2026, the owner's pick)
+The `cap` is shown on screen; the `voice` is read by the voice engine. Roman Hinglish makes the engine change how words
+sound from one video to the next, so the hook, every story and the recap each get a `voice` text:
+- The SAME sentences as its `cap`, in the same order, with the same meaning and the same numbers — one `voice`
+  sentence for each `cap` sentence (end each with `.`, `!`, `?` or `।`). Nothing added, nothing left out.
+- **Hindi words in Devanagari:** के, का, की, में, से, ने, पर, और, लेकिन, है, हैं, हुआ, गया, बड़ा, फ़ैसला, ख़िलाफ़,
+  विरोध, अब, आगे, क्या होगा, ऊपर, नीचे, सबसे, महीना.
+- **Names, brands, abbreviations and market/finance terms in English letters:** Tata Sons, Noel Tata, Air India,
+  Bombay High Court, RBI, SEBI, IPO, GDP, Sensex, Nifty, rupee, crore, deadline, listing, board, casting vote, record.
+- Numbers exactly as in the `cap`, as digits (₹11,500 crore, 7.9%, 11 December) — the voice step speaks them in Hindi.
+- Use Hindi spelling with nuqta where it belongs (फ़ैसला, ज़्यादा, ख़िलाफ़). No [tags], emojis, quotes or brackets.
+- Example — `cap`: "Tata Sons ke IPO plan par board ka bada faisla, aur Noel Tata ka virodh! 11 December ki RBI
+  deadline se pehle ab kya hoga?" → `voice`: "Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध!
+  11 December की RBI deadline से पहले अब क्या होगा?"
 - Length: 70–90 seconds in total. 4–5 stories (3 only if the news is thin). The story `cap`s together about 800–1,100
   characters; the hook about 80–120; the recap about 120–200.
 
@@ -116,12 +131,14 @@ overwrite `run/draft.json`.
 ```json
 {
   "hook": {"cap": "₹28,000 crore ki mega deal, aur ab SEBI ki nazar! Tata Steel ke saath kya ho raha hai?",
+           "voice": "₹28,000 crore की mega deal, और अब SEBI की नज़र! Tata Steel के साथ क्या हो रहा है?",
            "head": ["₹28,000 CR DEAL", "SEBI WATCHING?"], "kicker": "Tonight's big story",
            "scene": {"type": "hook", "value": "₹28,000 CR", "icon": "magnifying_glass_tilted_left", "tone": "down",
                      "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}},
   "stories": [
     {"id": "tata", "tag": "TATA STEEL × APL", "headline": "own words, max 26 chars",
      "cap": "Hinglish sentence one. Hinglish sentence two.",
+     "voice": "The same two sentences: Hindi in Devanagari, names and terms in English letters.",
      "beats": [{"at": null, "head": ["IS SEBI", "WATCHING?"], "kicker": "Tata Steel × APL Apollo", "tone": "neutral",
                 "note": "The regulator is checking whether *all parts* of the deal should be *judged together.*",
                 "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "SEBI"},
@@ -134,6 +151,7 @@ overwrite `run/draft.json`.
      "summary": {"emoji": "🏛️", "line": "own-words one-liner with the key facts"}}
   ],
   "recap": {"cap": "Quick recap. Tata aur APL deal par SEBI ki nazar. US tariff mein India ko edge. ...",
+            "voice": "Quick recap. Tata और APL deal पर SEBI की नज़र. US tariff में India को edge. ...",
             "items": [{"icon": "magnifying_glass_tilted_left", "text": "SEBI eyes the ₹28,000 cr Tata–APL deal"},
                       {"icon": "ship", "text": "US tariff plan: India 17%, rivals 18–20%"}]},
   "ticker": ["SEBI may examine the Tata Steel–APL Apollo deal", "..."],

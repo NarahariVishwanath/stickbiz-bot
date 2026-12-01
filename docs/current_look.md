@@ -4,6 +4,9 @@ Renderer: `bot/storymap.py` (chosen by config.json "look"/"look_from"; produce.y
 viewers to the last story by fusing an explainer-trader style (roadmap, chapters, flat data drawings, captions, payoff)
 with an editorial-poster style (kinetic narration type, black-and-white subjects, one red accent).
 
+Voice (from 1 Dec 2026): ElevenLabs "Shyam – Strong and Authoritative", multilingual v2, no speed-up, clarity chain;
+it reads each part's `voice` text (Hindi in Devanagari, names/terms in English); captions show the Roman Hinglish `cap`.
+
 - Cold open: number slam, then TODAY'S MAP — a red line with one stop per story, "N STORIES · STAY TILL THE END",
   our CC0 3D man at stop 1.
 - Progress map strip under the top bar (replaces the ticker): "2/5", ticked stops, the man runs to the next stop.

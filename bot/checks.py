@@ -74,6 +74,27 @@ def beat_text(b):
     return " . ".join([" ".join(b.get("head", [])), b.get("note", "").replace("*", ""), scene_text(b.get("scene")), chips])
 
 
+def voice_problems(cap, voice):
+    """The spoken text must say exactly what the caption shows: same sentence count (captions are timed per sentence),
+    the same numbers, Hindi written in Devanagari (names/terms may stay in English letters), no [tags]."""
+    if not voice.strip():
+        return ["missing - write the same sentences with Hindi in Devanagari and names/terms in English letters."]
+    out = []
+    split = lambda t: [x for x in re.split(r"(?<=[.!?।])\s+", t.strip()) if x]
+    if len(split(voice)) != len(split(cap)):
+        out.append(f"{len(split(voice))} sentences but the caption has {len(split(cap))} - keep one voice sentence per caption sentence.")
+    nums = lambda t: sorted(n.replace(",", "") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", t))
+    if nums(voice) != nums(cap):
+        out.append(f"numbers {nums(voice)} differ from the caption's {nums(cap)}.")
+    deva = len(re.findall(r"[ऀ-ॿ]", voice))
+    latin = len(re.findall(r"[A-Za-z]", voice))
+    if deva < 0.35 * (deva + latin):
+        out.append("mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).")
+    if re.search(r"\[[^\]]*\]", voice):
+        out.append("remove [tags] - the voice engine would read them aloud.")
+    return out
+
+
 def main():
     d = json.loads((RUN / "draft.json").read_text(encoding="utf-8"))
     res = json.loads((RUN / "research.json").read_text(encoding="utf-8"))
@@ -110,6 +131,10 @@ def main():
             block.append(f"[recap] unknown icon {it.get('icon')!r}.")
         if len(it.get("text", "")) > 48:
             warn.append(f"[recap] row is long ({len(it.get('text', ''))} chars): {it.get('text')!r}")
+    # the spoken `voice` text (since 1 Dec 2026): same sentences and numbers as the caption, Hindi in Devanagari
+    for label, part in [("hook", hk), ("recap", rc)] + [(s.get("id", "?"), s) for s in d.get("stories", [])]:
+        for msg in voice_problems(part.get("cap", ""), part.get("voice", "")):
+            block.append(f"[{label}] voice: {msg}")
     # every number in the hook and the recap must also be in the stories (those are fact-checked)
     story_text = " ".join(s["cap"] + " " + " ".join(beat_text(b) for b in s["beats"]) for s in d["stories"])
     story_nums = {n.replace(",", "") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", story_text)}

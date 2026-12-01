@@ -14,7 +14,7 @@ Runs entirely on GitHub Actions — your PC can stay off.
 | Script + publishing kit; tags/hashtags ranked by what is trending (see below) | `bot/build_script.py`, `bot/trend_tags.py` | ~20:38 |
 | **ntfy: "please review"** + a GitHub issue with the full script | `bot/review.py` | **~20:40** |
 | You reply on the issue: `OK` / `SKIP` / `STOP` / *your changes in plain words* | `review.yml` | — |
-| Voice (ElevenLabs, Bhavesh), render on 4 Windows machines, join | `produce.yml` | +5–8 min |
+| Voice (ElevenLabs, Shyam), render on 4 Windows machines, join | `produce.yml` | +5–8 min |
 | **ntfy: preview link** (reply `STOP` to cancel) | | |
 | Tags/hashtags refreshed from what is trending at posting time | `bot/trend_tags.py refresh` | 21:00 |
 | Post at the slot time (up to 30 min late is allowed), report links | `produce.yml` | 21:00 |
@@ -23,6 +23,16 @@ No reply by 20 minutes after the slot time = nothing is posted.
 
 **Writer:** Claude only (Claude Code headless, your subscription via `CLAUDE_CODE_OAUTH_TOKEN`). The Gemini option was
 removed on 30 Nov 2026.
+
+## The voice
+Since 1 Dec 2026 (picked by the owner from a 9-way A/B): **Shyam – Strong and Authoritative** on ElevenLabs
+`eleven_multilingual_v2`, native speed 1.05 (no speed-up afterwards), plus a clarity chain on the voice (rumble/mud cut,
+presence lift, light compression) and music that steps further back under speech (`config.json` → `elevenlabs`, `music`).
+- Every caption (`cap`, Roman Hinglish, shown on screen) has a `voice` twin that is what gets spoken: the same sentences,
+  Hindi in **Devanagari**, names/brands/terms in **English letters**, numbers as digits (spoken in Hindi by
+  `bot/hindi_numbers.py`). Example: `Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध!`
+- `bot/checks.py` blocks a draft whose `voice` is missing, has a different sentence count or different numbers from its
+  `cap`, or is not mostly Devanagari. Old drafts without `voice` are spoken from the caption.
 
 ## The look
 `config.json` → `"look"` picks the renderer and `"look_from"` the first day it is used; `produce.yml` runs
