@@ -1,0 +1,132 @@
+{
+  "hook": {
+    "cap": "₹28,000 crore ki mega deal, aur achanak Tata Steel ka U-turn! Board ne aakhir kya faisla liya?",
+    "voice": "₹28,000 crore की mega deal, और अचानक Tata Steel का U-turn! Board ने आख़िर क्या फ़ैसला लिया?",
+    "head": ["₹28,000 CR DEAL", "SUDDEN U-TURN?"],
+    "kicker": "Tonight's big story",
+    "scene": {"type": "hook", "value": "₹28,000 CR", "icon": "handshake", "tone": "down",
+              "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}
+  },
+  "stories": [
+    {
+      "id": "tata",
+      "tag": "TATA STEEL × APL",
+      "headline": "Tata Steel calls off deal",
+      "cap": "Tata Steel ne APL Apollo ke saath ₹28,000 crore ki deal cancel kar di! Tubes business ₹11,700 crore aur Colors ₹16,300 crore ka tha, stakeholders ke feedback ke baad board ne yeh faisla liya. Lekin APL Apollo ke kam shares kharidne ka plan abhi bhi hai.",
+      "voice": "Tata Steel ने APL Apollo के साथ ₹28,000 crore की deal cancel कर दी! Tubes business ₹11,700 crore और Colors ₹16,300 crore का था, stakeholders के feedback के बाद board ने यह फ़ैसला लिया। लेकिन APL Apollo के कम shares ख़रीदने का plan अभी भी है।",
+      "beats": [
+        {"at": null, "head": ["DEAL", "CALLED OFF"], "kicker": "Tata Steel × APL Apollo", "tone": "down",
+         "note": "Tata Steel *scrapped its agreements* to sell two businesses, a deal worth up to *₹28,000 crore.*",
+         "scene": {"type": "clip", "image": "tata_steel", "label": "TATA STEEL"}},
+        {"at": "Tubes business", "head": ["TWO BIG", "SALES CANCELLED"], "kicker": "What was on the table", "tone": "neutral",
+         "note": "The *tubes business* and *Tata Steel Colors* were both to be sold, and the board acted after *stakeholder feedback.*",
+         "scene": {"type": "compare", "icon": "factory",
+                   "left": {"label": "TUBES BUSINESS", "value": "₹11,700 CR", "tone": "neutral"},
+                   "right": {"label": "TATA STEEL COLORS", "value": "₹16,300 CR", "tone": "neutral"}}},
+        {"at": "Lekin APL Apollo", "head": ["SMALLER", "STAKE BUY"], "kicker": "What stays", "tone": "neutral",
+         "note": "Tata Steel still plans to buy APL Apollo shares from the promoter group, but *fewer of them.*",
+         "scene": {"type": "compare", "icon": "office_building",
+                   "left": {"label": "EARLIER PLAN", "value": "7.386 CR", "tone": "neutral"},
+                   "right": {"label": "NOW", "value": "4.612 CR", "tone": "down"}}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Tata Steel scraps ₹28,000-crore asset sale to APL Apollo, cuts stake purchase", "link": "https://www.livemint.com/companies/tata-steel-scraps-28-000-crore-asset-sale-to-apl-apollo-cuts-stake-purchase-11796127204778.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Tata Steel scraps ₹28,000-cr APL Apollo asset sale after stakeholder pushback", "link": "https://www.thehindubusinessline.com/companies/tata-steel-scraps-28000-cr-apl-apollo-asset-sale-after-stakeholder-pushback/article71765284.ece"}
+      ],
+      "summary": {"emoji": "🏭", "line": "Tata Steel scrapped the ₹28,000 crore asset sale to APL Apollo after stakeholder feedback, but will still buy fewer APL Apollo shares."}
+    },
+    {
+      "id": "nvidia",
+      "tag": "NVIDIA IN CONGRESS",
+      "headline": "Huang faces US lawmakers",
+      "cap": "Nvidia ke CEO Jensen Huang band darwaze ke peeche Congress ke saamne pesh hue. Unhone kaha ki woh Alice Huang ko Chinese spy nahi maante the, aur koi sensitive information share nahi ki. Resign karne ke 11 din baad hi woh wapas CEO bane the.",
+      "voice": "Nvidia के CEO Jensen Huang बंद दरवाज़े के पीछे Congress के सामने पेश हुए। उन्होंने कहा कि वह Alice Huang को Chinese spy नहीं मानते थे, और कोई sensitive information share नहीं की। Resign करने के 11 दिन बाद ही वह वापस CEO बने थे।",
+      "beats": [
+        {"at": null, "head": ["HUANG VS", "CONGRESS"], "kicker": "Closed-door hearing", "tone": "down",
+         "note": "The Nvidia chief answered *US lawmakers* behind closed doors over *chips* possibly reaching China.",
+         "scene": {"type": "clip", "image": "huang", "label": "JENSEN HUANG"}},
+        {"at": "Unhone kaha", "head": ["NOT A SPY,", "HE SAYS"], "kicker": "His statement", "tone": "neutral",
+         "note": "Huang said he *never believed* Alice Huang was a spy and shared *no sensitive information* with her.",
+         "scene": {"type": "icons", "items": [{"icon": "magnifying_glass_tilted_left", "label": "ALLEGED SPY"}, {"icon": "locked", "label": "NO SECRETS SHARED"}], "arrows": true}},
+        {"at": "Resign karne", "head": ["BACK IN", "11 DAYS"], "kicker": "The comeback", "tone": "neutral",
+         "note": "He was *reinstated as CEO* just *11 days* after resigning, but investigations are still on.",
+         "scene": {"type": "bignum", "icon": "stopwatch", "value": "11 DAYS", "tone": "neutral", "label": "FROM RESIGNING TO COMEBACK"}}
+      ],
+      "sources": [
+        {"publisher": "BBC Business", "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy", "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"},
+        {"publisher": "CNBC Technology", "title": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy", "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"}
+      ],
+      "summary": {"emoji": "🏛️", "line": "Nvidia CEO Jensen Huang testified behind closed doors, saying he did not believe Alice Huang was a spy and shared no sensitive information."}
+    },
+    {
+      "id": "rupee",
+      "tag": "RUPEE × RBI",
+      "headline": "Rupee gives up its gains",
+      "cap": "Rupee ne 91.56 par 8 mahine ki high chhui, lekin RBI ke is kadam ke baad 92.50 par close hua. RBI ne oil companies se kaha ki aadhe dollar open market se kharidein. Ab Friday ko RBI ki policy mein rate hike ki ummeed hai.",
+      "voice": "Rupee ने 91.56 पर 8 महीने की high छुई, लेकिन RBI के इस कदम के बाद 92.50 पर close हुआ। RBI ने oil companies से कहा कि आधे dollar open market से ख़रीदें। अब Friday को RBI की policy में rate hike की उम्मीद है।",
+      "beats": [
+        {"at": null, "head": ["RUPEE'S", "U-TURN"], "kicker": "Tuesday's close", "tone": "down",
+         "note": "The rupee touched an *8-month high* but gave up its gains and *closed weaker.*",
+         "scene": {"type": "compare", "icon": "dollar_banknote",
+                   "left": {"label": "DAY'S BEST", "value": "91.56", "tone": "up"},
+                   "right": {"label": "CLOSE", "value": "92.50", "tone": "down"}}},
+        {"at": "RBI ne oil", "head": ["HALF THE DOLLARS", "FROM MARKET"], "kicker": "RBI's step", "tone": "neutral",
+         "note": "State-run oil companies must now buy *half their dollars* from the *open market.*",
+         "scene": {"type": "flow", "from": {"icon": "bank", "label": "RBI"}, "to": {"icon": "oil_drum", "label": "OIL COMPANIES"}, "chip": "HALF THE DOLLARS"}},
+        {"at": "Ab Friday", "head": ["RATE HIKE", "ON FRIDAY?"], "kicker": "What's next", "tone": "neutral",
+         "note": "Markets widely expect the RBI to *raise interest rates* in its policy decision on *Friday.*",
+         "scene": {"type": "icons", "items": [{"icon": "calendar", "label": "FRIDAY"}, {"icon": "bank", "label": "RBI POLICY"}, {"icon": "up_arrow", "label": "RATE HIKE"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Mint Markets", "title": "Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks", "link": "https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Rupee slips after RBI asks oil firms to partly tap market for dollars", "link": "https://www.thehindubusinessline.com/markets/forex/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/article71764797.ece"}
+      ],
+      "summary": {"emoji": "💱", "line": "The rupee hit 91.56 per dollar, an 8-month best, then closed at 92.50 after the RBI asked oil firms to buy half their dollars from the market."}
+    },
+    {
+      "id": "gst",
+      "tag": "GST COLLECTION",
+      "headline": "GST jumps in November",
+      "cap": "November mein GST collection saal-dar-saal 27% badh gaya! Yeh pichle saal ke muqable bahut bada jump hai.",
+      "voice": "November में GST collection साल-दर-साल 27% बढ़ गया! यह पिछले साल के मुक़ाबले बहुत बड़ा jump है।",
+      "beats": [
+        {"at": null, "head": ["GST UP", "27%"], "kicker": "November numbers", "tone": "up",
+         "note": "Gross GST collection rose *27%* from a year ago, according to *government data.*",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "27%", "tone": "up", "label": "GST GROWTH, YEAR ON YEAR"}},
+        {"at": "Yeh pichle", "head": ["BIG JUMP", "VS LAST YEAR"], "kicker": "Big milestone", "tone": "up",
+         "note": "Collection is far above the same month last year, a sign of *strong spending* and *tax receipts.*",
+         "scene": {"type": "icons", "items": [{"icon": "receipt", "label": "GST"}, {"icon": "chart_increasing", "label": "BIG JUMP"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "GST collection jumps 27% to ₹2.16 lakh crore in November on festive demand", "link": "https://www.thehindubusinessline.com/economy/gst-collection-jumps-27-to-216-lakh-crore-in-november-on-festive-demand/article71763843.ece"},
+        {"publisher": "Business Standard", "title": "GST collection rises 27.2% year-on-year to ₹2.17 trillion in November", "link": "https://www.business-standard.com/finance/news/gst-collection-rises-27-2-year-on-year-to-2-17-trillion-in-november-126120100218_1.html"}
+      ],
+      "summary": {"emoji": "🧾", "line": "India's GST collection grew 27% year on year in November."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Tata Steel ne ₹28,000 crore ki deal cancel ki. Jensen Huang ne spy ke aarop par safai di. Rupee 92.50 par close hua. GST collection 27% upar.",
+    "voice": "Quick recap। Tata Steel ने ₹28,000 crore की deal cancel की। Jensen Huang ने spy के आरोप पर सफ़ाई दी। Rupee 92.50 पर close हुआ। GST collection 27% ऊपर।",
+    "items": [
+      {"icon": "cross_mark", "text": "Tata Steel scraps ₹28,000 cr APL deal"},
+      {"icon": "office_building", "text": "Nvidia's Huang testifies, back in 11 days"},
+      {"icon": "dollar_banknote", "text": "Rupee closes at 92.50 per dollar"},
+      {"icon": "chart_increasing", "text": "GST collection up 27% in November"}
+    ]
+  },
+  "ticker": [
+    "Tata Steel cancels its ₹28,000 crore asset sale to APL Apollo",
+    "Nvidia CEO Jensen Huang testifies to US lawmakers in closed session",
+    "Rupee closes at 92.50 after RBI asks oil firms to buy dollars from market",
+    "November GST collection rises 27% year on year"
+  ],
+  "titles": [
+    "Tata Steel Scraps ₹28,000 Cr APL Deal 😲 Night Brief",
+    "Jensen Huang Faces Congress 🔥 Rupee, GST & More",
+    "GST Up 27% & Rupee at 92.50 📈 Today's Market News"
+  ],
+  "thumbnail_texts": ["₹28,000 CR DEAL CANCELLED", "TATA U-TURN!", "HUANG VS CONGRESS"],
+  "pinned_comment": "Which story surprised you the most tonight: Tata Steel's U-turn or the GST jump? 👇",
+  "tags": "tata steel,apl apollo,tata steel apl apollo deal,jensen huang,nvidia,rupee today,rbi,gst collection,share market news,india business news,stock market hindi,hinglish news,market news today,stickbiz brief",
+  "description_intro": "🌙 Tonight's wrap: Tata Steel's big U-turn, Nvidia's CEO in Congress, the rupee's twist and a big GST month! 🚀"
+}
