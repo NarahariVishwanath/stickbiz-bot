@@ -30,7 +30,7 @@ removed on 30 Nov 2026.
 
 | Look | Renderer | Used |
 |---|---|---|
-| **Story Map** (default) | `bot/storymap.py` + `bot/flatdata.py` + `bot/editorial.py` | from 2 Dec 2026 |
+| **Story Map** (default) | `bot/storymap.py` + `bot/flatdata.py` + `bot/editorial.py` | from 1 Dec 2026 |
 | Explainer v6 | `bot/explainer.py` (+ `bot/bg_gags.py` skits) | before that; still draws the Quote of the Day |
 
 Story Map in one line: a roadmap of today's stories up front, a progress map with a little 3D man running to the next
@@ -94,7 +94,7 @@ topic with the day's stories — unrelated trends are never used (misleading tag
 | Fonts (`media/fonts`): Anton, Poppins, Great Vibes, Space Mono, Bebas Neue | SIL Open Font License 1.1 |
 | Photos / clips (`media/images`, `media/videos`) | per file in `media/credits.json` (CC BY / BY-SA / Pexels / CC0 / public domain — no NC or ND); credited in every description, CC ones marked "(edited)" with what was changed |
 | Background music | generated in code (`bot/build_audio.py`), no third-party track |
-| Top bar + quote screen text | Poppins (OFL) in the Story Map look. The old explainer look (before 2 Dec 2026) used Windows' Segoe UI |
+| Top bar + quote screen text | Poppins (OFL) in the Story Map look. The old explainer look (before 1 Dec 2026) used Windows' Segoe UI |
 | Voice | ElevenLabs — commercial use needs a paid ElevenLabs plan |
 
 Adding media: only CC0, public domain, CC BY, CC BY-SA, Pexels or Pixabay — never NC (non-commercial) or ND (no edits),

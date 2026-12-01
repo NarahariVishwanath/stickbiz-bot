@@ -1,4 +1,4 @@
-# Current look of StickBiz Brief Shorts (Story Map fusion, from 2 Dec 2026)
+# Current look of StickBiz Brief Shorts (Story Map fusion, from 1 Dec 2026)
 
 Renderer: `bot/storymap.py` (chosen by config.json "look"/"look_from"; produce.yml runs bot/<look>.py). Built to keep
 viewers to the last story by fusing an explainer-trader style (roadmap, chapters, flat data drawings, captions, payoff)
@@ -24,7 +24,7 @@ with an editorial-poster style (kinetic narration type, black-and-white subjects
   headlines and YouTube's most-watched Indian news (only related terms are added); first 3 hashtags = hottest story tags.
 
 ---
-Previous look (explainer v6, until 1 Dec 2026):
+Previous look (explainer v6, until 30 Nov 2026):
 
 # Current look of StickBiz Brief Shorts (explainer v6 — headline on top + cartoon skits, 30 Nov 2026)
 

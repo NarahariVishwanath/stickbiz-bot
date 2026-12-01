@@ -16,5 +16,5 @@
  "post_to": {"youtube": true, "instagram": true},
   "look": "storymap",
   "_look_note": "Story Map fusion look (bot/storymap.py) from look_from on; before that the explainer look",
-  "look_from": "2026-12-02"
+  "look_from": "2026-12-01"
 }
