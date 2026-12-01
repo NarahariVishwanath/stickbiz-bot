@@ -26,7 +26,7 @@ removed on 30 Nov 2026.
 
 ## The voice
 Since 1 Dec 2026 (picked by the owner from a 9-way A/B): **Shyam – Strong and Authoritative** on ElevenLabs
-`eleven_multilingual_v2`, native speed 1.05 (no speed-up afterwards), plus a clarity chain on the voice (rumble/mud cut,
+`eleven_multilingual_v2`, native speed 1.12 (no speed-up afterwards), plus a clarity chain on the voice (rumble/mud cut,
 presence lift, light compression) and music that steps further back under speech (`config.json` → `elevenlabs`, `music`).
 - Every caption (`cap`, Roman Hinglish, shown on screen) has a `voice` twin that is what gets spoken: the same sentences,
   Hindi in **Devanagari**, names/brands/terms in **English letters**, numbers as digits (spoken in Hindi by
