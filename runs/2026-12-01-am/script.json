@@ -1,0 +1,541 @@
+{
+ "title": "🚨 Tata Sons IPO Plan: Board Says Yes, Noel Tata Says No | StickBiz Brief | 01 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "explainer",
+ "elevenlabs": {
+  "voice_id": "dloMvYEKtYloiwx06kR4",
+  "voice_name": "Bhavesh - Indian English & Hindi",
+  "model": "eleven_v3",
+  "language_code": "hi",
+  "tempo": 1.15,
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  }
+ },
+ "date_label": "01 DEC 2026 · 8 AM",
+ "ticker": [
+  "Tata Sons board backs a listing plan; Noel Tata opposes",
+  "Nifty logs its best month since April 2020",
+  "India's GDP grows 7.9% in July–September",
+  "Rupee has its strongest month in 8 years"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 1.2
+ },
+ "quote": {
+  "text": "Health is wealth.",
+  "by": "Proverb",
+  "hi": "स्वास्थ्य ही सबसे बड़ा धन है।",
+  "by_hi": "कहावत"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tata Sons board backs IPO",
+   "broll": "hook",
+   "cap": "Tata Sons ke IPO plan par board ka bada faisla, aur Noel Tata ka virodh! 11 December ki RBI deadline se pehle ab kya hoga?",
+   "tts": "[excited] Tata Sons ke IPO plan par board ka bada faisla, aur Noel Tata ka virodh! ग्यारह December ki RBI deadline se pehle ab kya hoga?",
+   "beats": [
+    {
+     "head": [
+      "TATA SONS IPO",
+      "BOARD SAYS GO"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "11 DEC",
+      "icon": "stopwatch",
+      "tone": "down",
+      "label": "TATA SONS × RBI DEADLINE",
+      "tape": "BIG STORY · TATA SONS IPO"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "tata",
+   "tag": "TATA SONS IPO",
+   "headline": "Tata Sons board backs IPO",
+   "broll": "stocks",
+   "cap": "Tata Sons ke board ne listing ka plan RBI ko bhejne ka faisla kiya hai. Chairman Chandrasekaran ke casting vote se faisla hua, aur Noel Tata ne iska virodh kiya. Trusts ka merger plan bhi board ne reject kar diya. Air India ko ₹11,500 crore ki funding bhi milegi. Lekin yeh faisla Bombay High Court ke order par depend karta hai, aur RBI ki deadline 11 December hai.",
+   "tts": "[excited] Tata Sons ke board ne listing ka plan RBI ko bhejne ka faisla kiya hai. Chairman Chandrasekaran ke casting vote se faisla hua, aur Noel Tata ne iska virodh kiya. Trusts ka merger plan bhi board ne reject kar diya. Air India ko ग्यारह हज़ार पाँच सौ करोड़ रुपये ki funding bhi milegi. Lekin yeh faisla Bombay High Court ke order par depend karta hai, aur RBI ki deadline ग्यारह December hai.",
+   "beats": [
+    {
+     "head": [
+      "TATA SONS",
+      "GOES FOR IPO?"
+     ],
+     "kicker": "Board decision",
+     "tone": "neutral",
+     "note": "The board agreed to send a *listing plan* to the *RBI*, the regulator.",
+     "scene": {
+      "type": "clip",
+      "image": "bombay_house",
+      "label": "TATA SONS HQ",
+      "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
+     }
+    },
+    {
+     "head": [
+      "CASTING VOTE",
+      "DECIDES IT"
+     ],
+     "kicker": "Noel Tata opposed",
+     "tone": "down",
+     "note": "The chairman's *casting vote* carried it, while *Noel Tata opposed* the plan.",
+     "scene": {
+      "type": "compare",
+      "icon": "balance_scale",
+      "left": {
+       "label": "BOARD PLAN",
+       "value": "LIST",
+       "tone": "up"
+      },
+      "right": {
+       "label": "NOEL TATA",
+       "value": "OPPOSED",
+       "tone": "down"
+      }
+     },
+     "at": "Chairman Chandrasekaran ke"
+    },
+    {
+     "head": [
+      "TRUSTS' PLAN",
+      "REJECTED"
+     ],
+     "kicker": "Other option",
+     "tone": "down",
+     "note": "The board called the Trusts' *merger idea* hard to carry out and *not business viable.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "MERGER IDEA"
+       },
+       {
+        "icon": "cross_mark",
+        "label": "REJECTED"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Trusts ka merger"
+    },
+    {
+     "head": [
+      "AIR INDIA GETS",
+      "₹11,500 CR"
+     ],
+     "kicker": "Fresh capital",
+     "tone": "up",
+     "note": "Tata Sons will put *fresh money* into group companies, led by *Air India.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "TATA SONS"
+      },
+      "to": {
+       "icon": "airplane",
+       "label": "AIR INDIA"
+      },
+      "chip": "₹11,500 CR"
+     },
+     "at": "Air India ko"
+    },
+    {
+     "head": [
+      "COURT AND",
+      "RBI DEADLINE"
+     ],
+     "kicker": "Why it matters",
+     "tone": "neutral",
+     "note": "The decision is *subject to the Bombay High Court*, and the RBI wants a reply by *11 December.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "11 DEC",
+      "tone": "down",
+      "label": "RBI DEADLINE"
+     },
+     "at": "Lekin yeh faisla"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Tata Sons board clears IPO plan, rejects Noel Tata's merger proposal",
+     "link": "https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-plan-rejects-noel-tatas-merger-proposal/article71762361.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Casting vote makes a comeback, Tata Sons votes for IPO plan",
+     "link": "https://www.livemint.com/companies/casting-vote-makes-a-comeback-tata-sons-votes-for-ipo-plan-plan-11796046821848.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Tata Son's IPO plan clears board hurdle, but Noel resists",
+     "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-plan-likely-clears-board-hurdle-but-noel-tata-remains-firmly-opposed/articleshow/136290644.cms"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "tag": "NOVEMBER RALLY",
+   "headline": "Nifty's best month since 2020",
+   "broll": "stocks",
+   "cap": "November mein Nifty 13.4% upar gaya, jo April 2020 ke baad ka sabse acha monthly performance hai. Foreign investors ki buying ne is rally ko support diya. Lekin aage ki rally foreign flows aur crude oil ke daam par depend karegi.",
+   "tts": "[excited] November mein Nifty thirteen point four percent upar gaya, jo April दो हज़ार बीस ke baad ka sabse acha monthly performance hai. Foreign investors ki buying ne is rally ko support diya. Lekin aage ki rally foreign flows aur crude oil ke daam par depend karegi.",
+   "beats": [
+    {
+     "head": [
+      "NIFTY +13.4%",
+      "BEST MONTH"
+     ],
+     "kicker": "November scorecard",
+     "tone": "up",
+     "note": "The index had a *huge month*, its best in *over five years.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "13.4%",
+      "tone": "up",
+      "label": "NIFTY IN NOVEMBER"
+     }
+    },
+    {
+     "head": [
+      "FOREIGN MONEY",
+      "POURS IN"
+     ],
+     "kicker": "What drove it",
+     "tone": "up",
+     "note": "*Foreign investors* bought heavily and that *supported the rally.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "dollar_banknote",
+        "label": "FOREIGN BUYING"
+       },
+       {
+        "icon": "up_arrow",
+        "label": "RALLY"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Foreign investors ki"
+    },
+    {
+     "head": [
+      "CAN IT",
+      "LAST?"
+     ],
+     "kicker": "The catch",
+     "tone": "neutral",
+     "note": "More gains need *steady foreign buying* and *calmer crude oil* prices.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "dollar_banknote",
+        "label": "FOREIGN FLOWS"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "CRUDE OIL"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Lekin aage ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Record FPI inflows fuel November rally as Sensex, Nifty post best gains since April 2020",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sensex-nifty-log-best-monthly-gains-since-april-2020-as-fpis-return/articleshow/136310705.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Nifty reclaims 26,000 as foreign buying fuels November rally",
+     "link": "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html"
+    }
+   ]
+  },
+  {
+   "id": "gdp",
+   "tag": "GDP + RBI",
+   "headline": "GDP beats at 7.9%",
+   "broll": "stocks",
+   "cap": "India ki GDP September quarter mein 7.9% badhi, pichhle quarter ki 7.8% se thodi zyada. Manufacturing 9.3% badhi aur investment 10.4%. Lekin kheti sirf 2.1% badhi. Ab sabki nazar RBI ki agli policy par hai.",
+   "tts": "[excited] India ki GDP September quarter mein seven point nine percent badhi, pichhle quarter ki seven point eight percent se thodi zyada. Manufacturing nine point three percent badhi aur investment ten point four percent. Lekin kheti sirf two point one percent badhi. Ab sabki nazar RBI ki agli policy par hai.",
+   "beats": [
+    {
+     "head": [
+      "GDP GROWS",
+      "7.9%"
+     ],
+     "kicker": "July–September quarter",
+     "tone": "up",
+     "note": "The economy grew *a bit faster* than the *7.8%* of the previous quarter.",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "APR–JUN",
+       "value": "7.8%",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "JUL–SEP",
+       "value": "7.9%",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "FACTORIES +9.3%",
+      "INVESTMENT +10.4%"
+     ],
+     "kicker": "Growth drivers",
+     "tone": "up",
+     "note": "*Manufacturing* and *investment* did the heavy lifting.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "factory",
+        "label": "MANUFACTURING 9.3%"
+       },
+       {
+        "icon": "building_construction",
+        "label": "INVESTMENT 10.4%"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Manufacturing 9.3% badhi"
+    },
+    {
+     "head": [
+      "FARMS LAG",
+      "ONLY 2.1%"
+     ],
+     "kicker": "The weak spot",
+     "tone": "down",
+     "note": "*Farm output* grew just *2.1%*, slower than the previous quarter.",
+     "scene": {
+      "type": "bignum",
+      "icon": "seedling",
+      "value": "2.1%",
+      "tone": "down",
+      "label": "FARM GROWTH"
+     },
+     "at": "Lekin kheti"
+    },
+    {
+     "head": [
+      "RBI POLICY",
+      "IS NEXT"
+     ],
+     "kicker": "What next",
+     "tone": "neutral",
+     "note": "All eyes are now on the *RBI's next policy* and what it does on *interest rates.*",
+     "scene": {
+      "type": "clip",
+      "image": "rbi",
+      "label": "RBI, MUMBAI",
+      "credit": "Photo: Sailko · CC BY 3.0"
+     },
+     "at": "Ab sabki nazar"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "7.9% Q2 GDP growth reinforces India's position as a global bright spot: PM",
+     "link": "https://www.business-standard.com/economy/news/momentous-7-9-q2-gdp-growth-shows-india-scaling-new-heights-pm-modi-126113000856_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Q2 GDP growth surprises on the upside at 7.9%; full year expansion seen at 7% plus",
+     "link": "https://www.thehindubusinessline.com/economy/economy-grows-79-in-q2-fy27/article71760756.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "PM Modi hails India's 7.9% Q2 GDP growth",
+     "link": "https://economictimes.indiatimes.com/news/india/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27/articleshow/136293866.cms"
+    }
+   ]
+  },
+  {
+   "id": "rupee",
+   "tag": "RUPEE",
+   "headline": "Rupee's best month in 8 yrs",
+   "broll": "stocks",
+   "cap": "Rupee ne November mein 8 saal ka sabse acha monthly performance diya. Foreign inflows aur softer oil prices ne ise support kiya. Lower oil se India ko relief bhi mila, kyunki India bada oil importer hai.",
+   "tts": "[excited] Rupee ne November mein आठ saal ka sabse acha monthly performance diya. Foreign inflows aur softer oil prices ne ise support kiya. Lower oil se India ko relief bhi mila, kyunki India bada oil importer hai.",
+   "beats": [
+    {
+     "head": [
+      "RUPEE'S BEST",
+      "MONTH IN 8 YRS"
+     ],
+     "kicker": "November",
+     "tone": "up",
+     "note": "The rupee had its *strongest month* in *eight years.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "coin",
+      "value": "8 YEARS",
+      "tone": "up",
+      "label": "BEST MONTHLY RUN"
+     }
+    },
+    {
+     "head": [
+      "WHY IT",
+      "ROSE"
+     ],
+     "kicker": "The drivers",
+     "tone": "up",
+     "note": "*Foreign money* coming in and *softer oil prices* helped the currency.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "dollar_banknote",
+        "label": "FOREIGN INFLOWS"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "SOFTER OIL"
+       },
+       {
+        "icon": "up_arrow",
+        "label": "RUPEE UP"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Foreign inflows aur"
+    },
+    {
+     "head": [
+      "OIL RELIEF",
+      "FOR INDIA"
+     ],
+     "kicker": "Why it matters",
+     "tone": "up",
+     "note": "India *imports* most of its oil, so *cheaper crude* eases the pressure.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "oil_drum",
+       "label": "LOWER OIL"
+      },
+      "to": {
+       "icon": "house",
+       "label": "INDIA'S ECONOMY"
+      },
+      "chip": "RELIEF"
+     },
+     "at": "Lower oil se"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Rupee posts biggest single-day gain in seven weeks, best month in 8 years",
+     "link": "https://www.business-standard.com/economy/news/rupee-posts-biggest-single-day-gain-in-seven-weeks-best-month-in-8-years-126113001157_1.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
+     "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Nifty reclaims 26,000 as foreign buying fuels November rally",
+     "link": "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. स्वास्थ्य ही सबसे बड़ा धन है। कहावत.",
+   "tts": "[excited] Aaj ka thought of the day. स्वास्थ्य ही सबसे बड़ा धन है। कहावत.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Tata Sons board ne IPO plan aage badhaya. Nifty November mein 13.4% upar gaya. GDP 7.9% badhi. Rupee ka 8 saal ka best month raha. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "[excited] Quick recap. Tata Sons board ne IPO plan aage badhaya. Nifty November mein thirteen point four percent upar gaya. GDP seven point nine percent badhi. Rupee ka आठ saal ka best month raha. Yeh sirf information ke liye hai, investment advice nahi.",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "classical_building",
+        "text": "Tata Sons board backs IPO plan; RBI date 11 Dec"
+       },
+       {
+        "icon": "chart_increasing",
+        "text": "Nifty +13.4% in November"
+       },
+       {
+        "icon": "bar_chart",
+        "text": "GDP grows 7.9% in Jul–Sep"
+       },
+       {
+        "icon": "dollar_banknote",
+        "text": "Rupee: best month in 8 years"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}
