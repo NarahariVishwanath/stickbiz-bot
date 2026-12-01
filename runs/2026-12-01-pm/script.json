@@ -1,5 +1,5 @@
 {
- "title": "🔥 Tata Sons IPO Clash: Board Says Yes, Noel Tata Says No | StickBiz Brief | 01 Dec 2026",
+ "title": "🚀 UAE Eyes $800M BrahMos Deal With India | Market Brief | StickBiz Brief | 01 Dec 2026",
  "voice_provider": "elevenlabs",
  "look": "storymap",
  "elevenlabs": {
@@ -21,8 +21,8 @@
  },
  "date_label": "01 DEC 2026 · 4 PM",
  "ticker": [
-  "Tata Sons board backs IPO plan; RBI deadline is 11 December",
-  "Sensex ends 538 points lower, Nifty at 25,893",
+  "UAE in advanced talks for about $800 million of BrahMos systems",
+  "Sensex ends 538 points lower, Nifty below 25,900",
   "RBI rate decision due 4 December, US Fed on 9 December",
   "SEBI pushes REITs and InvITs, now ₹10.5 lakh crore in assets"
  ],
@@ -46,132 +46,111 @@
   {
    "id": "hook",
    "tag": "BIG STORY",
-   "headline": "Tata board backs IPO plan",
+   "headline": "UAE eyes BrahMos systems",
    "broll": "hook",
-   "cap": "Tata Sons ke IPO plan par board ka bada faisla, aur Noel Tata ka virodh! 11 December ki RBI deadline se pehle ab kya hoga?",
-   "tts": "Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध! ग्यारह December की RBI deadline से पहले अब क्या होगा?",
+   "cap": "$800 million ki BrahMos deal, aur UAE ab India ke saath! Kya yeh sabse bada order banega?",
+   "tts": "आठ सौ million डॉलर की BrahMos deal, और UAE अब India के साथ! क्या यह सबसे बड़ा order बनेगा?",
    "beats": [
     {
      "head": [
-      "TATA SONS IPO",
-      "CLASH BEGINS"
+      "$800M DEAL",
+      "UAE × BRAHMOS"
      ],
      "kicker": "Today's big story",
-     "tone": "down",
+     "tone": "up",
      "scene": {
       "type": "hook",
-      "value": "11 DEC",
-      "icon": "hourglass_done",
-      "tone": "down",
-      "label": "TATA SONS × RBI DEADLINE",
-      "tape": "BIG STORY · TATA SONS"
+      "value": "$800M",
+      "icon": "shield",
+      "tone": "up",
+      "label": "INDIA × UAE BRAHMOS",
+      "tape": "BIG STORY · BRAHMOS"
      }
     }
    ],
    "refs": []
   },
   {
-   "id": "tata",
-   "tag": "TATA SONS IPO",
-   "headline": "Tata board backs IPO plan",
+   "id": "brahmos",
+   "tag": "INDIA × UAE DEFENCE",
+   "headline": "UAE eyes BrahMos systems",
    "broll": "stocks",
-   "cap": "Tata Sons board ne IPO plan RBI ko bhejne ka faisla kiya. Chandrasekaran ke casting vote se plan pass hua, aur Noel Tata ne virodh kiya. Tata Trusts ke paas 66% hissa hai, aur court mein sunwai January mein hogi. RBI ki deadline 11 December hai.",
-   "tts": "Tata Sons board ने IPO plan RBI को भेजने का फ़ैसला किया. Chandrasekaran के casting vote से plan पास हुआ, और Noel Tata ने विरोध किया. Tata Trusts के पास छियासठ percent हिस्सा है, और court में सुनवाई January में होगी. RBI की deadline ग्यारह December है.",
+   "cap": "UAE India se kam se kam 5 BrahMos missile systems kharidne ki advanced baat-cheet mein hai. Deal ki value lagbhag $800 million hai, jo BrahMos ka ab tak ka sabse bada deal hoga. Deal agle saal ki shuruat tak final ho sakti hai.",
+   "tts": "UAE India से कम से कम पाँच BrahMos missile systems खरीदने की advanced बातचीत में है. Deal की value लगभग आठ सौ million डॉलर है, जो BrahMos का अब तक का सबसे बड़ा deal होगा. Deal अगले साल की शुरुआत तक final हो सकती है.",
    "beats": [
     {
      "head": [
-      "IPO PLAN",
-      "GOES TO RBI"
+      "UAE WANTS",
+      "5+ SYSTEMS"
      ],
-     "kicker": "Tata Sons board",
-     "tone": "neutral",
-     "note": "The board agreed to send its *listing plan* to the *Reserve Bank of India.*",
+     "kicker": "Defence talks",
+     "tone": "up",
+     "note": "The UAE is in *advanced talks* to buy at least *5 BrahMos systems* from India.",
      "scene": {
       "type": "flow",
       "from": {
-       "icon": "briefcase",
-       "label": "TATA SONS BOARD"
+       "icon": "shield",
+       "label": "INDIA · BRAHMOS"
       },
       "to": {
-       "icon": "bank",
-       "label": "RBI"
+       "icon": "office_building",
+       "label": "UAE"
       },
-      "chip": "IPO PLAN"
+      "chip": "5+ SYSTEMS"
      }
     },
     {
      "head": [
-      "CASTING VOTE",
-      "DECIDES IT"
+      "ABOUT $800M",
+      "BIGGEST YET"
      ],
-     "kicker": "Board split",
-     "tone": "down",
-     "note": "The chairman's *casting vote* pushed the plan through, while *Noel Tata opposed* it.",
-     "scene": {
-      "type": "clip",
-      "image": "bombay_house",
-      "label": "BOMBAY HOUSE, MUMBAI",
-      "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
-     },
-     "at": "Chandrasekaran ke casting"
-    },
-    {
-     "head": [
-      "TRUSTS HOLD",
-      "66%"
-     ],
-     "kicker": "Why it matters",
-     "tone": "down",
-     "note": "Tata Trusts hold about *66%* of Tata Sons, and a *court hearing* is due in *January.*",
+     "kicker": "Deal size",
+     "tone": "up",
+     "note": "At about *$800 million*, it would top the *Philippines deal* signed four years ago.",
      "scene": {
       "type": "bignum",
-      "icon": "balance_scale",
-      "value": "66%",
-      "tone": "down",
-      "label": "TATA TRUSTS STAKE"
+      "icon": "money_bag",
+      "value": "$800M",
+      "tone": "up",
+      "label": "BRAHMOS DEAL VALUE"
      },
-     "at": "Tata Trusts ke"
+     "at": "Deal ki value"
     },
     {
      "head": [
-      "RBI DEADLINE",
-      "11 DECEMBER"
+      "SIGNING",
+      "EARLY NEXT YEAR"
      ],
-     "kicker": "Clock is ticking",
-     "tone": "down",
-     "note": "Tata Sons has to give the regulator its *listing roadmap* by *11 December.*",
+     "kicker": "Not final yet",
+     "tone": "neutral",
+     "note": "Sources say it may be *finalised early next year*, and the *final size can still change.*",
      "scene": {
       "type": "icons",
       "items": [
        {
         "icon": "calendar",
-        "label": "11 DECEMBER"
+        "label": "EARLY NEXT YEAR"
        },
        {
-        "icon": "classical_building",
-        "label": "RBI DEADLINE"
+        "icon": "handshake",
+        "label": "DEAL SIGNING"
        }
       ],
       "arrows": true
      },
-     "at": "RBI ki deadline"
+     "at": "Deal agle saal"
     }
    ],
    "refs": [
     {
-     "publisher": "CNBC",
-     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-     "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html"
-    },
-    {
-     "publisher": "Mint",
-     "title": "Casting vote makes a comeback, Tata Sons votes for IPO plan",
-     "link": "https://www.livemint.com/companies/casting-vote-makes-a-comeback-tata-sons-votes-for-ipo-plan-plan-11796046821848.html"
-    },
-    {
      "publisher": "Business Standard",
-     "title": "Tata Sons approves ₹29,000 cr capital infusion, ₹23,000 cr for Air India",
-     "link": "https://www.business-standard.com/companies/news/tata-sons-approves-29-000-cr-capital-infusion-23-000-cr-for-air-india-126120100417_1.html"
+     "title": "UAE in advanced talks to buy $800 million BrahMos missile system from India",
+     "link": "https://www.business-standard.com/external-affairs-defence-security/news/uae-in-advanced-talks-to-buy-800-million-brahmos-missile-system-from-india-126120100536_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "UAE in advanced talks to buy $800 million BrahMos missile system from India",
+     "link": "https://www.thehindubusinessline.com/news/uae-in-advanced-talks-to-buy-800-millionbrahmos-missile-system-from-india/article71764534.ece"
     }
    ]
   },
@@ -180,8 +159,8 @@
    "tag": "SENSEX · NIFTY",
    "headline": "Market slips after rally",
    "broll": "stocks",
-   "cap": "Sensex 538 points neeche close hua, aur Nifty 25,893 par. November ki zabardast rally ke baad investors ne profit book kiya. IT aur auto shares dabaav mein rahe, aur rupee 8 mahine ke high par pahunch gaya.",
-   "tts": "Sensex पाँच सौ अड़तीस points नीचे close हुआ, और Nifty पच्चीस हज़ार आठ सौ तिरानवे पर. November की ज़बरदस्त rally के बाद investors ने profit book किया. IT और auto shares दबाव में रहे, और rupee आठ महीने के high पर पहुँच गया.",
+   "cap": "Sensex aaj 538 points neeche close hua, aur Nifty 25,900 ke neeche aa gaya. November mein best monthly gain ke baad investors ne profit book kiya. Auto aur IT shares kamzor rahe, aur rupee 8 mahine ke high par pahunch gaya.",
+   "tts": "Sensex आज पाँच सौ अड़तीस points नीचे close हुआ, और Nifty पच्चीस हज़ार नौ सौ के नीचे आ गया. November में best monthly gain के बाद investors ने profit book किया. Auto और IT shares कमज़ोर रहे, और rupee आठ महीने के high पर पहुँच गया.",
    "beats": [
     {
      "head": [
@@ -190,20 +169,13 @@
      ],
      "kicker": "Market close",
      "tone": "down",
-     "note": "Both indices ended lower, with the *Nifty at 25,893.*",
+     "note": "Both indices ended lower, with the *Nifty slipping below 25,900.*",
      "scene": {
-      "type": "compare",
+      "type": "bignum",
       "icon": "chart_decreasing",
-      "left": {
-       "label": "SENSEX",
-       "value": "-538 PTS",
-       "tone": "down"
-      },
-      "right": {
-       "label": "NIFTY CLOSE",
-       "value": "25,893",
-       "tone": "down"
-      }
+      "value": "-538 PTS",
+      "tone": "down",
+      "label": "SENSEX AT THE CLOSE"
      }
     },
     {
@@ -213,33 +185,33 @@
      ],
      "kicker": "After the rally",
      "tone": "neutral",
-     "note": "Investors cashed in after *November's strong rally*, the best month since *March 2020.*",
+     "note": "Investors cashed in after November's *best monthly gain since March 2020.*",
      "scene": {
       "type": "clip",
       "image": "dalal",
       "label": "DALAL STREET",
       "credit": "Photo: Homieg340 · CC BY-SA 4.0"
      },
-     "at": "November ki zabardast"
+     "at": "November mein best"
     },
     {
      "head": [
-      "IT, AUTO DRAG",
+      "AUTO, IT DRAG",
       "RUPEE RISES"
      ],
      "kicker": "Sector moves",
      "tone": "neutral",
-     "note": "*IT and auto stocks* were under pressure, but the *rupee hit an 8-month high.*",
+     "note": "*Auto and IT stocks* were weak, but the *rupee hit an 8-month high.*",
      "scene": {
       "type": "icons",
       "items": [
        {
-        "icon": "laptop",
-        "label": "IT WEAK"
-       },
-       {
         "icon": "automobile",
         "label": "AUTO WEAK"
+       },
+       {
+        "icon": "laptop",
+        "label": "IT WEAK"
        },
        {
         "icon": "dollar_banknote",
@@ -248,13 +220,13 @@
       ],
       "arrows": false
      },
-     "at": "IT aur auto"
+     "at": "Auto aur IT"
     }
    ],
    "refs": [
     {
      "publisher": "Business Standard",
-     "title": "Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893",
+     "title": "Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline over 1% each",
      "link": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
     },
     {
@@ -274,8 +246,8 @@
    "tag": "RBI · FED",
    "headline": "Two big rate events ahead",
    "broll": "stocks",
-   "cap": "Ab sabki nazar RBI policy par hai, jo 4 December ko aayegi. 25 basis points ke rate hike ki ummeed hai, lekin bada hike market ko hila sakta hai. Uske baad 9 December ko US Fed ka faisla aayega.",
-   "tts": "अब सबकी नज़र RBI policy पर है, जो चार December को आएगी. पच्चीस basis points के rate hike की उम्मीद है, लेकिन बड़ा hike market को हिला सकता है. उसके बाद नौ December को US Fed का फ़ैसला आएगा.",
+   "cap": "Ab sabki nazar RBI policy par hai, jo 4 December ko aayegi. 25 basis points ke rate hike ki ummeed hai, lekin bada hike rate-sensitive sectors ko hila sakta hai. Uske baad 9 December ko US Fed ka faisla aayega.",
+   "tts": "अब सबकी नज़र RBI policy पर है, जो चार December को आएगी. पच्चीस basis points के rate hike की उम्मीद है, लेकिन बड़ा hike rate-sensitive sectors को हिला सकता है. उसके बाद नौ December को US Fed का फ़ैसला आएगा.",
    "beats": [
     {
      "head": [
@@ -299,7 +271,7 @@
      ],
      "kicker": "The risk",
      "tone": "down",
-     "note": "A *25 bps hike* is expected, but a *bigger move* could hurt rate-sensitive stocks.",
+     "note": "A *25 bps hike* is expected, but a *bigger move* could hurt rate-sensitive sectors.",
      "scene": {
       "type": "bignum",
       "icon": "up_arrow",
@@ -316,7 +288,7 @@
      ],
      "kicker": "9 December",
      "tone": "neutral",
-     "note": "The *US Fed decides on 9 December*, and markets expect another *rate hike.*",
+     "note": "The *US Fed decides on 9 December*, and markets price in another *rate hike.*",
      "scene": {
       "type": "flow",
       "from": {
@@ -450,8 +422,8 @@
    "tag": "QUICK RECAP",
    "headline": "Quick recap",
    "broll": "outro",
-   "cap": "Quick recap. Tata Sons IPO par 11 December ki deadline. Sensex 538 points neeche. RBI policy 4 December ko. REITs aur InvITs ke assets ₹10.5 lakh crore. Yeh sirf information ke liye hai, investment advice nahi.",
-   "tts": "Quick recap. Tata Sons IPO पर ग्यारह December की deadline. Sensex पाँच सौ अड़तीस points नीचे. RBI policy चार December को. REITs और InvITs के assets ten point five lakh crore rupees. यह सिर्फ़ information के लिए है, investment advice नहीं।",
+   "cap": "Quick recap. UAE ke saath $800 million ki BrahMos deal. Sensex 538 points neeche. RBI policy 4 December ko. REITs ke assets ₹10.5 lakh crore. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "Quick recap. UAE के साथ आठ सौ million डॉलर की BrahMos deal. Sensex पाँच सौ अड़तीस points नीचे. RBI policy चार December को. REITs के assets ten point five lakh crore rupees. यह सिर्फ़ information के लिए है, investment advice नहीं।",
    "beats": [
     {
      "head": [
@@ -464,8 +436,8 @@
       "type": "recap",
       "items": [
        {
-        "icon": "hourglass_done",
-        "text": "Tata Sons IPO: RBI deadline 11 Dec"
+        "icon": "shield",
+        "text": "UAE eyes $800M BrahMos deal"
        },
        {
         "icon": "chart_decreasing",
