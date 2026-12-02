@@ -38,8 +38,9 @@ async def tts(text, rate, mp3):
 
 
 # 1 Dec 2026 (owner's voice A/B): voice clarity - cut rumble and mud, lift presence + air, gentle compression
-CLEAR_CHAIN = ("highpass=f=80,equalizer=f=250:t=q:w=1.2:g=-2.5,equalizer=f=3500:t=q:w=1.0:g=3.5,"
-               "highshelf=f=9000:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2")
+CLEAR_CHAIN = ("highpass=f=90,equalizer=f=250:t=q:w=1.2:g=-3,equalizer=f=3200:t=q:w=1.2:g=4.5,"
+               "highshelf=f=8500:g=2.5,deesser=i=0.35,"            # 3 Dec 2026: owner asked for a louder, clearer voice
+               "acompressor=threshold=-22dB:ratio=3.5:attack=5:release=80:makeup=3")
 
 
 def voice_chain(tempo, cfg):
@@ -678,7 +679,7 @@ def main():
     v_env = np.convolve(np.abs(voice), np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
     duck = 1 - float(SCRIPT.get("music", {}).get("duck", 0.6)) * np.clip(v_env * 12, 0, 1)   # config: how far music steps back
     fade = np.minimum(1, np.arange(n) / (0.5 * SR)) * np.minimum(1, (n - np.arange(n)) / (1.0 * SR))
-    mix = voice * 1.0 + fx * 0.8 + bed * duck * fade * 0.9
+    mix = voice * 1.0 + fx * float(SCRIPT.get("sfx_level", 0.6)) + bed * duck * fade * 0.9   # sfx 0.8 -> 0.6 (3 Dec)
     mix = mix / max(1e-6, np.max(np.abs(mix))) * 0.92
     pcm = (np.repeat(mix[:, None], 2, axis=1) * 32767).astype(np.int16)
     raw = OUT / "mix_raw.wav"
