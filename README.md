@@ -86,7 +86,13 @@ topic with the day's stories — unrelated trends are never used (misleading tag
    | `IG_USER_ID`, `IG_ACCESS_TOKEN` | Instagram **Professional** account linked to a Facebook Page → developers.facebook.com → app with Instagram Graph API + `instagram_content_publish` → long-lived token (or a System User token from Business Settings, which does not expire) |
 3. **YouTube audit** — until Google audits your API project, API uploads stay **private**. Request the audit:
    https://support.google.com/youtube/contact/yt_api_form . Until then, switch each Short to public in Studio.
-4. **Test** — Actions → "Slot - write script" → Run workflow → slot `night`, tick "Start now".
+4. **Alarm clock (required)** — GitHub's own schedules start hours late (often 3–8 h), so each slot is started by
+   **cron-job.org** (time zone Asia/Kolkata): 3 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
+   with header `Authorization: Bearer <fine-grained token with Actions: read and write>` and body
+   `{"ref":"main","inputs":{"slot":"am"}}` (`pm`, `night`) at **06:45, 15:15 and 19:45** — use 24-hour times
+   (15:15, not 3:15). A second job per slot ~10 minutes later is a safe backup: a slot that is already written stops
+   itself. The GitHub schedules in `slot.yml` stay as a last-resort backup.
+5. **Test** — Actions → "Slot - write script" → Run workflow → slot `night`, tick "Start now".
    You get the ntfy review message; reply `SKIP` the first time, then try a real `OK`.
 
 ## Changing things

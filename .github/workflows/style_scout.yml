@@ -38,7 +38,7 @@ jobs:
           echo "n=$N" >> "$GITHUB_OUTPUT"
           mkdir -p run
           { echo "# Saved references (newest first)"; echo;
-            gh issue view "$N" --comments --json comments -q '.comments | reverse | .[] | "- " + .createdAt[0:10] + ": " + (.body | gsub("\n"; " "))'; } > run/refs.md
+            gh issue view "$N" --json comments -q '.comments | reverse | .[] | "- " + .createdAt[0:10] + ": " + (.body | gsub("\n"; " "))'; } > run/refs.md
           cat run/refs.md
       - name: The writer AI researches and writes the ideas
         run: |
