@@ -216,7 +216,9 @@ def apply(src=None, errors=None):
     desc_p = RUN / "description.txt"
     if desc_p.exists():
         txt = desc_p.read_text(encoding="utf-8")
-        head, sep, _ = txt.partition("DESCRIPTION:\n\n")
+        head, sep, _ = txt.partition("DESCRIPTION:\n")       # build_script writes ONE line break here (2 Dec fix)
+        if not sep:                                            # no marker: keep the file as it is
+            head, sep = txt, ""
         head = re.sub(r"TAGS:\n.*?\n", "TAGS:\n" + kit["tags"] + "\n", head, count=1, flags=re.S)
         head = re.sub(r"\nTRENDING: .*?\n\n", "\n", head, count=1, flags=re.S)       # replace, never stack, on re-runs
         head = head.replace("\nPINNED COMMENT:", "\nTRENDING: " + " | ".join(f"{t} ({why[t]})" for t in tags[:5] if t in why)

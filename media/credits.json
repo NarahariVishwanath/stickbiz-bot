@@ -466,5 +466,65 @@
   "file": "videos/office_team.mp4",
   "kind": "video",
   "source": "Pexels (downloaded by owner)"
+ },
+ "accenture_hyderabad": {
+  "title": "Accenture office building in Gachibowli (August 2019)",
+  "artist": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=81227252",
+  "type": "image",
+  "file": "images/accenture_hyderabad.jpg",
+  "source": "openverse:wikimedia",
+  "openverse_id": "6ac69fc8-ea5d-42d0-b280-24730e2de915",
+  "attribution": "\"Accenture office building in Gachibowli (August 2019)\" by iMahesh is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+ },
+ "tata_steel_jsr": {
+  "title": "Tata Steel Jamshedpur 8",
+  "artist": "Kharbaan Ghaltaan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=183469474",
+  "type": "image",
+  "file": "images/tata_steel_jsr.jpg",
+  "source": "openverse:wikimedia",
+  "openverse_id": "9d8f818a-e1ed-42e8-b936-2051e7159bcf",
+  "attribution": "\"Tata Steel Jamshedpur 8\" by Kharbaan Ghaltaan is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+ },
+ "buffett_portrait": {
+  "title": "Warren Buffett! He caught a ceremonial first pitch tonight",
+  "artist": "Minda Haas Kuhlmann",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=100966925",
+  "type": "image",
+  "file": "images/buffett_portrait.jpg",
+  "source": "openverse:wikimedia",
+  "openverse_id": "27e12019-0db2-4845-a4ba-9340a9bdc6c1",
+  "attribution": "\"Warren Buffett! He caught a ceremonial first pitch tonight\" by Minda Haas Kuhlmann is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "jio_sim": {
+  "title": "File:Jio sim.jpg",
+  "artist": "Jim Carter",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=51767852",
+  "type": "image",
+  "file": "images/jio_sim.jpg",
+  "source": "openverse:wikimedia",
+  "openverse_id": "3c74f508-d610-4137-8b0e-5795b4a9d7cc",
+  "attribution": "\"File:Jio sim.jpg\" by Jim Carter is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+ },
+ "scotch_stills": {
+  "title": "RAER's Unique Copper Stills at Jackton Distillery, East Kilbride",
+  "artist": "WhiskyLass",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=116684324",
+  "type": "image",
+  "file": "images/scotch_stills.jpg",
+  "source": "openverse:wikimedia",
+  "openverse_id": "78ada560-84bc-45ab-8e3e-0d4b68efcef1",
+  "attribution": "\"RAER's Unique Copper Stills at Jackton Distillery, East Kilbride\" by WhiskyLass is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
  }
 }

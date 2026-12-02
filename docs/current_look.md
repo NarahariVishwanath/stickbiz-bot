@@ -2,7 +2,8 @@
 
 Renderer: `bot/storymap.py` (chosen by config.json "look"/"look_from"; produce.yml runs bot/<look>.py). Built to keep
 viewers to the last story by fusing an explainer-trader style (roadmap, chapters, flat data drawings, captions, payoff)
-with an editorial-poster style (kinetic narration type, black-and-white subjects, one red accent).
+with an editorial-poster style (kinetic narration type, one red accent). Photos and icons stay in full colour
+(owner, 2 Dec 2026; `editorial.MONO = True` brings back the old black-and-white subjects).
 
 Voice (from 1 Dec 2026): ElevenLabs "Shyam – Strong and Authoritative", multilingual v2, no speed-up, clarity chain;
 it reads each part's `voice` text (Hindi in Devanagari, names/terms in English); captions show the Roman Hinglish `cap`.
@@ -16,7 +17,7 @@ it reads each part's `voice` text (Hindi in Devanagari, names/terms in English);
     number), line-art buildings with a crate riding a red line (money flow), numbered step cards ending in a red box,
     calendar cards for dates; the mascot stands beside the drawing as presenter;
   - story beats -> dark poster page (bot/editorial.py): script kicker, the note as phrase pairs (small words + giant
-    lowercase line), numbers in red boxes, red underlines, black-and-white subjects, faint giant background word.
+    lowercase line), numbers in red boxes, red underlines, full-colour subjects and photos, faint giant background word.
 - A red line draws from the beat counter into each scene; "NEXT >" tease of the next story in its last 1.4 s.
 - Spoken Hinglish captions in a white box at the bottom, the word being said underlined in red.
 - Quote of the Day: still the mascot screen (bot/explainer.py). Recap: "map complete" — each story ticked, the man

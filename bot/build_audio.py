@@ -185,6 +185,26 @@ def eleven_cfg():
     return cfg
 
 
+def silent_voice():
+    """No voiceover (2 Dec 2026): each part lasts as long as its caption takes to read (~"reading_cps" characters a
+    second, default 14), sentences spread by length - captions, beats, music and sound effects still follow it."""
+    import re
+    cps = float(SCRIPT.get("reading_cps", 14.0))
+    clips = []
+    for seg in SEGS:
+        cap = seg["cap"]
+        sents = [x for x in re.split(r"(?<=[.!?।])\s+", cap.strip()) if x]
+        d = max(2.5, len(cap) / cps)
+        tot = sum(len(s) for s in sents) or 1
+        spans, acc = [], 0.0
+        for s in sents:
+            a0 = d * acc / tot
+            acc += len(s)
+            spans.append((a0, d * acc / tot))
+        clips.append((np.zeros(int(d * SR), np.float32), {"sentences": spans}))
+    return clips
+
+
 def load_eleven_voice():
     """One request per story (with the neighbouring text for natural flow), cached by text +
     settings. Returns clips with per-sentence times taken from ElevenLabs' character timings."""
@@ -555,6 +575,11 @@ def main():
         print(f"ElevenLabs voice -> {total:.1f}s")
         if total > MAX_LEN:
             print("WARNING: longer than 2:30 - shorten the script or raise elevenlabs.settings.speed")
+        rate_pct = None
+    elif SCRIPT.get("voice_provider") == "none":
+        clips = silent_voice()
+        total = first + sum(len(c) / SR for c, _ in clips) + gap * (len(clips) - 1) + 1.3
+        print(f"no voiceover (reading pace) -> {total:.1f}s")
         rate_pct = None
     elif SCRIPT.get("voice_provider") == "local":
         tempo = SCRIPT.get("local_voice", {}).get("tempo", 1.08)

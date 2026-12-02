@@ -36,6 +36,10 @@ presence lift, light compression) and music that steps further back under speech
 - **Length: ~90 s.** The prompt budgets the `voice` texts (hook 70–95 characters, stories 650–850 together, recap
   90–140); `bot/checks.py` estimates the finished length from the spoken text (~15.5 characters/second): over 93 s
   warns, over 100 s sends the draft back to Claude to shorten.
+- **No-voiceover videos:** set `"voice_provider": "none"` in `script.json`. Each part then lasts as long as its caption
+  takes to read (`"reading_cps"`, default 14 characters/second); captions, beats, music and sound effects follow that.
+  A music file can be used instead of the generated bed: `"music": {"file": "<path to mp3>", "level": 1.0}` (credit it
+  in the description if it is CC BY).
 
 ## The look
 `config.json` → `"look"` picks the renderer and `"look_from"` the first day it is used; `produce.yml` runs

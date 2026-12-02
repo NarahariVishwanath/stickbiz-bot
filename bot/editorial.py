@@ -95,13 +95,20 @@ def grain(fr, t):
 # ---------------------------------------------------------------- the subject (black-and-white cut-out)
 @lru_cache(maxsize=128)
 def mono_icon(name, size):
+    """The scene icon. Since 2 Dec 2026 (owner: "make the images colourful, don't turn them black and white") icons
+    keep their full colour; set MONO = True to get the old black-and-white editorial look back."""
     im = X.icon(name, size)
+    if not MONO:
+        return im
     a = im.getchannel("A")
     g = ImageOps.autocontrast(ImageOps.grayscale(im.convert("RGB")), cutoff=2)
     g = ImageOps.colorize(g, (8, 8, 10), (250, 250, 246), mid=(128, 128, 128))
     out = g.convert("RGBA")
     out.putalpha(a)
     return out
+
+
+MONO = False                 # black-and-white images (the old editorial look); False = full colour (owner, 2 Dec 2026)
 
 
 def subject(fr, name, cx, cy, size, k, t, theme, seed=0):
@@ -424,7 +431,8 @@ def ed_clip(fr, d, sc, lt, t, theme, key):
     s = max(W / im.width, H / im.height) * (1.04 + 0.03 * lt / 6)
     im = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
     im = im.crop(((im.width - W) // 2, (im.height - H) // 2, (im.width - W) // 2 + W, (im.height - H) // 2 + H))
-    im = ImageOps.autocontrast(ImageOps.grayscale(im), cutoff=1).convert("RGBA")
+    im = (ImageOps.grayscale(im) if MONO else im)                       # full colour unless MONO
+    im = ImageOps.autocontrast(im, cutoff=1).convert("RGBA")
     im.putalpha(int(255 * k))
     fr.alpha_composite(im, (x0, y0))
     d.rectangle([x0 - 1, y0 - 1, x0 + W, y0 + H], outline=th["ink"] + (int(200 * k),), width=2)
@@ -655,7 +663,7 @@ def tiny_person(fr, x, t, theme, k):
     im = Image.open(p).convert("RGBA")
     h = 190
     im = im.resize((int(im.width * h / im.height), h), Image.LANCZOS)
-    g = ImageOps.grayscale(im.convert("RGB")).convert("RGBA")
+    g = (ImageOps.grayscale(im.convert("RGB")).convert("RGBA") if MONO else im.copy())
     g.putalpha(im.getchannel("A").point(lambda a: int(a * min(1.0, k))))
     ImageDraw.Draw(fr, "RGBA").ellipse([x - 40, 1688, x + 40, 1702], fill=(0, 0, 0, 70))
     fr.alpha_composite(g, (int(x - g.width / 2), 1700 - g.height))
