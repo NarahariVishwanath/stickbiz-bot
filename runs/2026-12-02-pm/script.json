@@ -1,0 +1,463 @@
+{
+ "title": "📉 Tata Steel Scraps ₹28,000 Cr Deal! Market Falls | StickBiz Brief | StickBiz Brief | 02 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "storymap",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"
+ },
+ "date_label": "02 DEC 2026 · 4 PM",
+ "ticker": [
+  "Tata Steel calls off ₹28,000 crore APL Apollo asset sale",
+  "Sensex and Nifty slide as Brent crude nears $95",
+  "RBI rate decision due Friday; 25 bps hike widely expected",
+  "Singapore Airlines to put fresh funds into Air India"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.75,
+  "duck": 0.85
+ },
+ "quote": {
+  "text": "Necessity is the mother of invention.",
+  "by": "Proverb",
+  "hi": "ज़रूरत ही आविष्कार की जननी है।",
+  "by_hi": "कहावत"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tata Steel calls off deal",
+   "broll": "hook",
+   "cap": "₹28,000 crore ki mega deal achanak cancel! Tata Steel ne aakhir kyun palat diya faisla?",
+   "tts": "अट्ठाईस हज़ार करोड़ रुपये की mega deal अचानक cancel! Tata Steel ने आख़िर क्यों पलट दिया फ़ैसला?",
+   "beats": [
+    {
+     "head": [
+      "₹28,000 CR DEAL",
+      "SUDDENLY OFF?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "₹28,000 CR",
+      "icon": "cross_mark",
+      "tone": "down",
+      "label": "TATA STEEL × APL APOLLO",
+      "tape": "BIG STORY · TATA × APL"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "tata",
+   "tag": "TATA STEEL × APL",
+   "headline": "Tata Steel calls off deal",
+   "broll": "stocks",
+   "cap": "Tata Steel ne APL Apollo ke saath ₹28,000 crore ki deal cancel kar di. Isme ₹16,300 crore Tata Steel Colors ke liye the, aur ₹11,700 crore tak tubes business ke liye. Investors ki chinta ke baad board ne 1 December ko yeh faisla liya.",
+   "tts": "Tata Steel ने APL Apollo के साथ अट्ठाईस हज़ार करोड़ रुपये की deal cancel कर दी. इसमें सोलह हज़ार तीन सौ करोड़ रुपये Tata Steel Colors के लिए थे, और ग्यारह हज़ार सात सौ करोड़ रुपये तक tubes business के लिए. Investors की चिंता के बाद board ने एक December को यह फ़ैसला लिया.",
+   "beats": [
+    {
+     "head": [
+      "DEAL",
+      "CALLED OFF"
+     ],
+     "kicker": "Tata Steel × APL Apollo",
+     "tone": "down",
+     "note": "Tata Steel has *called off* its sale of two businesses to *APL Apollo.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "cross_mark",
+      "value": "₹28,000 CR",
+      "tone": "down",
+      "label": "DEAL CANCELLED"
+     }
+    },
+    {
+     "head": [
+      "TWO PARTS",
+      "ONE EXIT"
+     ],
+     "kicker": "What was in it",
+     "tone": "neutral",
+     "note": "The plan had *two parts*: the Colors company and the *tubes business.*",
+     "scene": {
+      "type": "compare",
+      "icon": "factory",
+      "left": {
+       "label": "COLORS",
+       "value": "₹16,300 CR",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "TUBES (UP TO)",
+       "value": "₹11,700 CR",
+       "tone": "neutral"
+      }
+     },
+     "at": "Isme ₹16,300 crore"
+    },
+    {
+     "head": [
+      "WHY THE",
+      "U-TURN?"
+     ],
+     "kicker": "Why it ended",
+     "tone": "neutral",
+     "note": "Stakeholders raised *valuation and financing* worries, but a *smaller stake purchase* in APL Apollo stays.",
+     "scene": {
+      "type": "clip",
+      "image": "tata_steel",
+      "label": "TATA STEEL",
+      "credit": "Photo: Kharbaan Ghaltaan · CC BY 4.0"
+     },
+     "at": "Investors ki chinta"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Tata Steel scraps APL Apollo deal after stakeholder feedback",
+     "link": "https://www.livemint.com/companies/news/tata-steel-scraps-28-000-crore-apl-apollo-deal-after-stakeholder-feedback-scales-down-share-purchase-11796128597686.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "APL Apollo shares surge as Tata Steel scraps asset transfer plan",
+     "link": "https://www.thehindubusinessline.com/markets/apl-apollo-shares-surge-tata-steel-scraps-28000-crore-asset-transfer-plan/article71768223.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Stocks to watch: Tata Steel, APL Apollo and others",
+     "link": "https://www.business-standard.com/markets/news/stocks-to-watch-december-2-tata-steel-apl-apollo-paytm-emcure-pharma-eicher-cesc-126120200098_1.html"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "tag": "SENSEX · NIFTY",
+   "headline": "Market falls on crude, yields",
+   "broll": "stocks",
+   "cap": "Aaj market mein bhari giravat dikhi, kyunki crude oil aur US yields badh gaye. Brent crude lagbhag $95 per barrel par hai, aur US yields bhi upar hain. Sensex aur Nifty ab Friday ko aane wale RBI ke faisle par nazar rakhe hue hain.",
+   "tts": "आज market में भारी गिरावट दिखी, क्योंकि crude oil और US yields बढ़ गए. Brent crude लगभग पचानवे डॉलर per barrel पर है, और US yields भी ऊपर हैं. Sensex और Nifty अब Friday को आने वाले RBI के फ़ैसले पर नज़र रखे हुए हैं.",
+   "beats": [
+    {
+     "head": [
+      "MARKET",
+      "UNDER PRESSURE"
+     ],
+     "kicker": "Sensex and Nifty",
+     "tone": "down",
+     "note": "Selling was *broad-based* as *oil prices and US yields* rose.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "CRUDE UP"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "MARKET DOWN"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "BRENT AT",
+      "$95"
+     ],
+     "kicker": "Oil and yields",
+     "tone": "down",
+     "note": "Higher US yields make *emerging markets* like India *less attractive* to foreign investors.",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "$95",
+      "tone": "down",
+      "label": "BRENT PER BARREL"
+     },
+     "at": "Brent crude lagbhag"
+    },
+    {
+     "head": [
+      "ALL EYES",
+      "ON RBI"
+     ],
+     "kicker": "What next",
+     "tone": "neutral",
+     "note": "Investors now wait for the *RBI policy decision* due on *Friday.*",
+     "scene": {
+      "type": "clip",
+      "image": "bse",
+      "label": "BSE, DALAL STREET",
+      "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+     },
+     "at": "Sensex aur Nifty"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Crude oil, US yields weigh on D-Street: Sensex plunges",
+     "link": "https://www.thehindubusinessline.com/markets/crude-oil-us-yields-weigh-on-d-street-sensex-plunges-1270-points/article71768160.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Indian shares set for a muted start as higher crude, US yields weigh",
+     "link": "https://www.livemint.com/market/stock-market-news/indian-shares-set-for-a-muted-start-as-higher-crude-us-yields-weigh-11796180073814.html"
+    }
+   ]
+  },
+  {
+   "id": "rbi",
+   "tag": "RBI POLICY",
+   "headline": "RBI rate decision on Friday",
+   "broll": "stocks",
+   "cap": "RBI ki MPC meeting shuru ho gayi hai, aur faisla Friday ko aayega. Zyadatar economists ko 25 basis points ke rate hike ki ummeed hai, kuch 50 basis points ki. Market ki nazar rate hike ke size aur RBI ke guidance par hai.",
+   "tts": "RBI की MPC meeting शुरू हो गई है, और फ़ैसला Friday को आएगा. ज़्यादातर economists को पच्चीस basis points के rate hike की उम्मीद है, कुछ पचास basis points की. Market की नज़र rate hike के size और RBI के guidance पर है.",
+   "beats": [
+    {
+     "head": [
+      "RBI MEETING",
+      "IS ON"
+     ],
+     "kicker": "Policy week",
+     "tone": "neutral",
+     "note": "The *Monetary Policy Committee* is meeting, and the *decision* comes on *Friday.*",
+     "scene": {
+      "type": "clip",
+      "image": "rbi",
+      "label": "RBI, MUMBAI",
+      "credit": "Photo: Sailko · CC BY 3.0"
+     }
+    },
+    {
+     "head": [
+      "25 OR 50?",
+      "RATE HIKE"
+     ],
+     "kicker": "Economists' view",
+     "tone": "neutral",
+     "note": "Most expect a *25 basis point* hike, while some want a bigger *50 basis point* move.",
+     "scene": {
+      "type": "compare",
+      "icon": "bank",
+      "left": {
+       "label": "MOST EXPECT",
+       "value": "25 BPS",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "SOME EXPECT",
+       "value": "50 BPS",
+       "tone": "down"
+      }
+     },
+     "at": "Zyadatar economists ko"
+    },
+    {
+     "head": [
+      "SIZE AND",
+      "GUIDANCE"
+     ],
+     "kicker": "What markets watch",
+     "tone": "neutral",
+     "note": "Markets will study the *size of the hike* and the *RBI's policy statement.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "RBI"
+       },
+       {
+        "icon": "megaphone",
+        "label": "GUIDANCE"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Market ki nazar"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "RBI MPC begins three-day review amid divided calls for rate hike",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike/article71767874.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Indian shares set for a muted start as higher crude, US yields weigh",
+     "link": "https://www.livemint.com/market/stock-market-news/indian-shares-set-for-a-muted-start-as-higher-crude-us-yields-weigh-11796180073814.html"
+    }
+   ]
+  },
+  {
+   "id": "airindia",
+   "tag": "AIR INDIA",
+   "headline": "Singapore Airlines funds Air I",
+   "broll": "stocks",
+   "cap": "Singapore Airlines, Air India mein badi funding daalegi. Maqsad Air India mein apna stake banaye rakhna hai, jabki Air India ₹30,000 crore tak ka equity jutana chah rahi hai. Air India ne record annual loss dikhaya tha, isliye fresh funding ki zaroorat padi.",
+   "tts": "Singapore Airlines, Air India में बड़ी funding डालेगी. मक़सद Air India में अपना stake बनाए रखना है, जबकि Air India तीस हज़ार करोड़ रुपये तक का equity जुटाना चाह रही है. Air India ने record annual loss दिखाया था, इसलिए fresh funding की ज़रूरत पड़ी.",
+   "beats": [
+    {
+     "head": [
+      "FRESH CASH",
+      "FOR AIR INDIA"
+     ],
+     "kicker": "Fresh funding",
+     "tone": "up",
+     "note": "Singapore Airlines approved a *capital injection* into *Air India.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "airplane",
+       "label": "SINGAPORE AIR"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "AIR INDIA"
+      },
+      "chip": "NEW FUNDS"
+     }
+    },
+    {
+     "head": [
+      "KEEP THE",
+      "STAKE"
+     ],
+     "kicker": "Why it matters",
+     "tone": "neutral",
+     "note": "The money helps it *maintain its stake* as Air India raises *up to ₹30,000 crore.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "₹30,000 CR",
+      "tone": "neutral",
+      "label": "AIR INDIA EQUITY TARGET"
+     },
+     "at": "Maqsad Air India"
+    },
+    {
+     "head": [
+      "RECORD LOSS",
+      "NEEDS CASH"
+     ],
+     "kicker": "The background",
+     "tone": "down",
+     "note": "Air India posted a *record annual loss*, which created the *need for fresh equity.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "label": "RECORD LOSS"
+       },
+       {
+        "icon": "money_bag",
+        "label": "FRESH EQUITY"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Air India ne"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+     "link": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Air India fundraising: Singapore Airlines approves $935 million capital infusion",
+     "link": "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. ज़रूरत ही आविष्कार की जननी है। कहावत.",
+   "tts": "आज का Thought of the Day. ज़रूरत ही आविष्कार की जननी है। कहावत.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Tata ki ₹28,000 crore deal cancel. Crude se market dabav mein. RBI ka faisla Friday ko. Air India mein fresh funding. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "Quick recap. Tata की अट्ठाईस हज़ार करोड़ रुपये की deal cancel. Crude से market में दबाव. RBI का फ़ैसला Friday को आएगा. Air India में नई funding आएगी. यह सिर्फ़ information के लिए है, investment advice नहीं।",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "cross_mark",
+        "text": "Tata scraps ₹28,000 cr APL deal"
+       },
+       {
+        "icon": "chart_decreasing",
+        "text": "Market falls on crude, Brent ~$95"
+       },
+       {
+        "icon": "bank",
+        "text": "RBI decision Friday; 25 bps hike eyed"
+       },
+       {
+        "icon": "airplane",
+        "text": "SIA puts fresh funds into Air India"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}
