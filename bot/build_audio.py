@@ -451,6 +451,90 @@ def pick_music(dur):
     return bed * (rms(ref) / rms(bed)) * float(m.get("level", 1.3))
 
 
+# ----------------------------------------------------------------------------
+# sound-effect pack (2 Dec 2026): media/sfx/*.wav - rendered with earshot (MIT, our own renders) + CC0 uisfx sounds,
+# remixed for StickBiz. Without the pack the synthesized sounds above are used.
+# ----------------------------------------------------------------------------
+SFX_DIR = HERE.parent / "media" / "sfx"
+_SFX = {}
+
+
+def pack_sfx(name, k=0):
+    """media/sfx/<name>.wav, or variant <name>_<n>.wav picked by k (so the same sound does not repeat every card)."""
+    files = sorted(SFX_DIR.glob(f"{name}_*.wav")) or ([SFX_DIR / f"{name}.wav"] if (SFX_DIR / f"{name}.wav").exists() else [])
+    if not files:
+        return None
+    f = files[k % len(files)]
+    if f not in _SFX:
+        _SFX[f] = decode(f)
+    return _SFX[f]
+
+
+def card_sfx(fx, s, t, k):
+    """Sounds when a new card/story starts (t = when its voice starts)."""
+    if pack_sfx("story") is None:                       # no pack: the original synthesized sounds
+        place(fx, whoosh(), t - 0.45)
+        if s["id"] == "hook":
+            place(fx, riser(1.0), t - 1.35)
+            place(fx, impact(), t - 0.35)
+        else:
+            place(fx, chime() * (1.3 if s["id"] == "outro" else 1.0), t - 0.3)
+        return
+    if s["id"] == "hook":
+        if SCRIPT.get("look") == "storymap":            # the number slams in at 0.82 s of the video
+            r = pack_sfx("riser")
+            place(fx, r[-int(0.8 * SR):] * 0.8, 0.0)
+            place(fx, pack_sfx("impact", 0), 0.80)
+        else:
+            place(fx, pack_sfx("riser") * 0.8, t - 1.35)
+            place(fx, pack_sfx("impact", 0), t - 0.35)
+    else:
+        place(fx, pack_sfx("story", k) * (1.15 if s["id"] == "outro" else 1.0), t - 0.45)
+
+
+def beat_times(seg_script, seg_tl):
+    """When each beat starts (same rule as render2.beat_starts: the beat's 'at' words in the caption)."""
+    cap, chunks = seg_script.get("cap", ""), seg_tl.get("chunks") or []
+    out = []
+    for b in (seg_script.get("beats") or [])[1:]:
+        at = b.get("at")
+        if not at or at not in cap or not chunks:
+            continue
+        wi = len(cap[:cap.index(at)].split())
+        wc = 0
+        for ch in chunks:
+            n = len(ch["text"].split())
+            if wc + n > wi:
+                out.append(ch["start"] + (wi - wc) / max(1, n) * (ch["end"] - ch["start"]))
+                break
+            wc += n
+    return out
+
+
+def story_sfx(fx, segs):
+    if SCRIPT.get("look") != "storymap" or pack_sfx("whoosh") is None:
+        return
+    by_id = {s["id"]: s for s in SEGS}
+    k = 0
+    for sg in segs:
+        sc = by_id.get(sg["id"], {})
+        if sg["id"] in ("hook", "outro"):
+            continue
+        if sg["id"] == "recap":                         # one tick per row as it pops in, then "map complete"
+            items = ((sc.get("beats") or [{}])[0].get("scene") or {}).get("items", [])
+            dur = max(2.0, (sg["end"] - sg["start"]) - 1.0)
+            last = sg["start"]
+            for i in range(len(items)):
+                last = sg["start"] + 0.6 + i * dur / max(1, len(items)) + 0.5
+                place(fx, pack_sfx("tick") * 0.8, last)
+            place(fx, pack_sfx("finish") * 0.9, last + 0.6)
+            continue
+        place(fx, pack_sfx("stamp") * 0.7, sg["start"] + 0.02)     # chapter stamp
+        for bt in beat_times(sc, sg):                                # page wipe between beats
+            place(fx, pack_sfx("whoosh", k) * 0.55, bt - 0.12)
+            k += 1
+
+
 def place(buf, clip, at):
     i = int(at * SR)
     if i < 0:  # sound starts before the video: keep only the part after 0 s
@@ -541,12 +625,7 @@ def main():
                     out.append({"text": c, "start": round(t + a0, 3), "end": round(t + s0 + (s1 - s0) * acc / tot, 3)})
             seg["chunks"] = out
             segs.append(seg)
-            place(fx, whoosh(), t - 0.45)
-            if s["id"] == "hook":
-                place(fx, riser(1.0), t - 1.35)
-                place(fx, impact(), t - 0.35)
-            else:
-                place(fx, chime() * (1.3 if s["id"] == "outro" else 1.0), t - 0.3)
+            card_sfx(fx, s, t, len(segs))
             t += d + gap
             continue
         if isinstance(words, dict):          # sentence timings that did not line up with the caption: spread evenly
@@ -564,15 +643,10 @@ def main():
             out.append({"text": c, "start": round(t + st, 3), "end": round(t + tmap(acc / total_c), 3)})
         seg["chunks"] = out
         segs.append(seg)
-        # sounds on each card change
-        place(fx, whoosh(), t - 0.45)
-        if s["id"] == "hook":
-            place(fx, riser(1.0), t - 1.35)
-            place(fx, impact(), t - 0.35)
-        else:
-            place(fx, chime() * (1.3 if s["id"] == "outro" else 1.0), t - 0.3)
+        card_sfx(fx, s, t, len(segs))      # sounds on each card change
         t += d + gap
-    place(fx, impact() * 0.6, segs[-1]["end"] + 0.1)  # closing hit
+    story_sfx(fx, segs)                    # Story Map cues: beat wipes, chapter stamps, recap ticks, map complete
+    place(fx, (pack_sfx("impact", 2) if pack_sfx("impact", 2) is not None else impact()) * 0.6, segs[-1]["end"] + 0.1)  # closing hit
 
     bed = pick_music(dur)   # script "music": {"style": "energy"|"calm", "bpm", "level"} or {"file": ...}
     # duck the music under the voice
