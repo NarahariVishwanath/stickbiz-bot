@@ -1,0 +1,73 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "panchayat",
+  "club portugalete vs deportivo",
+  "real sociedad vs real madrid lineups",
+  "jsw combat",
+  "mikel oyarzabal",
+  "barcelona vs atlético",
+  "mp police admit card",
+  "mcc",
+  "mp police constable admit card 2026",
+  "sara arjun"
+ ],
+ "top_news": [
+  "Warren Buffet: World loses its ‘Oracle of Omaha’",
+  "Stock Market Close: Sensex slumps 852 pts, Nifty at 25,670; IT, FMCG top sectoral losers",
+  "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+  "Tech Rebound Stalls After Jensen Huang’s Testimony",
+  "Gold, silver prices today, 2 December Wed: Check 24K, 22K gold, 999 silver rates in Delhi, Kolkata, Mumbai and others",
+  "WhatsApp resists India's SIM card rule for messaging apps in latest regulatory spat",
+  "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
+  "UPSC Editorial Analysis: Unshackling Private Capital for India’s Economic Potential",
+  "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
+  "Elon Musk responds to SpaceX buying entire Boca Chica village in south Texas to build a spaceport and off"
+ ],
+ "tags": [
+  "share market news",
+  "stock market india",
+  "tata steel",
+  "nvidia",
+  "apl apollo",
+  "open offer",
+  "india uk trade deal",
+  "jensen huang",
+  "whatsapp",
+  "sim binding",
+  "pernod ricard",
+  "scotch tariff",
+  "stickbiz brief"
+ ],
+ "why": {
+  "share market news": "story tag, hype 3.5",
+  "stock market india": "story tag, hype 3.0",
+  "tata steel": "story tag, hype 2.0",
+  "nvidia": "story tag, hype 2.0",
+  "apl apollo": "story tag, hype 1.0",
+  "open offer": "story tag, hype 1.0",
+  "india uk trade deal": "story tag, hype 1.0",
+  "jensen huang": "story tag, hype 1.0",
+  "whatsapp": "story tag, hype 1.0",
+  "sim binding": "story tag, hype 0.5",
+  "pernod ricard": "story tag, hype 0.0",
+  "scotch tariff": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#StockMarketIndia",
+  "#TataSteel",
+  "#Nvidia",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
