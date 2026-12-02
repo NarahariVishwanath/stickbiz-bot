@@ -1,0 +1,472 @@
+{
+ "title": "Tata Steel Cancels ₹28,000 Cr APL Apollo Deal 😮 | StickBiz Brief | 02 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "storymap",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"
+ },
+ "date_label": "02 DEC 2026 · 8 AM",
+ "ticker": [
+  "Tata Steel cancels its ₹28,000 crore asset deal with APL Apollo",
+  "Nvidia CEO Huang tells Congress he shared no secrets",
+  "Singapore Airlines to invest up to ₹8,700 crore in Air India",
+  "Rupee ends at 92.50 as RBI trims oil-firm dollar support"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.75,
+  "duck": 0.85
+ },
+ "quote": {
+  "text": "Practice makes perfect.",
+  "by": "Proverb",
+  "hi": "अभ्यास से ही इंसान परफेक्ट बनता है।",
+  "by_hi": "कहावत"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tata Steel pulls the plug",
+   "broll": "hook",
+   "cap": "₹28,000 crore ki mega deal ab cancel! Tata Steel ne yeh faisla kyun liya?",
+   "tts": "अट्ठाईस हज़ार करोड़ रुपये की mega deal अब cancel! Tata Steel ने यह फ़ैसला क्यों लिया?",
+   "beats": [
+    {
+     "head": [
+      "₹28,000 CR DEAL",
+      "SUDDENLY OFF?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "₹28,000 CR",
+      "icon": "warning",
+      "tone": "down",
+      "label": "TATA STEEL × APL APOLLO",
+      "tape": "BIG STORY · TATA × APL"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "tata",
+   "tag": "TATA STEEL × APL",
+   "headline": "Tata Steel pulls the plug",
+   "broll": "stocks",
+   "cap": "Tata Steel ne APL Apollo ki ₹28,000 crore ki deal cancel kar di. Shareholders ko APL Apollo par badhte debt ki chinta thi. Lekin 26% open offer ₹2,301.40 per share par aage badhega.",
+   "tts": "Tata Steel ने APL Apollo की अट्ठाईस हज़ार करोड़ रुपये की deal cancel कर दी. Shareholders को APL Apollo पर बढ़ते debt की चिंता थी. लेकिन छब्बीस percent open offer दो हज़ार तीन सौ एक रुपये.40 per share पर आगे बढ़ेगा.",
+   "beats": [
+    {
+     "head": [
+      "DEAL",
+      "CANCELLED"
+     ],
+     "kicker": "Tata Steel × APL Apollo",
+     "tone": "down",
+     "note": "Tata Steel's board *ended two agreements* worth *₹28,000 crore* in total.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "TATA STEEL"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "APL APOLLO"
+      },
+      "chip": "₹28,000 CR"
+     }
+    },
+    {
+     "head": [
+      "WHY THE",
+      "U-TURN?"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "Investors worried the deal would load *extra debt* onto *APL Apollo's books.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "briefcase",
+        "label": "SHAREHOLDERS"
+       },
+       {
+        "icon": "warning",
+        "label": "DEBT WORRY"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Shareholders ko"
+    },
+    {
+     "head": [
+      "OPEN OFFER",
+      "STILL ON"
+     ],
+     "kicker": "What continues",
+     "tone": "neutral",
+     "note": "Tata Steel will still go ahead with the *26% open offer* at *₹2,301.40 per share.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "handshake",
+      "value": "26%",
+      "tone": "neutral",
+      "label": "OPEN OFFER AT ₹2,301.40"
+     },
+     "at": "Lekin 26% open"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Tata Steel drops sale of biz to APL Apollo Tubes, trims stake buy",
+     "link": "https://www.business-standard.com/companies/news/tata-steel-reworks-apl-apollo-deal-drops-asset-transfer-trims-stake-buy-126120101338_1.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Tata Steel scraps ₹28,000 crore APL Apollo deal after stakeholder feedback, scales down share purchase",
+     "link": "https://www.livemint.com/companies/news/tata-steel-scraps-28-000-crore-apl-apollo-deal-after-stakeholder-feedback-scales-down-share-purchase-11796128597686.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Shareholder pressure forces Tata Steel to redraw APL Apollo deal",
+     "link": "https://www.thehindubusinessline.com/news/shareholder-pressure-forces-tata-steel-to-redraw-apl-apollo-deal/article71765561.ece"
+    }
+   ]
+  },
+  {
+   "id": "nvidia",
+   "tag": "NVIDIA IN CONGRESS",
+   "headline": "Jensen Huang faces Congress",
+   "broll": "stocks",
+   "cap": "Nvidia ke CEO Jensen Huang ne US Congress ke saamne closed-door testimony di. Unhone kaha ki unhone alleged Chinese spy Alice Huang ko koi sensitive jaankari nahi di. Thursday ko Senate banking committee mein bhi unki peshi hogi.",
+   "tts": "Nvidia के CEO Jensen Huang ने US Congress के सामने closed-door testimony दी. उन्होंने कहा कि उन्होंने alleged Chinese spy Alice Huang को कोई sensitive जानकारी नहीं दी. Thursday को Senate banking committee में भी उनकी पेशी होगी.",
+   "beats": [
+    {
+     "head": [
+      "NVIDIA CEO",
+      "IN THE HOT SEAT"
+     ],
+     "kicker": "Washington hearing",
+     "tone": "down",
+     "note": "Lawmakers want answers on whether Nvidia's *advanced AI chips* ended up in *China.*",
+     "scene": {
+      "type": "clip",
+      "image": "huang",
+      "label": "JENSEN HUANG",
+      "credit": "Photo: Anders Eidesvik · CC BY 4.0"
+     }
+    },
+    {
+     "head": [
+      "NO SECRETS",
+      "SHARED?"
+     ],
+     "kicker": "His statement",
+     "tone": "neutral",
+     "note": "Huang said he *did not believe* the woman was a spy and gave *no sensitive information.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "locked",
+        "label": "NO SECRETS"
+       },
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "CONGRESS PROBE"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Unhone kaha ki"
+    },
+    {
+     "head": [
+      "NEXT UP:",
+      "THE SENATE"
+     ],
+     "kicker": "What comes next",
+     "tone": "neutral",
+     "note": "Next, he is set to face *questions in open session* from the *Senate banking panel.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "THURSDAY",
+      "tone": "neutral",
+      "label": "SENATE BANKING HEARING"
+     },
+     "at": "Thursday ko Senate"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC",
+     "title": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+     "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+    },
+    {
+     "publisher": "The Guardian",
+     "title": "Jensen Huang tells lawmakers he doesn't believe he shared secrets with alleged Chinese spy",
+     "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+    },
+    {
+     "publisher": "BBC",
+     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "airindia",
+   "tag": "AIR INDIA FUNDING",
+   "headline": "Singapore Airlines backs Air I",
+   "broll": "stocks",
+   "cap": "Singapore Airlines Air India mein ₹8,700 crore tak invest karegi. Isse uska 25.1% stake bana rahega. Air India ₹30,000 crore ka equity raise karne ki koshish mein hai, kyunki usne record annual loss dikhaya.",
+   "tts": "Singapore Airlines Air India में आठ हज़ार सात सौ करोड़ रुपये तक invest करेगी. इससे उसका twenty-five point one percent stake बना रहेगा. Air India तीस हज़ार करोड़ रुपये का equity raise करने की कोशिश में है, क्योंकि उसने record annual loss दिखाया.",
+   "beats": [
+    {
+     "head": [
+      "SIA PUTS IN",
+      "₹8,700 CR"
+     ],
+     "kicker": "Fresh funding",
+     "tone": "up",
+     "note": "Singapore Airlines approved *up to ₹8,700 crore* of new money for the Tata-run airline.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "bank",
+       "label": "SINGAPORE AIRLINES"
+      },
+      "to": {
+       "icon": "airplane",
+       "label": "AIR INDIA"
+      },
+      "chip": "₹8,700 CR"
+     }
+    },
+    {
+     "head": [
+      "STAKE",
+      "STAYS 25.1%"
+     ],
+     "kicker": "Why it invests",
+     "tone": "neutral",
+     "note": "By buying new shares, it keeps its *25.1% ownership* from shrinking.",
+     "scene": {
+      "type": "bignum",
+      "icon": "airplane",
+      "value": "25.1%",
+      "tone": "neutral",
+      "label": "SIA STAKE IN AIR INDIA"
+     },
+     "at": "Isse uska 25.1%"
+    },
+    {
+     "head": [
+      "₹30,000 CR",
+      "TO RAISE"
+     ],
+     "kicker": "Why money is needed",
+     "tone": "down",
+     "note": "The airline posted a *record annual loss* and wants to raise *₹30,000 crore* in equity.",
+     "scene": {
+      "type": "compare",
+      "icon": "money_bag",
+      "left": {
+       "label": "SIA PUTS IN",
+       "value": "₹8,700 CR",
+       "tone": "up"
+      },
+      "right": {
+       "label": "TOTAL TARGET",
+       "value": "₹30,000 CR",
+       "tone": "neutral"
+      }
+     },
+     "at": "Air India ₹30,000"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Air India fundraising: Singapore Airlines approves $935 million capital infusion amid questions over Temasek exposure",
+     "link": "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Singapore Airlines to infuse ₹8,700 cr in Air India",
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/singapore-airlines-steps-up-air-india-backing-with-rs-8700-crore-infusion/articleshow/136333910.cms"
+    }
+   ]
+  },
+  {
+   "id": "rupee",
+   "tag": "RUPEE & RBI",
+   "headline": "Rupee slips after RBI move",
+   "broll": "stocks",
+   "cap": "Rupee ne subah 91.56 ka high chhua. Phir RBI ne oil companies se kaha ki aadhe dollar market se kharidein, aur rupee 92.50 par close hua. Ab Friday ko RBI policy mein rate hike ki ummeed hai.",
+   "tts": "Rupee ने सुबह ninety-one point five six का high छुआ. फिर RBI ने oil companies से कहा कि आधे dollar market से खरीदें, और rupee ninety-two point five zero पर close हुआ. अब Friday को RBI policy में rate hike की उम्मीद है.",
+   "beats": [
+    {
+     "head": [
+      "RUPEE'S",
+      "MORNING HIGH"
+     ],
+     "kicker": "Tuesday's trade",
+     "tone": "up",
+     "note": "The rupee *climbed early* in the session before the news hit.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "91.56",
+      "tone": "up",
+      "label": "RUPEE PER DOLLAR, INTRADAY HIGH"
+     }
+    },
+    {
+     "head": [
+      "RBI CHANGES",
+      "OIL DOLLAR RULE"
+     ],
+     "kicker": "Policy tweak",
+     "tone": "down",
+     "note": "Oil firms must now buy *half their dollars* from the *open market,* not only the RBI window.",
+     "scene": {
+      "type": "compare",
+      "icon": "oil_drum",
+      "left": {
+       "label": "RUPEE HIGH",
+       "value": "91.56",
+       "tone": "up"
+      },
+      "right": {
+       "label": "RUPEE CLOSE",
+       "value": "92.50",
+       "tone": "down"
+      }
+     },
+     "at": "Phir RBI ne"
+    },
+    {
+     "head": [
+      "FRIDAY:",
+      "RBI DECIDES"
+     ],
+     "kicker": "What to watch",
+     "tone": "neutral",
+     "note": "Analysts widely expect the RBI to *raise interest rates* at its *policy meeting* this Friday.",
+     "scene": {
+      "type": "clip",
+      "image": "rbi",
+      "label": "RBI POLICY ON FRIDAY",
+      "credit": "Photo: Sailko · CC BY 3.0"
+     },
+     "at": "Ab Friday ko"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks",
+     "link": "https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Rupee slips after RBI asks oil firms to partly tap market for dollars",
+     "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "RBI scales back special dollar window for oil companies as rupee recovers",
+     "link": "https://www.business-standard.com/finance/news/rbi-scales-back-special-dollar-window-for-oil-companies-as-rupee-recovers-126120101194_1.html"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. अभ्यास से ही इंसान परफेक्ट बनता है। कहावत.",
+   "tts": "आज का Thought of the Day. अभ्यास से ही इंसान परफेक्ट बनता है। कहावत.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Tata-APL ki ₹28,000 crore ki deal cancel hui. Huang ki Congress mein peshi. Air India mein ₹8,700 crore ka investment. Rupee 92.50 par close hua. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "Quick recap. Tata-APL की अट्ठाईस हज़ार करोड़ रुपये की deal cancel हुई. Huang की Congress में पेशी. Air India में आठ हज़ार सात सौ करोड़ रुपये का investment. Rupee ninety-two point five zero पर close हुआ. यह सिर्फ़ information के लिए है, investment advice नहीं।",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "cross_mark",
+        "text": "Tata Steel scraps ₹28,000 cr APL deal"
+       },
+       {
+        "icon": "scroll",
+        "text": "Nvidia's Huang faces Congress"
+       },
+       {
+        "icon": "airplane",
+        "text": "SIA to put up to ₹8,700 cr in Air India"
+       },
+       {
+        "icon": "dollar_banknote",
+        "text": "Rupee closes at 92.50 per dollar"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

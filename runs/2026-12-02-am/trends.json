@@ -1,0 +1,75 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "ਮੌਸਮ",
+  "सुखोई",
+  "richard kettleborough",
+  "पूर्वांचल एक्सप्रेसवे",
+  "शेख़ हसीना",
+  "బ్రహ్మోస్",
+  "దక్షిణాఫ్రికా జాతీయ క్రికెట్ జట్టు",
+  "అక్కినేని నాగేశ్వరరావు",
+  "टोयोटा फॉर्च्यूनर",
+  "qualcomm"
+ ],
+ "top_news": [
+  "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+  "India's Tata Steel scraps asset sale plan to APL Apollo after investor backlash",
+  "Tata group stocks rally: Tata Chemicals, Tata Investment surge up to 10%",
+  "Nvidia CEO Jensen Huang denies sharing secrets with suspected Chinese spy Alice Huang",
+  "US Job Openings and Labor Turnover – October 2026",
+  "Not IT: BlackRock Names The Indian Sectors It Thinks Will Gain From AI",
+  "Fifth Amendment explained: Why Trump doesn't want Nvidia CEO Jensen Huang to invoke it",
+  "Missed Weddings, Cancelled Flights: Fliers Bear The Brunt Of Airlines Failure",
+  "Singapore Airlines approves up to Rs 8,700 crore investment in Air India",
+  "Explained: Could AI break RSA-2048, an encryption protecting modern banking"
+ ],
+ "tags": [
+  "air india",
+  "stock market news india",
+  "share market news",
+  "tata steel",
+  "nifty",
+  "nvidia",
+  "jensen huang",
+  "sensex",
+  "tata steel apl apollo deal",
+  "singapore airlines",
+  "apl apollo",
+  "rupee",
+  "rbi policy",
+  "stickbiz brief"
+ ],
+ "why": {
+  "air india": "story tag, hype 6.0",
+  "stock market news india": "story tag, hype 6.0",
+  "share market news": "story tag, hype 4.0",
+  "tata steel": "story tag, hype 3.0",
+  "nifty": "story tag, hype 3.0",
+  "nvidia": "story tag, hype 3.0",
+  "jensen huang": "story tag, hype 3.0",
+  "sensex": "story tag, hype 2.0",
+  "tata steel apl apollo deal": "story tag, hype 1.8",
+  "singapore airlines": "story tag, hype 1.5",
+  "apl apollo": "story tag, hype 1.0",
+  "rupee": "story tag, hype 1.0",
+  "rbi policy": "story tag, hype 0.5",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#AirIndia",
+  "#StockMarketNewsIndia",
+  "#TataSteel",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
