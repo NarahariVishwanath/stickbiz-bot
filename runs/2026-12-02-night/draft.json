@@ -1,0 +1,141 @@
+{
+  "hook": {
+    "cap": "Tata Steel ki APL Apollo deal mein bada badlav, aur ₹2,301.40 ka offer! Ab kya hoga?",
+    "voice": "Tata Steel की APL Apollo deal में बड़ा बदलाव, और ₹2,301.40 का offer! अब क्या होगा?",
+    "head": ["DEAL REWRITTEN", "WHAT'S LEFT?"],
+    "kicker": "Tonight's big story",
+    "scene": {"type": "hook", "value": "₹2,301.40", "icon": "handshake", "tone": "neutral",
+              "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}
+  },
+  "stories": [
+    {
+      "id": "tata",
+      "tag": "TATA STEEL × APL",
+      "headline": "Tata drops asset sale",
+      "cap": "Tata Steel ne APL Apollo ko tubes aur colour-coated business bechne ka plan cancel kar diya. Ab pehle ₹2,301.40 per share ka open offer aayega. Uske baad hi woh promoter se 6.57% aur le sakta hai, ₹2,100 per share par.",
+      "voice": "Tata Steel ने APL Apollo को tubes और colour-coated business बेचने का plan cancel कर दिया. अब पहले ₹2,301.40 per share का open offer आएगा. उसके बाद ही वह promoter से 6.57% और ले सकता है, ₹2,100 per share पर.",
+      "beats": [
+        {"at": null, "head": ["ASSET SALE", "SCRAPPED"], "kicker": "Deal reworked", "tone": "down",
+         "note": "The plan to move the *tubes and colour-coated* businesses to APL Apollo was *dropped* after investor pushback.",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "TATA STEEL"},
+                   "to": {"icon": "office_building", "label": "APL APOLLO"}, "chip": "SALE CANCELLED"}},
+        {"at": "Ab pehle", "head": ["OPEN OFFER", "COMES FIRST"], "kicker": "Step one", "tone": "neutral",
+         "note": "Public shareholders get the *open offer* first, at *₹2,301.40 a share.*",
+         "scene": {"type": "bignum", "icon": "scroll", "value": "₹2,301.40", "tone": "neutral", "label": "OPEN OFFER PER SHARE"}},
+        {"at": "Uske baad hi", "head": ["THEN 6.57%", "AT ₹2,100"], "kicker": "Step two", "tone": "neutral",
+         "note": "Only after the offer can Tata Steel buy a further *6.57%* from the promoter at *₹2,100 a share.*",
+         "scene": {"type": "compare", "icon": "balance_scale",
+                   "left": {"label": "OPEN OFFER", "value": "₹2,301.40", "tone": "up"},
+                   "right": {"label": "PROMOTER BUY", "value": "₹2,100", "tone": "neutral"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Tata Steel's revised APL Apollo deal defensible amid pushback: InGovern", "link": "https://www.business-standard.com/companies/news/tata-steel-s-revised-apl-apollo-deal-defensible-amid-pushback-ingovern-126120200887_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Tata Steel's reworked APL Apollo deal wins proxy adviser, analysts’ approval", "link": "https://www.thehindubusinessline.com/companies/tata-steels-reworked-apl-apollo-deal-wins-proxy-adviser-analyst-approval/article71768050.ece"},
+        {"publisher": "Mint", "title": "Tata Steel shares: new APL Apollo offer", "link": "https://www.livemint.com/market/stock-market-news/tata-steel-shares-jefferies-clsa-nuvama-morgan-stanley-see-up-to-50-rise-should-you-buy-after-new-apl-apollo-offer-11796197110248.html"}
+      ],
+      "summary": {"emoji": "🏭", "line": "Tata Steel dropped the asset sale to APL Apollo; an open offer at ₹2,301.40 a share comes first, then 6.57% from the promoter at ₹2,100."}
+    },
+    {
+      "id": "pernod",
+      "tag": "PERNOD × INDIA",
+      "headline": "Pernod sues over Scotch",
+      "cap": "Pernod Ricard ne Scotch imports ki conditions ko Allahabad High Court mein challenge kiya hai. India-UK deal mein duty 150% se 75% honi thi, par bulk Scotch ko yeh chhoot nahi mili. Effective tariff 162.5% hai, aur Pernod se 223.9% ki guarantee maangi gayi. Hearing February mein hogi.",
+      "voice": "Pernod Ricard ने Scotch imports की conditions को Allahabad High Court में challenge किया है. India-UK deal में duty 150% से 75% होनी थी, पर bulk Scotch को यह छूट नहीं मिली. Effective tariff 162.5% है, और Pernod से 223.9% की guarantee माँगी गई. Hearing February में होगी.",
+      "beats": [
+        {"at": null, "head": ["PERNOD TAKES", "INDIA TO COURT"], "kicker": "Scotch standoff", "tone": "down",
+         "note": "Pernod calls the terms for releasing bulk Scotch *“harsh, arbitrary and onerous.”*",
+         "scene": {"type": "icons", "items": [{"icon": "balance_scale", "label": "ALLAHABAD HC"}, {"icon": "package", "label": "BULK SCOTCH"}], "arrows": true}},
+        {"at": "India-UK deal mein", "head": ["150% TO 75%", "NOT FOR BULK"], "kicker": "India-UK trade pact", "tone": "neutral",
+         "note": "Indian investigators ruled that *bulk Scotch* used for Indian whiskies *does not qualify* for the halved duty.",
+         "scene": {"type": "compare", "icon": "ship",
+                   "left": {"label": "DUTY BEFORE", "value": "150%", "tone": "down"},
+                   "right": {"label": "PACT RATE", "value": "75%", "tone": "up"}}},
+        {"at": "Effective tariff 162.5%", "head": ["162.5%", "EFFECTIVE TARIFF"], "kicker": "What firms pay now", "tone": "down",
+         "note": "Duty plus consumption taxes, paid *partly through bank guarantees*; Pernod says its security is *223.9%* of the extra duty.",
+         "scene": {"type": "bignum", "icon": "warning", "value": "162.5%", "tone": "down", "label": "EFFECTIVE TARIFF"}},
+        {"at": "Hearing February", "head": ["NEXT HEARING", "IN FEBRUARY"], "kicker": "What's next", "tone": "neutral",
+         "note": "The court asked the government to respond; the *next hearing* is *in February.*",
+         "scene": {"type": "clip", "video": "shipping_containers", "label": "BULK SCOTCH STUCK AT PORTS"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Pernod takes India to court over bulk Scotch imports amid India-UK standoff", "link": "https://www.thehindubusinessline.com/companies/pernod-takes-india-to-court-over-bulk-scotch-imports-amid-india-uk-standoff/article71769366.ece"},
+        {"publisher": "Mint", "title": "Pernod Ricard sues India over Scotch shipments and bank guarantees", "link": "https://www.livemint.com/companies/news/pernod-ricard-sues-india-over-scotch-shipments-and-bank-guarantees-despite-india-uk-trade-deal-heres-why-11796206569320.html"},
+        {"publisher": "Business Standard", "title": "Pernod takes India to court over bulk Scotch imports amid India-UK standoff", "link": "https://www.business-standard.com/industry/news/pernod-takes-india-to-court-over-bulk-scotch-imports-amid-india-uk-standoff-126120200588_1.html"}
+      ],
+      "summary": {"emoji": "🥃", "line": "Pernod Ricard challenged India's bank-guarantee demands on bulk Scotch in the Allahabad High Court; the effective tariff is 162.5%."}
+    },
+    {
+      "id": "nvidia",
+      "tag": "NVIDIA × US HOUSE",
+      "headline": "Huang grilled for 11 hours",
+      "cap": "US lawmakers ke saamne Nvidia CEO Jensen Huang 11 ghante se zyada questioning mein rahe. Lawmakers ke mutabiq, Huang ne maana ki kuch Nvidia chips China pahunch gaye. Lekin kai sawalon par woh bole ki unhe yaad nahi.",
+      "voice": "US lawmakers के सामने Nvidia CEO Jensen Huang 11 घंटे से ज़्यादा questioning में रहे. Lawmakers के मुताबिक, Huang ने माना कि कुछ Nvidia chips China पहुँच गए. लेकिन कई सवालों पर वह बोले कि उन्हें याद नहीं.",
+      "beats": [
+        {"at": null, "head": ["11 HOURS", "IN THE HOT SEAT"], "kicker": "Nvidia CEO on Capitol Hill", "tone": "down",
+         "note": "The closed-door session ran *more than 11 hours* before two *US House committees.*",
+         "scene": {"type": "clip", "image": "huang", "label": "JENSEN HUANG, NVIDIA CEO"}},
+        {"at": "Lawmakers ke mutabiq", "head": ["CHIPS REACHED", "CHINA"], "kicker": "Big admission", "tone": "down",
+         "note": "Lawmakers say Huang agreed that *some Nvidia chips* were *diverted to China,* despite US export limits.",
+         "scene": {"type": "flow", "from": {"icon": "laptop", "label": "NVIDIA CHIPS"},
+                   "to": {"icon": "ship", "label": "CHINA"}, "chip": "DIVERTED"}},
+        {"at": "Lekin kai sawalon", "head": ["“I DO NOT", "RECALL”"], "kicker": "Unanswered questions", "tone": "neutral",
+         "note": "Lawmakers said he often *did not recall* basic facts about his *dealings with Megaspeed.*",
+         "scene": {"type": "icons", "items": [{"icon": "red_question_mark", "label": "NO ANSWERS"}, {"icon": "classical_building", "label": "CONGRESS"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "US lawmakers accuse Nvidia CEO Huang of 'willful blindness' on China risks", "link": "https://www.business-standard.com/world-news/us-lawmakers-accuse-nvidia-ceo-huang-of-willful-blindness-on-china-risks-126120200260_1.html"},
+        {"publisher": "CNBC", "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say", "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"},
+        {"publisher": "Mint", "title": "'I don't recall': What Nvidia CEO Jensen Huang couldn't answer in over 11 hours of questioning", "link": "https://www.livemint.com/companies/news/i-dont-recall-what-nvidia-ceo-jensen-huang-couldnt-answer-in-over-11-hours-of-questioning-11796208057887.html"}
+      ],
+      "summary": {"emoji": "🇺🇸", "line": "Nvidia's Jensen Huang faced 11+ hours of questioning; lawmakers say he accepted some chips were diverted to China."}
+    },
+    {
+      "id": "whatsapp",
+      "tag": "WHATSAPP × INDIA",
+      "headline": "WhatsApp gets Dec 31 deadline",
+      "cap": "India ne WhatsApp ko SIM binding rules ke liye 31 December ki deadline di hai. Rule ke mutabiq SIM hatne par app kaam karna band kar dega, taaki online fraud kam ho. WhatsApp ne yeh sirf 3% se 4% users par lagane ka offer diya, jo panel ne reject kar diya.",
+      "voice": "India ने WhatsApp को SIM binding rules के लिए 31 December की deadline दी है. Rule के मुताबिक SIM हटने पर app काम करना बंद कर देगा, ताकि online fraud कम हो. WhatsApp ने यह सिर्फ़ 3% से 4% users पर लगाने का offer दिया, जो panel ने reject कर दिया.",
+      "beats": [
+        {"at": null, "head": ["31 DEC", "DEADLINE"], "kicker": "SIM binding rules", "tone": "down",
+         "note": "The government gave WhatsApp until *December 31* to follow the *SIM-binding* rules.",
+         "scene": {"type": "clip", "image": "whatsapp", "label": "WHATSAPP, 500M+ USERS IN INDIA"}},
+        {"at": "Rule ke mutabiq", "head": ["NO SIM,", "NO APP"], "kicker": "The rule", "tone": "neutral",
+         "note": "Messaging apps must *stop working* if the registered SIM is removed, to *curb online fraud.*",
+         "scene": {"type": "icons", "items": [{"icon": "mobile_phone", "label": "SIM REMOVED"}, {"icon": "locked", "label": "APP STOPS"}], "arrows": true}},
+        {"at": "WhatsApp ne yeh", "head": ["ONLY 3–4%", "OF USERS?"], "kicker": "WhatsApp's offer", "tone": "down",
+         "note": "WhatsApp offered the rule only for *high-risk users,* but the *government panel rejected it.*",
+         "scene": {"type": "bignum", "icon": "shield", "value": "3–4%", "tone": "down", "label": "USERS WHATSAPP OFFERED"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "WhatsApp resists India's SIM-binding rules, gets Dec 31 compliance deadline", "link": "https://www.business-standard.com/india-news/whatsapp-resists-india-s-sim-binding-rules-gets-dec-31-compliance-deadline-126120200644_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "WhatsApp resists India's SIM card rule for messaging apps in latest regulatory spat", "link": "https://www.thehindubusinessline.com/info-tech/whatsapp-resists-indias-sim-card-rule-for-messaging-apps-in-latest-regulatory-spat/article71768954.ece"}
+      ],
+      "summary": {"emoji": "📱", "line": "India set a December 31 deadline for WhatsApp's SIM-binding compliance and rejected its offer to cover only 3–4% of users."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Tata Steel ka asset sale cancel. Pernod ka 162.5% tariff par court case. Huang se 11 ghante poochhtaachh. WhatsApp ki 31 December deadline.",
+    "voice": "Quick recap. Tata Steel का asset sale cancel. Pernod का 162.5% tariff पर court case. Huang से 11 घंटे पूछताछ. WhatsApp की 31 December deadline.",
+    "items": [
+      {"icon": "handshake", "text": "Tata drops APL sale; offer at ₹2,301.40"},
+      {"icon": "balance_scale", "text": "Pernod sues over 162.5% Scotch tariff"},
+      {"icon": "laptop", "text": "Huang grilled 11 hours over chips"},
+      {"icon": "mobile_phone", "text": "WhatsApp gets 31 Dec SIM-rule deadline"}
+    ]
+  },
+  "ticker": [
+    "Tata Steel drops APL Apollo asset sale, open offer at ₹2,301.40",
+    "Pernod Ricard challenges Scotch bank-guarantee demands in court",
+    "Nvidia's Huang questioned 11+ hours by US lawmakers",
+    "WhatsApp told to meet SIM-binding rules by 31 December"
+  ],
+  "titles": [
+    "Tata Steel–APL Apollo deal reworked: what's left? 🏭",
+    "Pernod sues India over 162.5% Scotch tariff 🥃⚖️",
+    "Night Brief: Tata, Pernod, Nvidia, WhatsApp 📰"
+  ],
+  "thumbnail_texts": ["TATA DEAL TWIST", "SCOTCH TARIFF WAR", "31 DEC DEADLINE"],
+  "pinned_comment": "Which story surprised you most tonight? 👇",
+  "tags": "tata steel,apl apollo,open offer,pernod ricard,scotch tariff,india uk trade deal,nvidia,jensen huang,whatsapp,sim binding,share market news,stock market india,stickbiz brief",
+  "description_intro": "🌙 Tonight: Tata Steel reworks its APL Apollo deal, Pernod takes India to court, Nvidia's Huang faces Congress and WhatsApp gets a deadline! 🚀"
+}
