@@ -1,0 +1,131 @@
+{
+  "hook": {
+    "cap": "Tata Steel ne APL Apollo deal ka plan badal diya! Shareholders ke pushback ke baad ab kitna stake milega?",
+    "voice": "Tata Steel ने APL Apollo deal का plan बदल दिया! Shareholders के pushback के बाद अब कितना stake मिलेगा?",
+    "head": ["DEAL REWORKED!", "HOW MUCH STAKE?"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "42%", "icon": "factory", "tone": "neutral", "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}
+  },
+  "stories": [
+    {
+      "id": "tata",
+      "tag": "TATA STEEL × APL",
+      "headline": "Tata Steel reworks APL deal",
+      "cap": "Pushback itna bada tha ki Tata Steel ne tubes aur colour-coated steel business ki sale cancel kar di. Ab sabhi eligible shareholders open offer mein shares dein, to Tata Steel ka stake around 42% tak ja sakta hai. Promoter Sanjay Gupta lagbhag 10% stake rakhenge aur 3 saal tak company mein rahenge.",
+      "voice": "Pushback इतना बड़ा था कि Tata Steel ने tubes और colour-coated steel business की sale cancel कर दी। अब सभी eligible shareholders open offer में shares दें, तो Tata Steel का stake around 42% तक जा सकता है। Promoter Sanjay Gupta लगभग 10% stake रखेंगे और 3 साल तक company में रहेंगे।",
+      "beats": [
+        {"at": null, "head": ["SALE", "CANCELLED"], "kicker": "After the backlash", "tone": "down",
+         "note": "APL Apollo's *minority shareholders pushed back*, so the *tubes and coated steel sale* was dropped.",
+         "scene": {"type": "clip", "image": "tata_steel", "label": "TATA STEEL"}},
+        {"at": "Ab sabhi eligible", "head": ["STAKE UP", "TO ~42%"], "kicker": "Open offer math", "tone": "neutral",
+         "note": "If *every eligible shareholder* tenders shares in the *open offer*, the stake could reach about 42%.",
+         "scene": {"type": "bignum", "icon": "bar_chart", "value": "~42%", "tone": "neutral", "label": "MAX TATA STEEL STAKE IN APL"}},
+        {"at": "Promoter Sanjay Gupta", "head": ["GUPTA", "STAYS ON"], "kicker": "Promoter role", "tone": "up",
+         "note": "The promoter keeps *nearly 10%* and will stay with the company for *at least 3 years.*",
+         "scene": {"type": "compare", "icon": "handshake", "left": {"label": "GUPTA STAKE", "value": "~10%", "tone": "up"}, "right": {"label": "STAYS FOR", "value": "3 YRS", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal", "link": "https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html"},
+        {"publisher": "Hindu BusinessLine", "title": "APL Apollo rationale unchanged despite revised deal structure: Narendran", "link": "https://www.thehindubusinessline.com/news/apl-apollo-rationale-unchanged-despite-revised-deal-structure-narendran/article71769551.ece"},
+        {"publisher": "Economic Times", "title": "Back & forth: Tata Steel reworks APL Apollo deal", "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-reworks-apl-apollo-deal-after-shareholder-backlash/articleshow/136388598.cms"}
+      ],
+      "summary": {"emoji": "🏭", "line": "Tata Steel dropped the tubes and coated steel sale to APL Apollo after shareholder pushback; its stake could reach about 42%."}
+    },
+    {
+      "id": "rbi",
+      "tag": "RBI POLICY",
+      "headline": "RBI decision on 4 December",
+      "cap": "RBI ka policy decision 4 December ko aane wala hai. Zyada economists 25 bps hike expect kar rahe hain, lekin kuch log 50 bps ki baat bhi kar rahe hain. Wajah yeh hai ki inflation 6% ki upper limit se upar hai.",
+      "voice": "RBI का policy decision 4 December को आने वाला है। ज़्यादा economists 25 bps hike expect कर रहे हैं, लेकिन कुछ लोग 50 bps की बात भी कर रहे हैं। वजह यह है कि inflation 6% की upper limit से ऊपर है।",
+      "beats": [
+        {"at": null, "head": ["RBI DAY", "4 DECEMBER"], "kicker": "Policy decision", "tone": "neutral",
+         "note": "The *Monetary Policy Committee* announces its *rate decision* on 4 December.",
+         "scene": {"type": "clip", "image": "rbi", "label": "RBI, MUMBAI"}},
+        {"at": "Zyada economists 25", "head": ["25 OR", "50 BPS?"], "kicker": "Rate hike call", "tone": "neutral",
+         "note": "Most expect a *25 bps hike* (0.25%), but some now argue for a *bigger 50 bps move.*",
+         "scene": {"type": "compare", "icon": "balance_scale", "left": {"label": "MOST EXPECT", "value": "25 BPS", "tone": "neutral"}, "right": {"label": "SOME WANT", "value": "50 BPS", "tone": "down"}}},
+        {"at": "Wajah yeh hai", "head": ["INFLATION", "ABOVE 6%"], "kicker": "Why it matters", "tone": "down",
+         "note": "Inflation is *above the RBI's 6% upper limit* and may *stay high for months.*",
+         "scene": {"type": "bignum", "icon": "warning", "value": "6%+", "tone": "down", "label": "INFLATION ABOVE RBI LIMIT"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Why economists have turned hawkish, with some now backing a 50 bps RBI rate hike", "link": "https://www.thehindubusinessline.com/money-and-banking/why-economists-have-turned-hawkish-with-some-now-backing-a-50-bps-rbi-rate-hike/article71769891.ece"},
+        {"publisher": "Mint", "title": "RBI MPC meeting: 25 bps or 50 bps — what rate hike may Governor Sanjay Malhotra declare?", "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html"}
+      ],
+      "summary": {"emoji": "🏦", "line": "RBI announces its policy decision on 4 December; most expect a 25 bps hike, some say 50 bps, with inflation above 6%."}
+    },
+    {
+      "id": "market",
+      "tag": "MARKET OPEN",
+      "headline": "Sensex falls, gap-up eyed",
+      "cap": "Sensex kal 852 points gira, aur Nifty 223 points neeche gaya. Crude oil aur RBI decision ki chinta se investors cautious the. Overnight Nvidia 3% gir gaya, phir bhi aaj India ka market gap-up open hone ka andaza hai.",
+      "voice": "Sensex कल 852 points गिरा, और Nifty 223 points नीचे गया। Crude oil और RBI decision की चिंता से investors cautious थे। Overnight Nvidia 3% गिर गया, फिर भी आज India का market gap-up open होने का अंदाज़ा है।",
+      "beats": [
+        {"at": null, "head": ["SENSEX", "-852 POINTS"], "kicker": "Wednesday close", "tone": "down",
+         "note": "Both indices fell for a *second straight session*, with *Nifty down 223 points.*",
+         "scene": {"type": "compare", "icon": "chart_decreasing", "left": {"label": "SENSEX", "value": "-852 PTS", "tone": "down"}, "right": {"label": "NIFTY", "value": "-223 PTS", "tone": "down"}}},
+        {"at": "Crude oil aur", "head": ["CRUDE +", "RBI WORRY"], "kicker": "Why markets fell", "tone": "down",
+         "note": "*Costly crude oil* and *caution before the RBI decision* weighed on investors.",
+         "scene": {"type": "icons", "items": [{"icon": "oil_drum", "label": "COSTLY CRUDE"}, {"icon": "bank", "label": "RBI DECISION"}, {"icon": "down_arrow", "label": "MARKET DIPS"}], "arrows": true}},
+        {"at": "Overnight Nvidia 3%", "head": ["NVIDIA -3%,", "INDIA GAP-UP?"], "kicker": "Today's start", "tone": "neutral",
+         "note": "Wall Street ended *mixed* as *Nvidia fell 3%*, yet India is *expected to open higher.*",
+         "scene": {"type": "clip", "image": "nvidia_hq", "label": "NVIDIA -3%"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Stock market outlook today, 3 Dec: Sensex, Nifty prediction", "link": "https://www.livemint.com/market/stock-market-outlook-today-3-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796258349910.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Sensex today | Stock Market Live", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-3rd-december-2026/article71769399.ece"},
+        {"publisher": "Yahoo Finance", "title": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow", "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-nvidia-005906420.html"}
+      ],
+      "summary": {"emoji": "📉", "line": "Sensex lost 852 points and Nifty 223 points on Wednesday; Nvidia fell 3% overnight, but India is expected to open higher."}
+    },
+    {
+      "id": "jio",
+      "tag": "JIO × ACCENTURE",
+      "headline": "Jio-Accenture AI venture",
+      "cap": "Jio Platforms aur Accenture milkar ek nayi AI company bana rahe hain. Dono $240 million lagayenge, yaani total $480 million. Yeh company mid-to-late 2027 mein shuru hogi aur pehle US aur Europe ke customers par focus karegi.",
+      "voice": "Jio Platforms और Accenture मिलकर एक नई AI company बना रहे हैं। दोनों $240 million लगाएँगे, यानी total $480 million। यह company mid-to-late 2027 में शुरू होगी और पहले US और Europe के customers पर focus करेगी।",
+      "beats": [
+        {"at": null, "head": ["JIO + ACCENTURE", "NEW AI FIRM"], "kicker": "Equal partnership", "tone": "up",
+         "note": "The *joint venture* will build *AI products* that help companies run operations on their own.",
+         "scene": {"type": "flow", "from": {"icon": "mobile_phone", "label": "JIO PLATFORMS"}, "to": {"icon": "office_building", "label": "ACCENTURE"}, "chip": "NEW AI FIRM"}},
+        {"at": "Dono $240 million", "head": ["$240M EACH", "$480M TOTAL"], "kicker": "The investment", "tone": "up",
+         "note": "Each partner puts in *$240 million*, taking the *initial investment to $480 million.*",
+         "scene": {"type": "bignum", "icon": "money_bag", "value": "$480M", "tone": "up", "label": "INITIAL INVESTMENT"}},
+        {"at": "Yeh company mid-to-late", "head": ["US & EUROPE", "FIRST"], "kicker": "Timeline", "tone": "neutral",
+         "note": "It starts *mid-to-late 2027*, targeting customers in the *US and Europe* first.",
+         "scene": {"type": "clip", "image": "jio_sim", "label": "JIO PLATFORMS"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Jio takes first step towards global expansion with $480 mn Accenture venture", "link": "https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Accenture, Jio to launch joint enterprise AI venture worth $480 million next year", "link": "https://www.thehindubusinessline.com/info-tech/accenture-and-jio-to-launch-new-company-to-offer-autonomy-to-global-enterprises-in-2027/article71768956.ece"},
+        {"publisher": "TechCrunch", "title": "Ambani's Jio takes aim at the US enterprise AI market in $480M venture with Accenture", "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"}
+      ],
+      "summary": {"emoji": "🤝", "line": "Jio Platforms and Accenture will each invest $240 million in a new enterprise AI company, starting mid-to-late 2027."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Tata Steel ne APL deal ki sale cancel ki. RBI ka decision 4 December ko. Sensex 852 points gira. Jio aur Accenture ka $480 million venture.",
+    "voice": "Quick recap. Tata Steel ने APL deal की sale cancel की। RBI का decision 4 December को। Sensex 852 points गिरा। Jio और Accenture का $480 million venture।",
+    "items": [
+      {"icon": "factory", "text": "Tata Steel drops APL sale; stake up to ~42%"},
+      {"icon": "bank", "text": "RBI decides 4 Dec: 25 or 50 bps?"},
+      {"icon": "chart_decreasing", "text": "Sensex -852 pts, Nifty -223 pts"},
+      {"icon": "handshake", "text": "Jio-Accenture AI venture: $480M"}
+    ]
+  },
+  "ticker": [
+    "Tata Steel scraps tubes sale to APL Apollo after shareholder pushback",
+    "RBI rate decision on 4 December: 25 bps expected, 50 bps debated",
+    "Sensex sheds 852 points, Nifty 223 points on Wednesday",
+    "Jio and Accenture to invest $480 million in AI venture"
+  ],
+  "titles": [
+    "📉 Tata Steel Reworks APL Apollo Deal! RBI Decision Next",
+    "🏦 RBI 25 or 50 bps? Sensex Falls 852 Points | Market News",
+    "🚀 Jio x Accenture $480M AI Venture + Tata Steel Update"
+  ],
+  "thumbnail_texts": ["TATA DEAL REWORKED", "RBI: 25 OR 50 BPS?", "SENSEX -852 POINTS"],
+  "pinned_comment": "Do you think RBI will go for 25 bps or 50 bps on 4 December? Tell us below 👇",
+  "tags": "tata steel,apl apollo,rbi policy,rbi rate hike,sensex today,nifty today,stock market news,jio accenture,jio platforms,nvidia,indian stock market,share market news,business news india,stickbiz brief",
+  "description_intro": "📰 Tata Steel reworks its APL Apollo deal, RBI decision day is near, Sensex slips and Jio teams up with Accenture. Your morning market brief! 🇮🇳"
+}

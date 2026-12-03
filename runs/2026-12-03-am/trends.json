@@ -1,0 +1,75 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "ios",
+  "વોરન બફેટ",
+  "weather shimla",
+  "అఖండ",
+  "अभिनेता",
+  "neet pg",
+  "ఫెడరల్ రిజర్వ్",
+  "shaya zarkesh warning anthropic ai",
+  "ನಮ್ಮ ಮೆಟ್ರೊ",
+  "मोटोरोला"
+ ],
+ "top_news": [
+  "Warren Buffet: World loses its ‘Oracle of Omaha’",
+  "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
+  "Stock Market Close: Sensex slumps 852 pts, Nifty at 25,670; IT, FMCG top sectoral losers",
+  "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+  "Honda Alpha Electric SUV Launched At Rs 18.99 Lakh! First Ever Honda eSUV Manufactured In India",
+  "APL Apollo shares rise after Tata Steel revamps deal, easing investor concerns",
+  "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
+  "Gold loan boom loses sheen: Why lenders are auctioning jewellery as prices crash",
+  "Jensen Huang admits for first time Nvidia chips were smuggled into China during Congress testimony | Hindustan Times",
+  "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Tests The $3650 Level"
+ ],
+ "tags": [
+  "nvidia",
+  "stock market news",
+  "indian stock market",
+  "share market news",
+  "tata steel",
+  "sensex today",
+  "nifty today",
+  "jio accenture",
+  "jio platforms",
+  "rbi rate hike",
+  "apl apollo",
+  "business news india",
+  "rbi policy",
+  "stickbiz brief"
+ ],
+ "why": {
+  "nvidia": "story tag, hype 5.0",
+  "stock market news": "story tag, hype 4.0",
+  "indian stock market": "story tag, hype 4.0",
+  "share market news": "story tag, hype 4.0",
+  "tata steel": "story tag, hype 2.5",
+  "sensex today": "story tag, hype 2.0",
+  "nifty today": "story tag, hype 2.0",
+  "jio accenture": "story tag, hype 1.5",
+  "jio platforms": "story tag, hype 1.5",
+  "rbi rate hike": "story tag, hype 1.3",
+  "apl apollo": "story tag, hype 1.0",
+  "business news india": "story tag, hype 1.0",
+  "rbi policy": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#Nvidia",
+  "#IndianStockMarket",
+  "#TataSteel",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
