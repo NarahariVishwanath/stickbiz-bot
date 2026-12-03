@@ -7,121 +7,124 @@
 
 ### 🎬 Script (voice)
 
-**⚡ Cold open:** Tata Steel ne APL Apollo deal ka plan badal diya! Shareholders ke pushback ke baad ab kitna stake milega?  ·  slam: **42%**
+**⚡ Cold open:** Nvidia ke CEO ne Congress mein maani badi baat, aur share 3% gira! Aaj Senate mein Jensen Huang ka kya hoga?  ·  slam: **-3%**
 
-**TATA STEEL × APL — Tata Steel reworks APL deal** · _3 sources: Economic Times, Hindu BusinessLine, Mint_
+**NVIDIA PROBE — Nvidia CEO faces Senate** · _3 sources: CNBC, Economic Times, Yahoo Finance_
 
-Pushback itna bada tha ki Tata Steel ne tubes aur colour-coated steel business ki sale cancel kar di. Ab sabhi eligible shareholders open offer mein shares dein, to Tata Steel ka stake around 42% tak ja sakta hai. Promoter Sanjay Gupta lagbhag 10% stake rakhenge aur 3 saal tak company mein rahenge.
+Jensen Huang ne Congress ke band-kamre hearing mein kaha ki unhe pata tha chip smuggling China tak hui. Woh Alice Huang ko spy nahi maante the, lekin affair maan liya. Nvidia ka share 3% gira, aur aaj Huang Senate Banking Committee ke saamne aayenge.
 
-- 🖼️ *clip* · **SALE / CANCELLED** — APL Apollo's **minority shareholders pushed back**, so the **tubes and coated steel sale** was dropped.
-- 🖼️ *bignum* · **STAKE UP / TO ~42%** — If **every eligible shareholder** tenders shares in the **open offer**, the stake could reach about 42%.
-- 🖼️ *compare* · **GUPTA / STAYS ON** — The promoter keeps **nearly 10%** and will stay with the company for **at least 3 years.**
+- 🖼️ *clip* · **CHIPS TO / CHINA?** — Lawmakers say Huang did **not deny** that advanced **AI chips reached China** despite export limits.
+- 🖼️ *icons* · **SPY OR / NOT A SPY?** — Huang said he **did not believe** the Megaspeed executive was a **Chinese spy**, but admitted the **affair.**
+- 🖼️ *bignum* · **NVIDIA -3%, / SENATE NEXT** — The stock **fell 3%** and Huang now faces the **Senate Banking Committee** in public.
 
-**RBI POLICY — RBI decision on 4 December** · _2 sources: Hindu BusinessLine, Mint_
+**MSEDCL IPO — Power utility IPO filed** · _2 sources: Hindu BusinessLine, Mint_
 
-RBI ka policy decision 4 December ko aane wala hai. Zyada economists 25 bps hike expect kar rahe hain, lekin kuch log 50 bps ki baat bhi kar rahe hain. Wajah yeh hai ki inflation 6% ki upper limit se upar hai.
+Maharashtra ki state-owned power company MSEDCL ne ₹10,000 crore ke IPO ke papers file kiye. Yeh sirf fresh issue hai, aur existing shareholders koi stake nahi bechenge. Paisa mostly loan chukane mein jayega, jabki company ka profit ₹931 crore raha.
 
-- 🖼️ *clip* · **RBI DAY / 4 DECEMBER** — The **Monetary Policy Committee** announces its **rate decision** on 4 December.
-- 🖼️ *compare* · **25 OR / 50 BPS?** — Most expect a **25 bps hike** (0.25%), but some now argue for a **bigger 50 bps move.**
-- 🖼️ *bignum* · **INFLATION / ABOVE 6%** — Inflation is **above the RBI's 6% upper limit** and may **stay high for months.**
+- 🖼️ *flow* · **₹10,000 CR / IPO FILED** — The state-run **power distributor** filed draft papers for an **IPO of up to ₹10,000 crore.**
+- 🖼️ *icons* · **ALL FRESH, / NO STAKE SALE** — It is a **fresh issue only**, so **existing shareholders** are **not selling** any shares.
+- 🖼️ *bignum* · **MONEY FOR / LOAN REPAYMENT** — A **major part** of the money will **repay loans**; the company earned **₹931 crore profit** last year.
 
-**MARKET OPEN — Sensex falls, gap-up eyed** · _3 sources: Hindu BusinessLine, Mint, Yahoo Finance_
+**WARREN BUFFETT — Buffett dies at 96** · _3 sources: CNBC, Economic Times, Fortune_
 
-Sensex kal 852 points gira, aur Nifty 223 points neeche gaya. Crude oil aur RBI decision ki chinta se investors cautious the. Overnight Nvidia 3% gir gaya, phir bhi aaj India ka market gap-up open hone ka andaza hai.
+Legendary investor Warren Buffett ka Tuesday ko 96 saal ki umar mein nidhan ho gaya. Unki personal fortune around $160 billion thi, aur woh apni 99% fortune charity mein dene ka pledge kar chuke the. Berkshire Hathaway ka stock Wednesday ko thoda upar close hua.
 
-- 🖼️ *compare* · **SENSEX / -852 POINTS** — Both indices fell for a **second straight session**, with **Nifty down 223 points.**
-- 🖼️ *icons* · **CRUDE + / RBI WORRY** — **Costly crude oil** and **caution before the RBI decision** weighed on investors.
-- 🖼️ *clip* · **NVIDIA -3%, / INDIA GAP-UP?** — Wall Street ended **mixed** as **Nvidia fell 3%**, yet India is **expected to open higher.**
+- 🖼️ *clip* · **BUFFETT / DIES AT 96** — The **Oracle of Omaha** died on Tuesday, and the **business world** is mourning him.
+- 🖼️ *bignum* · **$160B / TO CHARITY** — He had **pledged 99%** of his **$160 billion** fortune to **charity.**
+- 🖼️ *icons* · **BERKSHIRE / HOLDS STEADY** — Berkshire shares **ticked up** on Wednesday, helped by his **long, planned handover.**
 
-**JIO × ACCENTURE — Jio-Accenture AI venture** · _3 sources: Hindu BusinessLine, Mint, TechCrunch_
+**AMAZON ERGO — Amazon's open AI model** · _3 sources: CNBC, Economic Times, Wired_
 
-Jio Platforms aur Accenture milkar ek nayi AI company bana rahe hain. Dono $240 million lagayenge, yaani total $480 million. Yeh company mid-to-late 2027 mein shuru hogi aur pehle US aur Europe ke customers par focus karegi.
+Amazon ne Las Vegas ke re:Invent event mein apna naya open-weight AI model Ergo launch kiya. Ab tak open-weight models mein China ki companies aage hain. Ergo Amazon ke apne Trainium chips par chalta hai, jo Nvidia par dependence kam kar sakta hai.
 
-- 🖼️ *flow* · **JIO + ACCENTURE / NEW AI FIRM** — The **joint venture** will build **AI products** that help companies run operations on their own.
-- 🖼️ *bignum* · **$240M EACH / $480M TOTAL** — Each partner puts in **$240 million**, taking the **initial investment to $480 million.**
-- 🖼️ *clip* · **US & EUROPE / FIRST** — It starts **mid-to-late 2027**, targeting customers in the **US and Europe** first.
+- 🖼️ *clip* · **AMAZON'S / NEW AI MODEL** — **Ergo** is an **open-weight model**, so developers can download and **modify it.**
+- 🖼️ *compare* · **CHINA LEADS / OPEN AI** — **Chinese firms** dominate open-weight AI, and Ergo is a **US-made alternative.**
+- 🖼️ *icons* · **OWN CHIPS, / LESS NVIDIA?** — It runs on Amazon's own **Trainium chips**, which could **loosen Nvidia's grip.**
 
 **💬 Quote of the day:** read in Hindi (added automatically)
 
-**🔁 Quick recap:** Quick recap. Tata Steel ne APL deal ki sale cancel ki. RBI ka decision 4 December ko. Sensex 852 points gira. Jio aur Accenture ka $480 million venture. *(+ disclaimer)*
+**🔁 Quick recap:** Quick recap. Nvidia ke CEO Senate ke saamne, share 3% neeche. MSEDCL ka ₹10,000 crore IPO. Warren Buffett 96 saal mein chale gaye. Amazon ka naya AI model Ergo. *(+ disclaimer)*
 
-- Tata Steel drops APL sale; stake up to ~42%
-- RBI decides 4 Dec: 25 or 50 bps?
-- Sensex -852 pts, Nifty -223 pts
-- Jio-Accenture AI venture: $480M
+- Nvidia CEO in Senate; stock -3%
+- MSEDCL files ₹10,000 cr IPO
+- Warren Buffett dies at 96
+- Amazon launches Ergo open AI model
 
 ### 📺 Titles
 
-1. 📉 Tata Steel Reworks APL Apollo Deal! RBI Decision Next
-2. 🏦 RBI 25 or 50 bps? Sensex Falls 852 Points | Market News
-3. 🚀 Jio x Accenture $480M AI Venture + Tata Steel Update
+1. 🔍 Nvidia CEO Huang Faces Senate Today! Stock Falls 3%
+2. ⚡ MSEDCL ₹10,000 Crore IPO Filed + Warren Buffett Dies at 96
+3. 🤖 Amazon Ergo AI Model vs China | Nvidia Scandal Update
 
-**Pinned comment:** Do you think RBI will go for 25 bps or 50 bps on 4 December? Tell us below 👇
+**Pinned comment:** Which story surprised you most today: Nvidia's Senate hearing or the MSEDCL IPO? Tell us below 👇
 
-**Tags:** tata steel,apl apollo,rbi policy,rbi rate hike,sensex today,nifty today,stock market news,jio accenture,jio platforms,nvidia,indian stock market,share market news,business news india,stickbiz brief
+**Tags:** nvidia,jensen huang,nvidia senate hearing,msedcl ipo,mahavitaran ipo,warren buffett,berkshire hathaway,amazon ergo,open weight ai,share market news,stock market news,business news india,indian stock market,stickbiz brief
 
 ## Automatic checks
 
-**❌ BLOCKED** — 6 blocking, 1 warnings, 13 facts confirmed in 2+ publishers
+**❌ BLOCKED** — 6 blocking, 2 warnings, 16 facts confirmed in 2+ publishers
 
 - ❌ [recap] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).
-- ❌ [tata] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).
-- ❌ [rbi] number “0.25%” is in 0 publisher(s) (none) — needs 2+, or remove it.
-- ❌ [jio] number “$240” is in 0 publisher(s) (none) — needs 2+, or remove it.
-- ❌ [jio] number “$480” is in 1 publisher(s) (TechCrunch) — needs 2+, or remove it.
-- ❌ [tata headline] is too close to a source headline (72%): 'Tata Steel reworks APL deal' vs 'Back & forth: Tata Steel reworks APL Apollo deal'
-- ⚠️ [market] name “RBI” found in 1 publisher(s) — check spelling.
+- ❌ [amazon] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).
+- ❌ [nvidia] number “3%” is in 1 publisher(s) (Yahoo Finance) — needs 2+, or remove it.
+- ❌ [buffett] number “$160 billion” is in 1 publisher(s) (CNBC) — needs 2+, or remove it.
+- ❌ [buffett] number “99%” is in 1 publisher(s) (CNBC) — needs 2+, or remove it.
+- ❌ [buffett] number “$160” is in 0 publisher(s) (none) — needs 2+, or remove it.
+- ⚠️ [nvidia] name “Huang Senate Banking Committee” found in 1 publisher(s) — check spelling.
+- ⚠️ A bit long: about 95 s - aim for ~90 s.
 
 <details><summary>Confirmed facts</summary>
 
-- [tata] ✅ 42% (Mint, Economic Times, Hindu BusinessLine)
-- [tata] ✅ 10% (Hindu BusinessLine, Mint)
-- [tata] ✅ Tata Steel (Mint, Economic Times, Hindu BusinessLine)
-- [rbi] ✅ 6% (Hindu BusinessLine, Mint)
-- [rbi] ✅ 4 December (Hindu BusinessLine, Mint)
-- [market] ✅ 852 (Hindu BusinessLine, Mint)
-- [market] ✅ 223 (Hindu BusinessLine, Mint)
-- [market] ✅ 3% (Mint, Yahoo Finance)
-- [market] ✅ Nifty (Hindu BusinessLine, Mint)
-- [jio] ✅ $240 million (Mint, Hindu BusinessLine, TechCrunch)
-- [jio] ✅ $480 million (Mint, Hindu BusinessLine, TechCrunch)
-- [jio] ✅ Accenture (Mint, Hindu BusinessLine, TechCrunch)
-- [jio] ✅ Europe (Mint, Hindu BusinessLine, TechCrunch)
-- Estimated length: about 93 s
+- [nvidia] ✅ Congress (CNBC, Wired, Yahoo Finance)
+- [nvidia] ✅ China (CNBC, Economic Times, Wired)
+- [nvidia] ✅ Alice Huang (CNBC, Wired, Yahoo Finance)
+- [msedcl] ✅ ₹10,000 crore (Hindu BusinessLine, Mint)
+- [msedcl] ✅ ₹931 crore (Hindu BusinessLine, Mint)
+- [msedcl] ✅ MSEDCL (Hindu BusinessLine, Mint)
+- [msedcl] ✅ ₹10,000 CR (Hindu BusinessLine, Mint)
+- [msedcl] ✅ ₹931 CR (Hindu BusinessLine, Mint)
+- [buffett] ✅ Warren Buffett (Economic Times, CNBC, Fortune)
+- [buffett] ✅ Tuesday (CNBC, Fortune)
+- [buffett] ✅ Wednesday (CNBC, Fortune)
+- [amazon] ✅ Las Vegas (Economic Times, CNBC, Wired)
+- [amazon] ✅ Invent (CNBC, Wired)
+- [amazon] ✅ China (CNBC, Wired)
+- [amazon] ✅ Trainium (Economic Times, CNBC, Wired)
+- [amazon] ✅ Nvidia (CNBC, Wired)
+- Estimated length: about 95 s
 
 </details>
 
 <details><summary>Full description</summary>
 
 ```
-📰 Tata Steel reworks its APL Apollo deal, RBI decision day is near, Sensex slips and Jio teams up with Accenture. Your morning market brief! 🇮🇳
+📰 Nvidia's CEO faces the Senate, MSEDCL files a ₹10,000 crore IPO, Warren Buffett passes away and Amazon launches Ergo. Your morning market brief! 🇮🇳
 ⏱️ Today's market news in under 90 seconds, ✅ every fact checked across 2+ news outlets.
 
 📰 Today's stories (03 Dec 2026):
-🏭 Tata Steel dropped the tubes and coated steel sale to APL Apollo after shareholder pushback; its stake could reach about 42%.
-🏦 RBI announces its policy decision on 4 December; most expect a 25 bps hike, some say 50 bps, with inflation above 6%.
-📉 Sensex lost 852 points and Nifty 223 points on Wednesday; Nvidia fell 3% overnight, but India is expected to open higher.
-🤝 Jio Platforms and Accenture will each invest $240 million in a new enterprise AI company, starting mid-to-late 2027.
+🔍 Nvidia CEO Jensen Huang faced Congress over AI chips reaching China; the stock fell 3% and he testifies before the Senate Banking Committee today.
+⚡ MSEDCL filed for a ₹10,000 crore fresh-issue IPO, mostly to repay loans; it earned ₹931 crore profit in the year to March 2026.
+🕊️ Warren Buffett died on Tuesday aged 96; Berkshire Hathaway shares ticked up on Wednesday.
+🤖 Amazon launched Ergo, an open-weight AI model running on its own Trainium chips, as China leads the open-weight space.
 
 🔗 Sources:
-🏭 Tata Steel reworks APL deal:
-  Mint: https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html
-  Hindu BusinessLine: https://www.thehindubusinessline.com/news/apl-apollo-rationale-unchanged-despite-revised-deal-structure-narendran/article71769551.ece
-🏦 RBI decision on 4 December:
-  Hindu BusinessLine: https://www.thehindubusinessline.com/money-and-banking/why-economists-have-turned-hawkish-with-some-now-backing-a-50-bps-rbi-rate-hike/article71769891.ece
-  Mint: https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html
-📉 Sensex falls, gap-up eyed:
-  Mint: https://www.livemint.com/market/stock-market-outlook-today-3-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796258349910.html
-  Hindu BusinessLine: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-3rd-december-2026/article71769399.ece
-🤝 Jio-Accenture AI venture:
-  Mint: https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html
-  Hindu BusinessLine: https://www.thehindubusinessline.com/info-tech/accenture-and-jio-to-launch-new-company-to-offer-autonomy-to-global-enterprises-in-2027/article71768956.ece
+🔍 Nvidia CEO faces Senate:
+  CNBC: https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html
+  Economic Times: https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms
+⚡ Power utility IPO filed:
+  Hindu BusinessLine: https://www.thehindubusinessline.com/markets/maharashtra-state-electricity-distribution-company-files-for-10000-crore-ipo/article71769839.ece
+  Mint: https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html
+🕊️ Buffett dies at 96:
+  CNBC: https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html
+  Fortune: https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/
+🤖 Amazon's open AI model:
+  Economic Times: https://economictimes.indiatimes.com/tech/artificial-intelligence/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/articleshow/136360257.cms
+  CNBC: https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html
 
 📷 Photos & videos:
-• TISCO JAmshedpur 2025-10-14 at 7.40.29 PM (1: Kharbaan Ghaltaan, CC BY 4.0 (edited) — commons.wikimedia.org/wiki/File:TISCO_JAmshedpur_2025-10-14_at_7.40.29_PM_(1).jpg
-• Mumbai, reserve bank of india 01: Sailko, CC BY 3.0 (edited) — commons.wikimedia.org/wiki/File:Mumbai,_reserve_bank_of_india_01.jpg
-• NVIDIA Headquarters: Coolcaesar, CC BY-SA 4.0 (edited) — commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg
-• Jio sim: Jim Carter, CC BY-SA 3.0 (edited) — commons.wikimedia.org/w/index.php?curid=51767852
+• Jensen huang stanford 2026-04-30 025: Anders Eidesvik, CC BY 4.0 (edited) — commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg
+• Warren Buffett! He caught a ceremonial first: Minda Haas Kuhlmann, CC BY 2.0 (edited) — commons.wikimedia.org/w/index.php?curid=100966925
+• Aerial view of a data centre campus: Pexels contributor, Pexels License — www.pexels.com/license/
 • Edited = cropped, with text/graphics added; CC BY-SA photos stay under their CC BY-SA licence.
 • 3D icons: Microsoft Fluent Emoji (MIT License)
 • 3D character: "Animated Human" by Quaternius (CC0)
@@ -132,7 +135,7 @@ Jio Platforms aur Accenture milkar ek nayi AI company bana rahe hain. Dono $240 
 
 👉 Follow StickBiz Brief for daily market news! 🔔
 
-#Nvidia #IndianStockMarket #TataSteel #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
+#Nvidia #IndianStockMarket #JensenHuang #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
 ```
 
 </details>

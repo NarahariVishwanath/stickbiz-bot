@@ -1,13 +1,14 @@
 {
  "blocking": [
   "[recap] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).",
-  "[tata] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).",
-  "[rbi] number “0.25%” is in 0 publisher(s) (none) — needs 2+, or remove it.",
-  "[jio] number “$240” is in 0 publisher(s) (none) — needs 2+, or remove it.",
-  "[jio] number “$480” is in 1 publisher(s) (TechCrunch) — needs 2+, or remove it.",
-  "[tata headline] is too close to a source headline (72%): 'Tata Steel reworks APL deal' vs 'Back & forth: Tata Steel reworks APL Apollo deal'"
+  "[amazon] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).",
+  "[nvidia] number “3%” is in 1 publisher(s) (Yahoo Finance) — needs 2+, or remove it.",
+  "[buffett] number “$160 billion” is in 1 publisher(s) (CNBC) — needs 2+, or remove it.",
+  "[buffett] number “99%” is in 1 publisher(s) (CNBC) — needs 2+, or remove it.",
+  "[buffett] number “$160” is in 0 publisher(s) (none) — needs 2+, or remove it."
  ],
  "warnings": [
-  "[market] name “RBI” found in 1 publisher(s) — check spelling."
+  "[nvidia] name “Huang Senate Banking Committee” found in 1 publisher(s) — check spelling.",
+  "A bit long: about 95 s - aim for ~90 s."
  ]
 }

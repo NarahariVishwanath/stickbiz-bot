@@ -1,19 +1,19 @@
 ❌ CHECKS FAILED 8 AM Short ready to review
 
-HOOK: Tata Steel ne APL Apollo deal ka plan badal diya! Shareholders ke pushback ke baad ab kitna stake milega?
+HOOK: Nvidia ke CEO ne Congress mein maani badi baat, aur share 3% gira! Aaj Senate mein Jensen Huang ka kya hoga?
 
-▶ Tata Steel reworks APL deal (3 sources)
-Pushback itna bada tha ki Tata Steel ne tubes aur colour-coated steel business ki sale cancel kar di. Ab sabhi eligible shareholders open offer mein shares dein, to Tata Steel ka stake around 42% tak ja sakta hai. Promoter Sanjay Gupta lagbhag 10% stake rakhenge aur 3 saal tak company mein rahenge.
+▶ Nvidia CEO faces Senate (3 sources)
+Jensen Huang ne Congress ke band-kamre hearing mein kaha ki unhe pata tha chip smuggling China tak hui. Woh Alice Huang ko spy nahi maante the, lekin affair maan liya. Nvidia ka share 3% gira, aur aaj Huang Senate Banking Committee ke saamne aayenge.
 
-▶ RBI decision on 4 December (2 sources)
-RBI ka policy decision 4 December ko aane wala hai. Zyada economists 25 bps hike expect kar rahe hain, lekin kuch log 50 bps ki baat bhi kar rahe hain. Wajah yeh hai ki inflation 6% ki upper limit se upar hai.
+▶ Power utility IPO filed (2 sources)
+Maharashtra ki state-owned power company MSEDCL ne ₹10,000 crore ke IPO ke papers file kiye. Yeh sirf fresh issue hai, aur existing shareholders koi stake nahi bechenge. Paisa mostly loan chukane mein jayega, jabki company ka profit ₹931 crore raha.
 
-▶ Sensex falls, gap-up eyed (3 sources)
-Sensex kal 852 points gira, aur Nifty 223 points neeche gaya. Crude oil aur RBI decision ki chinta se investors cautious the. Overnight Nvidia 3% gir gaya, phir bhi aaj India ka market gap-up open hone ka andaza hai.
+▶ Buffett dies at 96 (3 sources)
+Legendary investor Warren Buffett ka Tuesday ko 96 saal ki umar mein nidhan ho gaya. Unki personal fortune around $160 billion thi, aur woh apni 99% fortune charity mein dene ka pledge kar chuke the. Berkshire Hathaway ka stock Wednesday ko thoda upar close hua.
 
-▶ Jio-Accenture AI venture (3 sources)
-Jio Platforms aur Accenture milkar ek nayi AI company bana rahe hain. Dono $240 million lagayenge, yaani total $480 million. Yeh company mid-to-late 2027 mein shuru hogi aur pehle US aur Europe ke customers par focus karegi.
+▶ Amazon's open AI model (3 sources)
+Amazon ne Las Vegas ke re:Invent event mein apna naya open-weight AI model Ergo launch kiya. Ab tak open-weight models mein China ki companies aage hain. Ergo Amazon ke apne Trainium chips par chalta hai, jo Nvidia par dependence kam kar sakta hai.
 
-TITLE: 📉 Tata Steel Reworks APL Apollo Deal! RBI Decision Next
+TITLE: 🔍 Nvidia CEO Huang Faces Senate Today! Stock Falls 3%
 
 Reply OK / SKIP / your changes on the review page.

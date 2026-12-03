@@ -1,5 +1,5 @@
 {
- "title": "📉 Tata Steel Reworks APL Apollo Deal! RBI Decision Next | StickBiz Brief | 03 Dec 2026",
+ "title": "🔍 Nvidia CEO Huang Faces Senate Today! Stock Falls 3% | StickBiz Brief | 03 Dec 2026",
  "voice_provider": "elevenlabs",
  "look": "storymap",
  "elevenlabs": {
@@ -21,10 +21,10 @@
  },
  "date_label": "03 DEC 2026 · 8 AM",
  "ticker": [
-  "Tata Steel scraps tubes sale to APL Apollo after shareholder pushback",
-  "RBI rate decision on 4 December: 25 bps expected, 50 bps debated",
-  "Sensex sheds 852 points, Nifty 223 points on Wednesday",
-  "Jio and Accenture to invest $480 million in AI venture"
+  "Nvidia CEO Huang faces Senate after chip-diversion questions",
+  "MSEDCL files for ₹10,000 crore fresh-issue IPO",
+  "Warren Buffett dies at 96; Berkshire shares tick up",
+  "Amazon launches Ergo open-weight AI model on Trainium chips"
  ],
  "captions": false,
  "gap": 0.35,
@@ -46,277 +46,105 @@
   {
    "id": "hook",
    "tag": "BIG STORY",
-   "headline": "Tata Steel reworks APL deal",
+   "headline": "Nvidia CEO faces Senate",
    "broll": "hook",
-   "cap": "Tata Steel ne APL Apollo deal ka plan badal diya! Shareholders ke pushback ke baad ab kitna stake milega?",
-   "tts": "Tata Steel ने APL Apollo deal का plan बदल दिया! Shareholders के pushback के बाद अब कितना stake मिलेगा?",
+   "cap": "Nvidia ke CEO ne Congress mein maani badi baat, aur share 3% gira! Aaj Senate mein Jensen Huang ka kya hoga?",
+   "tts": "Nvidia के CEO ने Congress में मानी बड़ी बात, और share तीन percent गिरा! आज Senate में Jensen Huang का क्या होगा?",
    "beats": [
     {
      "head": [
-      "DEAL REWORKED!",
-      "HOW MUCH STAKE?"
+      "NVIDIA CEO",
+      "IN THE HOT SEAT"
      ],
      "kicker": "Today's big story",
-     "tone": "neutral",
+     "tone": "down",
      "scene": {
       "type": "hook",
-      "value": "42%",
-      "icon": "factory",
-      "tone": "neutral",
-      "label": "TATA STEEL × APL APOLLO",
-      "tape": "BIG STORY · TATA × APL"
+      "value": "-3%",
+      "icon": "magnifying_glass_tilted_left",
+      "tone": "down",
+      "label": "NVIDIA × US CONGRESS",
+      "tape": "BIG STORY · NVIDIA"
      }
     }
    ],
    "refs": []
   },
   {
-   "id": "tata",
-   "tag": "TATA STEEL × APL",
-   "headline": "Tata Steel reworks APL deal",
+   "id": "nvidia",
+   "tag": "NVIDIA PROBE",
+   "headline": "Nvidia CEO faces Senate",
    "broll": "stocks",
-   "cap": "Pushback itna bada tha ki Tata Steel ne tubes aur colour-coated steel business ki sale cancel kar di. Ab sabhi eligible shareholders open offer mein shares dein, to Tata Steel ka stake around 42% tak ja sakta hai. Promoter Sanjay Gupta lagbhag 10% stake rakhenge aur 3 saal tak company mein rahenge.",
-   "tts": "Pushback इतना बड़ा था कि Tata Steel ने tubes और colour-coated steel business की sale cancel कर दी। अब सभी eligible shareholders open offer में shares दें, तो Tata Steel का stake around बयालीस percent तक जा सकता है। Promoter Sanjay Gupta लगभग दस percent stake रखेंगे और तीन साल तक company में रहेंगे।",
+   "cap": "Jensen Huang ne Congress ke band-kamre hearing mein kaha ki unhe pata tha chip smuggling China tak hui. Woh Alice Huang ko spy nahi maante the, lekin affair maan liya. Nvidia ka share 3% gira, aur aaj Huang Senate Banking Committee ke saamne aayenge.",
+   "tts": "Jensen Huang ने Congress के बंद-कमरे hearing में कहा कि उन्हें पता था chip smuggling China तक हुई। वह Alice Huang को spy नहीं मानते थे, लेकिन affair मान लिया। Nvidia का share तीन percent गिरा, और आज Huang Senate Banking Committee के सामने आएँगे।",
    "beats": [
     {
      "head": [
-      "SALE",
-      "CANCELLED"
+      "CHIPS TO",
+      "CHINA?"
      ],
-     "kicker": "After the backlash",
+     "kicker": "Closed-door hearing",
      "tone": "down",
-     "note": "APL Apollo's *minority shareholders pushed back*, so the *tubes and coated steel sale* was dropped.",
+     "note": "Lawmakers say Huang did *not deny* that advanced *AI chips reached China* despite export limits.",
      "scene": {
       "type": "clip",
-      "image": "tata_steel",
-      "label": "TATA STEEL",
-      "credit": "Photo: Kharbaan Ghaltaan · CC BY 4.0"
+      "image": "huang",
+      "label": "JENSEN HUANG",
+      "credit": "Photo: Anders Eidesvik · CC BY 4.0"
      }
     },
     {
      "head": [
-      "STAKE UP",
-      "TO ~42%"
+      "SPY OR",
+      "NOT A SPY?"
      ],
-     "kicker": "Open offer math",
+     "kicker": "The Megaspeed link",
      "tone": "neutral",
-     "note": "If *every eligible shareholder* tenders shares in the *open offer*, the stake could reach about 42%.",
-     "scene": {
-      "type": "bignum",
-      "icon": "bar_chart",
-      "value": "~42%",
-      "tone": "neutral",
-      "label": "MAX TATA STEEL STAKE IN APL"
-     },
-     "at": "Ab sabhi eligible"
-    },
-    {
-     "head": [
-      "GUPTA",
-      "STAYS ON"
-     ],
-     "kicker": "Promoter role",
-     "tone": "up",
-     "note": "The promoter keeps *nearly 10%* and will stay with the company for *at least 3 years.*",
-     "scene": {
-      "type": "compare",
-      "icon": "handshake",
-      "left": {
-       "label": "GUPTA STAKE",
-       "value": "~10%",
-       "tone": "up"
-      },
-      "right": {
-       "label": "STAYS FOR",
-       "value": "3 YRS",
-       "tone": "up"
-      }
-     },
-     "at": "Promoter Sanjay Gupta"
-    }
-   ],
-   "refs": [
-    {
-     "publisher": "Mint",
-     "title": "Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal",
-     "link": "https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html"
-    },
-    {
-     "publisher": "Hindu BusinessLine",
-     "title": "APL Apollo rationale unchanged despite revised deal structure: Narendran",
-     "link": "https://www.thehindubusinessline.com/news/apl-apollo-rationale-unchanged-despite-revised-deal-structure-narendran/article71769551.ece"
-    },
-    {
-     "publisher": "Economic Times",
-     "title": "Back & forth: Tata Steel reworks APL Apollo deal",
-     "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-reworks-apl-apollo-deal-after-shareholder-backlash/articleshow/136388598.cms"
-    }
-   ]
-  },
-  {
-   "id": "rbi",
-   "tag": "RBI POLICY",
-   "headline": "RBI decision on 4 December",
-   "broll": "stocks",
-   "cap": "RBI ka policy decision 4 December ko aane wala hai. Zyada economists 25 bps hike expect kar rahe hain, lekin kuch log 50 bps ki baat bhi kar rahe hain. Wajah yeh hai ki inflation 6% ki upper limit se upar hai.",
-   "tts": "RBI का policy decision चार December को आने वाला है। ज़्यादा economists पच्चीस bps hike expect कर रहे हैं, लेकिन कुछ लोग पचास bps की बात भी कर रहे हैं। वजह यह है कि inflation छह percent की upper limit से ऊपर है।",
-   "beats": [
-    {
-     "head": [
-      "RBI DAY",
-      "4 DECEMBER"
-     ],
-     "kicker": "Policy decision",
-     "tone": "neutral",
-     "note": "The *Monetary Policy Committee* announces its *rate decision* on 4 December.",
-     "scene": {
-      "type": "clip",
-      "image": "rbi",
-      "label": "RBI, MUMBAI",
-      "credit": "Photo: Sailko · CC BY 3.0"
-     }
-    },
-    {
-     "head": [
-      "25 OR",
-      "50 BPS?"
-     ],
-     "kicker": "Rate hike call",
-     "tone": "neutral",
-     "note": "Most expect a *25 bps hike* (0.25%), but some now argue for a *bigger 50 bps move.*",
-     "scene": {
-      "type": "compare",
-      "icon": "balance_scale",
-      "left": {
-       "label": "MOST EXPECT",
-       "value": "25 BPS",
-       "tone": "neutral"
-      },
-      "right": {
-       "label": "SOME WANT",
-       "value": "50 BPS",
-       "tone": "down"
-      }
-     },
-     "at": "Zyada economists 25"
-    },
-    {
-     "head": [
-      "INFLATION",
-      "ABOVE 6%"
-     ],
-     "kicker": "Why it matters",
-     "tone": "down",
-     "note": "Inflation is *above the RBI's 6% upper limit* and may *stay high for months.*",
-     "scene": {
-      "type": "bignum",
-      "icon": "warning",
-      "value": "6%+",
-      "tone": "down",
-      "label": "INFLATION ABOVE RBI LIMIT"
-     },
-     "at": "Wajah yeh hai"
-    }
-   ],
-   "refs": [
-    {
-     "publisher": "Hindu BusinessLine",
-     "title": "Why economists have turned hawkish, with some now backing a 50 bps RBI rate hike",
-     "link": "https://www.thehindubusinessline.com/money-and-banking/why-economists-have-turned-hawkish-with-some-now-backing-a-50-bps-rbi-rate-hike/article71769891.ece"
-    },
-    {
-     "publisher": "Mint",
-     "title": "RBI MPC meeting: 25 bps or 50 bps — what rate hike may Governor Sanjay Malhotra declare?",
-     "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html"
-    }
-   ]
-  },
-  {
-   "id": "market",
-   "tag": "MARKET OPEN",
-   "headline": "Sensex falls, gap-up eyed",
-   "broll": "stocks",
-   "cap": "Sensex kal 852 points gira, aur Nifty 223 points neeche gaya. Crude oil aur RBI decision ki chinta se investors cautious the. Overnight Nvidia 3% gir gaya, phir bhi aaj India ka market gap-up open hone ka andaza hai.",
-   "tts": "Sensex कल आठ सौ बावन points गिरा, और Nifty दो सौ तेईस points नीचे गया। Crude oil और RBI decision की चिंता से investors cautious थे। Overnight Nvidia तीन percent गिर गया, फिर भी आज India का market gap-up open होने का अंदाज़ा है।",
-   "beats": [
-    {
-     "head": [
-      "SENSEX",
-      "-852 POINTS"
-     ],
-     "kicker": "Wednesday close",
-     "tone": "down",
-     "note": "Both indices fell for a *second straight session*, with *Nifty down 223 points.*",
-     "scene": {
-      "type": "compare",
-      "icon": "chart_decreasing",
-      "left": {
-       "label": "SENSEX",
-       "value": "-852 PTS",
-       "tone": "down"
-      },
-      "right": {
-       "label": "NIFTY",
-       "value": "-223 PTS",
-       "tone": "down"
-      }
-     }
-    },
-    {
-     "head": [
-      "CRUDE +",
-      "RBI WORRY"
-     ],
-     "kicker": "Why markets fell",
-     "tone": "down",
-     "note": "*Costly crude oil* and *caution before the RBI decision* weighed on investors.",
+     "note": "Huang said he *did not believe* the Megaspeed executive was a *Chinese spy*, but admitted the *affair.*",
      "scene": {
       "type": "icons",
       "items": [
        {
-        "icon": "oil_drum",
-        "label": "COSTLY CRUDE"
+        "icon": "magnifying_glass_tilted_left",
+        "label": "SPY CLAIM"
        },
        {
-        "icon": "bank",
-        "label": "RBI DECISION"
-       },
-       {
-        "icon": "down_arrow",
-        "label": "MARKET DIPS"
+        "icon": "scroll",
+        "label": "HUANG DENIES"
        }
       ],
       "arrows": true
      },
-     "at": "Crude oil aur"
+     "at": "Woh Alice Huang"
     },
     {
      "head": [
       "NVIDIA -3%,",
-      "INDIA GAP-UP?"
+      "SENATE NEXT"
      ],
-     "kicker": "Today's start",
-     "tone": "neutral",
-     "note": "Wall Street ended *mixed* as *Nvidia fell 3%*, yet India is *expected to open higher.*",
+     "kicker": "Thursday",
+     "tone": "down",
+     "note": "The stock *fell 3%* and Huang now faces the *Senate Banking Committee* in public.",
      "scene": {
-      "type": "clip",
-      "image": "nvidia_hq",
-      "label": "NVIDIA -3%",
-      "credit": "Photo: Coolcaesar · CC BY-SA 4.0"
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "-3%",
+      "tone": "down",
+      "label": "NVIDIA SHARE FALL"
      },
-     "at": "Overnight Nvidia 3%"
+     "at": "Nvidia ka share"
     }
    ],
    "refs": [
     {
-     "publisher": "Mint",
-     "title": "Stock market outlook today, 3 Dec: Sensex, Nifty prediction",
-     "link": "https://www.livemint.com/market/stock-market-outlook-today-3-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796258349910.html"
+     "publisher": "CNBC",
+     "title": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+     "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
     },
     {
-     "publisher": "Hindu BusinessLine",
-     "title": "Sensex today | Stock Market Live",
-     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-3rd-december-2026/article71769399.ece"
+     "publisher": "Economic Times",
+     "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms"
     },
     {
      "publisher": "Yahoo Finance",
@@ -326,83 +154,263 @@
    ]
   },
   {
-   "id": "jio",
-   "tag": "JIO × ACCENTURE",
-   "headline": "Jio-Accenture AI venture",
+   "id": "msedcl",
+   "tag": "MSEDCL IPO",
+   "headline": "Power utility IPO filed",
    "broll": "stocks",
-   "cap": "Jio Platforms aur Accenture milkar ek nayi AI company bana rahe hain. Dono $240 million lagayenge, yaani total $480 million. Yeh company mid-to-late 2027 mein shuru hogi aur pehle US aur Europe ke customers par focus karegi.",
-   "tts": "Jio Platforms और Accenture मिलकर एक नई AI company बना रहे हैं। दोनों दो सौ चालीस million डॉलर लगाएँगे, यानी total चार सौ अस्सी million डॉलर। यह company mid-to-late दो हज़ार सत्ताईस में शुरू होगी और पहले US और Europe के customers पर focus करेगी।",
+   "cap": "Maharashtra ki state-owned power company MSEDCL ne ₹10,000 crore ke IPO ke papers file kiye. Yeh sirf fresh issue hai, aur existing shareholders koi stake nahi bechenge. Paisa mostly loan chukane mein jayega, jabki company ka profit ₹931 crore raha.",
+   "tts": "Maharashtra की state-owned power company MSEDCL ने दस हज़ार करोड़ रुपये के IPO के papers file किए। यह सिर्फ़ fresh issue है, और existing shareholders कोई stake नहीं बेचेंगे। पैसा mostly loan चुकाने में जाएगा, जबकि company का profit नौ सौ इकतीस करोड़ रुपये रहा।",
    "beats": [
     {
      "head": [
-      "JIO + ACCENTURE",
-      "NEW AI FIRM"
+      "₹10,000 CR",
+      "IPO FILED"
      ],
-     "kicker": "Equal partnership",
+     "kicker": "Draft papers",
      "tone": "up",
-     "note": "The *joint venture* will build *AI products* that help companies run operations on their own.",
+     "note": "The state-run *power distributor* filed draft papers for an *IPO of up to ₹10,000 crore.*",
      "scene": {
       "type": "flow",
       "from": {
-       "icon": "mobile_phone",
-       "label": "JIO PLATFORMS"
+       "icon": "high_voltage",
+       "label": "MSEDCL"
       },
       "to": {
-       "icon": "office_building",
-       "label": "ACCENTURE"
+       "icon": "classical_building",
+       "label": "STOCK MARKET"
       },
-      "chip": "NEW AI FIRM"
+      "chip": "₹10,000 CR"
      }
     },
     {
      "head": [
-      "$240M EACH",
-      "$480M TOTAL"
+      "ALL FRESH,",
+      "NO STAKE SALE"
      ],
-     "kicker": "The investment",
-     "tone": "up",
-     "note": "Each partner puts in *$240 million*, taking the *initial investment to $480 million.*",
+     "kicker": "Issue structure",
+     "tone": "neutral",
+     "note": "It is a *fresh issue only*, so *existing shareholders* are *not selling* any shares.",
      "scene": {
-      "type": "bignum",
-      "icon": "money_bag",
-      "value": "$480M",
-      "tone": "up",
-      "label": "INITIAL INVESTMENT"
+      "type": "icons",
+      "items": [
+       {
+        "icon": "office_building",
+        "label": "NEW SHARES"
+       },
+       {
+        "icon": "cross_mark",
+        "label": "NO OFFER FOR SALE"
+       }
+      ],
+      "arrows": false
      },
-     "at": "Dono $240 million"
+     "at": "Yeh sirf fresh"
     },
     {
      "head": [
-      "US & EUROPE",
-      "FIRST"
+      "MONEY FOR",
+      "LOAN REPAYMENT"
      ],
-     "kicker": "Timeline",
+     "kicker": "Use of funds",
      "tone": "neutral",
-     "note": "It starts *mid-to-late 2027*, targeting customers in the *US and Europe* first.",
+     "note": "A *major part* of the money will *repay loans*; the company earned *₹931 crore profit* last year.",
      "scene": {
-      "type": "clip",
-      "image": "jio_sim",
-      "label": "JIO PLATFORMS",
-      "credit": "Photo: Jim Carter · CC BY-SA 3.0"
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "₹931 CR",
+      "tone": "up",
+      "label": "PROFIT, FY ENDED MARCH 2026"
      },
-     "at": "Yeh company mid-to-late"
+     "at": "Paisa mostly loan"
     }
    ],
    "refs": [
     {
-     "publisher": "Mint",
-     "title": "Jio takes first step towards global expansion with $480 mn Accenture venture",
-     "link": "https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html"
-    },
-    {
      "publisher": "Hindu BusinessLine",
-     "title": "Accenture, Jio to launch joint enterprise AI venture worth $480 million next year",
-     "link": "https://www.thehindubusinessline.com/info-tech/accenture-and-jio-to-launch-new-company-to-offer-autonomy-to-global-enterprises-in-2027/article71768956.ece"
+     "title": "Maharashtra State Electricity Distribution Company files for ₹10,000-crore IPO",
+     "link": "https://www.thehindubusinessline.com/markets/maharashtra-state-electricity-distribution-company-files-for-10000-crore-ipo/article71769839.ece"
     },
     {
-     "publisher": "TechCrunch",
-     "title": "Ambani's Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-     "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+     "publisher": "Mint",
+     "title": "MSEDCL IPO: Maharashtra state electricity distributor files papers for ₹10,000 crore public issue",
+     "link": "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html"
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "tag": "WARREN BUFFETT",
+   "headline": "Buffett dies at 96",
+   "broll": "stocks",
+   "cap": "Legendary investor Warren Buffett ka Tuesday ko 96 saal ki umar mein nidhan ho gaya. Unki personal fortune around $160 billion thi, aur woh apni 99% fortune charity mein dene ka pledge kar chuke the. Berkshire Hathaway ka stock Wednesday ko thoda upar close hua.",
+   "tts": "Legendary investor Warren Buffett का Tuesday को छियानवे साल की उम्र में निधन हो गया। उनकी personal fortune around एक सौ साठ अरब डॉलर थी, और वह अपनी निन्यानवे percent fortune charity में देने का pledge कर चुके थे। Berkshire Hathaway का stock Wednesday को थोड़ा ऊपर close हुआ।",
+   "beats": [
+    {
+     "head": [
+      "BUFFETT",
+      "DIES AT 96"
+     ],
+     "kicker": "Investing legend",
+     "tone": "down",
+     "note": "The *Oracle of Omaha* died on Tuesday, and the *business world* is mourning him.",
+     "scene": {
+      "type": "clip",
+      "image": "buffett_portrait",
+      "label": "WARREN BUFFETT",
+      "credit": "Photo: Minda Haas Kuhlmann · CC BY 2.0"
+     }
+    },
+    {
+     "head": [
+      "$160B",
+      "TO CHARITY"
+     ],
+     "kicker": "His fortune",
+     "tone": "neutral",
+     "note": "He had *pledged 99%* of his *$160 billion* fortune to *charity.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "$160B",
+      "tone": "neutral",
+      "label": "BUFFETT'S FORTUNE"
+     },
+     "at": "Unki personal fortune"
+    },
+    {
+     "head": [
+      "BERKSHIRE",
+      "HOLDS STEADY"
+     ],
+     "kicker": "Stock reaction",
+     "tone": "up",
+     "note": "Berkshire shares *ticked up* on Wednesday, helped by his *long, planned handover.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "HANDOVER DONE"
+       },
+       {
+        "icon": "up_arrow",
+        "label": "SHARES UP"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Berkshire Hathaway ka"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC",
+     "title": "Investing world mourns the loss of Warren Buffett",
+     "link": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html"
+    },
+    {
+     "publisher": "Fortune",
+     "title": "Warren Buffett was right about almost everything. Even after his death, he managed to get one more prediction correct",
+     "link": "https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Warren Buffett's top 10 quotes about life, investing and everything under the sun",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms"
+    }
+   ]
+  },
+  {
+   "id": "amazon",
+   "tag": "AMAZON ERGO",
+   "headline": "Amazon's open AI model",
+   "broll": "stocks",
+   "cap": "Amazon ne Las Vegas ke re:Invent event mein apna naya open-weight AI model Ergo launch kiya. Ab tak open-weight models mein China ki companies aage hain. Ergo Amazon ke apne Trainium chips par chalta hai, jo Nvidia par dependence kam kar sakta hai.",
+   "tts": "Amazon ने Las Vegas के re:Invent event में अपना नया open-weight AI model Ergo launch किया। अब तक open-weight models में China की companies आगे हैं। Ergo Amazon के अपने Trainium chips पर चलता है, जो Nvidia पर dependence कम कर सकता है।",
+   "beats": [
+    {
+     "head": [
+      "AMAZON'S",
+      "NEW AI MODEL"
+     ],
+     "kicker": "AWS re:Invent",
+     "tone": "up",
+     "note": "*Ergo* is an *open-weight model*, so developers can download and *modify it.*",
+     "scene": {
+      "type": "clip",
+      "video": "ai_datacenter",
+      "label": "AMAZON AI",
+      "credit": "Video: Pexels"
+     }
+    },
+    {
+     "head": [
+      "CHINA LEADS",
+      "OPEN AI"
+     ],
+     "kicker": "The gap",
+     "tone": "neutral",
+     "note": "*Chinese firms* dominate open-weight AI, and Ergo is a *US-made alternative.*",
+     "scene": {
+      "type": "compare",
+      "icon": "balance_scale",
+      "left": {
+       "label": "TODAY'S LEADER",
+       "value": "CHINA",
+       "tone": "down"
+      },
+      "right": {
+       "label": "NEW US OPTION",
+       "value": "ERGO",
+       "tone": "up"
+      }
+     },
+     "at": "Ab tak open-weight"
+    },
+    {
+     "head": [
+      "OWN CHIPS,",
+      "LESS NVIDIA?"
+     ],
+     "kicker": "Chip angle",
+     "tone": "neutral",
+     "note": "It runs on Amazon's own *Trainium chips*, which could *loosen Nvidia's grip.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "gear",
+        "label": "AMAZON CHIPS"
+       },
+       {
+        "icon": "laptop",
+        "label": "ERGO MODEL"
+       },
+       {
+        "icon": "down_arrow",
+        "label": "LESS NVIDIA"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Ergo Amazon ke"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Amazon unveils new open-weight AI model Ergo, faster chip at annual conference",
+     "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/articleshow/136360257.cms"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+     "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    },
+    {
+     "publisher": "Wired",
+     "title": "Amazon Says Its Open-Weight Ergo AI Model Is the 'Most Capable' to Date",
+     "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
     }
    ]
   },
@@ -430,8 +438,8 @@
    "tag": "QUICK RECAP",
    "headline": "Quick recap",
    "broll": "outro",
-   "cap": "Quick recap. Tata Steel ne APL deal ki sale cancel ki. RBI ka decision 4 December ko. Sensex 852 points gira. Jio aur Accenture ka $480 million venture. Yeh sirf information ke liye hai, investment advice nahi.",
-   "tts": "Quick recap. Tata Steel ने APL deal की sale cancel की। RBI का decision चार December को। Sensex आठ सौ बावन points गिरा। Jio और Accenture का चार सौ अस्सी million डॉलर venture। यह सिर्फ़ information के लिए है, investment advice नहीं।",
+   "cap": "Quick recap. Nvidia ke CEO Senate ke saamne, share 3% neeche. MSEDCL ka ₹10,000 crore IPO. Warren Buffett 96 saal mein chale gaye. Amazon ka naya AI model Ergo. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "Quick recap. Nvidia के CEO Senate के सामने, share तीन percent नीचे। MSEDCL का दस हज़ार करोड़ रुपये IPO। Warren Buffett छियानवे साल में चले गए। Amazon का नया AI model Ergo। यह सिर्फ़ information के लिए है, investment advice नहीं।",
    "beats": [
     {
      "head": [
@@ -444,20 +452,20 @@
       "type": "recap",
       "items": [
        {
-        "icon": "factory",
-        "text": "Tata Steel drops APL sale; stake up to ~42%"
+        "icon": "magnifying_glass_tilted_left",
+        "text": "Nvidia CEO in Senate; stock -3%"
+       },
+       {
+        "icon": "high_voltage",
+        "text": "MSEDCL files ₹10,000 cr IPO"
        },
        {
         "icon": "bank",
-        "text": "RBI decides 4 Dec: 25 or 50 bps?"
+        "text": "Warren Buffett dies at 96"
        },
        {
-        "icon": "chart_decreasing",
-        "text": "Sensex -852 pts, Nifty -223 pts"
-       },
-       {
-        "icon": "handshake",
-        "text": "Jio-Accenture AI venture: $480M"
+        "icon": "laptop",
+        "text": "Amazon launches Ergo open AI model"
        }
       ]
      }

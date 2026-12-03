@@ -1,47 +1,46 @@
 TITLE (pick one):
-1. 📉 Tata Steel Reworks APL Apollo Deal! RBI Decision Next
-2. 🏦 RBI 25 or 50 bps? Sensex Falls 852 Points | Market News
-3. 🚀 Jio x Accenture $480M AI Venture + Tata Steel Update
+1. 🔍 Nvidia CEO Huang Faces Senate Today! Stock Falls 3%
+2. ⚡ MSEDCL ₹10,000 Crore IPO Filed + Warren Buffett Dies at 96
+3. 🤖 Amazon Ergo AI Model vs China | Nvidia Scandal Update
 
 TAGS:
-nvidia, stock market news, indian stock market, share market news, tata steel, sensex today, nifty today, jio accenture, jio platforms, rbi rate hike, apl apollo, business news india, rbi policy, stickbiz brief
+share market news, nvidia, stock market news, indian stock market, jensen huang, warren buffett, nvidia senate hearing, msedcl ipo, mahavitaran ipo, business news india, amazon ergo, berkshire hathaway, open weight ai, stickbiz brief
 
-TRENDING: nvidia (story tag, hype 5.0) | stock market news (story tag, hype 4.0) | indian stock market (story tag, hype 4.0) | share market news (story tag, hype 4.0) | tata steel (story tag, hype 2.5)
-HASHTAGS: #Nvidia #IndianStockMarket #TataSteel #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
+TRENDING: share market news (story tag, hype 4.5) | nvidia (story tag, hype 4.0) | stock market news (story tag, hype 4.0) | indian stock market (story tag, hype 4.0) | jensen huang (story tag, hype 3.0)
+HASHTAGS: #Nvidia #IndianStockMarket #JensenHuang #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
 
 PINNED COMMENT:
-Do you think RBI will go for 25 bps or 50 bps on 4 December? Tell us below 👇
+Which story surprised you most today: Nvidia's Senate hearing or the MSEDCL IPO? Tell us below 👇
 
 ========================================
 DESCRIPTION:
-📰 Tata Steel reworks its APL Apollo deal, RBI decision day is near, Sensex slips and Jio teams up with Accenture. Your morning market brief! 🇮🇳
+📰 Nvidia's CEO faces the Senate, MSEDCL files a ₹10,000 crore IPO, Warren Buffett passes away and Amazon launches Ergo. Your morning market brief! 🇮🇳
 ⏱️ Today's market news in under 90 seconds, ✅ every fact checked across 2+ news outlets.
 
 📰 Today's stories (03 Dec 2026):
-🏭 Tata Steel dropped the tubes and coated steel sale to APL Apollo after shareholder pushback; its stake could reach about 42%.
-🏦 RBI announces its policy decision on 4 December; most expect a 25 bps hike, some say 50 bps, with inflation above 6%.
-📉 Sensex lost 852 points and Nifty 223 points on Wednesday; Nvidia fell 3% overnight, but India is expected to open higher.
-🤝 Jio Platforms and Accenture will each invest $240 million in a new enterprise AI company, starting mid-to-late 2027.
+🔍 Nvidia CEO Jensen Huang faced Congress over AI chips reaching China; the stock fell 3% and he testifies before the Senate Banking Committee today.
+⚡ MSEDCL filed for a ₹10,000 crore fresh-issue IPO, mostly to repay loans; it earned ₹931 crore profit in the year to March 2026.
+🕊️ Warren Buffett died on Tuesday aged 96; Berkshire Hathaway shares ticked up on Wednesday.
+🤖 Amazon launched Ergo, an open-weight AI model running on its own Trainium chips, as China leads the open-weight space.
 
 🔗 Sources:
-🏭 Tata Steel reworks APL deal:
-  Mint: https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html
-  Hindu BusinessLine: https://www.thehindubusinessline.com/news/apl-apollo-rationale-unchanged-despite-revised-deal-structure-narendran/article71769551.ece
-🏦 RBI decision on 4 December:
-  Hindu BusinessLine: https://www.thehindubusinessline.com/money-and-banking/why-economists-have-turned-hawkish-with-some-now-backing-a-50-bps-rbi-rate-hike/article71769891.ece
-  Mint: https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html
-📉 Sensex falls, gap-up eyed:
-  Mint: https://www.livemint.com/market/stock-market-outlook-today-3-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796258349910.html
-  Hindu BusinessLine: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-3rd-december-2026/article71769399.ece
-🤝 Jio-Accenture AI venture:
-  Mint: https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html
-  Hindu BusinessLine: https://www.thehindubusinessline.com/info-tech/accenture-and-jio-to-launch-new-company-to-offer-autonomy-to-global-enterprises-in-2027/article71768956.ece
+🔍 Nvidia CEO faces Senate:
+  CNBC: https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html
+  Economic Times: https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms
+⚡ Power utility IPO filed:
+  Hindu BusinessLine: https://www.thehindubusinessline.com/markets/maharashtra-state-electricity-distribution-company-files-for-10000-crore-ipo/article71769839.ece
+  Mint: https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html
+🕊️ Buffett dies at 96:
+  CNBC: https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html
+  Fortune: https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/
+🤖 Amazon's open AI model:
+  Economic Times: https://economictimes.indiatimes.com/tech/artificial-intelligence/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/articleshow/136360257.cms
+  CNBC: https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html
 
 📷 Photos & videos:
-• TISCO JAmshedpur 2025-10-14 at 7.40.29 PM (1: Kharbaan Ghaltaan, CC BY 4.0 (edited) — commons.wikimedia.org/wiki/File:TISCO_JAmshedpur_2025-10-14_at_7.40.29_PM_(1).jpg
-• Mumbai, reserve bank of india 01: Sailko, CC BY 3.0 (edited) — commons.wikimedia.org/wiki/File:Mumbai,_reserve_bank_of_india_01.jpg
-• NVIDIA Headquarters: Coolcaesar, CC BY-SA 4.0 (edited) — commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg
-• Jio sim: Jim Carter, CC BY-SA 3.0 (edited) — commons.wikimedia.org/w/index.php?curid=51767852
+• Jensen huang stanford 2026-04-30 025: Anders Eidesvik, CC BY 4.0 (edited) — commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg
+• Warren Buffett! He caught a ceremonial first: Minda Haas Kuhlmann, CC BY 2.0 (edited) — commons.wikimedia.org/w/index.php?curid=100966925
+• Aerial view of a data centre campus: Pexels contributor, Pexels License — www.pexels.com/license/
 • Edited = cropped, with text/graphics added; CC BY-SA photos stay under their CC BY-SA licence.
 • 3D icons: Microsoft Fluent Emoji (MIT License)
 • 3D character: "Animated Human" by Quaternius (CC0)
@@ -52,4 +51,4 @@ DESCRIPTION:
 
 👉 Follow StickBiz Brief for daily market news! 🔔
 
-#Nvidia #IndianStockMarket #TataSteel #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
+#Nvidia #IndianStockMarket #JensenHuang #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
