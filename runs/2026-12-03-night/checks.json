@@ -1,0 +1,11 @@
+{
+ "blocking": [
+  "[recap] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).",
+  "[anthropic] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).",
+  "[razorpay] number “₹1,225 crore” is in 1 publisher(s) (Mint) — needs 2+, or remove it.",
+  "[razorpay] number “₹1,225 CR” is in 1 publisher(s) (Mint) — needs 2+, or remove it."
+ ],
+ "warnings": [
+  "A bit long: about 94 s - aim for ~90 s."
+ ]
+}

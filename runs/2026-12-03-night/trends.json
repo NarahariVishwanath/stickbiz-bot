@@ -1,0 +1,75 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 50,
+  "youtube": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "zomato ether enterprise ai launch",
+  "gukesh vs sindarov game 8",
+  "gg vs adkr",
+  "நரேந்திர மோடி",
+  "പ്രവാസി",
+  "jason holder",
+  "auction",
+  "al-shabab vs al-ettifaq",
+  "মোহাম্মদ সিরাজ",
+  "operation kabul"
+ ],
+ "top_news": [
+  "IEX incorporates wholly-owned subsidiary for mineral trading",
+  "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
+  "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
+  "V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities",
+  "US futures fall as investors await Nvidia CEO Huang's Senate hearing: Stock Market Live Updates",
+  "India bonds end higher as bulls step in before RBI policy decision",
+  "Why is Bitcoin crashing? 5 factors that sent the crypto giant into a tailspin",
+  "Navneet Education among 7 stocks hitting 52-week low; slipped up to 11% in a month",
+  "Rupee ends choppy day flat, all eyes turn to RBI policy outcome",
+  "From Covid-era cuts to inflation battles: RBI’s repo rate journey since 2020"
+ ],
+ "tags": [
+  "stock market news",
+  "share market hindi",
+  "repo rate",
+  "rbi policy",
+  "rbi mpc",
+  "sensex today",
+  "nifty today",
+  "market wrap",
+  "razorpay ipo",
+  "nvidia jensen huang",
+  "anthropic india",
+  "hinglish news",
+  "business news india",
+  "stickbiz brief"
+ ],
+ "why": {
+  "stock market news": "story tag, hype 16.0",
+  "share market hindi": "story tag, hype 7.0",
+  "repo rate": "story tag, hype 6.5",
+  "rbi policy": "story tag, hype 5.5",
+  "rbi mpc": "story tag, hype 4.5",
+  "sensex today": "story tag, hype 2.0",
+  "nifty today": "story tag, hype 2.0",
+  "market wrap": "story tag, hype 2.0",
+  "razorpay ipo": "story tag, hype 1.0",
+  "nvidia jensen huang": "story tag, hype 0.7",
+  "anthropic india": "story tag, hype 0.0",
+  "hinglish news": "story tag, hype 0.0",
+  "business news india": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#RepoRate",
+  "#RbiPolicy",
+  "#RbiMpc",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

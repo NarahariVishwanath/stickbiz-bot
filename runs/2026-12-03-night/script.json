@@ -1,0 +1,483 @@
+{
+ "title": "🏦 RBI Decision Tomorrow: 25 or 50 bps Hike? Market Falls 3 Days | StickBiz Brief | 03 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "storymap",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"
+ },
+ "date_label": "03 DEC 2026 · 9 PM",
+ "ticker": [
+  "Sensex and Nifty fall for a third day before RBI's policy decision",
+  "Most economists expect RBI to hike repo rate by 25 bps to 5.75%",
+  "Nvidia CEO under fire as US lawmakers probe chips reaching China",
+  "Razorpay files updated IPO papers with ₹2,700 crore fresh issue",
+  "Anthropic to open an applied AI lab in India by early 2027"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Slow and steady wins the race.",
+  "by": "Aesop",
+  "hi": "धीरे और लगातार चलने वाला ही रेस जीतता है।",
+  "by_hi": "ईसप"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Markets wait for RBI",
+   "broll": "hook",
+   "cap": "Kal subah 10 baje RBI ka bada faisla, aur market pehle hi gir raha hai! Kya 25 ya 50 bps hike aayegi?",
+   "tts": "कल सुबह दस बजे RBI का बड़ा फ़ैसला, और market पहले ही गिर रहा है! क्या पच्चीस या पचास bps hike आएगी?",
+   "beats": [
+    {
+     "head": [
+      "RBI DECISION",
+      "25 OR 50 BPS?"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "5.75%?",
+      "icon": "bank",
+      "tone": "down",
+      "label": "RBI REPO RATE DECISION",
+      "tape": "BIG STORY · RBI"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "rbi",
+   "tag": "RBI POLICY",
+   "headline": "Markets wait for RBI",
+   "broll": "stocks",
+   "cap": "Sensex aur Nifty teesre din bhi neeche close hue, RBI ke faisle se pehle. Zyada tar economists ko 25 bps hike se repo rate 5.75% hone ki ummeed hai. Kuch economists 50 bps hike bhi maan rahe hain. Faisla kal subah 10 baje aayega.",
+   "tts": "Sensex और Nifty तीसरे दिन भी नीचे close हुए, RBI के फ़ैसले से पहले। ज़्यादातर economists को पच्चीस bps hike से repo rate five point seven five percent होने की उम्मीद है। कुछ economists पचास bps hike भी मान रहे हैं। फ़ैसला कल सुबह दस बजे आएगा।",
+   "beats": [
+    {
+     "head": [
+      "3RD DAY",
+      "IN THE RED"
+     ],
+     "kicker": "Before the policy",
+     "tone": "down",
+     "note": "Investors stayed *cautious* and the benchmarks fell for a *third straight session.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "label": "SENSEX · NIFTY"
+       },
+       {
+        "icon": "bank",
+        "label": "RBI POLICY"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "25 BPS",
+      "HIKE EXPECTED"
+     ],
+     "kicker": "What most expect",
+     "tone": "neutral",
+     "note": "Most economists expect a *25 bps hike*, which would take the repo rate to *5.75%.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "up_arrow",
+      "value": "5.75%",
+      "tone": "neutral",
+      "label": "EXPECTED REPO RATE"
+     },
+     "at": "Zyada tar economists"
+    },
+    {
+     "head": [
+      "OR A BIGGER",
+      "50 BPS?"
+     ],
+     "kicker": "Friday, 10 am",
+     "tone": "down",
+     "note": "Some expect a bigger *50 bps hike*, and the decision comes on *Friday at 10 am.*",
+     "scene": {
+      "type": "clip",
+      "image": "rbi",
+      "label": "RBI DECISION · 10 AM",
+      "credit": "Photo: Sailko · CC BY 3.0"
+     },
+     "at": "Kuch economists"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex, Nifty slip for third day as banks drag ahead of RBI verdict",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-for-third-day-as-banks-drag-ahead-of-rbi-verdict/article71772949.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "RBI MPC meeting: Will Governor Sanjay Malhotra deliver 50 bps rate hike?",
+     "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-will-governor-sanjay-malhotra-deliver-50-bps-rate-hike-check-date-time-expectations-where-to-watch-11796290544164.html"
+    }
+   ]
+  },
+  {
+   "id": "nvidia",
+   "tag": "NVIDIA × US CONGRESS",
+   "headline": "Nvidia in the hot seat",
+   "broll": "stocks",
+   "cap": "Lawmakers ke mutabiq Nvidia CEO Jensen Huang ne maana ki kuch chips China pahunch gaye. Company ke lawyer ne kaha ki Alice Huang ne, jin par spy hone ka shak hai, Nvidia mein job maangi thi. Thursday ko Senate mein Huang ki pehli public hearing thi.",
+   "tts": "Lawmakers के मुताबिक़ Nvidia CEO Jensen Huang ने माना कि कुछ chips China पहुँच गए। Company के lawyer ने कहा कि Alice Huang ने, जिन पर spy होने का शक है, Nvidia में job माँगी थी। Thursday को Senate में Huang की पहली public hearing थी।",
+   "beats": [
+    {
+     "head": [
+      "CHIPS REACHED",
+      "CHINA?"
+     ],
+     "kicker": "Closed-door hearing",
+     "tone": "down",
+     "note": "Lawmakers say Huang now *agrees some chips* were *diverted to China.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "laptop",
+       "label": "NVIDIA CHIPS"
+      },
+      "to": {
+       "icon": "warning",
+       "label": "CHINA"
+      },
+      "chip": "DIVERTED"
+     }
+    },
+    {
+     "head": [
+      "A JOB",
+      "REQUEST"
+     ],
+     "kicker": "Lawyer's testimony",
+     "tone": "down",
+     "note": "The lawyer said *Alice Huang*, suspected of being a Chinese spy, *asked for a job* at Nvidia.",
+     "scene": {
+      "type": "clip",
+      "image": "huang",
+      "label": "JENSEN HUANG",
+      "credit": "Photo: Anders Eidesvik · CC BY 4.0"
+     },
+     "at": "Company ke lawyer"
+    },
+    {
+     "head": [
+      "FIRST PUBLIC",
+      "HEARING"
+     ],
+     "kicker": "US Senate",
+     "tone": "neutral",
+     "note": "Huang faced the *Senate Banking Committee* on Thursday in his *first public hearing.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "US SENATE"
+       },
+       {
+        "icon": "megaphone",
+        "label": "PUBLIC HEARING"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Thursday ko"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC",
+     "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+     "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+    },
+    {
+     "publisher": "BBC",
+     "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+     "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "What the closed-door Nvidia hearings have revealed",
+     "link": "https://economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms"
+    }
+   ]
+  },
+  {
+   "id": "razorpay",
+   "tag": "RAZORPAY IPO",
+   "headline": "Razorpay's IPO papers",
+   "broll": "stocks",
+   "cap": "Razorpay ne SEBI ke paas updated IPO papers file kiye, ₹2,700 crore ke fresh issue ke saath. Tiger Global aur founders samet purane investors 30.6 crore shares tak bechenge. FY26 mein revenue 17% badha aur loss ₹1,225 crore se ghatkar ₹392 crore hua.",
+   "tts": "Razorpay ने SEBI के पास updated IPO papers file किए, दो हज़ार सात सौ करोड़ रुपये के fresh issue के साथ। Tiger Global और founders समेत पुराने investo thirty point six crore rupees shares तक बेचेंगे। FY26 में revenue सत्रह percent बढ़ा और loss एक हज़ार दो सौ पच्चीस करोड़ रुपये से घटकर तीन सौ बानवे करोड़ रुपये हुआ।",
+   "beats": [
+    {
+     "head": [
+      "RAZORPAY'S",
+      "IPO STEP"
+     ],
+     "kicker": "Updated papers",
+     "tone": "up",
+     "note": "The fintech filed *updated IPO papers* with SEBI, with a *fresh issue* of new shares.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "credit_card",
+       "label": "RAZORPAY"
+      },
+      "to": {
+       "icon": "classical_building",
+       "label": "SEBI"
+      },
+      "chip": "₹2,700 CR"
+     }
+    },
+    {
+     "head": [
+      "INVESTORS",
+      "SELL SHARES"
+     ],
+     "kicker": "Offer for sale",
+     "tone": "neutral",
+     "note": "Existing investors and both founders will sell *up to 30.6 crore shares* in the *offer for sale.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "30.6 CR",
+      "tone": "neutral",
+      "label": "SHARES ON OFFER"
+     },
+     "at": "Tiger Global"
+    },
+    {
+     "head": [
+      "REVENUE UP",
+      "LOSS DOWN"
+     ],
+     "kicker": "Last financial year",
+     "tone": "up",
+     "note": "Revenue grew *17%* in FY26, while the net loss *narrowed* sharply.",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "LOSS FY25",
+       "value": "₹1,225 CR",
+       "tone": "down"
+      },
+      "right": {
+       "label": "LOSS FY26",
+       "value": "₹392 CR",
+       "tone": "up"
+      }
+     },
+     "at": "FY26 mein"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Razorpay files updated IPO papers with SEBI; proposes ₹2,700 crore fresh issue",
+     "link": "https://www.thehindubusinessline.com/markets/razorpay-files-updated-ipo-papers-with-sebi-proposes-2700-crore-fresh-issue/article71773822.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Razorpay files updated papers for IPO, Tiger Global, Ribbit, Mastercard among selling shareholders",
+     "link": "https://www.livemint.com/companies/razorpay-files-updated-papers-for-ipo-tiger-global-ribbit-mastercard-among-selling-shareholders-11796272504856.html"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+     "link": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/"
+    }
+   ]
+  },
+  {
+   "id": "anthropic",
+   "tag": "ANTHROPIC IN INDIA",
+   "headline": "Anthropic's India AI lab",
+   "broll": "stocks",
+   "cap": "Anthropic India mein applied frontier AI lab shuru karega, jo early 2027 mein chalu hoga. Chhoti team ke engineers government agencies aur non-profits ke saath kaam karenge. Focus citizen services, cyber defence aur healthcare par hoga.",
+   "tts": "Anthropic India में applied frontier AI lab शुरू करेगा, जो early दो हज़ार सत्ताईस में चालू होगा। छोटी team के engineers government agencies और non-profits के साथ काम करेंगे। Focus citizen services, cyber defence और healthcare पर होगा।",
+   "beats": [
+    {
+     "head": [
+      "AI LAB",
+      "COMING TO INDIA"
+     ],
+     "kicker": "Announced Thursday",
+     "tone": "up",
+     "note": "The *applied AI lab* is expected to be *up and running* in early 2027.",
+     "scene": {
+      "type": "clip",
+      "video": "ai_datacenter",
+      "label": "ANTHROPIC · EARLY 2027",
+      "credit": "Video: Pexels"
+     }
+    },
+    {
+     "head": [
+      "SMALL TEAM,",
+      "BIG PROJECTS"
+     ],
+     "kicker": "Who it works with",
+     "tone": "neutral",
+     "note": "A *small team* of local engineers will work with *government agencies* and non-profits.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "ENGINEERS"
+       },
+       {
+        "icon": "handshake",
+        "label": "GOVT & NON-PROFITS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Chhoti team"
+    },
+    {
+     "head": [
+      "WHERE AI",
+      "WILL HELP"
+     ],
+     "kicker": "Focus areas",
+     "tone": "up",
+     "note": "The aim is *citizen services*, *cyber defence* and healthcare.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "CITIZEN SERVICES"
+       },
+       {
+        "icon": "shield",
+        "label": "CYBER DEFENCE"
+       },
+       {
+        "icon": "pill",
+        "label": "HEALTHCARE"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Focus citizen"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
+     "link": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
+     "link": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Anthropic to open AI lab in India by early 2027, plans to work with government and local institutions",
+     "link": "https://www.livemint.com/companies/anthropic-to-open-ai-lab-in-india-by-early-2027-plans-to-work-with-government-and-local-institutions-11796302308172.html"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. धीरे और लगातार चलने वाला ही रेस जीतता है। ईसप.",
+   "tts": "आज का Thought of the Day. धीरे और लगातार चलने वाला ही रेस जीतता है। ईसप.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. RBI ka faisla kal, 25 bps hike ki ummeed. Nvidia par Congress ka dabav. Razorpay ka ₹2,700 crore IPO. Anthropic ka India AI lab. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "Quick recap. RBI का फ़ैसला कल, पच्चीस bps hike की उम्मीद। Nvidia पर Congress का दबाव। Razorpay का दो हज़ार सात सौ करोड़ रुपये IPO। Anthropic का India AI lab। यह सिर्फ़ information के लिए है, investment advice नहीं।",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "bank",
+        "text": "RBI decision Friday; 25 bps hike expected"
+       },
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "text": "Nvidia CEO grilled by US lawmakers"
+       },
+       {
+        "icon": "credit_card",
+        "text": "Razorpay IPO: ₹2,700 cr fresh issue"
+       },
+       {
+        "icon": "light_bulb",
+        "text": "Anthropic's India AI lab due early 2027"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}
