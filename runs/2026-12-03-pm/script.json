@@ -1,0 +1,546 @@
+{
+ "title": "🚨 Tata Steel Cancels ₹28,000 Cr APL Apollo Deal – Why? | StickBiz Brief | 03 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "storymap",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"
+ },
+ "date_label": "03 DEC 2026 · 4 PM",
+ "ticker": [
+  "Tata Steel cancels original ₹28,000 crore APL Apollo deal",
+  "RBI rate decision near; 25–50 bps hike expected",
+  "Jio and Accenture form $480 million AI venture",
+  "Flipkart names Rohit Bhagat as next CEO"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "A penny saved is a penny earned.",
+  "by": "Proverb",
+  "hi": "बचाया हुआ पैसा, कमाया हुआ पैसा है।",
+  "by_hi": "कहावत"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tata redoes APL deal",
+   "broll": "hook",
+   "cap": "₹28,000 crore ki deal achanak cancel! Tata Steel ne aakhir aisa kyun kiya?",
+   "tts": "अट्ठाईस हज़ार करोड़ रुपये की deal अचानक cancel! Tata Steel ने आख़िर ऐसा क्यों किया?",
+   "beats": [
+    {
+     "head": [
+      "₹28,000 CR DEAL",
+      "SUDDENLY OFF?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "₹28,000 CR",
+      "icon": "magnifying_glass_tilted_left",
+      "tone": "down",
+      "label": "TATA STEEL × APL APOLLO",
+      "tape": "BIG STORY · TATA × APL"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "tata",
+   "tag": "TATA STEEL × APL",
+   "headline": "Tata redoes APL deal",
+   "broll": "stocks",
+   "cap": "Tata Steel ne APL Apollo ke saath ₹28,000 crore ki original deal cancel kar di. Wajah: minority shareholders ka virodh. Ab Tata Steel ka stake zyada se zyada 42% tak ja sakta hai. CEO ne kaha ki plan ka strategic rationale wahi hai.",
+   "tts": "Tata Steel ने APL Apollo के साथ अट्ठाईस हज़ार करोड़ रुपये की original deal cancel कर दी. वजह: minority shareholders का विरोध. अब Tata Steel का stake ज़्यादा से ज़्यादा बयालीस percent तक जा सकता है. CEO ने कहा कि plan का strategic rationale वही है.",
+   "beats": [
+    {
+     "head": [
+      "DEAL",
+      "CANCELLED"
+     ],
+     "kicker": "Tata Steel × APL Apollo",
+     "tone": "down",
+     "note": "Tata Steel ended *two agreements* to move its tubes and colour-coated steel units into APL Apollo.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "TATA STEEL UNITS"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "APL APOLLO"
+      },
+      "chip": "₹28,000 CR"
+     }
+    },
+    {
+     "head": [
+      "WHY?",
+      "SHAREHOLDER PUSHBACK"
+     ],
+     "kicker": "The reason",
+     "tone": "neutral",
+     "note": "Small investors of APL Apollo *pushed back* on the original structure, so Tata Steel *reworked the deal.*",
+     "scene": {
+      "type": "clip",
+      "image": "tata_steel",
+      "label": "TATA STEEL",
+      "credit": "Photo: Kharbaan Ghaltaan · CC BY 4.0"
+     },
+     "at": "Wajah"
+    },
+    {
+     "head": [
+      "NEW CAP:",
+      "ABOUT 42%"
+     ],
+     "kicker": "Revised stake",
+     "tone": "neutral",
+     "note": "If all eligible shareholders join the *open offer*, Tata Steel's stake could reach *about 42%.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "bar_chart",
+      "value": "42%",
+      "tone": "neutral",
+      "label": "MAX TATA STAKE IN APL"
+     },
+     "at": "Ab Tata"
+    },
+    {
+     "head": [
+      "PLAN",
+      "UNCHANGED"
+     ],
+     "kicker": "Management says",
+     "tone": "up",
+     "note": "The CEO says the *strategic reason* for buying into APL Apollo is *still the same.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "handshake",
+        "label": "TATA STEEL"
+       },
+       {
+        "icon": "check_mark_button",
+        "label": "SAME PLAN"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "CEO ne"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal",
+     "link": "https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Tata Steel to retain high-margin businesses in revised APL Apollo deal",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-to-retain-high-margin-businesses-in-revised-apl-apollo-deal/articleshow/136396382.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Tata Steel says leverage to stay below 2.5x after revised APL Apollo deal",
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/tata-steel-says-leverage-to-stay-below-25x-after-revised-apl-apollo-deal-shares-slip/article71771981.ece"
+    }
+   ]
+  },
+  {
+   "id": "rbi",
+   "tag": "RBI POLICY",
+   "headline": "RBI rate call this week",
+   "broll": "stocks",
+   "cap": "RBI jaldi hi apna rate decision announce karega. Economists ko repo rate mein 25 se 50 bps hike ki ummeed hai. Abhi repo rate 5.50% hai, jo October ke hike ke baad aaya. Yeh lagataar doosra hike ho sakta hai.",
+   "tts": "RBI जल्दी ही अपना rate decision announce करेगा. Economists को repo rate में पच्चीस से पचास bps hike की उम्मीद है. अभी repo rate five point five zero percent है, जो October के hike के बाद आया. यह लगातार दूसरा hike हो सकता है.",
+   "beats": [
+    {
+     "head": [
+      "RBI DECISION",
+      "IS NEAR"
+     ],
+     "kicker": "Rate watch",
+     "tone": "neutral",
+     "note": "The *Monetary Policy Committee* meets for three days, and the *rate decision* follows.",
+     "scene": {
+      "type": "clip",
+      "image": "rbi",
+      "label": "RBI, MUMBAI",
+      "credit": "Photo: Sailko · CC BY 3.0"
+     }
+    },
+    {
+     "head": [
+      "25 OR 50",
+      "BPS HIKE?"
+     ],
+     "kicker": "What experts expect",
+     "tone": "down",
+     "note": "Economists expect the repo rate to go up by *25 to 50 bps* because of *inflation.*",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_increasing",
+      "left": {
+       "label": "SMALLER HIKE",
+       "value": "25 BPS",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "BIGGER HIKE",
+       "value": "50 BPS",
+       "tone": "down"
+      }
+     },
+     "at": "Economists ko"
+    },
+    {
+     "head": [
+      "REPO RATE",
+      "NOW 5.50%"
+     ],
+     "kicker": "Where it stands",
+     "tone": "neutral",
+     "note": "The repo rate was *raised in October* to 5.50%, and rate hikes can make loans costlier.",
+     "scene": {
+      "type": "bignum",
+      "icon": "bank",
+      "value": "5.50%",
+      "tone": "neutral",
+      "label": "CURRENT REPO RATE"
+     },
+     "at": "Abhi repo"
+    },
+    {
+     "head": [
+      "SECOND HIKE",
+      "IN A ROW?"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "A hike now would be the *second in a row* as RBI fights *rising inflation.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "fire",
+        "label": "INFLATION"
+       },
+       {
+        "icon": "up_arrow",
+        "label": "RATE HIKE"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Yeh lagataar"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "RBI likely to raise interest rates for second straight meeting as inflation pressures mount",
+     "link": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-likely-to-raise-interest-rates-for-second-straight-meeting-as-inflation-pressures-mount/articleshow/136401009.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "RBI MPC meeting: Market expects up to 50 bps rate hike",
+     "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-market-expects-up-to-50-bps-rate-hike-experts-unveil-this-investment-strategy-15-stocks-to-buy-11796281662539.html"
+    }
+   ]
+  },
+  {
+   "id": "jio",
+   "tag": "JIO × ACCENTURE",
+   "headline": "Jio, Accenture AI venture",
+   "broll": "stocks",
+   "cap": "Jio Platforms aur Accenture ne $480 million ka naya AI venture banaya hai. Dono companies $240 million lagayengi. Yeh venture US aur Europe ke businesses ko AI products bechega. Operations 2027 mein shuru hone ki ummeed hai.",
+   "tts": "Jio Platforms और Accenture ने चार सौ अस्सी million डॉलर का नया AI venture बनाया है. दोनों companies दो सौ चालीस million डॉलर लगाएंगी. यह venture US और Europe के businesses को AI products बेचेगा. Operations दो हज़ार सत्ताईस में शुरू होने की उम्मीद है.",
+   "beats": [
+    {
+     "head": [
+      "JIO + ACCENTURE",
+      "AI VENTURE"
+     ],
+     "kicker": "New partnership",
+     "tone": "up",
+     "note": "The two will build a *joint company* making AI products for *big businesses.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "mobile_phone",
+       "label": "JIO PLATFORMS"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "ACCENTURE"
+      },
+      "chip": "$480 MILLION"
+     }
+    },
+    {
+     "head": [
+      "$240 MILLION",
+      "EACH"
+     ],
+     "kicker": "Equal partners",
+     "tone": "neutral",
+     "note": "Both put in *$240 million* as starting money and own *equal shares.*",
+     "scene": {
+      "type": "compare",
+      "icon": "money_bag",
+      "left": {
+       "label": "JIO",
+       "value": "$240 MILLION",
+       "tone": "up"
+      },
+      "right": {
+       "label": "ACCENTURE",
+       "value": "$240 MILLION",
+       "tone": "up"
+      }
+     },
+     "at": "Dono companies"
+    },
+    {
+     "head": [
+      "TARGET:",
+      "US + EUROPE"
+     ],
+     "kicker": "First customers",
+     "tone": "up",
+     "note": "Products will be *tested inside Reliance* businesses first, then sold to *global customers.*",
+     "scene": {
+      "type": "clip",
+      "video": "ai_datacenter",
+      "label": "AI PRODUCTS FOR ENTERPRISES",
+      "credit": "Video: Pexels"
+     },
+     "at": "Yeh venture"
+    },
+    {
+     "head": [
+      "STARTS",
+      "IN 2027"
+     ],
+     "kicker": "Timeline",
+     "tone": "neutral",
+     "note": "The venture is expected to *begin operations* in *mid-to-late 2027.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "2027",
+      "tone": "neutral",
+      "label": "OPERATIONS EXPECTED"
+     },
+     "at": "Operations 2027"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Jio takes first step towards global expansion with $480 mn Accenture venture",
+     "link": "https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Jio Partners Accenture To Expand Into Enterprise AI Business",
+     "link": "https://inc42.com/buzz/jio-partners-accenture-to-expand-into-enterprise-ai-business/"
+    }
+   ]
+  },
+  {
+   "id": "flipkart",
+   "tag": "FLIPKART CEO",
+   "headline": "Flipkart picks new CEO",
+   "broll": "stocks",
+   "cap": "Flipkart ne Rohit Bhagat ko naya Executive Chair aur CEO chuna hai. Woh late February 2027 mein kaam sambhalenge. Kalyan Krishnamurthy ka aakhri din 4 December hai. Is beech Balaji Thiagarajan company ko lead karenge.",
+   "tts": "Flipkart ने Rohit Bhagat को नया Executive Chair और CEO चुना है. वह late February दो हज़ार सत्ताईस में काम संभालेंगे. Kalyan Krishnamurthy का आख़िरी दिन चार December है. इस बीच Balaji Thiagarajan company को lead करेंगे.",
+   "beats": [
+    {
+     "head": [
+      "NEW BOSS",
+      "AT FLIPKART"
+     ],
+     "kicker": "Leadership change",
+     "tone": "neutral",
+     "note": "Rohit Bhagat, who chairs the *PhonePe board*, becomes *Executive Chair and CEO.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "briefcase",
+       "label": "ROHIT BHAGAT"
+      },
+      "to": {
+       "icon": "crown",
+       "label": "FLIPKART CEO"
+      },
+      "chip": "NEW CEO"
+     }
+    },
+    {
+     "head": [
+      "STARTS",
+      "LATE FEB 2027"
+     ],
+     "kicker": "When",
+     "tone": "neutral",
+     "note": "He *takes charge* in late February 2027, *succeeding* Kalyan Krishnamurthy.",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "FEB 2027",
+      "tone": "neutral",
+      "label": "BHAGAT TAKES CHARGE"
+     },
+     "at": "Woh late"
+    },
+    {
+     "head": [
+      "LAST DAY:",
+      "4 DECEMBER"
+     ],
+     "kicker": "Outgoing CEO",
+     "tone": "down",
+     "note": "Krishnamurthy led Flipkart for *about ten years* and his *last day* is 4 December.",
+     "scene": {
+      "type": "bignum",
+      "icon": "hourglass_done",
+      "value": "4 DEC",
+      "tone": "down",
+      "label": "KRISHNAMURTHY'S LAST DAY"
+     },
+     "at": "Kalyan Krishnamurthy"
+    },
+    {
+     "head": [
+      "INTERIM",
+      "LEADER"
+     ],
+     "kicker": "Until Bhagat joins",
+     "tone": "neutral",
+     "note": "Balaji Thiagarajan *leads the company* in between, with *support from the board.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "gear",
+        "label": "BALAJI THIAGARAJAN"
+       },
+       {
+        "icon": "crown",
+        "label": "BHAGAT, FEB 2027"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Is beech"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Flipkart appoints Rohit Bhagat as Executive Chair and CEO",
+     "link": "https://www.thehindubusinessline.com/companies/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo/article71772069.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Who is Rohit Bhagat? Flipkart names new CEO to succeed Kalyan Krishnamurthy",
+     "link": "https://www.livemint.com/companies/people/who-is-rohit-bhagat-flipkart-names-new-ceo-to-succeed-kalyan-krishnamurthy-enormous-opportunity-ahead-11796275707103.html"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Flipkart Picks PhonePe Chair Rohit Bhagat To Succeed Kalyan Krishnamurthy",
+     "link": "https://inc42.com/buzz/flipkart-picks-phonepe-chair-rohit-bhagat-to-succeed-kalyan-krishnamurthy/"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. बचाया हुआ पैसा, कमाया हुआ पैसा है। कहावत.",
+   "tts": "आज का Thought of the Day. बचाया हुआ पैसा, कमाया हुआ पैसा है। कहावत.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Tata Steel ki ₹28,000 crore ki deal ho gayi cancel. RBI se 25 se 50 bps hike ki ummeed hai. Jio aur Accenture ka naya $480 million ka venture hai. Flipkart ko mila naya CEO. Yeh sirf information ke liye hai, investment advice nahi.",
+   "tts": "Quick recap. Tata Steel की अट्ठाईस हज़ार करोड़ रुपये की deal हो गई cancel. RBI से पच्चीस से पचास bps hike की उम्मीद है. Jio और Accenture का नया चार सौ अस्सी million डॉलर का venture है. Flipkart को मिला नया CEO. यह सिर्फ़ information के लिए है, investment advice नहीं।",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "factory",
+        "text": "Tata Steel scraps ₹28,000 cr APL deal"
+       },
+       {
+        "icon": "bank",
+        "text": "RBI: 25–50 bps hike expected"
+       },
+       {
+        "icon": "handshake",
+        "text": "Jio–Accenture AI venture: $480 million"
+       },
+       {
+        "icon": "crown",
+        "text": "Rohit Bhagat to be Flipkart CEO"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "box office collection ramayana movie",
+  "georgia redmayne",
+  "bitcoin price",
+  "trinity netflix series",
+  "rajya sabha seats",
+  "bitcoin",
+  "शेफाली वर्मा",
+  "btc",
+  "রাজ্যসভা",
+  "ಸಾಲ"
+ ],
+ "top_news": [
+  "Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+  "Gold and silver prices stabilise in India after record crashes",
+  "Who is Rohit Bhagat? New Flipkart CEO; Former Meesho and PhonePe board member",
+  "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
+  "Lakshmi Venu urges Madras HC to restrain her father Venu Srinivasan from alienating ₹1,000 crore worth properties",
+  "Bank Nifty falls for third day, trades below 63,300; PSU banks lead losses: What lies ahead?",
+  "Stocks up for sixth day, but Nvidia and Fed concerns temper mood",
+  "Crypto prices sink as US tech companies sound quantum-security alarm",
+  "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
+  "Razorpay IPO: Tiger, Ribbit, Matrix, GIC among investors selling shares; founders to offload 60 lakh shares each"
+ ],
+ "tags": [
+  "share market news",
+  "repo rate",
+  "flipkart ceo",
+  "rbi policy",
+  "rbi mpc",
+  "jio platforms",
+  "tata steel",
+  "apl apollo",
+  "accenture",
+  "rohit bhagat",
+  "business news india",
+  "hinglish news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "share market news": "story tag, hype 4.5",
+  "repo rate": "story tag, hype 2.5",
+  "flipkart ceo": "story tag, hype 2.0",
+  "rbi policy": "story tag, hype 1.5",
+  "rbi mpc": "story tag, hype 1.5",
+  "jio platforms": "story tag, hype 1.5",
+  "tata steel": "story tag, hype 1.0",
+  "apl apollo": "story tag, hype 1.0",
+  "accenture": "story tag, hype 1.0",
+  "rohit bhagat": "story tag, hype 1.0",
+  "business news india": "story tag, hype 1.0",
+  "hinglish news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#RepoRate",
+  "#FlipkartCeo",
+  "#RbiPolicy",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
