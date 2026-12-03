@@ -1,19 +1,19 @@
-❌ CHECKS FAILED 4 PM Short ready to review
+✅ 4 PM Short ready to review
 
-HOOK: ₹28,000 crore ki deal achanak cancel! Tata Steel ne aakhir aisa kyun kiya?
+HOOK: Nvidia ke CEO Jensen Huang aaj Senate ke saamne! Chip smuggling par woh kya bolenge?
 
-▶ Tata redoes APL deal (3 sources)
-Tata Steel ne APL Apollo ke saath ₹28,000 crore ki original deal cancel kar di. Wajah: minority shareholders ka virodh. Ab Tata Steel ka stake zyada se zyada 42% tak ja sakta hai. CEO ne kaha ki plan ka strategic rationale wahi hai.
+▶ Huang faces Senate panel (3 sources)
+Nvidia ke CEO Jensen Huang aaj Senate Banking Committee ke saamne aayenge. Closed-door testimony mein unhone maana ki China mein chip smuggling ki reports dekhi hain. Megaspeed customer par US ki jaanch chal rahi hai.
 
-▶ RBI rate call this week (2 sources)
-RBI jaldi hi apna rate decision announce karega. Economists ko repo rate mein 25 se 50 bps hike ki ummeed hai. Abhi repo rate 5.50% hai, jo October ke hike ke baad aaya. Yeh lagataar doosra hike ho sakta hai.
+▶ Big tech urges safer encryption (2 sources)
+OpenAI, Anthropic, Microsoft aur Google ne encryption upgrade karne ki apeal ki hai. NSA ke mutabik AI ki nayi discoveries se cryptography ko khatra ho sakta hai. Lekin experts ke mutabik abhi current encryption ko turant khatra nahi hai.
 
-▶ Jio, Accenture AI venture (2 sources)
-Jio Platforms aur Accenture ne $480 million ka naya AI venture banaya hai. Dono companies $240 million lagayengi. Yeh venture US aur Europe ke businesses ko AI products bechega. Operations 2027 mein shuru hone ki ummeed hai.
+▶ TVS family asked to mediate (2 sources)
+TVS family ke asset dispute par Madras High Court ne retired judge se mediation ka suggestion diya. Koi interim order nahi aaya, aur agli hearing 10 December ko hai. Lakshmi Venu ko TVS Motor ke ₹530 crore ke acquisition par objection hai.
 
-▶ Flipkart picks new CEO (3 sources)
-Flipkart ne Rohit Bhagat ko naya Executive Chair aur CEO chuna hai. Woh late February 2027 mein kaam sambhalenge. Kalyan Krishnamurthy ka aakhri din 4 December hai. Is beech Balaji Thiagarajan company ko lead karenge.
+▶ Gold eyes the US Fed (2 sources)
+Gold ki nazar ab US Federal Reserve par hai. Market ko 25 bps hike ki ummeed hai, jo already price ho chuki hai. Mazboot dollar aur badhti bond yields gold par pressure daal rahi hain.
 
-TITLE: 🚨 Tata Steel Cancels ₹28,000 Cr APL Apollo Deal – Why?
+TITLE: 🚨 Nvidia CEO Jensen Huang Faces US Senate – Chip Smuggling Row
 
 Reply OK / SKIP / your changes on the review page.

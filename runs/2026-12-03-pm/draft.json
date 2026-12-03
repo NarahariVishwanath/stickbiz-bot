@@ -1,142 +1,129 @@
 {
   "hook": {
-    "cap": "₹28,000 crore ki deal achanak cancel! Tata Steel ne aakhir aisa kyun kiya?",
-    "voice": "₹28,000 crore की deal अचानक cancel! Tata Steel ने आख़िर ऐसा क्यों किया?",
-    "head": ["₹28,000 CR DEAL", "SUDDENLY OFF?"],
+    "cap": "Nvidia ke CEO Jensen Huang aaj Senate ke saamne! Chip smuggling par woh kya bolenge?",
+    "voice": "Nvidia के CEO Jensen Huang आज Senate के सामने! Chip smuggling पर वह क्या बोलेंगे?",
+    "head": ["NVIDIA CEO", "IN THE SENATE"],
     "kicker": "Today's big story",
-    "scene": {"type": "hook", "value": "₹28,000 CR", "icon": "magnifying_glass_tilted_left", "tone": "down", "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}
+    "scene": {"type": "hook", "value": "SENATE", "icon": "magnifying_glass_tilted_left", "tone": "down", "label": "NVIDIA CEO × US SENATE", "tape": "BIG STORY · NVIDIA"}
   },
   "stories": [
     {
-      "id": "tata",
-      "tag": "TATA STEEL × APL",
-      "headline": "Tata redoes APL deal",
-      "cap": "Tata Steel ne APL Apollo ke saath ₹28,000 crore ki original deal cancel kar di. Wajah: minority shareholders ka virodh. Ab Tata Steel ka stake zyada se zyada 42% tak ja sakta hai. CEO ne kaha ki plan ka strategic rationale wahi hai.",
-      "voice": "Tata Steel ने APL Apollo के साथ ₹28,000 crore की original deal cancel कर दी. वजह: minority shareholders का विरोध. अब Tata Steel का stake ज़्यादा से ज़्यादा 42% तक जा सकता है. CEO ने कहा कि plan का strategic rationale वही है.",
+      "id": "nvidia",
+      "tag": "NVIDIA × SENATE",
+      "headline": "Huang faces Senate panel",
+      "cap": "Nvidia ke CEO Jensen Huang aaj Senate Banking Committee ke saamne aayenge. Closed-door testimony mein unhone maana ki China mein chip smuggling ki reports dekhi hain. Megaspeed customer par US ki jaanch chal rahi hai.",
+      "voice": "Nvidia के CEO Jensen Huang आज Senate Banking Committee के सामने आएंगे. Closed-door testimony में उन्होंने माना कि China में chip smuggling की reports देखी हैं. Megaspeed customer पर US की जाँच चल रही है.",
       "beats": [
-        {"at": null, "head": ["DEAL", "CANCELLED"], "kicker": "Tata Steel × APL Apollo", "tone": "down",
-         "note": "Tata Steel ended *two agreements* to move its tubes and colour-coated steel units into APL Apollo.",
-         "scene": {"type": "flow", "from": {"icon": "factory", "label": "TATA STEEL UNITS"}, "to": {"icon": "office_building", "label": "APL APOLLO"}, "chip": "₹28,000 CR"}},
-        {"at": "Wajah", "head": ["WHY?", "SHAREHOLDER PUSHBACK"], "kicker": "The reason", "tone": "neutral",
-         "note": "Small investors of APL Apollo *pushed back* on the original structure, so Tata Steel *reworked the deal.*",
-         "scene": {"type": "clip", "image": "tata_steel", "label": "TATA STEEL"}},
-        {"at": "Ab Tata", "head": ["NEW CAP:", "ABOUT 42%"], "kicker": "Revised stake", "tone": "neutral",
-         "note": "If all eligible shareholders join the *open offer*, Tata Steel's stake could reach *about 42%.*",
-         "scene": {"type": "bignum", "icon": "bar_chart", "value": "42%", "tone": "neutral", "label": "MAX TATA STAKE IN APL"}},
-        {"at": "CEO ne", "head": ["PLAN", "UNCHANGED"], "kicker": "Management says", "tone": "up",
-         "note": "The CEO says the *strategic reason* for buying into APL Apollo is *still the same.*",
-         "scene": {"type": "icons", "items": [{"icon": "handshake", "label": "TATA STEEL"}, {"icon": "check_mark_button", "label": "SAME PLAN"}], "arrows": true}}
+        {"at": null, "head": ["HUANG IN", "THE HOT SEAT"], "kicker": "Nvidia CEO", "tone": "down",
+         "note": "The Nvidia CEO faces the *Senate Banking Committee* today over *chip exports to China.*",
+         "scene": {"type": "clip", "image": "huang", "label": "JENSEN HUANG, NVIDIA"}},
+        {"at": "Closed-door testimony", "head": ["SMUGGLING", "REPORTS SEEN"], "kicker": "Earlier testimony", "tone": "down",
+         "note": "In closed-door questioning he said he had *seen reports* of AI chips being *smuggled into China.*",
+         "scene": {"type": "icons", "items": [{"icon": "package", "label": "AI CHIPS"}, {"icon": "warning", "label": "SMUGGLING"}], "arrows": true}},
+        {"at": "Megaspeed customer", "head": ["MEGASPEED", "UNDER PROBE"], "kicker": "The customer", "tone": "neutral",
+         "note": "Megaspeed, a *Singapore-based customer*, is at the centre of an *ongoing US probe.*",
+         "scene": {"type": "flow", "from": {"icon": "office_building", "label": "NVIDIA"}, "to": {"icon": "magnifying_glass_tilted_left", "label": "MEGASPEED"}, "chip": "US PROBE"}}
       ],
       "sources": [
-        {"publisher": "Mint", "title": "Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal", "link": "https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html"},
-        {"publisher": "Economic Times", "title": "Tata Steel to retain high-margin businesses in revised APL Apollo deal", "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-to-retain-high-margin-businesses-in-revised-apl-apollo-deal/articleshow/136396382.cms"},
-        {"publisher": "Hindu BusinessLine", "title": "Tata Steel says leverage to stay below 2.5x after revised APL Apollo deal", "link": "https://www.thehindubusinessline.com/markets/stock-markets/tata-steel-says-leverage-to-stay-below-25x-after-revised-apl-apollo-deal-shares-slip/article71771981.ece"}
+        {"publisher": "CNBC", "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks", "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"},
+        {"publisher": "Mint", "title": "Nvidia share price slips 3%: What CEO Jensen Huang said about chips diverted to China?", "link": "https://www.livemint.com/market/stock-market-news/nvidia-share-price-slips-3-what-ceo-jensen-huang-said-about-chips-diverted-to-china-11796262260070.html"},
+        {"publisher": "Yahoo Finance", "title": "Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing", "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"}
       ],
-      "summary": {"emoji": "🏭", "line": "Tata Steel cancelled the original ₹28,000 crore APL Apollo transfer after minority pushback; its stake could reach about 42%."}
+      "summary": {"emoji": "🏛️", "line": "Nvidia CEO Jensen Huang appears before the US Senate Banking Committee today after saying he had seen reports of AI chips smuggled into China."}
     },
     {
-      "id": "rbi",
-      "tag": "RBI POLICY",
-      "headline": "RBI rate call this week",
-      "cap": "RBI jaldi hi apna rate decision announce karega. Economists ko repo rate mein 25 se 50 bps hike ki ummeed hai. Abhi repo rate 5.50% hai, jo October ke hike ke baad aaya. Yeh lagataar doosra hike ho sakta hai.",
-      "voice": "RBI जल्दी ही अपना rate decision announce करेगा. Economists को repo rate में 25 से 50 bps hike की उम्मीद है. अभी repo rate 5.50% है, जो October के hike के बाद आया. यह लगातार दूसरा hike हो सकता है.",
+      "id": "crypto",
+      "tag": "AI × ENCRYPTION",
+      "headline": "Big tech urges safer encryption",
+      "cap": "OpenAI, Anthropic, Microsoft aur Google ne encryption upgrade karne ki apeal ki hai. NSA ke mutabik AI ki nayi discoveries se cryptography ko khatra ho sakta hai. Lekin experts ke mutabik abhi current encryption ko turant khatra nahi hai.",
+      "voice": "OpenAI, Anthropic, Microsoft और Google ने encryption upgrade करने की अपील की है. NSA के मुताबिक AI की नई discoveries से cryptography को ख़तरा हो सकता है. लेकिन experts के मुताबिक अभी current encryption को तुरंत ख़तरा नहीं है.",
       "beats": [
-        {"at": null, "head": ["RBI DECISION", "IS NEAR"], "kicker": "Rate watch", "tone": "neutral",
-         "note": "The *Monetary Policy Committee* meets for three days, and the *rate decision* follows.",
-         "scene": {"type": "clip", "image": "rbi", "label": "RBI, MUMBAI"}},
-        {"at": "Economists ko", "head": ["25 OR 50", "BPS HIKE?"], "kicker": "What experts expect", "tone": "down",
-         "note": "Economists expect the repo rate to go up by *25 to 50 bps* because of *inflation.*",
-         "scene": {"type": "compare", "icon": "chart_increasing", "left": {"label": "SMALLER HIKE", "value": "25 BPS", "tone": "neutral"}, "right": {"label": "BIGGER HIKE", "value": "50 BPS", "tone": "down"}}},
-        {"at": "Abhi repo", "head": ["REPO RATE", "NOW 5.50%"], "kicker": "Where it stands", "tone": "neutral",
-         "note": "The repo rate was *raised in October* to 5.50%, and rate hikes can make loans costlier.",
-         "scene": {"type": "bignum", "icon": "bank", "value": "5.50%", "tone": "neutral", "label": "CURRENT REPO RATE"}},
-        {"at": "Yeh lagataar", "head": ["SECOND HIKE", "IN A ROW?"], "kicker": "Why it matters", "tone": "down",
-         "note": "A hike now would be the *second in a row* as RBI fights *rising inflation.*",
-         "scene": {"type": "icons", "items": [{"icon": "fire", "label": "INFLATION"}, {"icon": "up_arrow", "label": "RATE HIKE"}], "arrows": true}}
+        {"at": null, "head": ["BIG TECH'S", "URGENT CALL"], "kicker": "Security warning", "tone": "down",
+         "note": "These firms want organisations to *upgrade encryption*, the tech that keeps *data safe and private.*",
+         "scene": {"type": "icons", "items": [{"icon": "locked", "label": "ENCRYPTION"}, {"icon": "up_arrow", "label": "UPGRADE NOW"}], "arrows": true}},
+        {"at": "NSA ke", "head": ["AI VS", "CRYPTOGRAPHY"], "kicker": "Why the alarm", "tone": "down",
+         "note": "The US NSA says unspecified *AI discoveries* pose a *significant threat* to cryptographic systems.",
+         "scene": {"type": "clip", "video": "ai_datacenter", "label": "AI MODELS"}},
+        {"at": "Lekin experts", "head": ["NO PANIC", "YET"], "kicker": "The other side", "tone": "up",
+         "note": "Experts say the new advances *do not threaten* today's systems *right now*, and Anthropic agrees.",
+         "scene": {"type": "icons", "items": [{"icon": "shield", "label": "TODAY'S SYSTEMS"}, {"icon": "check_mark_button", "label": "NO IMMEDIATE RISK"}], "arrows": true}}
       ],
       "sources": [
-        {"publisher": "Economic Times", "title": "RBI likely to raise interest rates for second straight meeting as inflation pressures mount", "link": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-likely-to-raise-interest-rates-for-second-straight-meeting-as-inflation-pressures-mount/articleshow/136401009.cms"},
-        {"publisher": "Mint", "title": "RBI MPC meeting: Market expects up to 50 bps rate hike", "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-market-expects-up-to-50-bps-rate-hike-experts-unveil-this-investment-strategy-15-stocks-to-buy-11796281662539.html"}
+        {"publisher": "BBC", "title": "Tech companies issue urgent call for advanced security over AI threat", "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"},
+        {"publisher": "Engadget", "title": "Tech giants advise shift to new encryption methods over impending AI threat", "link": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/"}
       ],
-      "summary": {"emoji": "🏦", "line": "RBI is set to announce its rate decision; economists expect a 25 to 50 bps hike from the current 5.50% repo rate."}
+      "summary": {"emoji": "🔐", "line": "OpenAI, Anthropic, Microsoft and Google urge a move to stronger encryption after an NSA warning, though experts see no immediate threat."}
     },
     {
-      "id": "jio",
-      "tag": "JIO × ACCENTURE",
-      "headline": "Jio, Accenture AI venture",
-      "cap": "Jio Platforms aur Accenture ne $480 million ka naya AI venture banaya hai. Dono companies $240 million lagayengi. Yeh venture US aur Europe ke businesses ko AI products bechega. Operations 2027 mein shuru hone ki ummeed hai.",
-      "voice": "Jio Platforms और Accenture ने $480 million का नया AI venture बनाया है. दोनों companies $240 million लगाएंगी. यह venture US और Europe के businesses को AI products बेचेगा. Operations 2027 में शुरू होने की उम्मीद है.",
+      "id": "tvs",
+      "tag": "TVS FAMILY DISPUTE",
+      "headline": "TVS family asked to mediate",
+      "cap": "TVS family ke asset dispute par Madras High Court ne retired judge se mediation ka suggestion diya. Koi interim order nahi aaya, aur agli hearing 10 December ko hai. Lakshmi Venu ko TVS Motor ke ₹530 crore ke acquisition par objection hai.",
+      "voice": "TVS family के asset dispute पर Madras High Court ने retired judge से mediation का सुझाव दिया. कोई interim order नहीं आया, और अगली सुनवाई 10 December को है. Lakshmi Venu को TVS Motor के ₹530 crore के acquisition पर आपत्ति है.",
       "beats": [
-        {"at": null, "head": ["JIO + ACCENTURE", "AI VENTURE"], "kicker": "New partnership", "tone": "up",
-         "note": "The two will build a *joint company* making AI products for *big businesses.*",
-         "scene": {"type": "flow", "from": {"icon": "mobile_phone", "label": "JIO PLATFORMS"}, "to": {"icon": "office_building", "label": "ACCENTURE"}, "chip": "$480 MILLION"}},
-        {"at": "Dono companies", "head": ["$240 MILLION", "EACH"], "kicker": "Equal partners", "tone": "neutral",
-         "note": "Both put in *$240 million* as starting money and own *equal shares.*",
-         "scene": {"type": "compare", "icon": "money_bag", "left": {"label": "JIO", "value": "$240 MILLION", "tone": "up"}, "right": {"label": "ACCENTURE", "value": "$240 MILLION", "tone": "up"}}},
-        {"at": "Yeh venture", "head": ["TARGET:", "US + EUROPE"], "kicker": "First customers", "tone": "up",
-         "note": "Products will be *tested inside Reliance* businesses first, then sold to *global customers.*",
-         "scene": {"type": "clip", "video": "ai_datacenter", "label": "AI PRODUCTS FOR ENTERPRISES"}},
-        {"at": "Operations 2027", "head": ["STARTS", "IN 2027"], "kicker": "Timeline", "tone": "neutral",
-         "note": "The venture is expected to *begin operations* in *mid-to-late 2027.*",
-         "scene": {"type": "bignum", "icon": "calendar", "value": "2027", "tone": "neutral", "label": "OPERATIONS EXPECTED"}}
+        {"at": null, "head": ["TVS FAMILY", "FEUD IN COURT"], "kicker": "Madras High Court", "tone": "neutral",
+         "note": "The court wants the family to try *mediation* with a *retired judge* instead of a long fight.",
+         "scene": {"type": "icons", "items": [{"icon": "balance_scale", "label": "MADRAS HC"}, {"icon": "handshake", "label": "MEDIATION"}], "arrows": true}},
+        {"at": "Koi interim", "head": ["NEXT HEARING", "10 DECEMBER"], "kicker": "What happens next", "tone": "neutral",
+         "note": "The court gave *no interim order* and *listed the case* again for 10 December.",
+         "scene": {"type": "bignum", "icon": "calendar", "value": "10 DEC", "tone": "neutral", "label": "NEXT HEARING"}},
+        {"at": "Lakshmi Venu", "head": ["₹530 CR", "DEAL OBJECTION"], "kicker": "The sticking point", "tone": "down",
+         "note": "Her side fears the *TVS Motor acquisition* could affect *assets that are in dispute.*",
+         "scene": {"type": "flow", "from": {"icon": "office_building", "label": "TVS MOTOR"}, "to": {"icon": "briefcase", "label": "STPL TRADING"}, "chip": "₹530 CR"}}
       ],
       "sources": [
-        {"publisher": "Mint", "title": "Jio takes first step towards global expansion with $480 mn Accenture venture", "link": "https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html"},
-        {"publisher": "Inc42", "title": "Jio Partners Accenture To Expand Into Enterprise AI Business", "link": "https://inc42.com/buzz/jio-partners-accenture-to-expand-into-enterprise-ai-business/"}
+        {"publisher": "Mint", "title": "Madras HC proposes mediation in Lakshmi Venu's bid to split TVS assets", "link": "https://www.livemint.com/companies/madras-hc-proposes-mediation-in-lakshmi-venus-bid-to-split-tvs-assets-11796282437086.html"},
+        {"publisher": "Hindu BusinessLine", "title": "TVS asset dispute case: Madras High Court urges Venu Srinivasan family to pursue mediation", "link": "https://www.thehindubusinessline.com/companies/tvs-asset-dispute-case-madras-high-court-urges-venu-srinivasan-sudarshan-venu-to-pursue-mediation/article71772102.ece"}
       ],
-      "summary": {"emoji": "🤝", "line": "Jio Platforms and Accenture are forming a $480 million equal AI venture aimed at US and Europe businesses, starting around 2027."}
+      "summary": {"emoji": "⚖️", "line": "Madras High Court urged the TVS family to try mediation, gave no interim order and set the next hearing for 10 December."}
     },
     {
-      "id": "flipkart",
-      "tag": "FLIPKART CEO",
-      "headline": "Flipkart picks new CEO",
-      "cap": "Flipkart ne Rohit Bhagat ko naya Executive Chair aur CEO chuna hai. Woh late February 2027 mein kaam sambhalenge. Kalyan Krishnamurthy ka aakhri din 4 December hai. Is beech Balaji Thiagarajan company ko lead karenge.",
-      "voice": "Flipkart ने Rohit Bhagat को नया Executive Chair और CEO चुना है. वह late February 2027 में काम संभालेंगे. Kalyan Krishnamurthy का आख़िरी दिन 4 December है. इस बीच Balaji Thiagarajan company को lead करेंगे.",
+      "id": "gold",
+      "tag": "GOLD × US FED",
+      "headline": "Gold eyes the US Fed",
+      "cap": "Gold ki nazar ab US Federal Reserve par hai. Market ko 25 bps hike ki ummeed hai, jo already price ho chuki hai. Mazboot dollar aur badhti bond yields gold par pressure daal rahi hain.",
+      "voice": "Gold की नज़र अब US Federal Reserve पर है. Market को 25 bps hike की उम्मीद है, जो already price हो चुकी है. मज़बूत dollar और बढ़ती bond yields gold पर pressure डाल रही हैं.",
       "beats": [
-        {"at": null, "head": ["NEW BOSS", "AT FLIPKART"], "kicker": "Leadership change", "tone": "neutral",
-         "note": "Rohit Bhagat, who chairs the *PhonePe board*, becomes *Executive Chair and CEO.*",
-         "scene": {"type": "flow", "from": {"icon": "briefcase", "label": "ROHIT BHAGAT"}, "to": {"icon": "crown", "label": "FLIPKART CEO"}, "chip": "NEW CEO"}},
-        {"at": "Woh late", "head": ["STARTS", "LATE FEB 2027"], "kicker": "When", "tone": "neutral",
-         "note": "He *takes charge* in late February 2027, *succeeding* Kalyan Krishnamurthy.",
-         "scene": {"type": "bignum", "icon": "calendar", "value": "FEB 2027", "tone": "neutral", "label": "BHAGAT TAKES CHARGE"}},
-        {"at": "Kalyan Krishnamurthy", "head": ["LAST DAY:", "4 DECEMBER"], "kicker": "Outgoing CEO", "tone": "down",
-         "note": "Krishnamurthy led Flipkart for *about ten years* and his *last day* is 4 December.",
-         "scene": {"type": "bignum", "icon": "hourglass_done", "value": "4 DEC", "tone": "down", "label": "KRISHNAMURTHY'S LAST DAY"}},
-        {"at": "Is beech", "head": ["INTERIM", "LEADER"], "kicker": "Until Bhagat joins", "tone": "neutral",
-         "note": "Balaji Thiagarajan *leads the company* in between, with *support from the board.*",
-         "scene": {"type": "icons", "items": [{"icon": "gear", "label": "BALAJI THIAGARAJAN"}, {"icon": "crown", "label": "BHAGAT, FEB 2027"}], "arrows": true}}
+        {"at": null, "head": ["GOLD WAITS", "FOR THE FED"], "kicker": "Bullion watch", "tone": "neutral",
+         "note": "Traders are watching the *US Federal Reserve* for its *next interest-rate signal.*",
+         "scene": {"type": "clip", "image": "gold", "label": "GOLD"}},
+        {"at": "Market ko", "head": ["25 BPS", "ALREADY PRICED"], "kicker": "What is expected", "tone": "neutral",
+         "note": "A *25 bps hike* is already expected, so the *Fed's guidance* matters more.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "25 BPS", "tone": "neutral", "label": "EXPECTED FED HIKE"}},
+        {"at": "Mazboot dollar", "head": ["STRONG DOLLAR", "PRESSURES GOLD"], "kicker": "Why gold is held back", "tone": "down",
+         "note": "A *firmer dollar* and *rising yields* keep gold prices *in check.*",
+         "scene": {"type": "icons", "items": [{"icon": "dollar_banknote", "label": "DOLLAR"}, {"icon": "up_arrow", "label": "YIELDS"}, {"icon": "chart_decreasing", "label": "GOLD"}], "arrows": true}}
       ],
       "sources": [
-        {"publisher": "Hindu BusinessLine", "title": "Flipkart appoints Rohit Bhagat as Executive Chair and CEO", "link": "https://www.thehindubusinessline.com/companies/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo/article71772069.ece"},
-        {"publisher": "Mint", "title": "Who is Rohit Bhagat? Flipkart names new CEO to succeed Kalyan Krishnamurthy", "link": "https://www.livemint.com/companies/people/who-is-rohit-bhagat-flipkart-names-new-ceo-to-succeed-kalyan-krishnamurthy-enormous-opportunity-ahead-11796275707103.html"},
-        {"publisher": "Inc42", "title": "Flipkart Picks PhonePe Chair Rohit Bhagat To Succeed Kalyan Krishnamurthy", "link": "https://inc42.com/buzz/flipkart-picks-phonepe-chair-rohit-bhagat-to-succeed-kalyan-krishnamurthy/"}
+        {"publisher": "Economic Times", "title": "Gold and silver rates today across major cities", "link": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-3-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136401889.cms"},
+        {"publisher": "Mint", "title": "Gold, silver price prediction: 25 bps or 50 bps — what US Fed rate hike means for rates movement", "link": "https://www.livemint.com/market/stock-market-news/gold-silver-price-prediction-25-bps-or-50-bps-what-us-fed-rate-hike-means-for-rates-movement-experts-share-strategy-11796270052319.html"}
       ],
-      "summary": {"emoji": "👔", "line": "Flipkart named Rohit Bhagat Executive Chair and CEO from late February 2027; Balaji Thiagarajan leads in the interim."}
+      "summary": {"emoji": "🥇", "line": "Gold is waiting on the US Fed, where a 25 bps hike is widely expected; a strong dollar and rising yields are limiting gains."}
     }
   ],
   "recap": {
-    "cap": "Quick recap. Tata Steel ki ₹28,000 crore ki deal ho gayi cancel. RBI se 25 se 50 bps hike ki ummeed hai. Jio aur Accenture ka naya $480 million ka venture hai. Flipkart ko mila naya CEO.",
-    "voice": "Quick recap. Tata Steel की ₹28,000 crore की deal हो गई cancel. RBI से 25 से 50 bps hike की उम्मीद है. Jio और Accenture का नया $480 million का venture है. Flipkart को मिला नया CEO.",
+    "cap": "Quick recap. Nvidia ke CEO Senate ke saamne hain. Encryption upgrade ki apeal ki gayi. TVS dispute mein ab mediation ki baat. Gold ki nazar ab Fed ke 25 bps hike par hai.",
+    "voice": "Quick recap. Nvidia के CEO Senate के सामने हैं. Encryption upgrade की अपील की गई. TVS dispute में अब mediation की बात. Gold की नज़र अब Fed के 25 bps hike पर है.",
     "items": [
-      {"icon": "factory", "text": "Tata Steel scraps ₹28,000 cr APL deal"},
-      {"icon": "bank", "text": "RBI: 25–50 bps hike expected"},
-      {"icon": "handshake", "text": "Jio–Accenture AI venture: $480 million"},
-      {"icon": "crown", "text": "Rohit Bhagat to be Flipkart CEO"}
+      {"icon": "magnifying_glass_tilted_left", "text": "Nvidia CEO faces US Senate panel"},
+      {"icon": "locked", "text": "Big tech urges stronger encryption"},
+      {"icon": "balance_scale", "text": "TVS feud: mediation, hearing 10 Dec"},
+      {"icon": "chart_increasing", "text": "Gold awaits Fed's 25 bps hike"}
     ]
   },
   "ticker": [
-    "Tata Steel cancels original ₹28,000 crore APL Apollo deal",
-    "RBI rate decision near; 25–50 bps hike expected",
-    "Jio and Accenture form $480 million AI venture",
-    "Flipkart names Rohit Bhagat as next CEO"
+    "Nvidia CEO Jensen Huang faces US Senate Banking Committee",
+    "Big tech urges move to stronger encryption after NSA warning",
+    "Madras HC suggests mediation in TVS family asset dispute",
+    "Gold waits for US Fed as 25 bps hike is expected"
   ],
   "titles": [
-    "🚨 Tata Steel Cancels ₹28,000 Cr APL Apollo Deal – Why?",
-    "📉 RBI Rate Decision: 25–50 bps Hike Expected?",
-    "🤝 Jio × Accenture $480M AI Venture + Flipkart New CEO"
+    "🚨 Nvidia CEO Jensen Huang Faces US Senate – Chip Smuggling Row",
+    "🔐 Big Tech Warns: Upgrade Encryption Now! AI Threat Explained",
+    "⚖️ TVS Family Dispute: Madras HC Pushes Mediation | Gold & Fed"
   ],
-  "thumbnail_texts": ["₹28,000 CR CANCELLED", "RBI HIKE COMING?", "FLIPKART NEW CEO"],
-  "pinned_comment": "Which story surprised you most today – the Tata Steel U-turn or RBI's rate decision? 👇",
-  "tags": "tata steel,apl apollo,rbi policy,repo rate,rbi mpc,jio platforms,accenture,flipkart ceo,rohit bhagat,share market news,business news india,hinglish news,stickbiz brief",
-  "description_intro": "🚨 Tata Steel cancels its ₹28,000 crore APL Apollo deal, RBI's big rate call is coming, Jio teams up with Accenture and Flipkart gets a new CEO! 📈"
+  "thumbnail_texts": ["HUANG VS SENATE", "ENCRYPTION ALERT", "TVS FAMILY FEUD"],
+  "pinned_comment": "Which story do you want us to follow up on – the Nvidia hearing or the TVS family dispute? 👇",
+  "tags": "nvidia,jensen huang,senate hearing,chip smuggling,encryption,nsa warning,tvs family dispute,madras high court,gold price,us fed rate,share market news,business news india,hinglish news,stickbiz brief",
+  "description_intro": "🚨 Nvidia's CEO faces the US Senate, big tech sounds an encryption alarm, the TVS family heads to mediation and gold waits for the Fed! 📈"
 }

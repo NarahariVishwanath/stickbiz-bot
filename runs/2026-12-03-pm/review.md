@@ -7,119 +7,113 @@
 
 ### 🎬 Script (voice)
 
-**⚡ Cold open:** ₹28,000 crore ki deal achanak cancel! Tata Steel ne aakhir aisa kyun kiya?  ·  slam: **₹28,000 CR**
+**⚡ Cold open:** Nvidia ke CEO Jensen Huang aaj Senate ke saamne! Chip smuggling par woh kya bolenge?  ·  slam: **SENATE**
 
-**TATA STEEL × APL — Tata redoes APL deal** · _3 sources: Economic Times, Hindu BusinessLine, Mint_
+**NVIDIA × SENATE — Huang faces Senate panel** · _3 sources: CNBC, Mint, Yahoo Finance_
 
-Tata Steel ne APL Apollo ke saath ₹28,000 crore ki original deal cancel kar di. Wajah: minority shareholders ka virodh. Ab Tata Steel ka stake zyada se zyada 42% tak ja sakta hai. CEO ne kaha ki plan ka strategic rationale wahi hai.
+Nvidia ke CEO Jensen Huang aaj Senate Banking Committee ke saamne aayenge. Closed-door testimony mein unhone maana ki China mein chip smuggling ki reports dekhi hain. Megaspeed customer par US ki jaanch chal rahi hai.
 
-- 🖼️ *flow* · **DEAL / CANCELLED** — Tata Steel ended **two agreements** to move its tubes and colour-coated steel units into APL Apollo.
-- 🖼️ *clip* · **WHY? / SHAREHOLDER PUSHBACK** — Small investors of APL Apollo **pushed back** on the original structure, so Tata Steel **reworked the deal.**
-- 🖼️ *bignum* · **NEW CAP: / ABOUT 42%** — If all eligible shareholders join the **open offer**, Tata Steel's stake could reach **about 42%.**
-- 🖼️ *icons* · **PLAN / UNCHANGED** — The CEO says the **strategic reason** for buying into APL Apollo is **still the same.**
+- 🖼️ *clip* · **HUANG IN / THE HOT SEAT** — The Nvidia CEO faces the **Senate Banking Committee** today over **chip exports to China.**
+- 🖼️ *icons* · **SMUGGLING / REPORTS SEEN** — In closed-door questioning he said he had **seen reports** of AI chips being **smuggled into China.**
+- 🖼️ *flow* · **MEGASPEED / UNDER PROBE** — Megaspeed, a **Singapore-based customer**, is at the centre of an **ongoing US probe.**
 
-**RBI POLICY — RBI rate call this week** · _2 sources: Economic Times, Mint_
+**AI × ENCRYPTION — Big tech urges safer encryption** · _2 sources: BBC, Engadget_
 
-RBI jaldi hi apna rate decision announce karega. Economists ko repo rate mein 25 se 50 bps hike ki ummeed hai. Abhi repo rate 5.50% hai, jo October ke hike ke baad aaya. Yeh lagataar doosra hike ho sakta hai.
+OpenAI, Anthropic, Microsoft aur Google ne encryption upgrade karne ki apeal ki hai. NSA ke mutabik AI ki nayi discoveries se cryptography ko khatra ho sakta hai. Lekin experts ke mutabik abhi current encryption ko turant khatra nahi hai.
 
-- 🖼️ *clip* · **RBI DECISION / IS NEAR** — The **Monetary Policy Committee** meets for three days, and the **rate decision** follows.
-- 🖼️ *compare* · **25 OR 50 / BPS HIKE?** — Economists expect the repo rate to go up by **25 to 50 bps** because of **inflation.**
-- 🖼️ *bignum* · **REPO RATE / NOW 5.50%** — The repo rate was **raised in October** to 5.50%, and rate hikes can make loans costlier.
-- 🖼️ *icons* · **SECOND HIKE / IN A ROW?** — A hike now would be the **second in a row** as RBI fights **rising inflation.**
+- 🖼️ *icons* · **BIG TECH'S / URGENT CALL** — These firms want organisations to **upgrade encryption**, the tech that keeps **data safe and private.**
+- 🖼️ *clip* · **AI VS / CRYPTOGRAPHY** — The US NSA says unspecified **AI discoveries** pose a **significant threat** to cryptographic systems.
+- 🖼️ *icons* · **NO PANIC / YET** — Experts say the new advances **do not threaten** today's systems **right now**, and Anthropic agrees.
 
-**JIO × ACCENTURE — Jio, Accenture AI venture** · _2 sources: Inc42, Mint_
+**TVS FAMILY DISPUTE — TVS family asked to mediate** · _2 sources: Hindu BusinessLine, Mint_
 
-Jio Platforms aur Accenture ne $480 million ka naya AI venture banaya hai. Dono companies $240 million lagayengi. Yeh venture US aur Europe ke businesses ko AI products bechega. Operations 2027 mein shuru hone ki ummeed hai.
+TVS family ke asset dispute par Madras High Court ne retired judge se mediation ka suggestion diya. Koi interim order nahi aaya, aur agli hearing 10 December ko hai. Lakshmi Venu ko TVS Motor ke ₹530 crore ke acquisition par objection hai.
 
-- 🖼️ *flow* · **JIO + ACCENTURE / AI VENTURE** — The two will build a **joint company** making AI products for **big businesses.**
-- 🖼️ *compare* · **$240 MILLION / EACH** — Both put in **$240 million** as starting money and own **equal shares.**
-- 🖼️ *clip* · **TARGET: / US + EUROPE** — Products will be **tested inside Reliance** businesses first, then sold to **global customers.**
-- 🖼️ *bignum* · **STARTS / IN 2027** — The venture is expected to **begin operations** in **mid-to-late 2027.**
+- 🖼️ *icons* · **TVS FAMILY / FEUD IN COURT** — The court wants the family to try **mediation** with a **retired judge** instead of a long fight.
+- 🖼️ *bignum* · **NEXT HEARING / 10 DECEMBER** — The court gave **no interim order** and **listed the case** again for 10 December.
+- 🖼️ *flow* · **₹530 CR / DEAL OBJECTION** — Her side fears the **TVS Motor acquisition** could affect **assets that are in dispute.**
 
-**FLIPKART CEO — Flipkart picks new CEO** · _3 sources: Hindu BusinessLine, Inc42, Mint_
+**GOLD × US FED — Gold eyes the US Fed** · _2 sources: Economic Times, Mint_
 
-Flipkart ne Rohit Bhagat ko naya Executive Chair aur CEO chuna hai. Woh late February 2027 mein kaam sambhalenge. Kalyan Krishnamurthy ka aakhri din 4 December hai. Is beech Balaji Thiagarajan company ko lead karenge.
+Gold ki nazar ab US Federal Reserve par hai. Market ko 25 bps hike ki ummeed hai, jo already price ho chuki hai. Mazboot dollar aur badhti bond yields gold par pressure daal rahi hain.
 
-- 🖼️ *flow* · **NEW BOSS / AT FLIPKART** — Rohit Bhagat, who chairs the **PhonePe board**, becomes **Executive Chair and CEO.**
-- 🖼️ *bignum* · **STARTS / LATE FEB 2027** — He **takes charge** in late February 2027, **succeeding** Kalyan Krishnamurthy.
-- 🖼️ *bignum* · **LAST DAY: / 4 DECEMBER** — Krishnamurthy led Flipkart for **about ten years** and his **last day** is 4 December.
-- 🖼️ *icons* · **INTERIM / LEADER** — Balaji Thiagarajan **leads the company** in between, with **support from the board.**
+- 🖼️ *clip* · **GOLD WAITS / FOR THE FED** — Traders are watching the **US Federal Reserve** for its **next interest-rate signal.**
+- 🖼️ *bignum* · **25 BPS / ALREADY PRICED** — A **25 bps hike** is already expected, so the **Fed's guidance** matters more.
+- 🖼️ *icons* · **STRONG DOLLAR / PRESSURES GOLD** — A **firmer dollar** and **rising yields** keep gold prices **in check.**
 
 **💬 Quote of the day:** read in Hindi (added automatically)
 
-**🔁 Quick recap:** Quick recap. Tata Steel ki ₹28,000 crore ki deal ho gayi cancel. RBI se 25 se 50 bps hike ki ummeed hai. Jio aur Accenture ka naya $480 million ka venture hai. Flipkart ko mila naya CEO. *(+ disclaimer)*
+**🔁 Quick recap:** Quick recap. Nvidia ke CEO Senate ke saamne hain. Encryption upgrade ki apeal ki gayi. TVS dispute mein ab mediation ki baat. Gold ki nazar ab Fed ke 25 bps hike par hai. *(+ disclaimer)*
 
-- Tata Steel scraps ₹28,000 cr APL deal
-- RBI: 25–50 bps hike expected
-- Jio–Accenture AI venture: $480 million
-- Rohit Bhagat to be Flipkart CEO
+- Nvidia CEO faces US Senate panel
+- Big tech urges stronger encryption
+- TVS feud: mediation, hearing 10 Dec
+- Gold awaits Fed's 25 bps hike
 
 ### 📺 Titles
 
-1. 🚨 Tata Steel Cancels ₹28,000 Cr APL Apollo Deal – Why?
-2. 📉 RBI Rate Decision: 25–50 bps Hike Expected?
-3. 🤝 Jio × Accenture $480M AI Venture + Flipkart New CEO
+1. 🚨 Nvidia CEO Jensen Huang Faces US Senate – Chip Smuggling Row
+2. 🔐 Big Tech Warns: Upgrade Encryption Now! AI Threat Explained
+3. ⚖️ TVS Family Dispute: Madras HC Pushes Mediation | Gold & Fed
 
-**Pinned comment:** Which story surprised you most today – the Tata Steel U-turn or RBI's rate decision? 👇
+**Pinned comment:** Which story do you want us to follow up on – the Nvidia hearing or the TVS family dispute? 👇
 
-**Tags:** tata steel,apl apollo,rbi policy,repo rate,rbi mpc,jio platforms,accenture,flipkart ceo,rohit bhagat,share market news,business news india,hinglish news,stickbiz brief
+**Tags:** nvidia,jensen huang,senate hearing,chip smuggling,encryption,nsa warning,tvs family dispute,madras high court,gold price,us fed rate,share market news,business news india,hinglish news,stickbiz brief
 
 ## Automatic checks
 
-**❌ BLOCKED** — 1 blocking, 0 warnings, 14 facts confirmed in 2+ publishers
+**✅ PASSED** — 0 blocking, 0 warnings, 13 facts confirmed in 2+ publishers
 
-- ❌ [recap] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).
 
 <details><summary>Confirmed facts</summary>
 
-- [tata] ✅ ₹28,000 crore (Economic Times, Mint)
-- [tata] ✅ 42% (Hindu BusinessLine, Economic Times, Mint)
-- [tata] ✅ APL Apollo (Hindu BusinessLine, Economic Times, Mint)
-- [tata] ✅ ₹28,000 CR (Economic Times, Mint)
-- [rbi] ✅ 5.50% (Economic Times, Mint)
-- [jio] ✅ $480 million (Mint, Inc42)
-- [jio] ✅ $240 million (Mint, Inc42)
-- [jio] ✅ Accenture (Mint, Inc42)
-- [jio] ✅ Europe (Mint, Inc42)
-- [flipkart] ✅ 4 December (Hindu BusinessLine, Mint)
-- [flipkart] ✅ Rohit Bhagat (Hindu BusinessLine, Mint, Inc42)
-- [flipkart] ✅ Executive Chair (Hindu BusinessLine, Mint, Inc42)
-- [flipkart] ✅ Balaji Thiagarajan (Hindu BusinessLine, Mint, Inc42)
-- [flipkart] ✅ 4 DEC (Hindu BusinessLine, Mint)
-- Estimated length: about 91 s
+- [nvidia] ✅ CEO Jensen Huang (CNBC, Fortune, Mint)
+- [nvidia] ✅ Senate Banking Committee (CNBC, Fortune, Mint)
+- [nvidia] ✅ China (CNBC, Fortune, Mint)
+- [crypto] ✅ Anthropic (BBC, Economic Times, Engadget)
+- [crypto] ✅ Microsoft (BBC, Economic Times, Engadget)
+- [crypto] ✅ Google (BBC, Economic Times, Engadget)
+- [tvs] ✅ ₹530 crore (Mint, Hindu BusinessLine)
+- [tvs] ✅ 10 December (Mint, Hindu BusinessLine)
+- [tvs] ✅ Madras High (Mint, Hindu BusinessLine)
+- [tvs] ✅ TVS Motor (Mint, Hindu BusinessLine)
+- [tvs] ✅ ₹530 CR (Mint, Hindu BusinessLine)
+- [tvs] ✅ 10 DEC (Mint, Hindu BusinessLine)
+- [gold] ✅ Federal Reserve (Mint, Economic Times)
+- Estimated length: about 82 s
 
 </details>
 
 <details><summary>Full description</summary>
 
 ```
-🚨 Tata Steel cancels its ₹28,000 crore APL Apollo deal, RBI's big rate call is coming, Jio teams up with Accenture and Flipkart gets a new CEO! 📈
+🚨 Nvidia's CEO faces the US Senate, big tech sounds an encryption alarm, the TVS family heads to mediation and gold waits for the Fed! 📈
 ⏱️ Today's market news in under 90 seconds, ✅ every fact checked across 2+ news outlets.
 
 📰 Today's stories (03 Dec 2026):
-🏭 Tata Steel cancelled the original ₹28,000 crore APL Apollo transfer after minority pushback; its stake could reach about 42%.
-🏦 RBI is set to announce its rate decision; economists expect a 25 to 50 bps hike from the current 5.50% repo rate.
-🤝 Jio Platforms and Accenture are forming a $480 million equal AI venture aimed at US and Europe businesses, starting around 2027.
-👔 Flipkart named Rohit Bhagat Executive Chair and CEO from late February 2027; Balaji Thiagarajan leads in the interim.
+🏛️ Nvidia CEO Jensen Huang appears before the US Senate Banking Committee today after saying he had seen reports of AI chips smuggled into China.
+🔐 OpenAI, Anthropic, Microsoft and Google urge a move to stronger encryption after an NSA warning, though experts see no immediate threat.
+⚖️ Madras High Court urged the TVS family to try mediation, gave no interim order and set the next hearing for 10 December.
+🥇 Gold is waiting on the US Fed, where a 25 bps hike is widely expected; a strong dollar and rising yields are limiting gains.
 
 🔗 Sources:
-🏭 Tata redoes APL deal:
-  Mint: https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html
-  Economic Times: https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-to-retain-high-margin-businesses-in-revised-apl-apollo-deal/articleshow/136396382.cms
-🏦 RBI rate call this week:
-  Economic Times: https://economictimes.indiatimes.com/news/economy/indicators/rbi-likely-to-raise-interest-rates-for-second-straight-meeting-as-inflation-pressures-mount/articleshow/136401009.cms
-  Mint: https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-market-expects-up-to-50-bps-rate-hike-experts-unveil-this-investment-strategy-15-stocks-to-buy-11796281662539.html
-🤝 Jio, Accenture AI venture:
-  Mint: https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html
-  Inc42: https://inc42.com/buzz/jio-partners-accenture-to-expand-into-enterprise-ai-business/
-👔 Flipkart picks new CEO:
-  Hindu BusinessLine: https://www.thehindubusinessline.com/companies/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo/article71772069.ece
-  Mint: https://www.livemint.com/companies/people/who-is-rohit-bhagat-flipkart-names-new-ceo-to-succeed-kalyan-krishnamurthy-enormous-opportunity-ahead-11796275707103.html
+🏛️ Huang faces Senate panel:
+  CNBC: https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html
+  Mint: https://www.livemint.com/market/stock-market-news/nvidia-share-price-slips-3-what-ceo-jensen-huang-said-about-chips-diverted-to-china-11796262260070.html
+🔐 Big tech urges safer encryption:
+  BBC: https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss
+  Engadget: https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/
+⚖️ TVS family asked to mediate:
+  Mint: https://www.livemint.com/companies/madras-hc-proposes-mediation-in-lakshmi-venus-bid-to-split-tvs-assets-11796282437086.html
+  Hindu BusinessLine: https://www.thehindubusinessline.com/companies/tvs-asset-dispute-case-madras-high-court-urges-venu-srinivasan-sudarshan-venu-to-pursue-mediation/article71772102.ece
+🥇 Gold eyes the US Fed:
+  Economic Times: https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-3-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136401889.cms
+  Mint: https://www.livemint.com/market/stock-market-news/gold-silver-price-prediction-25-bps-or-50-bps-what-us-fed-rate-hike-means-for-rates-movement-experts-share-strategy-11796270052319.html
 
 📷 Photos & videos:
-• TISCO JAmshedpur 2025-10-14 at 7.40.29 PM (1: Kharbaan Ghaltaan, CC BY 4.0 (edited) — commons.wikimedia.org/wiki/File:TISCO_JAmshedpur_2025-10-14_at_7.40.29_PM_(1).jpg
-• Mumbai, reserve bank of india 01: Sailko, CC BY 3.0 (edited) — commons.wikimedia.org/wiki/File:Mumbai,_reserve_bank_of_india_01.jpg
+• Jensen huang stanford 2026-04-30 025: Anders Eidesvik, CC BY 4.0 (edited) — commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg
 • Aerial view of a data centre campus: Pexels contributor, Pexels License — www.pexels.com/license/
+• Gold Ingots on white background: Szaaman, Public domain — commons.wikimedia.org/wiki/File:Gold_Ingots_on_white_background.jpg
 • Edited = cropped, with text/graphics added; CC BY-SA photos stay under their CC BY-SA licence.
 • 3D icons: Microsoft Fluent Emoji (MIT License)
 • 3D character: "Animated Human" by Quaternius (CC0)
@@ -130,7 +124,7 @@ Flipkart ne Rohit Bhagat ko naya Executive Chair aur CEO chuna hai. Woh late Feb
 
 👉 Follow StickBiz Brief for daily market news! 🔔
 
-#RepoRate #FlipkartCeo #RbiPolicy #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
+#GoldPrice #Nvidia #BusinessNewsIndia #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
 ```
 
 </details>
