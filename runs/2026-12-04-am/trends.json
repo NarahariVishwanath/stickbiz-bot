@@ -1,0 +1,73 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "bbc hindi",
+  "weather srinagar",
+  "heat vs wizards",
+  "खिलाड़ी",
+  "இலங்கை தேசிய கிரிக்கெட் அணி",
+  "સમાચાર",
+  "ind vs sl odi",
+  "ಗುರ್ನೂರ್ ಬ್ರಾರ್",
+  "വി.ഡി. സതീശന്",
+  "rbi grade a notification"
+ ],
+ "top_news": [
+  "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+  "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+  "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+  "End of runway? No scheduled flight of SpiceJet for over 24 hours",
+  "Security agencies and big tech accelerate transition to new encryption methods - GSMArena.com news",
+  "Gold (XAUUSD) & Silver Price Forecast: Funds Barely Cut Longs, Can Gold Hold $3,635?",
+  "Asian stocks advance as chipmakers rebound, Nvidia scrutiny keeps AI trade on edge",
+  "US jobless claims drop to lowest since 1960s in holiday week",
+  "Stock Market Close: Sensex falls for 3rd day, down 263 pts; Nifty ends at 25,649; banks top laggard",
+  "Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues"
+ ],
+ "tags": [
+  "stock market india",
+  "nvidia",
+  "share market news",
+  "bitcoin",
+  "jensen huang",
+  "razorpay ipo",
+  "flipkart ceo",
+  "nsa encryption warning",
+  "senate hearing",
+  "business news hindi",
+  "crypto news",
+  "rohit bhagat",
+  "stickbiz brief"
+ ],
+ "why": {
+  "stock market india": "story tag, hype 4.5",
+  "nvidia": "story tag, hype 3.0",
+  "share market news": "story tag, hype 2.5",
+  "bitcoin": "story tag, hype 2.0",
+  "jensen huang": "story tag, hype 1.5",
+  "razorpay ipo": "story tag, hype 1.5",
+  "flipkart ceo": "story tag, hype 1.5",
+  "nsa encryption warning": "story tag, hype 1.0",
+  "senate hearing": "story tag, hype 1.0",
+  "business news hindi": "story tag, hype 0.5",
+  "crypto news": "story tag, hype 0.0",
+  "rohit bhagat": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#StockMarketIndia",
+  "#Nvidia",
+  "#Bitcoin",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

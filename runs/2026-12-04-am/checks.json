@@ -1,0 +1,12 @@
+{
+ "blocking": [
+  "[recap] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).",
+  "[hook/recap] number 1 is not in any story — use the same figures as the stories.",
+  "[razorpay] number “₹4,401 crore” is in 1 publisher(s) (Mint) — needs 2+, or remove it.",
+  "[razorpay] number “₹1,225 crore” is in 1 publisher(s) (Mint) — needs 2+, or remove it.",
+  "[razorpay] number “₹4,401 CR” is in 1 publisher(s) (Mint) — needs 2+, or remove it.",
+  "[flipkart] date “4 December” is in 1 publisher(s) (Hindu BusinessLine) — needs 2+, or remove it.",
+  "[flipkart] date “4 DEC” is in 1 publisher(s) (Hindu BusinessLine) — needs 2+, or remove it."
+ ],
+ "warnings": []
+}
