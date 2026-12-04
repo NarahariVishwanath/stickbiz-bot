@@ -3,6 +3,7 @@
     python bot/competitors.py fetch  <stats_dir>    # YouTube Data API -> <dir>/history.json, latest.json, index.html
     python bot/competitors.py render <stats_dir>    # rebuild index.html from the saved json (no network)
     python bot/competitors.py sample <stats_dir>    # 30 days of made-up data, to check the page offline
+    python bot/competitors.py notify <stats_dir>    # ntfy message: your subscribers, today's movers, top Short + page link
 
 Free: uses the bot's own YouTube login (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN; its youtube.force-ssl scope
 can read public data) or a YT_API_KEY if one is set. About 3 API units per channel a day, out of 10,000 free units
@@ -135,6 +136,58 @@ def sample(stats):
     (stats / "latest.json").write_text(json.dumps({"updated": now.isoformat(timespec="minutes"), "channels": chans}), encoding="utf-8")
 
 
+def page_url():
+    """GitHub Pages address of the dashboard, from the repo the workflow runs in (owner/repo)."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "naraharivishwanath/stickbiz-bot")
+    owner, name = repo.split("/", 1)
+    return f"https://{owner.lower()}.github.io/{name}/"
+
+
+def summary(stats, now=None):
+    """Short phone message after the nightly refresh: your subscribers, today's biggest gainers, the top Short."""
+    c = cfg()
+    names = {x["id"]: x["name"] for x in c["channels"]}
+    hist = json.loads((stats / "history.json").read_text(encoding="utf-8"))["days"]
+    latest = json.loads((stats / "latest.json").read_text(encoding="utf-8"))
+    chans = latest["channels"]
+    now = now or dt.datetime.fromisoformat(latest["updated"])
+    days = sorted(hist)
+    today, prev = hist[days[-1]], (hist[days[-2]] if len(days) > 1 else None)
+    def delta(cid):
+        a, b = (prev or {}).get(cid, {}).get("subs"), today.get(cid, {}).get("subs")
+        return b - a if a is not None and b is not None else None
+    sign = lambda n: f"+{n:,}" if n > 0 else f"{n:,}"
+    own = c["own"]
+    lines = []
+    if own in today:
+        d = delta(own)
+        lines.append(f"You: {today[own]['subs']:,} subscribers" + (f" ({sign(d)} since yesterday)" if d is not None else " (first day tracked)"))
+    gains = sorted(((delta(cid), cid) for cid in today if cid != own and delta(cid)), reverse=True)
+    if gains:
+        lines.append("Moves: " + " · ".join(f"{names.get(cid, cid)} {sign(d)}" for d, cid in gains[:3]))
+    elif prev:
+        lines.append("Competitors: no subscriber change today (YouTube rounds big counts)")
+
+    def shorts(cid, hours):
+        out = []
+        for v in chans.get(cid, {}).get("recent", []):
+            age = (now - dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).total_seconds() / 3600
+            if v.get("seconds") is not None and v["seconds"] <= 180 and 0 <= age <= hours:
+                out.append((v["views"], v, cid))
+        return out
+    for hours, label in ((24, "today"), (24 * 7, "this week")):
+        pool = sorted([x for cid in chans if cid != own for x in shorts(cid, hours)], key=lambda x: -x[0])
+        if pool:
+            views, v, cid = pool[0]
+            lines.append(f"Top Short {label}: \"{v['title'][:70]}\" ({names.get(cid, cid)}, {views:,} views)")
+            break
+    mine = sorted(shorts(own, 24), key=lambda x: -x[0])
+    if mine:
+        lines.append(f"Your best Short today: {mine[0][0]:,} views")
+    lines.append("Tap to open the dashboard")
+    return "\n".join(lines)
+
+
 def main():
     cmd, stats = sys.argv[1], Path(sys.argv[2] if len(sys.argv) > 2 else ROOT / "stats")
     sys.path.insert(0, str(Path(__file__).parent))
@@ -145,6 +198,12 @@ def main():
         if missing:
             print("not found on YouTube:", missing, flush=True)
         save(stats, chans, dt.datetime.now(IST))
+    elif cmd == "notify":
+        import notify
+        msg = summary(stats)
+        print(msg)
+        notify.send("📊 Competitor Tracker updated", msg, click=page_url(), tags="bar_chart")
+        return
     elif cmd == "sample":
         sample(stats)
     render(stats)

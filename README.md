@@ -168,6 +168,10 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
   Run workflow) to get the first day; the growth lines start from the second night.
 - **Limits:** YouTube rounds subscriber counts to 3 significant figures (60,300), so a big channel's small daily
   change can show as 0; likes are missing when a creator hides them. History builds up from the first run (no backfill).
+- **Phone alert** (since 4 Dec 2026): after each nightly refresh `competitors.py notify` sends an ntfy message
+  (same `NTFY_TOPIC` as the bot) — your subscribers and the change since yesterday, the 3 competitors who gained most,
+  the top competitor Short of the day and your best Short's views; tapping it opens the dashboard. If the refresh fails
+  you get a "dashboard update failed" alert that opens the run log. (Pages may need a minute to show the new numbers.)
 - Offline check: `python bot/competitors.py sample <folder>` writes 30 days of made-up data and the page;
   `python tests/test_competitors.py` tests fetch/save/render with fake API answers.
 

@@ -46,6 +46,10 @@ def main():
         assert v0["seconds"] == 45 and v0["likes"] is None and v0["views"] == 900
         page = (stats / "index.html").read_text(encoding="utf-8")
         assert "/*__DATA__*/null" not in page and '"own":"UC-2Fw_IjceIB0hLv2XP8DAQ"' in page
+        msg = C.summary(stats, dt.datetime(2026, 12, 4, 23, 0, tzinfo=C.IST))
+        assert msg.startswith("You: 1,000 subscribers (0 since yesterday)") and "Tap to open" in msg, msg
+        assert "Top Short today" in msg and "no subscriber change" in msg, msg
+        assert C.page_url().endswith(".github.io/stickbiz-bot/")
     print("OK   competitors fetch/save/render")
 
 

@@ -18,6 +18,7 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,3 +36,8 @@ jobs:
       - name: Save to the stats branch
         run: |
           cd .stats && touch .nojekyll && git add -A && (git commit -qm "stats $(date -u +%F)" || echo "no change") && git push -q origin stats
+      - name: Phone alert with the dashboard link
+        run: python bot/competitors.py notify .stats || echo "ntfy alert failed (dashboard is still updated)"
+      - name: Phone alert if the update failed
+        if: failure()
+        run: python bot/notify.py "⚠️ Competitor dashboard update failed" "Tonight's refresh did not finish. Tap to see the log." --click "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" --tags warning --priority 4
