@@ -112,6 +112,11 @@ def beat_text(b):
     return " . ".join([" ".join(b.get("head", [])), b.get("note", "").replace("*", ""), scene_text(b.get("scene")), chips])
 
 
+ROMAN_HINDI = {"hai", "hain", "ka", "ki", "ke", "ko", "ne", "mein", "se", "aur", "par", "hua", "hui", "hue", "gaya", "gayi",
+               "kar", "diya", "liya", "raha", "rahi", "rahe", "yeh", "woh", "aaj", "kya", "bhi", "tha", "thi", "hoga", "hogi",
+               "batao", "lekin", "kyunki", "abhi", "kaisa", "kaise", "kitna", "wala", "wali", "sabse", "bada", "badi"}
+
+
 def voice_problems(cap, voice):
     """The spoken text must say exactly what the caption shows: same sentence count (captions are timed per sentence),
     the same numbers, Hindi written in Devanagari (names/terms may stay in English letters), no [tags]."""
@@ -124,10 +129,14 @@ def voice_problems(cap, voice):
     nums = lambda t: sorted(n.replace(",", "") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", t))
     if nums(voice) != nums(cap):
         out.append(f"numbers {nums(voice)} differ from the caption's {nums(cap)}.")
-    deva = len(re.findall(r"[ऀ-ॿ]", voice))
-    latin = len(re.findall(r"[A-Za-z]", voice))
-    if deva < 0.35 * (deva + latin):
-        out.append("mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).")
+    # 4 Dec 2026: a letter ratio blocked correct name-heavy lines ("Matangi Rubber IPO 218.26 times भरा गया"), so look
+    # for the real mistake instead: Hindi grammar words written in English letters.
+    roman_hi = sorted({w for w in re.findall(r"[A-Za-z]+", voice.lower()) if w in ROMAN_HINDI})
+    if roman_hi:
+        out.append(f"Hindi words in English letters ({', '.join(roman_hi[:6])}) - write them in Devanagari "
+                   "(names and terms may stay English).")
+    elif not re.search(r"[ऀ-ॿ]", voice):
+        out.append("no Devanagari at all - write the Hindi words in Devanagari (names and terms may stay English).")
     if re.search(r"\[[^\]]*\]", voice):
         out.append("remove [tags] - the voice engine would read them aloud.")
     return out

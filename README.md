@@ -32,7 +32,8 @@ presence lift, light compression) and music that steps further back under speech
   Hindi in **Devanagari**, names/brands/terms in **English letters**, numbers as digits (spoken in Hindi by
   `bot/hindi_numbers.py`). Example: `Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध!`
 - `bot/checks.py` blocks a draft whose `voice` is missing, has a different sentence count or different numbers from its
-  `cap`, or is not mostly Devanagari. Old drafts without `voice` are spoken from the caption.
+  `cap`, has Hindi grammar words in English letters (hai, ka, ne, mein…) or no Devanagari at all (4 Dec: a
+  "mostly Devanagari" letter count wrongly blocked correct lines full of names). Old drafts without `voice` are spoken from the caption.
 - **Length: ~45 s, 2 stories (3 at most)** since 4 Dec 2026 (was ~90 s with 4 stories: the 28–50 s Shorts were
   watched 74–77% of the way, the 80–110 s ones 40–55%). The prompt budgets the `voice` texts (hook 60–85 characters,
   stories 280–420 together, recap 50–90, question 30–60); `bot/checks.py` estimates the finished length from the spoken
