@@ -244,10 +244,50 @@ def steps(fr, d, sc, lt, t, with_presenter):
                     d.polygon([(ax1 + 4, cy), (ax1 - 16, cy - 14), (ax1 - 16, cy + 14)], fill=INK + (255,))
 
 
+GREEN = (34, 160, 90)
+
+
+def movers_board(fr, d, sc, lt, t):
+    """movers (4 PM Short, 4 Dec 2026): the day's top Nifty 50 gainers and losers as a two-part board.
+    sc = {"type": "movers", "label": "NIFTY 50", "gainers": [{"name", "pct"}...], "losers": [...]} (max 3 each)."""
+    x0, x1 = 300, 1030
+    ground(d, x0, x1, ease(lt / 0.4))
+    gains, losses = sc.get("gainers", [])[:3], sc.get("losers", [])[:3]
+    d.text(((x0 + x1) / 2, 905), spaced(sc.get("label") or "NIFTY 50"), font=MONO(26), fill=BLUE + (255,), anchor="ma")
+    y = 945          # the board ends above the caption box (storymap CAP_Y = 1606)
+    for side, rows, col, up, delay in (("TOP GAINERS", gains, GREEN, True, 0.2),
+                                       ("TOP LOSERS", losses, RED, False, 0.45 + 0.25 * len(gains))):
+        k = pop(lt, delay)
+        if k > 0:
+            a = int(255 * min(1.0, k))
+            d.rectangle([x0, y, x0 + 16, y + 38], fill=col + (a,))
+            d.text((x0 + 30, y - 4), side, font=ANTON(38), fill=INK + (a,))
+        y += 54
+        for i, r in enumerate(rows):
+            k = pop(lt, delay + 0.25 * (i + 1))
+            if k > 0:
+                a = int(255 * min(1.0, k))
+                dx = int(40 * (1 - min(1.0, k)))
+                d.rectangle([x0 + dx, y, x1 + dx, y + 68], fill=CREAM + (a,), outline=INK + (a,), width=3)
+                name = str(r.get("name", "")).upper()
+                f = ANTON(44)
+                while d.textlength(name, font=f) > 440 and f.size > 28:
+                    f = ANTON(f.size - 2)
+                d.text((x0 + 24 + dx, y + 34), name, font=f, fill=INK + (a,), anchor="lm")
+                pct = str(r.get("pct", "")).strip().lstrip("+-−")
+                pct = ("+" if up else "-") + (pct if pct.endswith("%") else pct + "%")
+                d.text((x1 - 66 + dx, y + 34), pct, font=ANTON(44), fill=col + (a,), anchor="rm")
+                ax, ay = x1 - 36 + dx, y + 34                     # small arrow at the row's end
+                d.polygon([(ax, ay - 18), (ax - 15, ay + 12), (ax + 15, ay + 12)] if up else
+                          [(ax, ay + 18), (ax - 15, ay - 12), (ax + 15, ay - 12)], fill=col + (a,))
+            y += 80
+        y += 14
+
+
 # ---------------------------------------------------------------- routing + text style
 def is_data(sc):
     ty = sc.get("type")
-    if ty in ("compare", "bignum", "flow"):
+    if ty in ("compare", "bignum", "flow", "movers"):
         return True
     if ty == "icons":
         its = sc.get("items", [])
@@ -266,6 +306,9 @@ def data_scene(fr, d, sc, lt, t):
         presenter(fr, t, 140, ease((lt - 0.3) / 0.4))
     elif ty == "flow":
         buildings_flow(fr, d, sc, lt, t)
+        presenter(fr, t, 140, ease((lt - 0.3) / 0.4))
+    elif ty == "movers":
+        movers_board(fr, d, sc, lt, t)
         presenter(fr, t, 140, ease((lt - 0.3) / 0.4))
     else:
         steps(fr, d, sc, lt, t, False)

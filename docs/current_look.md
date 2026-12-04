@@ -30,6 +30,9 @@ it reads each part's `voice` text (Hindi in Devanagari, names/terms in English);
   days with something planned); the 8 AM / 4 PM / 9 PM Shorts are news only, at most 1 IPO story.
 - Since 4 Dec 2026 (night): a 5:30 PM commodity Short (slot `commodity`, Mon–Fri): the biggest MCX movers (gold, silver,
   crude, gas, metals), by how much in ₹, why, and other commodity news; hashtags #Commodities #MCX #GoldPrice #CrudeOil.
+- Since 4 Dec 2026 (night): the 4 PM Short's Sensex/Nifty close story can have a "movers" board beat (flatdata.py
+  movers_board): TOP GAINERS (green, ▲) and TOP LOSERS (red, ▼), 2–3 rows each with the closing %, on the flat cream
+  page beside the presenter; the voice names only the biggest gainer and loser.
 - Since 4 Dec 2026, planned Shorts (bot/planned.py): on an IPO stage day (opens, allotment, listing, follow-up after
   listing), the day before an NSE/BSE holiday, or when NSE changes the F&O list, that story leads the Short with a
   searched-question title ("… IPO Allotment Status Out? ✅", "Stock Market Holiday Tomorrow? 📅"); the look is the same.

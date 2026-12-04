@@ -57,7 +57,29 @@ def grams(t, n=8, names=frozenset()):
     return out
 
 
-SCENE_TYPES = {"flow", "compare", "bignum", "icons", "clip"}
+SCENE_TYPES = {"flow", "compare", "bignum", "icons", "clip", "movers"}   # movers: 4 PM gainers/losers board (4 Dec 2026)
+
+
+def mover_rows(sc):
+    """[(side, name, pct as float)] of a movers board."""
+    out = []
+    for side in ("gainers", "losers"):
+        for r in (sc or {}).get(side) or []:
+            m = re.search(r"\d+(?:\.\d+)?", str(r.get("pct", "")))
+            out.append((side, str(r.get("name", "")).strip(), float(m.group()) if m else None))
+    return out
+
+
+def mover_confirmed(name, pct, text):
+    """The stock's name and its % within ~160 characters of each other (either order), same to 0.01."""
+    words = [w for w in re.findall(r"[A-Za-z&]+", name) if len(w) >= 3] or [name]
+    rx = re.compile(re.escape(words[0]), re.I)
+    for m in rx.finditer(text):
+        win = text[max(0, m.start() - 160): m.end() + 160]
+        for n in re.findall(r"(\d+(?:\.\d+)?)\s*(?:%|per\s*cent|percent)", win, re.I):
+            if abs(float(n) - pct) < 0.011:
+                return True
+    return False
 
 # words too common to tell two stories apart
 COMMON = {"india", "indian", "market", "markets", "stock", "stocks", "share", "shares", "news", "today", "deal", "plan",
@@ -97,6 +119,8 @@ def scene_text(sc):
         parts += [it.get("label", ""), it.get("value", ""), it.get("note", "")]
     for it in sc.get("items") or []:
         parts.append(it.get("label", ""))
+    for side in ("gainers", "losers"):                         # movers board: names only (the %s have their own check)
+        parts += [str(r.get("name", "")) for r in sc.get(side) or []]
     return " . ".join(x for x in parts if x)
 
 
@@ -267,6 +291,23 @@ def main():
             for ic in scene_icons(sc):
                 if ic not in icons:
                     block.append(f"[{sid}] beat {k + 1}: unknown icon {ic!r}.")
+            if sc.get("type") == "movers":
+                rows = mover_rows(sc)
+                if res.get("slot") != "pm":
+                    block.append(f"[{sid}] beat {k + 1}: the gainers/losers board is only for the 4 PM Short.")
+                if not (2 <= len(sc.get("gainers") or []) <= 3 and 2 <= len(sc.get("losers") or []) <= 3):
+                    block.append(f"[{sid}] beat {k + 1}: the board needs 2-3 gainers and 2-3 losers.")
+                arts_all = [(FC.publisher(a["publisher"]), a["text"]) for a in all_arts]
+                for side, name, pct in rows:
+                    if pct is None or not name:
+                        block.append(f"[{sid}] board row {name!r}: needs a name and a % like 2.45.")
+                        continue
+                    pubs = sorted({p for p, t in arts_all if mover_confirmed(name, pct, t)})
+                    if len(pubs) < 2:
+                        block.append(f"[{sid}] board: {name} {pct}% ({side[:-1]}) is next to each other in {len(pubs)} "
+                                     f"publisher(s) {pubs or ''} - needs 2+, or drop that row.")
+                    else:
+                        notes.append(f"[{sid}] ✅ board {name} {pct}% ({', '.join(pubs[:3])})")
             if sc.get("type") == "clip" and (sc.get("video") or sc.get("image")) not in clips:
                 block.append(f"[{sid}] beat {k + 1}: unknown clip {(sc.get('video') or sc.get('image'))!r}.")
             if len(b.get("head", [])) != 2:

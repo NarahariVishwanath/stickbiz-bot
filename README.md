@@ -50,6 +50,23 @@ presence lift, light compression) and music that steps further back under speech
   uploads and warns when it was in 2 of the last 9 (a story is matched by its `tag` names). If the feed is down, the
   slot still runs without this check.
 
+### 4 PM: top gainers & losers board (4 Dec 2026)
+Owner's request: the day's top movers right after the close, keeping the 4 PM post time.
+- **Source:** the publishers' closing-bell reports (`bot/close_movers.py`, searched LAST in the 4 PM research so the
+  reports have the most time to come out; Bing News RSS + full articles). NSE/BSE data is licensed and their sites
+  are not scraped. Bing's dates were 7–8 h off on 4 Dec, so "today's close" is decided from the article text (close
+  words + today's date or weekday); opening / mid-day / prediction pieces are skipped by title.
+- **Script:** with 2+ closing reports the pack has candidate `M1`; the Sensex/Nifty close story gets one extra beat
+  with scene `{"type": "movers", "gainers": [...], "losers": [...]}` (2–3 each). The voice names only the biggest
+  gainer and loser (+ the reason if 2+ reports give one), so the Short stays ~45–50 s. Fewer than 2 reports by the
+  cut-off → no board that day.
+- **Checks:** every row's stock name and % must sit next to each other in 2+ publishers' texts (`mover_confirmed`, to
+  0.01); the board is blocked outside the 4 PM Short. The SEBI/advice checks apply as always: report only, no
+  "stocks to watch", targets or buy/sell.
+- **Rules followed:** factual reporting of the day's moves (not a recommendation, so no SEBI registration needed),
+  numbers from publishers' reports (not NSE/BSE data), holdings disclosure via `config.json` `holdings`, disclaimer
+  in the description and the recap.
+
 ### Commodity Short, 5:30 PM (slot `commodity`, 4 Dec 2026)
 Owner's request: "commodity markets, most moved, reason and any news regarding it". `bot/commodities.py` builds the
 research pack instead of Trend Scout:

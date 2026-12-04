@@ -68,6 +68,18 @@ a new number). In that case the hook, the title and the first sentence must say 
 These Shorts are the day's NEWS: markets, economy, RBI/SEBI/government, companies, global. **At most ONE story may be
 about an IPO** (owner, 4 Dec 2026: a 9 PM Short with two IPO stories had "no news"). IPO stages have their own Short.
 
+### 4 PM: top gainers & losers board (since 4 Dec 2026)
+When the pack has candidate `M1` (today's top Nifty 50 gainers and losers at the close), the Sensex/Nifty close story
+gets ONE extra beat with this scene (put the beat right after the index move; list M1's articles in that story's
+`sources`):
+`{"type": "movers", "label": "NIFTY 50 TODAY", "gainers": [{"name": "Axis Bank", "pct": "3.50"}, ...3], "losers": [{"name": "UltraTech Cement", "pct": "2.90"}, ...3]}`
+- 2–3 gainers and 2–3 losers, the CLOSING % exactly as 2+ of the M1 reports give it (no sign needed; the board adds
+  + / −). Short common names (max ~18 characters: "HUL", "M&M", "Tata Motors"). Intraday "trading at" lines don't count.
+- Voice only the biggest gainer and the biggest loser in one sentence, plus the reason if 2+ reports give one. The
+  board shows the rest, so the Short stays ~45–50 s.
+- Report only: never "buy the gainers", "stocks to watch tomorrow", targets or rocket emojis next to a stock (SEBI).
+- No `M1` in the pack (fewer than 2 closing reports yet) → no board today; write the close story as usual.
+
 ## Commodity Short (5:30 PM, slot `commodity`) — since 4 Dec 2026
 Only commodities: MCX gold, silver, crude oil, natural gas, base metals (copper, aluminium, zinc), and agri (NCDEX)
 when it is big. No stock-market stories. The pack starts with a "Commodity movers" table (global benchmarks + how many
@@ -181,6 +193,7 @@ Every beat (on-screen moment) is one scene.
     idea (cause → effect with arrows, or three parallel items without arrows).
   - `{"type": "clip", "video": "<slug>" | "image": "<slug>", "label": "..."}` — a real clip/photo in a card,
     1–2 per Short, so it feels real.
+  - `{"type": "movers", ...}` — ONLY the 4 PM gainers/losers board (see "4 PM: top gainers & losers board").
 - Icons: only slugs from the "Icons" table in `run/media.md`. Clips/photos: only slugs from the "Clips & photos" table.
   Never invent a slug.
 

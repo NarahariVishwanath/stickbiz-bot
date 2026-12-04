@@ -153,6 +153,21 @@ def main(slot):
                f"Source headline (DO NOT copy): {c['headline']}", f"Brief: {c.get('brief', '')}", ""]
         for x in a:
             md += [f"### [{x['publisher']}] {x['title']}", f"Link: {x['link']}", "", x["text"][:5000], ""]
+    if slot == "pm":                             # top Nifty 50 gainers/losers at the close, searched last (most time
+        try:                                     # for the closing reports to come out) - owner's request 4 Dec 2026
+            import close_movers
+            mc, mlog = close_movers.find()
+        except Exception as e:
+            mc, mlog = None, [f"closing movers failed: {e}"]
+        print("\n".join(mlog), flush=True)
+        if mc:
+            out["stories"].append(mc)
+            md += [f"## Candidate {mc['n']} — TODAY'S TOP GAINERS & LOSERS (Nifty 50, at the close) — {len(mc['publishers'])} "
+                   "publishers opened", f"Brief: {mc['brief']}", "Use CLOSING figures only - ignore intraday 'trading at' lines.", ""]
+            for x in mc["articles"]:
+                md += [f"### [{x['publisher']}] {x['title']}", f"Link: {x['link']}", "", x["text"][:6000], ""]
+        else:
+            md += ["## No gainers/losers board today: " + " / ".join(mlog), ""]
     (RUN / "research.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     (RUN / "research.md").write_text("\n".join(md), encoding="utf-8")
     print(f"{len(cands)} candidates, {sum(len(v) for v in arts.values())} articles opened "

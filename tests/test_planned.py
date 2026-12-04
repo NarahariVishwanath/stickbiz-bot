@@ -222,6 +222,33 @@ def test_checks_planned_stage_may_repeat():
     assert any("not a ready planned story" in b for b in block), block
 
 
+def test_movers_board():
+    # 4 Dec 2026, owner: top gainers/losers at the close in the 4 PM Short; each row = name + % in 2+ publishers
+    d, r = sample()
+    r["slot"] = "pm"
+    text = ("Sensex and Nifty closed higher on Friday, December 4. Among the top gainers, Axis Bank rose 3.50% and HCL "
+            "Technologies gained 2.96%, Kotak Mahindra Bank added 2.10%. UltraTech Cement was the top loser, down 2.90 per "
+            "cent, while Bajaj Finance fell 2.80% and Trent slipped 1.15%.")
+    r["stories"].append({"n": "M1", "segment": "market close movers", "headline": "x", "brief": "", "publishers": ["Mint", "Moneycontrol"],
+                         "articles": [{"publisher": "Mint", "title": "Closing bell", "link": "https://mint.example/close", "text": text},
+                                      {"publisher": "Moneycontrol", "title": "Closing bell", "link": "https://mc.example/close", "text": text}]})
+    board = {"type": "movers", "label": "NIFTY 50 TODAY",
+             "gainers": [{"name": "Axis Bank", "pct": "3.50"}, {"name": "HCL Technologies", "pct": "2.96"}, {"name": "Kotak Mahindra Bank", "pct": "2.10"}],
+             "losers": [{"name": "UltraTech Cement", "pct": "2.90"}, {"name": "Bajaj Finance", "pct": "2.80"}, {"name": "Trent", "pct": "1.15"}]}
+    s0 = d["stories"][0]
+    b = copy.deepcopy(s0["beats"][-1]); b["scene"] = board
+    s0["beats"].append(b)
+    s0["sources"] = list(s0.get("sources", [])) + [{"publisher": "Mint", "link": "https://mint.example/close"}, {"publisher": "Moneycontrol", "link": "https://mc.example/close"}]
+    code, block, warn = run_checks(d, r)
+    assert not [x for x in block if "board" in x], block
+    board["gainers"][0]["pct"] = "3.60"
+    code, block, warn = run_checks(d, r)
+    assert any("Axis Bank 3.6%" in x for x in block), block
+    r["slot"] = "night"
+    code, block, warn = run_checks(d, r)
+    assert any("only for the 4 PM" in x for x in block), block
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in list(globals().items()):
