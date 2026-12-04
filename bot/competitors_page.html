@@ -66,9 +66,11 @@ svg text { fill: var(--text-secondary); font-size: 11px; }
 footer { color: var(--text-secondary); font-size: 12px; margin-top: 16px; }
 .filters { position: sticky; top: 0; z-index: 4; background: var(--bg); padding: 8px 0; display: flex; flex-wrap: wrap;
            align-items: center; gap: 8px 12px; border-bottom: 1px solid var(--line); }
-.filters label { font-size: 13px; font-weight: 600; }
-.filters select { font: inherit; font-size: 13px; color: var(--text-primary); background: var(--surface-1);
-                  border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; margin-left: 6px; max-width: 70vw; }
+.filters .flabel { font-size: 13px; font-weight: 600; }
+@media (max-width: 700px) { .filters { position: static; } }  /* chips wrap to 3+ rows on a phone: do not pin them */
+.chips { margin: 0; }
+.chips button[aria-pressed="false"] { opacity: 1; color: var(--text-secondary); }
+.chips button[aria-pressed="true"] { background: var(--accent-row); border-color: var(--s1); font-weight: 600; }
 .filters .sub { margin: 0; }
 #heat td, #heat th { text-align: center; }
 #heat td:first-child, #heat th:first-child { text-align: left; position: sticky; left: 0; background: var(--surface-1); z-index: 1; }
@@ -85,8 +87,9 @@ h3 { font-size: 14px; margin: 18px 0 2px; }
   <h1>Competitor Tracker</h1>
   <p class="sub" id="updated"></p>
   <div class="filters">
-    <label>Channel<select id="chf" aria-label="Show channel"></select></label>
-    <span class="sub">Filters every section below.</span>
+    <span class="flabel">Channels</span>
+    <div class="legend chips" id="chf" role="group" aria-label="Channels to show"></div>
+    <span class="sub" id="chfNote"></span>
   </div>
 
   <section class="card">
@@ -161,17 +164,30 @@ const hideTip = () => tip.style.display = "none";
 
 // ---------- channel filter (all or one; kept in the URL as #ch=<id>)
 const present = D.order.filter(id => D.latest.channels[id]);
-let sel = (location.hash.match(/ch=([\w-]+)/) || [])[1];
-if (!present.includes(sel)) sel = "all";
-const picked = id => sel === "all" || id === sel;
+// sel = the chosen channels; all of them = "All". From "All", tapping a channel picks just that one;
+// after that each tap adds or removes a channel (compare any mix). Kept in the URL as #ch=<id>,<id>.
+const fromHash = ((location.hash.match(/ch=([\w,-]+)/) || [])[1] || "").split(",").filter(id => present.includes(id));
+let sel = new Set(fromHash.length ? fromHash : present);
+const isAll = () => sel.size === present.length;
+const picked = id => sel.has(id);
+const only = () => sel.size === 1 ? [...sel][0] : null;
+const selName = () => isAll() ? "all channels" : only() ? name(only()) : sel.size + " channels";
 const chf = document.getElementById("chf");
-chf.innerHTML = `<option value="all">All channels (${present.length})</option>` +
-  present.map(id => `<option value="${id}">${esc(name(id))}</option>`).join("");
-chf.value = sel;
-chf.onchange = () => {
-  sel = chf.value; drawAll();
-  try { history.replaceState(null, "", sel === "all" ? location.pathname + location.search : "#ch=" + sel); } catch (e) { /* file preview: no URL update */ }
-};
+function drawFilter() {
+  chf.innerHTML = `<button type="button" data-id="all" aria-pressed="${isAll()}">All channels</button>` +
+    present.map(id => `<button type="button" data-id="${id}" aria-pressed="${!isAll() && sel.has(id)}"><span class="dot" style="background:${col(id)}"></span>${esc(name(id))}</button>`).join("");
+  document.getElementById("chfNote").textContent = isAll() ? "Tap one or more channels to compare them."
+    : `Showing ${selName()} · tap to add or remove · "All channels" resets.`;
+  chf.querySelectorAll("button").forEach(b => b.onclick = () => {
+    const id = b.dataset.id;
+    if (id === "all") sel = new Set(present);
+    else if (isAll()) sel = new Set([id]);
+    else { sel.has(id) ? sel.delete(id) : sel.add(id); if (!sel.size) sel = new Set(present); }
+    drawFilter(); drawAll();
+    try { history.replaceState(null, "", isAll() ? location.pathname + location.search : "#ch=" + [...sel].join(",")); } catch (e) { /* file preview */ }
+  });
+}
+drawFilter();
 
 // ---------- topics: keyword rules on title (x3) and tags (x1, at most 3 hits per topic); first listed wins ties
 const TOPICS = [
@@ -341,7 +357,7 @@ function drawTop() {
   const vids = present.filter(picked).flatMap(id => ((D.latest.channels[id] || {}).recent || []).map(v => ({ ...v, ch: id })))
     .filter(v => v.seconds != null && v.seconds <= 180 && ageDays(v.published) <= 7).sort((a, b) => b.views - a.views).slice(0, 15);
   const t = document.getElementById("top");
-  if (!vids.length) { t.innerHTML = '<tr><td class="empty">No Shorts from ' + (sel === "all" ? "the tracked channels" : esc(name(sel))) + ' in the last 7 days.</td></tr>'; return; }
+  if (!vids.length) { t.innerHTML = '<tr><td class="empty">No Shorts from ' + (isAll() ? "the tracked channels" : esc(selName())) + ' in the last 7 days.</td></tr>'; return; }
   t.innerHTML = "<thead><tr><th>Short</th><th>Channel</th><th>Views</th><th>Likes</th><th>Comments</th><th>Age</th></tr></thead><tbody>" +
     vids.map(v => `<tr class="${v.ch === D.own ? "own" : ""}"><td class="title-cell"><a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener" title="${esc(v.title)}">${esc(v.title)}</a>` +
       `<div class="meta">${esc(((v.description || "").split("\n").find(l => l.trim()) || "").slice(0, 140)) || "<i>no description</i>"}</div>` +
@@ -354,7 +370,7 @@ function drawTop() {
 // ---------- most-used tags this week (competitors only), weighted by views
 function drawTags() {
   const agg = {};
-  present.filter(id => sel === "all" ? id !== D.own : id === sel).forEach(id => ((D.latest.channels[id] || {}).recent || [])
+  present.filter(id => isAll() ? id !== D.own : sel.has(id)).forEach(id => ((D.latest.channels[id] || {}).recent || [])
     .filter(v => v.seconds != null && v.seconds <= 180 && ageDays(v.published) <= 7).forEach(v => {
       new Set((v.tags || []).map(t => t.toLowerCase().trim())).forEach(t => {
         if (!t) return;
@@ -364,7 +380,7 @@ function drawTags() {
     }));
   const list = Object.entries(agg).sort((a, b) => b[1].views - a[1].views).slice(0, 25);
   const t = document.getElementById("tags");
-  if (!list.length) { t.innerHTML = '<tr><td class="empty">No tags on ' + (sel === "all" ? "the competitors'" : esc(name(sel)) + "'s") + ' Shorts this week.</td></tr>'; return; }
+  if (!list.length) { t.innerHTML = '<tr><td class="empty">No tags on ' + (isAll() ? "the competitors'" : only() ? esc(name(only())) + "'s" : "the chosen channels'") + ' Shorts this week.</td></tr>'; return; }
   t.innerHTML = "<thead><tr><th>Tag</th><th>Views of Shorts using it</th><th>Shorts</th><th>Channels</th></tr></thead><tbody>" +
     list.map(([tag, a]) => `<tr><td>${esc(tag)}</td><td>${fmt(a.views)}</td><td>${a.shorts}</td><td style="text-align:left">` +
       [...a.ch].map(id => `<span class="dot" style="background:${col(id)}" title="${esc(name(id))}"></span>`).join("") + "</td></tr>").join("") + "</tbody>";
@@ -401,8 +417,8 @@ function drawTopics() {
     td.onmouseleave = hideTip;
   });
   // topic performance for the selection (all = competitors only)
-  const pool = uploads.filter(v => sel === "all" ? v.ch !== D.own : v.ch === sel);
-  document.getElementById("topicSub").textContent = (sel === "all" ? "Competitors' uploads (not yours)" : name(sel) + "'s uploads") +
+  const pool = uploads.filter(v => isAll() ? v.ch !== D.own : sel.has(v.ch));
+  document.getElementById("topicSub").textContent = (isAll() ? "Competitors' uploads (not yours)" : only() ? name(only()) + "'s uploads" : "Uploads of the " + sel.size + " chosen channels") +
     " in the last 30 days by topic, ranked by average views. A topic that pulls views is worth a story, told in our own words.";
   const agg = TOPIC_NAMES.map(t => { const vs = pool.filter(v => v.topic === t).sort((a, b) => b.views - a.views);
     return { t, vs, avg: vs.length ? Math.round(vs.reduce((s, v) => s + v.views, 0) / vs.length) : 0 }; }).filter(a => a.vs.length).sort((a, b) => b.avg - a.avg);
@@ -413,11 +429,11 @@ function drawTopics() {
         `<td class="title-cell" style="text-align:left"><a href="${vlink(b)}" target="_blank" rel="noopener">${esc(b.title)}</a>` +
         `<div class="meta"><span class="dot" style="background:${col(b.ch)}"></span>${esc(name(b.ch))} · ${fmt(b.views)} views</div></td></tr>`; }).join("") + "</tbody>";
   // latest uploads of the selection with their topic
-  const latest = uploads.filter(v => ids.includes(v.ch)).sort((a, b) => b.published.localeCompare(a.published)).slice(0, sel === "all" ? 30 : 20);
-  list.innerHTML = "<thead><tr><th>Upload</th>" + (sel === "all" ? "<th>Channel</th>" : "") + "<th>Topic</th><th>Format</th><th>Views</th><th>Age</th></tr></thead><tbody>" +
+  const latest = uploads.filter(v => ids.includes(v.ch)).sort((a, b) => b.published.localeCompare(a.published)).slice(0, only() ? 20 : 30);
+  list.innerHTML = "<thead><tr><th>Upload</th>" + (only() ? "" : "<th>Channel</th>") + "<th>Topic</th><th>Format</th><th>Views</th><th>Age</th></tr></thead><tbody>" +
     latest.map(v => `<tr class="${v.ch === D.own ? "own" : ""}"><td class="title-cell"><a href="${vlink(v)}" target="_blank" rel="noopener">${esc(v.title)}</a>` +
       `<div class="meta">${(v.tags || []).length ? v.tags.slice(0, 6).map(t => `<span class="tag">${esc(t)}</span>`).join("") : "<i>no tags</i>"}</div></td>` +
-      (sel === "all" ? `<td style="text-align:left"><span class="dot" style="background:${col(v.ch)}"></span>${esc(name(v.ch))}</td>` : "") +
+      (!only() ? `<td style="text-align:left"><span class="dot" style="background:${col(v.ch)}"></span>${esc(name(v.ch))}</td>` : "") +
       `<td style="text-align:left"><span class="topic">${esc(v.topic)}</span></td><td>${v.isShort ? "Short" : "Video"}</td><td>${fmt(v.views)}</td><td>${age(v)}</td></tr>`).join("") + "</tbody>";
 }
 

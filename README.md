@@ -150,8 +150,9 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
   title and tags (keyword rules in `TOPICS` in `bot/competitors_page.html`: IPOs & GMP, market today & outlook,
   stock lists & portfolios, company & stock news, gold/silver/oil, economy/RBI/policy, global & tech, money basics &
   business ideas, festivals, other), shown as a channel × topic share grid, a "which topics get views" table with
-  each topic's best upload, and the latest uploads with their topic. A **channel filter** at the top (all or one
-  channel, kept in the link as `#ch=<id>`) filters every section.
+  each topic's best upload, and the latest uploads with their topic. A **channel filter** at the top filters every
+  section: "All channels", one channel, or any mix to compare (from All, tap a channel to pick just it, then tap
+  more to add or remove; kept in the link as `#ch=<id>,<id>`).
   Light/dark, works on a phone. (YouTube's API does not give another channel's spoken hook or captions; the title and
   first description line are the visible hook.)
 - **The bot uses it every slot** (`bot/competitor_ideas.py`, called by `research.py` with the YouTube login): the
