@@ -10,7 +10,9 @@ How tags are picked:
   - hot terms are ADDED (at most 3, after the story tags) only when at least 60% of their name/topic words appear in
     our headlines, story tags or on-screen heads (4 Dec: one shared word let unrelated trends in).
     Unrelated trends (cricket, films...) are never added: misleading tags break YouTube's spam policy.
-  - hashtags: the 3 hottest story terms first (YouTube shows the first 3 above the title), then the core channel tags.
+  - the LEAD story's tags come first (then the other stories' tags), each group sorted by hype (4 Dec 2026: the
+    hottest tags were the 2nd story's, so the 3 hashtags above an RBI title were all about an IPO);
+  - hashtags: the first 3 story terms (YouTube shows them above the title), then the core channel tags.
 Writes run/trends.json (what was found and why each tag was picked) and updates run/kit.json + run/description.txt.
 
     python bot/trend_tags.py refresh       # re-rank using the current run/ files (used right before upload)
@@ -120,16 +122,19 @@ def collect():
 
 
 # ---------------------------------------------------------------- ranking
-def story_context():
+def story_context(lead_only=False):
+    """Names/topics of all our stories, or with lead_only=True of the lead story only (the hook + the first story)."""
     sc = json.loads((RUN / "script.json").read_text(encoding="utf-8"))
     parts = []
-    for s in sc.get("segments", []):
-        if s.get("id") in ("outro", "recap"):
-            continue
+    segs = [s for s in sc.get("segments", []) if s.get("id") not in ("outro", "recap")]
+    if lead_only:
+        segs = segs[:2] if segs and segs[0].get("id") == "hook" else segs[:1]
+    for s in segs:
         parts += [s.get("headline", ""), s.get("tag", "")]              # names/topics only, not the narration
         for b in s.get("beats") or []:
             parts += [" ".join(b.get("head") or [])]
-    parts += sc.get("ticker", [])
+    if not lead_only:
+        parts += sc.get("ticker", [])
     return " ".join(parts)
 
 
@@ -151,8 +156,9 @@ ADVICE_TAG = (r"\bapply\b|\bavoid\b|\bbuy\b|\bsell\b|\btarget|\bmultibagger|\bpr
               r"|\blisting gain|\bjackpot|\bguarantee|\bsure ?shot|\bkharid|\bbech")
 
 
-def rank(base_tags, ctx, src):
+def rank(base_tags, ctx, src, lead_ctx=""):
     ctx_w = key_words(ctx)
+    lead_w = key_words(lead_ctx)
     hot_text = " ".join([t["term"] + " " + " ".join(t["news"]) for t in src["trends"]] + src["news"] +
                         [v["title"] + " " + " ".join(v["tags"]) for v in src["youtube"] + src.get("competitors", [])]).lower()
     why = {}
@@ -163,9 +169,11 @@ def rank(base_tags, ctx, src):
             return 0
         return sum(hot_text.count(w) for w in ws) / len(ws)
 
-    scored = sorted(base_tags, key=lambda t: -hype(t))
+    def lead(tag):                     # 4 Dec fix: the lead story's tags come first, so the 3 hashtags above the
+        return bool(lead_w) and about_story(tag, lead_w)          # title are about the story the title is about
+    scored = sorted(base_tags, key=lambda t: (not lead(t), -hype(t)))
     for t in base_tags:
-        why[t] = f"story tag, hype {hype(t):.1f}"
+        why[t] = f"{'lead ' if lead(t) else ''}story tag, hype {hype(t):.1f}"
     added = []
     for tr in sorted(src["trends"], key=lambda x: -x["traffic"]):    # searched right now, and about our stories / markets
         if about_story(tr["term"], ctx_w) and tr["term"].lower() not in [a.lower() for a in added + scored]:
@@ -230,7 +238,7 @@ def apply(src=None, errors=None):
     if src is None:
         src, errors = collect()
     base_tags = [t.strip() for t in base.split(",") if t.strip()]
-    tags, why = rank(base_tags, story_context(), src)
+    tags, why = rank(base_tags, story_context(), src, story_context(lead_only=True))
     hts = hashtags(tags, why)
     kit["tags"] = ", ".join(tags)
     kit["hashtags"] = " ".join(hts)

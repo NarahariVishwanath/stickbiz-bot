@@ -58,6 +58,18 @@ def test_dates():
     assert d2["open"] == dt.date(2026, 12, 30) and d2["close"] == dt.date(2027, 1, 1) and d2["listing"] == dt.date(2027, 1, 6), d2
 
 
+def test_page_stamps_not_ipo_dates():
+    # 4 Dec 2026: Upstox / IndiaInfoline page stamps made Matangi Rubber 'list today (4 Dec)'; the articles said 8 Dec
+    T = dt.date(2026, 12, 4)
+    assert P.ipo_dates("listing date, time revealed Market News 3 min read | Updated on December 04, 2026", T) == {}
+    assert P.ipo_dates("Allotment Status Check Online: Steps, GMP, Listing Expectations 4 Dec 2026", T) == {}
+    assert P.ipo_dates("Listing Expectations Copy Link 4 Dec 2026 | 02:24 PM", T) == {}
+    arts = [{"publisher": "Upstox", "text": "Allotment is due on December 4. Listing on December 4."},
+            {"publisher": "Mint", "text": "It closed on December 3. Shares will list on December 8."}]
+    dates, _ = P.vote_dates(arts, T, HOL)
+    assert dates["allotment"] == T and dates["listing"] == dt.date(2026, 12, 8), dates   # never listing on allotment day
+
+
 def test_vote_and_infer():
     arts = [{"publisher": "Mint", "text": "The issue opens on 3 December and closes on 5 December."},
             {"publisher": "Moneycontrol", "text": "Subscription opens on December 3 and closes on December 5."},

@@ -70,8 +70,10 @@ the next is offered as an optional 2nd story. In the 4 PM slot the Sensex/Nifty 
 - **Sources (free, no login):** Bing News RSS search (India edition; direct publisher links + dates) and the
   publishers' own article pages. NSE/BSE APIs need a browser session and are not used. IPOs are found from the last
   10 days' IPO headlines; their open/close/allotment/listing dates are read from the articles (the date most
-  publishers agree on wins; a missing allotment/listing date is inferred from the close date as T+1/T+3 and only
-  triggers a story). **Mainboard only:** an IPO whose headlines or articles call it SME (NSE Emerge, BSE SME) is skipped.
+  publishers agree on wins, a tie goes to the later date, and the dates must run open ≤ close < allotment <
+  listing; a missing allotment/listing date is inferred from the close date as T+1/T+3 and only triggers a story).
+  Page stamps ("Updated on 4 Dec", "4 Dec 2026 | 02:24 PM") and headlines ("… Listing Expectations 4 Dec 2026") are
+  not read as IPO dates (4 Dec 2026: they made Matangi Rubber "list today" when every article said 8 December). **Mainboard only:** an IPO whose headlines or articles call it SME (NSE Emerge, BSE SME) is skipped.
   "Prediction / should you apply" pages are never opened.
 - **Holidays:** `data/market_holidays.json` — add each year's list from the NSE circular (published every December;
   the pack warns when the coming year is missing). A holiday announced at short notice is caught from the news.
@@ -118,8 +120,9 @@ business headlines (Google News; ET Markets + Mint feeds if it refuses) and YouT
 with the reason for each tag) and again just before upload. A trending term is added only when at least 60% of its
 name/topic words appear in the day's stories, at most 3 of them, placed after Claude's own story tags. (Until 4 Dec one
 shared word was enough, which let tags like "how china became superpower" onto market Shorts; misleading tags break
-YouTube's spam policy.) The first
-3 hashtags (shown above the title) are the hottest story tags, then the fixed core set
+YouTube's spam policy.) The **lead
+story's** tags come first, then the other stories' tags, each group by hype, so the first 3 hashtags (shown above the
+title) are about the story the title is about (4 Dec 2026: an RBI title had 3 IPO hashtags), then the fixed core set
 `#StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief`. If a source is down, the post still goes out.
 Since 4 Dec 2026 a 4th source: the tags on the **tracked competitors' best Shorts of the week** (`run/competitors.json`,
 see below) — same 60% rule and the same cap of 3 added terms, so only their tags that describe our own stories get in. Advice-style tags ("apply or avoid", "buy", "target", "listing gain", "prediction", "tips") are never added from any source (SEBI).

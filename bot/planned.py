@@ -189,6 +189,10 @@ def find_dates(text, today):
     return sorted(set(out))
 
 
+STAMP_BEFORE = re.compile(r"(?:updated|published|posted|first published|copy link|as (?:of|on))\W*(?:on|at)?\W*$", re.I)
+STAMP_AFTER = re.compile(r"\s*\|?\s*\d{1,2}:\d\d\s*(?:AM|PM|IST)?", re.I)
+
+
 def ipo_dates(text, today):
     """{field: date} from one article: each date takes the keyword nearest before it in its sentence;
     'opens on 3 December and closes on 5 December', 'between Dec 3 and Dec 5' (subscription window) both work."""
@@ -197,12 +201,17 @@ def ipo_dates(text, today):
     prev = None
     for s, e, d in ds:
         win = text[max(0, s - 110):s]
-        win = re.split(r"(?<=[.!?])\s", win)[-1]
+        win = re.split(r"(?<=[.!?])\s|\||\n", win)[-1]
+        if STAMP_BEFORE.search(win) or STAMP_AFTER.match(text[e:e + 14]):
+            prev = (s, e, d)
+            continue                                 # a page stamp ('Updated on 4 Dec', '4 Dec 2026 | 02:24 PM'), not an IPO date
         best, pos = None, -1
         for f, rx in FIELDS:
             for m in re.finditer(rx, win, re.I):
                 if m.start() > pos:
                     best, pos = f, m.start()
+        if best and re.fullmatch(r"(?:\s*[A-Z][\w&'’-]*)+\s*", win[pos:].split(None, 1)[1] if len(win[pos:].split(None, 1)) > 1 else ""):
+            best = None                              # 'Listing Expectations 4 Dec 2026' - a headline, not 'listing on 8 Dec'
         if prev and re.fullmatch(r"\s*(?:to|and|till|until|-|–|—)\s*", text[prev[1]:s]) and \
                 re.search(r"subscri|open|bid", text[max(0, prev[0] - 110):prev[0]], re.I):
             found.setdefault("open", prev[2])        # '3 December to 5 December' after 'subscription' = the window
@@ -220,12 +229,15 @@ def vote_dates(articles, today, hol):
     for a in articles:
         for f, d in ipo_dates(a["text"], today).items():
             votes.setdefault(f, {}).setdefault(d, set()).add(publisher(a["publisher"]))
-    dates = {f: max(v.items(), key=lambda kv: len(kv[1]))[0] for f, v in votes.items()}
-    order = ["open", "close", "allotment", "listing"]
-    for i, f in enumerate(order):
-        for g in order[i + 1:]:
-            if f in dates and g in dates and dates[g] < dates[f]:
-                dates.pop(g)
+    # Each field takes its best-voted date that fits after the fields before it: open <= close < allotment < listing
+    # (listing is never on allotment day). A tie goes to the later date - early dates are the ones page stamps fake.
+    dates = {}
+    for f in ["open", "close", "allotment", "listing"]:
+        strict = lambda g: f in ("allotment", "listing") and g != "open"
+        ok = [(d, p) for d, p in votes.get(f, {}).items()
+              if all(d > b if strict(g) else d >= b for g, b in dates.items())]
+        if ok:
+            dates[f] = max(ok, key=lambda kv: (len(kv[1]), kv[0]))[0]
     inferred = []
     if "close" in dates:
         if "allotment" not in dates:

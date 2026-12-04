@@ -32,7 +32,7 @@ it reads each part's `voice` text (Hindi in Devanagari, names/terms in English);
   Any GMP figure on screen comes with a beat saying it is unofficial and unregulated (SEBI caution).
 - Tags/hashtags: bot/trend_tags.py ranks the script's tags by today's Google Trends India, the most-covered business
   headlines, YouTube's most-watched Indian news and (since 4 Dec 2026) the tags on the tracked competitors' best Shorts
-  of the week (a term is added only if 60%+ of its words are in our stories; max 3, after the story tags); first 3 hashtags = hottest story tags.
+  of the week (a term is added only if 60%+ of its words are in our stories; max 3, after the story tags); lead story's tags first, so the first 3 hashtags are about the lead (the title's) story.
   Titles may follow the competitors' winning search phrasing (in our own words), never their advice styles.
 
 ---
