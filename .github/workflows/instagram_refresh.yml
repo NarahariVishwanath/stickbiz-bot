@@ -1,5 +1,15 @@
-# Weekly: renew the Instagram token so it never reaches its 60-day expiry.
-name: Instagram token refresh
+# ==================================================================================================================
+# 8 · Instagram login renewal (weekly)
+# ------------------------------------------------------------------------------------------------------------------
+# What it does : Renews the Instagram access token so it never reaches its 60-day expiry. If Instagram returns a
+#                new token, it saves it into the IG_ACCESS_TOKEN secret (needs the GH_PAT secret). Posts nothing.
+# Starts when  : Mondays 10:00 IST, or by hand (Run workflow).
+# Inputs       : none (uses the IG_ACCESS_TOKEN and GH_PAT secrets).
+# Output       : silent when it works; an ntfy alert only if you must act.
+# Next         : nothing.
+# ==================================================================================================================
+name: "8 · Instagram login renewal (weekly)"
+run-name: "Instagram login renewal · ${{ github.event_name == 'schedule' && 'weekly' || 'manual' }}"
 on:
   schedule:
     - cron: "30 4 * * 1"     # Mondays 10:00 IST
@@ -9,6 +19,7 @@ permissions: {contents: read}
 
 jobs:
   refresh:
+    name: Renew the Instagram token
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
@@ -18,13 +29,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q pynacl
-      - name: Refresh
+      - name: Install the encryption package (for saving the secret)
+        run: pip install -q pynacl
+      - name: Renew the token (and save it if it changed)
         id: r
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           GH_PAT: ${{ secrets.GH_PAT }}
         run: python bot/instagram_refresh.py | tee out.txt
-      - name: Tell me only if I must act
+      - name: Alert my phone only if I must act
         if: failure()
         run: python bot/notify.py "Instagram token needs attention" "The weekly refresh failed - open ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" --tags warning --priority 4

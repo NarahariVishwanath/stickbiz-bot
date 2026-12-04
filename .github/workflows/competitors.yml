@@ -1,7 +1,18 @@
-# Nightly competitor dashboard: public YouTube stats for the channels in data/competitors.json.
-# Saves history.json + latest.json + index.html on the "stats" branch; GitHub Pages (Settings -> Pages ->
-# Deploy from a branch -> stats / root) serves index.html. Uses the bot's YouTube login, no vidIQ credits.
-name: Competitor dashboard - nightly
+# ==================================================================================================================
+# 4 · Competitor dashboard (nightly)
+# ------------------------------------------------------------------------------------------------------------------
+# What it does : Reads public YouTube stats (subscribers, views, latest uploads, topics) for the channels listed
+#                in data/competitors.json, using the bot's YouTube login (no vidIQ credits), and rebuilds the
+#                dashboard page.
+# Starts when  : every night at 23:00 IST (after the 9 PM Short), or by hand (Run workflow).
+# Inputs       : none (edit data/competitors.json to add or remove channels).
+# Output       : history.json + latest.json + index.html on the "stats" branch, shown by GitHub Pages
+#                (Settings -> Pages -> Deploy from a branch -> stats / root); an ntfy alert with the page link.
+#                The bot's research step also reads these stats (competitors' best Shorts, tags, topics).
+# Next         : nothing is started; tomorrow's "1 · Daily Short — write script" runs use the fresh stats.
+# ==================================================================================================================
+name: "4 · Competitor dashboard (nightly)"
+run-name: "Competitor dashboard · ${{ github.event_name == 'schedule' && 'nightly refresh' || 'manual refresh' }}"
 on:
   schedule:
     - cron: "30 17 * * *"     # 23:00 IST, after the 9 PM Short is posted
@@ -12,6 +23,7 @@ concurrency: {group: competitors, cancel-in-progress: false}
 
 jobs:
   stats:
+    name: Fetch stats and rebuild the dashboard
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:

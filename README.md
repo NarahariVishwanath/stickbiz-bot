@@ -123,15 +123,27 @@ YouTube's spam policy.) The first
 Since 4 Dec 2026 a 4th source: the tags on the **tracked competitors' best Shorts of the week** (`run/competitors.json`,
 see below) — same 60% rule and the same cap of 3 added terms, so only their tags that describe our own stories get in. Advice-style tags ("apply or avoid", "buy", "target", "listing gain", "prediction", "tips") are never added from any source (SEBI).
 
-## Other workflows
-| Workflow | Schedule | What it does |
-|---|---|---|
-| `quotes_refresh.yml` / `quotes_reply.yml` | 1st of every 2nd month | Claude proposes 20 verified Quote-of-the-Day lines (with Hindi); you reply `OK` / `drop 3 7` / `SKIP` |
-| `style_scout.yml` | Sundays 10:30 IST | Studies catchy finance reels + your links on the pinned "📌 Style references" issue and proposes 1–3 look upgrades (ideas only, nothing changes) |
-| `instagram_refresh.yml` | Mondays 10:00 IST | Renews the Instagram token |
-| `instagram_check.yml`, `youtube_test.yml` | on demand | Connection tests |
-| `cleanup.yml` | Sundays 02:00 IST | Deletes old preview releases, old per-slot state on the `runs` branch and old run records |
-| `competitors.yml` | daily 23:00 IST | Competitor dashboard: public YouTube stats of the channels in `data/competitors.json` → `stats` branch (see below) |
+## All workflows (as named in the Actions tab)
+Numbered in the order things happen, so the Actions sidebar reads like the bot's day. Every workflow file opens
+with a header: **what it does · when it starts · inputs · output · what runs next**. Each run is titled with what
+it is for (e.g. "Make video & post · 2026-12-04-pm · TEST (preview only)"). The file names stay the same:
+cron-job.org and the reply workflows start them by file name.
+
+| Actions name | File | Starts | What it does → next |
+|---|---|---|---|
+| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 15:15 / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
+| 2 · Daily Short — your reply | `review.yml` | your comment on a review issue | OK → **3** · SKIP · STOP · changes (Claude revises) |
+| 3 · Daily Short — make video & post | `produce.yml` | **2** after your OK | Voice, render on 4 machines, preview, post at slot time → result on the issue |
+| 4 · Competitor dashboard (nightly) | `competitors.yml` | daily 23:00 IST | Public YouTube stats of `data/competitors.json` channels → `stats` branch page + phone alert (see below) |
+| 5 · Quotes — find new (every 2 months) | `quotes_refresh.yml` | 1st of every 2nd month, 10:00 IST | Claude proposes 20 verified Quote-of-the-Day lines (with Hindi) → review issue → **6** |
+| 6 · Quotes — your reply | `quotes_reply.yml` | your comment on a quotes issue | `OK` / `drop 3 7` / `SKIP` → `quotes.json` |
+| 7 · Style ideas (weekly) | `style_scout.yml` | Sundays 10:30 IST | Studies finance reels + your links on the pinned "📌 Style references" issue → 1–3 look ideas (nothing changes) |
+| 8 · Instagram login renewal (weekly) | `instagram_refresh.yml` | Mondays 10:00 IST | Renews the Instagram token; alerts you only if you must act |
+| 9 · Cleanup (weekly) | `cleanup.yml` | Sundays 02:00 IST | Deletes old preview releases, old slot files on `runs`, run records older than 30 days |
+| Setup · Instagram connection check | `instagram_check.yml` | by hand | Reads the account, posts nothing |
+| Setup · YouTube upload test | `youtube_test.yml` | by hand | Uploads a private 5-second clip |
+
+Comments on any issue start **2** and **6**; on issues they don't handle, the run shows as a grey "skipped" — normal.
 
 ## Competitor dashboard (free, no vidIQ credits)
 `bot/competitors.py` reads public stats straight from the YouTube Data API with the bot's own YouTube login (its
@@ -164,7 +176,7 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
   the slot runs without it.
 - **One-time setup to view it:** repo → Settings → Pages → Build and deployment: *Deploy from a branch*, branch
   `stats`, folder `/ (root)` → Save. The dashboard is then at `https://<owner>.github.io/stickbiz-bot/` (public, like
-  the repo; it only shows public YouTube numbers). Run the workflow once by hand (Actions → "Competitor dashboard" →
+  the repo; it only shows public YouTube numbers). Run the workflow once by hand (Actions → "4 · Competitor dashboard (nightly)" →
   Run workflow) to get the first day; the growth lines start from the second night.
 - **Limits:** YouTube rounds subscriber counts to 3 significant figures (60,300), so a big channel's small daily
   change can show as 0; likes are missing when a creator hides them. History builds up from the first run (no backfill).
@@ -195,7 +207,7 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
    `{"ref":"main","inputs":{"slot":"am"}}` (`pm`, `night`) at **06:45, 15:15 and 19:45** — use 24-hour times
    (15:15, not 3:15). A second job per slot ~10 minutes later is a safe backup: a slot that is already written stops
    itself. The GitHub schedules in `slot.yml` stay as a last-resort backup.
-5. **Test** — Actions → "Slot - write script" → Run workflow → slot `night`, tick "Start now".
+5. **Test** — Actions → "1 · Daily Short — write script" → Run workflow → slot `night`, tick "Start now".
    You get the ntfy review message; reply `SKIP` the first time, then try a real `OK`.
 
 ## Changing things

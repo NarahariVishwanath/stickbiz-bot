@@ -1,5 +1,19 @@
-# Your reply on a "💬 New quotes" issue: OK (add all), "drop 3 7" (add the rest), SKIP (add none).
-name: Quotes - your reply
+# ==================================================================================================================
+# 6 · Quotes — your reply
+# ------------------------------------------------------------------------------------------------------------------
+# What it does : Reads your comment on a "💬 New quotes" issue:
+#                  OK          -> adds all 20 quotes to quotes.json
+#                  drop 3 7    -> adds all except numbers 3 and 7
+#                  SKIP        -> adds none
+#                  anything else -> asks you to reply OK, drop … or SKIP
+# Starts when  : any new comment on any issue. Only YOUR comments on OPEN "quotes-review" issues do anything;
+#                every other comment shows up here as a grey "skipped" run (that's normal).
+# Inputs       : the comment text + the proposal branch named in the issue body.
+# Output       : quotes.json updated on main (OK / drop), the proposal branch deleted, the issue closed.
+# Next         : nothing is started; the Shorts pick from the new quotes from the next slot on.
+# ==================================================================================================================
+name: "6 · Quotes — your reply"
+run-name: "Reply on #${{ github.event.issue.number }} · ${{ github.event.issue.title }}"
 on:
   issue_comment:
     types: [created]
@@ -8,6 +22,7 @@ permissions: {contents: write, issues: write}
 
 jobs:
   reply:
+    name: Act on your reply (OK · drop … · SKIP)
     if: ${{ contains(github.event.issue.labels.*.name, 'quotes-review') && github.event.comment.user.login == github.repository_owner && github.event.issue.state == 'open' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -38,7 +53,7 @@ jobs:
           else:
               print("cmd=unknown\ndrop=")
           EOF
-      - name: Add them
+      - name: OK / drop → add the approved quotes to quotes.json
         if: steps.r.outputs.cmd == 'ok'
         run: |
           git fetch -q origin "${{ steps.r.outputs.branch }}"
@@ -52,11 +67,11 @@ jobs:
           git push -q origin --delete "${{ steps.r.outputs.branch }}" || true
           gh issue comment "$ISSUE" -b "✅ $(cat msg.txt)"
           gh issue close "$ISSUE"
-      - name: Skip
+      - name: SKIP → add none, close the issue
         if: steps.r.outputs.cmd == 'skip'
         run: |
           git push -q origin --delete "${{ steps.r.outputs.branch }}" || true
           gh issue comment "$ISSUE" -b "⏭️ Skipped — no quotes added."; gh issue close "$ISSUE"
-      - name: Not understood
+      - name: Not understood → explain the replies
         if: steps.r.outputs.cmd == 'unknown'
         run: gh issue comment "$ISSUE" -b "🤔 Reply **OK**, **drop 3 7** (numbers to leave out) or **SKIP**."

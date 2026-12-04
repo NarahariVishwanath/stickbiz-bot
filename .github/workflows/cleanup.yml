@@ -1,17 +1,28 @@
-# Weekly housekeeping: delete old Short releases (preview videos), their tags, old per-slot state on the
-# "runs" branch, and old workflow run records. Posted Shorts live on YouTube/Instagram, so these copies are spare.
-name: Cleanup - weekly
+# ==================================================================================================================
+# 9 · Cleanup (weekly)
+# ------------------------------------------------------------------------------------------------------------------
+# What it does : Deletes spare copies: preview-video releases (and their tags) and per-slot files on the "runs"
+#                branch older than N days, and finished run records older than 30 days. Posted Shorts stay on
+#                YouTube / Instagram; review issues are never deleted.
+# Starts when  : Sundays 02:00 IST, or by hand (Run workflow).
+# Inputs       : days - keep the last N days of previews and slot files (default 14)
+# Output       : an ntfy alert with how much was removed.
+# Next         : nothing.
+# ==================================================================================================================
+name: "9 · Cleanup (weekly)"
+run-name: "Cleanup · keep the last ${{ inputs.days || '14' }} days"
 on:
   schedule:
     - cron: "30 20 * * 6"     # Sunday 02:00 IST
   workflow_dispatch:
     inputs:
-      days: {description: "Keep the last N days", required: false, default: "14"}
+      days: {description: "Keep the last N days of preview videos and slot files", required: false, default: "14"}
 
 permissions: {contents: write, actions: write}
 
 jobs:
   clean:
+    name: Delete old previews, slot files and run records
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -51,6 +62,6 @@ jobs:
           N=0; while read -r ID; do [ -z "$ID" ] && continue
             gh api -X DELETE "repos/${{ github.repository }}/actions/runs/$ID" >/dev/null && N=$((N+1)); done < runs.txt
           echo "n=$N" >> "$GITHUB_OUTPUT"; echo "deleted $N old run records"
-      - name: Report
+      - name: Phone alert with what was removed
         if: always()
         run: python bot/notify.py "StickBiz weekly cleanup" "Removed ${{ steps.rel.outputs.n || 0 }} old Short videos (releases), ${{ steps.st.outputs.n || 0 }} old slot states and ${{ steps.wr.outputs.n || 0 }} old run records. Kept the last ${KEEP_DAYS} days." --tags broom

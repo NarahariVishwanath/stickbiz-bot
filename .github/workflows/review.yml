@@ -1,5 +1,21 @@
-# 2/3 — Your reply on the review issue: OK (produce + post), SKIP, STOP, or a change request.
-name: Review - your reply
+# ==================================================================================================================
+# 2 · Daily Short — your reply                                          (step 2 of 3 of every Short)
+# ------------------------------------------------------------------------------------------------------------------
+# What it does : Reads your comment on a "Short for review" issue and acts on it:
+#                  OK / yes / post  -> approves; starts "3 · Daily Short — make video & post"
+#                                      (test mode = preview only, if the slot is more than 90 min away)
+#                  SKIP / no        -> nothing is posted; the issue is closed
+#                  STOP             -> labels the issue "stop"; a video already in production is not posted
+#                  anything else    -> a change request: Claude revises the script, the checks run again,
+#                                      the issue is updated and your phone is alerted
+# Starts when  : any new comment on any issue. Only YOUR comments on OPEN "short-review" issues do anything;
+#                every other comment shows up here as a grey "skipped" run (that's normal).
+# Inputs       : the comment text + the issue (slot, date and key are read from the issue body).
+# Output       : a reply comment on the issue; for changes, the updated script in the issue and an ntfy alert.
+# Next         : OK -> "3 · Daily Short — make video & post". Changes -> waits for your next reply.
+# ==================================================================================================================
+name: "2 · Daily Short — your reply"
+run-name: "Reply on #${{ github.event.issue.number }} · ${{ github.event.issue.title }}"
 on:
   issue_comment:
     types: [created]
@@ -8,6 +24,7 @@ permissions: {contents: write, issues: write, actions: write}
 
 jobs:
   reply:
+    name: Act on your reply (OK · SKIP · STOP · changes)
     # only the channel owner's comments on review issues count
     if: ${{ contains(github.event.issue.labels.*.name, 'short-review') && github.event.comment.user.login == github.repository_owner && github.event.issue.state == 'open' }}
     runs-on: ubuntu-latest
@@ -28,7 +45,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Read the reply
+      - name: Read your reply (OK, SKIP, STOP or a change request)
         id: r
         run: |
           python - <<'EOF' >> "$GITHUB_OUTPUT"
@@ -40,7 +57,7 @@ jobs:
           print("cmd=" + ("ok" if w in ("ok", "okay", "approve", "approved", "yes", "go", "post") else
                           "skip" if w in ("skip", "no", "cancel") else "stop" if w == "stop" else "change"))
           EOF
-      - name: OK -> produce and post
+      - name: OK → start making the video (or a preview-only test)
         if: steps.r.outputs.cmd == 'ok'
         run: |
           SLOT=${{ steps.r.outputs.slot }}; DATE=${{ steps.r.outputs.date }}; KEY=${{ steps.r.outputs.key }}; NOW=${{ steps.r.outputs.now }}
@@ -57,12 +74,12 @@ jobs:
           else TEST=false; MSG="✅ Approved — voicing, rendering and posting at the slot time."; fi
           gh workflow run produce.yml -f issue="$ISSUE" -f key="$KEY" -f slot="$SLOT" -f date="$DATE" -f test="$TEST"
           gh issue comment "$ISSUE" -b "$MSG"
-      - name: SKIP
+      - name: SKIP → close the issue, post nothing
         if: steps.r.outputs.cmd == 'skip'
         run: |
           gh issue comment "$ISSUE" -b "⏭️ Skipped — nothing will be posted for this slot."
           gh issue close "$ISSUE"
-      - name: STOP
+      - name: STOP → cancel the post
         if: steps.r.outputs.cmd == 'stop'
         run: |
           gh label create stop --color B60205 --force >/dev/null
@@ -71,7 +88,7 @@ jobs:
       - uses: actions/setup-node@v4
         if: steps.r.outputs.cmd == 'change'
         with: {node-version: "22"}
-      - name: Change request -> Claude revises, checks run again
+      - name: Change request → Claude revises the script, checks run again
         if: steps.r.outputs.cmd == 'change'
         run: |
           KEY="${{ steps.r.outputs.key }}"
@@ -86,6 +103,6 @@ jobs:
           gh issue edit "$ISSUE" --body-file run/review.md
           gh issue comment "$ISSUE" -b "🔁 Updated script is in the issue description above. Reply OK, SKIP or more changes."
           python bot/notify.py "StickBiz: updated script ready" run/notify.md --click "$ISSUE_URL" --action "Review & reply|$ISSUE_URL" --tags pencil --priority 4
-      - name: Tell me if something broke
+      - name: Alert my phone if something broke
         if: failure()
         run: python bot/notify.py "StickBiz bot FAILED (review step)" "Issue $ISSUE_URL — run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" --priority 5 --tags warning

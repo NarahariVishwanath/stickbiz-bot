@@ -1,5 +1,15 @@
-# One-time check that the Instagram secrets work. Posts NOTHING: it only reads the account name and posting allowance.
-name: Instagram check
+# ==================================================================================================================
+# Setup · Instagram connection check                                     (run by hand when needed)
+# ------------------------------------------------------------------------------------------------------------------
+# What it does : Checks that the Instagram secrets work. Posts NOTHING: it only reads the account name and how
+#                many posts are allowed today.
+# Starts when  : only by hand (Run workflow), e.g. after you change IG_ACCESS_TOKEN or IG_USER_ID.
+# Inputs       : none (uses the IG_USER_ID and IG_ACCESS_TOKEN secrets).
+# Output       : an ntfy alert saying it worked (with the account name) or that it failed.
+# Next         : nothing.
+# ==================================================================================================================
+name: "Setup · Instagram connection check"
+run-name: "Instagram connection check"
 on:
   workflow_dispatch:
 
@@ -7,6 +17,7 @@ permissions: {contents: read}
 
 jobs:
   check:
+    name: Read the Instagram account (posts nothing)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
@@ -22,7 +33,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: python bot/instagram_check.py | tee ig.txt
-      - name: Tell me
+      - name: Phone alert with the result
         if: always()
         run: |
           if [ "${{ steps.c.outcome }}" = "success" ]; then python bot/notify.py "Instagram check worked" ig.txt --tags white_check_mark;
