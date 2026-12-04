@@ -1,0 +1,74 @@
+{
+  "hook": {
+    "cap": "RBI ka 50 bps ka bada rate hike! Repo rate 6% par pahunch gaya, ab kya hoga?",
+    "voice": "RBI का 50 bps का बड़ा rate hike! Repo rate 6% पर पहुँच गया, अब क्या होगा?",
+    "head": ["RBI HITS HARD", "50 BPS HIKE"],
+    "kicker": "Big story this afternoon",
+    "scene": {"type": "hook", "value": "50 BPS", "icon": "bank", "tone": "down", "label": "RBI REPO RATE HIKE", "tape": "BIG STORY · RBI"}
+  },
+  "stories": [
+    {
+      "id": "rbi",
+      "tag": "RBI POLICY",
+      "headline": "RBI hikes repo to 6%",
+      "cap": "RBI ne repo rate 50 bps badha kar 6% kar diya, jo expected se bada hike hai. October mein bhi 25 bps ka hike hua tha, aur retail inflation upper limit se upar gaya.",
+      "voice": "RBI ने repo rate 50 bps बढ़ाकर 6% कर दिया, जो expected से बड़ा hike है. October में भी 25 bps का hike हुआ था, और retail inflation upper limit से ऊपर गया.",
+      "beats": [
+        {"at": null, "head": ["BIGGER THAN", "EXPECTED"], "kicker": "RBI policy decision", "tone": "down",
+         "note": "The RBI raised the repo rate by *50 basis points*, a *larger hike* than many expected.",
+         "scene": {"type": "bignum", "icon": "up_arrow", "value": "50 BPS", "tone": "down", "label": "REPO RATE HIKE"}},
+        {"at": "October mein", "head": ["2ND HIKE", "IN A ROW"], "kicker": "Second hike in a row", "tone": "neutral",
+         "note": "This follows a *25 bps hike* in October, so the RBI has now raised rates *twice in a row.*",
+         "scene": {"type": "bignum", "icon": "bank", "value": "25 BPS", "tone": "down", "label": "OCTOBER HIKE"}},
+        {"at": "retail inflation", "head": ["WHY THE", "HIKE?"], "kicker": "Why it matters", "tone": "down",
+         "note": "Retail inflation went *above the RBI's upper limit*, so the central bank chose to *act firmly.*",
+         "scene": {"type": "clip", "image": "rbi", "label": "RESERVE BANK OF INDIA"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "MPC fires bazooka at retail inflation, increases policy repo rate by 50 bps", "link": "https://www.thehindubusinessline.com/economy/mpc-fires-bazooka-at-retail-inflation-increases-policy-repo-rate-by-50-bps/article71775838.ece"},
+        {"publisher": "Mint", "title": "RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs?", "link": "https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html"},
+        {"publisher": "Economic Times", "title": "Why RBI raised repo rate by 50 bps to 6%", "link": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-repo-rate-decision-december-2026-why-mpc-hiked-interest-rates-inflation-growth/articleshow/136441645.cms"}
+      ],
+      "summary": {"emoji": "🏦", "line": "The RBI raised the repo rate by 50 bps to 6%, its second hike in a row, as retail inflation moved above its upper limit."}
+    },
+    {
+      "id": "matangi",
+      "planned": "ipo:matangi-rubber:listing",
+      "tag": "MATANGI RUBBER IPO",
+      "headline": "Matangi IPO: 218x demand",
+      "cap": "Matangi Rubber IPO 218.26 times subscribe hua, aur retail hissa 115.63 times bhara. Shares 8 December ko NSE aur BSE par list honge.",
+      "voice": "Matangi Rubber IPO 218.26 times subscribe हुआ, और retail हिस्सा 115.63 times भरा. Shares 8 December को NSE और BSE पर list होंगे.",
+      "beats": [
+        {"at": null, "head": ["218X", "SUBSCRIBED"], "kicker": "Matangi Rubber IPO", "tone": "up",
+         "note": "The issue drew *218.26 times* its offered shares, and the retail part was *115.63 times* subscribed.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "218.26X", "tone": "up", "label": "OVERALL SUBSCRIPTION"}},
+        {"at": "Shares 8", "head": ["LISTING ON", "8 DECEMBER"], "kicker": "Next stage", "tone": "neutral",
+         "note": "Shares are set to *list on NSE and BSE* on 8 December. The listing price is *not known* yet.",
+         "scene": {"type": "clip", "image": "nse", "label": "NSE · BSE LISTING"}}
+      ],
+      "sources": [
+        {"publisher": "Upstox", "title": "Matangi Rubber IPO allotment: How to check status online", "link": "https://upstox.com/news/market-news/ipo/matangi-rubber-ipo-allotment-how-to-check-status-online-on-nse-bse-bigshare-services-listing-date-time-here/article-204444/"},
+        {"publisher": "IndiaInfoline", "title": "Matangi Rubber IPO Allotment Status Check Online", "link": "https://www.indiainfoline.com/news/ipo/matangi-rubber-ipo-allotment-status-check-online-steps-gmp-listing-expectations"}
+      ],
+      "summary": {"emoji": "🛞", "line": "Matangi Rubber IPO was subscribed 218.26 times; shares list on NSE and BSE on 8 December."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. RBI ne repo rate 6% kar diya. Matangi Rubber IPO 218.26 times bhara gaya.",
+    "voice": "Quick recap. RBI ने repo rate को 6% कर दिया. Matangi Rubber IPO 218.26 times भरा गया.",
+    "items": [
+      {"icon": "bank", "text": "RBI hikes repo rate 50 bps to 6%"},
+      {"icon": "chart_increasing", "text": "Matangi IPO subscribed 218.26 times"}
+    ]
+  },
+  "ask": {
+    "cap": "RBI ke 50 bps hike ka asar aap par kaisa padega? Comment mein batao!",
+    "voice": "RBI के 50 bps hike का असर आप पर कैसा पड़ेगा? Comment में बताओ!"
+  },
+  "ticker": ["RBI raises repo rate 50 bps to 6%", "Matangi Rubber IPO subscribed 218.26 times"],
+  "titles": ["RBI Policy Today: Repo Rate Hiked 50 bps to 6% 🏦", "RBI Rate Hike 2026: Repo Rate Now 6% 📈", "RBI Repo Rate News: Bigger 50 bps Hike 🚨"],
+  "thumbnail_texts": ["RBI HIKES 50 BPS", "REPO RATE 6%", "RBI SHOCK HIKE"],
+  "pinned_comment": "How will the RBI's 50 bps rate hike affect you? Tell us in the comments 👇🏦",
+  "tags": "rbi policy today,rbi repo rate,repo rate hike,rbi rate hike 2026,rbi mpc,50 bps hike,inflation india,matangi rubber ipo,ipo listing date,share market news,indian stock market,stickbiz brief",
+  "description_intro": "🏦 RBI hikes the repo rate by 50 bps to 6% — plus the Matangi Rubber IPO update! 🚨"
+}

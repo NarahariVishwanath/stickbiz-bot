@@ -1,0 +1,253 @@
+{
+ "title": "RBI Policy Today: Repo Rate Hiked 50 bps to 6% 🏦 | StickBiz Brief | 04 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "storymap",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"
+ },
+ "date_label": "04 DEC 2026 · 4 PM",
+ "ticker": [
+  "RBI raises repo rate 50 bps to 6%",
+  "Matangi Rubber IPO subscribed 218.26 times"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Time is money.",
+  "by": "Benjamin Franklin",
+  "hi": "समय ही पैसा है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "RBI hikes repo to 6%",
+   "broll": "hook",
+   "cap": "RBI ka 50 bps ka bada rate hike! Repo rate 6% par pahunch gaya, ab kya hoga?",
+   "tts": "RBI का पचास bps का बड़ा rate hike! Repo rate छह percent पर पहुँच गया, अब क्या होगा?",
+   "beats": [
+    {
+     "head": [
+      "RBI HITS HARD",
+      "50 BPS HIKE"
+     ],
+     "kicker": "Big story this afternoon",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "50 BPS",
+      "icon": "bank",
+      "tone": "down",
+      "label": "RBI REPO RATE HIKE",
+      "tape": "BIG STORY · RBI"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "rbi",
+   "tag": "RBI POLICY",
+   "headline": "RBI hikes repo to 6%",
+   "broll": "stocks",
+   "cap": "RBI ne repo rate 50 bps badha kar 6% kar diya, jo expected se bada hike hai. October mein bhi 25 bps ka hike hua tha, aur retail inflation upper limit se upar gaya.",
+   "tts": "RBI ने repo rate पचास bps बढ़ाकर छह percent कर दिया, जो expected से बड़ा hike है. October में भी पच्चीस bps का hike हुआ था, और retail inflation upper limit से ऊपर गया.",
+   "beats": [
+    {
+     "head": [
+      "BIGGER THAN",
+      "EXPECTED"
+     ],
+     "kicker": "RBI policy decision",
+     "tone": "down",
+     "note": "The RBI raised the repo rate by *50 basis points*, a *larger hike* than many expected.",
+     "scene": {
+      "type": "bignum",
+      "icon": "up_arrow",
+      "value": "50 BPS",
+      "tone": "down",
+      "label": "REPO RATE HIKE"
+     }
+    },
+    {
+     "head": [
+      "2ND HIKE",
+      "IN A ROW"
+     ],
+     "kicker": "Second hike in a row",
+     "tone": "neutral",
+     "note": "This follows a *25 bps hike* in October, so the RBI has now raised rates *twice in a row.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "bank",
+      "value": "25 BPS",
+      "tone": "down",
+      "label": "OCTOBER HIKE"
+     },
+     "at": "October mein"
+    },
+    {
+     "head": [
+      "WHY THE",
+      "HIKE?"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "Retail inflation went *above the RBI's upper limit*, so the central bank chose to *act firmly.*",
+     "scene": {
+      "type": "clip",
+      "image": "rbi",
+      "label": "RESERVE BANK OF INDIA",
+      "credit": "Photo: Sailko · CC BY 3.0"
+     },
+     "at": "retail inflation"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "MPC fires bazooka at retail inflation, increases policy repo rate by 50 bps",
+     "link": "https://www.thehindubusinessline.com/economy/mpc-fires-bazooka-at-retail-inflation-increases-policy-repo-rate-by-50-bps/article71775838.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs?",
+     "link": "https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Why RBI raised repo rate by 50 bps to 6%",
+     "link": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-repo-rate-decision-december-2026-why-mpc-hiked-interest-rates-inflation-growth/articleshow/136441645.cms"
+    }
+   ]
+  },
+  {
+   "id": "matangi",
+   "tag": "MATANGI RUBBER IPO",
+   "headline": "Matangi IPO: 218x demand",
+   "broll": "stocks",
+   "cap": "Matangi Rubber IPO 218.26 times subscribe hua, aur retail hissa 115.63 times bhara. Shares 8 December ko NSE aur BSE par list honge.",
+   "tts": "Matangi Rubber IPO two hundred eighteen point two six times subscribe हुआ, और retail हिस्सा one hundred fifteen point six three times भरा. Shares आठ December को NSE और BSE पर list होंगे.",
+   "beats": [
+    {
+     "head": [
+      "218X",
+      "SUBSCRIBED"
+     ],
+     "kicker": "Matangi Rubber IPO",
+     "tone": "up",
+     "note": "The issue drew *218.26 times* its offered shares, and the retail part was *115.63 times* subscribed.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "218.26X",
+      "tone": "up",
+      "label": "OVERALL SUBSCRIPTION"
+     }
+    },
+    {
+     "head": [
+      "LISTING ON",
+      "8 DECEMBER"
+     ],
+     "kicker": "Next stage",
+     "tone": "neutral",
+     "note": "Shares are set to *list on NSE and BSE* on 8 December. The listing price is *not known* yet.",
+     "scene": {
+      "type": "clip",
+      "image": "nse",
+      "label": "NSE · BSE LISTING",
+      "credit": "Photo: 312user · CC BY-SA 4.0"
+     },
+     "at": "Shares 8"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Upstox",
+     "title": "Matangi Rubber IPO allotment: How to check status online",
+     "link": "https://upstox.com/news/market-news/ipo/matangi-rubber-ipo-allotment-how-to-check-status-online-on-nse-bse-bigshare-services-listing-date-time-here/article-204444/"
+    },
+    {
+     "publisher": "IndiaInfoline",
+     "title": "Matangi Rubber IPO Allotment Status Check Online",
+     "link": "https://www.indiainfoline.com/news/ipo/matangi-rubber-ipo-allotment-status-check-online-steps-gmp-listing-expectations"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. समय ही पैसा है। बेंजामिन फ्रैंकलिन.",
+   "tts": "आज का Thought of the Day. समय ही पैसा है। बेंजामिन फ्रैंकलिन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. RBI ne repo rate 6% kar diya. Matangi Rubber IPO 218.26 times bhara gaya. Yeh sirf information ke liye hai, investment advice nahi. RBI ke 50 bps hike ka asar aap par kaisa padega? Comment mein batao!",
+   "tts": "Quick recap. RBI ने repo rate को छह percent कर दिया. Matangi Rubber IPO two hundred eighteen point two six times भरा गया. यह सिर्फ़ information के लिए है, investment advice नहीं। RBI के पचास bps hike का असर आप पर कैसा पड़ेगा? Comment में बताओ!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "bank",
+        "text": "RBI hikes repo rate 50 bps to 6%"
+       },
+       {
+        "icon": "chart_increasing",
+        "text": "Matangi IPO subscribed 218.26 times"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}
