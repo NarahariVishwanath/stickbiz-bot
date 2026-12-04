@@ -260,7 +260,7 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
 3. **YouTube audit** — until Google audits your API project, API uploads stay **private**. Request the audit:
    https://support.google.com/youtube/contact/yt_api_form . Until then, switch each Short to public in Studio.
 4. **Alarm clock (required)** — GitHub's own schedules start hours late (often 3–8 h), so each slot is started by
-   **cron-job.org** (time zone Asia/Kolkata): 5 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
+   **cron-job.org** (time zone Asia/Kolkata): 6 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
    with header `Authorization: Bearer <fine-grained token with Actions: read and write>` and body
    `{"ref":"main","inputs":{"slot":"am"}}` (`ipo`, `pm`, `movers`, `commodity`, `night`) at **06:45, 10:55, 15:15, 15:35, 16:25 and 19:45** — use 24-hour times
    (15:15, not 3:15). A second job per slot ~10 minutes later is a safe backup: a slot that is already written stops
