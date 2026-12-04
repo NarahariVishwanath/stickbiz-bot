@@ -99,9 +99,19 @@ def youtube_popular():
              "views": int(i.get("statistics", {}).get("viewCount", 0))} for i in items]
 
 
+def competitor_shorts():
+    """The tracked competitors' best Shorts of the week, saved by research.py (bot/competitor_ideas.py)."""
+    p = RUN / "competitors.json"
+    if not p.exists():
+        return []
+    d = json.loads(p.read_text(encoding="utf-8"))
+    return [{"title": v["title"], "tags": v.get("tags", []), "views": v["views"]} for v in d.get("top", [])]
+
+
 def collect():
     src, errors = {}, {}
-    for name, fn in (("trends", google_trends), ("news", google_news), ("youtube", youtube_popular)):
+    for name, fn in (("trends", google_trends), ("news", google_news), ("youtube", youtube_popular),
+                     ("competitors", competitor_shorts)):
         try:
             src[name] = fn()
         except Exception as e:                                    # one source down never blocks the post
@@ -137,7 +147,7 @@ def about_story(term, ctx_w):
 def rank(base_tags, ctx, src):
     ctx_w = key_words(ctx)
     hot_text = " ".join([t["term"] + " " + " ".join(t["news"]) for t in src["trends"]] + src["news"] +
-                        [v["title"] + " " + " ".join(v["tags"]) for v in src["youtube"]]).lower()
+                        [v["title"] + " " + " ".join(v["tags"]) for v in src["youtube"] + src.get("competitors", [])]).lower()
     why = {}
 
     def hype(tag):
@@ -163,6 +173,15 @@ def rank(base_tags, ctx, src):
         if tg not in [a.lower() for a in added + scored]:
             added.append(tg)
             why[tg] = f"tag on most-watched YouTube news ({views:,} views)"
+    comp = {}
+    for v in src.get("competitors", []):                           # competitors' best Shorts this week (same 60% rule)
+        for tg in v["tags"]:
+            if about_story(tg, ctx_w) and len(tg) <= 30:
+                comp[tg.lower()] = comp.get(tg.lower(), 0) + v["views"]
+    for tg, views in sorted(comp.items(), key=lambda x: -x[1])[:5]:
+        if tg not in [a.lower() for a in added + scored]:
+            added.append(tg)
+            why[tg] = f"tag on competitors' top Shorts this week ({views:,} views)"
     tail = [t for t in scored if t.lower() == "stickbiz brief"]
     body = [t for t in scored if t.lower() != "stickbiz brief"]
     tags = body + added[:MAX_ADDED] + (tail or ["stickbiz brief"])    # story tags lead; hot terms only top them up

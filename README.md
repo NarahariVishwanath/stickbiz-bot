@@ -120,6 +120,8 @@ shared word was enough, which let tags like "how china became superpower" onto m
 YouTube's spam policy.) The first
 3 hashtags (shown above the title) are the hottest story tags, then the fixed core set
 `#StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief`. If a source is down, the post still goes out.
+Since 4 Dec 2026 a 4th source: the tags on the **tracked competitors' best Shorts of the week** (`run/competitors.json`,
+see below) — same 60% rule and the same cap of 3 added terms, so only their tags that describe our own stories get in.
 
 ## Other workflows
 | Workflow | Schedule | What it does |
@@ -142,8 +144,17 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
   the latest 20 uploads with views/likes/comments in `latest.json`, and rebuilds `index.html`, all on the `stats` branch.
 - **The page:** a table (subscribers, 7- and 30-day change, uploads in 7 days, average views/likes/comments and like
   rate of the latest 15 Shorts), subscriber growth in % since tracking began (one scale for small and big
-  channels, hover for the real numbers), average views per Short, and the week's top Shorts across all channels.
-  Light/dark, works on a phone.
+  channels, hover for the real numbers), average views per Short, the week's top Shorts across all channels with each
+  one's description opening and tags, and the competitors' most-used tags of the week ranked by views.
+  Light/dark, works on a phone. (YouTube's API does not give another channel's spoken hook or captions; the title and
+  first description line are the visible hook.)
+- **The bot uses it every slot** (`bot/competitor_ideas.py`, called by `research.py` with the YouTube login): the
+  competitors' 10 most-viewed Shorts of the last 7 days and their most-used tags go into the research pack as
+  "IDEAS ONLY" and into `run/competitors.json`. Claude may pick a matching verified story and use the same searched
+  words in its own title, and add up to 3 of their tags that describe our stories. Never their facts or numbers, never
+  their advice styles ("apply or avoid", "stocks to buy"); `checks.py` blocks a title that is a ≥90% copy of a
+  competitor title (shared search phrases like "Stock Market Holiday Tomorrow?" stay allowed). If the API is down,
+  the slot runs without it.
 - **One-time setup to view it:** repo → Settings → Pages → Build and deployment: *Deploy from a branch*, branch
   `stats`, folder `/ (root)` → Save. The dashboard is then at `https://<owner>.github.io/stickbiz-bot/` (public, like
   the repo; it only shows public YouTube numbers). Run the workflow once by hand (Actions → "Competitor dashboard" →

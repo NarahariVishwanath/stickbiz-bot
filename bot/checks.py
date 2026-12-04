@@ -326,6 +326,15 @@ def main():
                 block.append(f"[{where}] is too close to a source headline ({r:.0%}): {t!r} vs {h[:80]!r}")
                 break
 
+    # competitors' Short titles (research pack, 4 Dec 2026) are ideas only: a title that is a near-identical copy is
+    # blocked. Shared search phrases ("Stock Market Holiday Tomorrow?") are fine, so the bar is high (90%).
+    for t in d.get("titles", []):
+        for ct in res.get("competitor_titles", []):
+            r = difflib.SequenceMatcher(None, re.sub(r"[^\w ]", "", t.lower()), re.sub(r"[^\w ]", "", ct.lower())).ratio()
+            if r >= 0.9:
+                block.append(f"[title] {t!r} is a near-copy of a competitor's title ({r:.0%}): {ct[:80]!r} - write your own.")
+                break
+
     # 4. SEBI + no story counting
     for where, t in texts + [("pinned", d.get("pinned_comment", ""))]:
         for p in SEBI:

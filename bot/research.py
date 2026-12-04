@@ -103,13 +103,25 @@ def main(slot):
         plans, plan_log = [], [f"tracker failed: {e}"]
     for i, p in enumerate(plans):
         p["n"] = f"P{i + 1}"
+    # competitors' best Shorts + tags this week (ideas only; trend_tags.py reads run/competitors.json too)
+    try:
+        import competitor_ideas
+        comp = competitor_ideas.collect()
+    except Exception as e:                       # YouTube API down never blocks a slot
+        print("competitor ideas skipped:", e, flush=True)
+        comp = None
+    if comp:
+        (RUN / "competitors.json").write_text(json.dumps(comp, ensure_ascii=False, indent=1), encoding="utf-8")
     out = {"slot": slot, "focus": SLOT_FOCUS[slot], "generated_ist": dt.datetime.now(IST).isoformat(timespec="minutes"),
-           "recent": recent, "planned": [{k: v for k, v in p.items() if k != "articles"} for p in plans], "stories": []}
+           "recent": recent, "planned": [{k: v for k, v in p.items() if k != "articles"} for p in plans],
+           "competitor_titles": (comp or {}).get("all_titles", []), "stories": []}
     md = [f"# Research pack — {slot.upper()} slot — {dt.datetime.now(IST):%d %b %Y %H:%M} IST", "", f"Slot focus: {SLOT_FOCUS[slot]}", ""]
     if recent:
         md += ["## Our last uploads (newest first) — do NOT lead with these stories again unless there is a NEW fact", ""]
         md += [f"- {r['published'].replace('T', ' ')} UTC — {r['title']}" for r in recent] + [""]
     md += planned.pack_md(plans, plan_log)
+    if comp:
+        md += competitor_ideas.pack_md(comp)
     for p in plans:
         if not p["ready"]:
             continue

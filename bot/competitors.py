@@ -69,6 +69,8 @@ def fetch(ids):
             for v in api("videos", a, part="snippet,statistics,contentDetails", id=",".join(vids)).get("items", []):
                 st = v.get("statistics", {})
                 c["recent"].append({"id": v["id"], "title": v["snippet"]["title"], "published": v["snippet"]["publishedAt"],
+                                    "tags": v["snippet"].get("tags", [])[:30],
+                                    "description": (v["snippet"].get("description") or "")[:400],
                                     "seconds": seconds(v["contentDetails"].get("duration")),
                                     "views": int(st.get("viewCount", 0)),
                                     "likes": int(st["likeCount"]) if "likeCount" in st else None,
@@ -123,6 +125,9 @@ def sample(stats):
             pub = now - dt.timedelta(hours=8 * i + rnd.randint(0, 6))
             views = int(avg * rnd.uniform(0.2, 2.5))
             rec.append({"id": f"sample{cid[-4:]}{i}", "title": f"Sample Short {i + 1} of {cid[-4:]}", "published": pub.isoformat(),
+                        "tags": rnd.sample(["ipo gmp today", "ipo allotment status", "share market news", "stock market",
+                                            "nifty today", "sensex today", "ipo review", "upcoming ipo", "sebi"], 4),
+                        "description": f"Sample description line for Short {i + 1}. Not investment advice.",
                         "seconds": rnd.choice([20, 35, 45, 58, 150, 600]), "views": views,
                         "likes": None if cid in ("UCGd0RyKuRDKjPr9uuCeNNZw", "UCDcczYyyxZmGn-6GOQo5QRA") else int(views * 0.022),
                         "comments": int(views * 0.002)})

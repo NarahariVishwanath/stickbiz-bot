@@ -31,7 +31,9 @@ it reads each part's `voice` text (Hindi in Devanagari, names/terms in English);
   searched-question title ("… IPO Allotment Status Out? ✅", "Stock Market Holiday Tomorrow? 📅"); the look is the same.
   Any GMP figure on screen comes with a beat saying it is unofficial and unregulated (SEBI caution).
 - Tags/hashtags: bot/trend_tags.py ranks the script's tags by today's Google Trends India, the most-covered business
-  headlines and YouTube's most-watched Indian news (a term is added only if 60%+ of its words are in our stories; max 3, after the story tags); first 3 hashtags = hottest story tags.
+  headlines, YouTube's most-watched Indian news and (since 4 Dec 2026) the tags on the tracked competitors' best Shorts
+  of the week (a term is added only if 60%+ of its words are in our stories; max 3, after the story tags); first 3 hashtags = hottest story tags.
+  Titles may follow the competitors' winning search phrasing (in our own words), never their advice styles.
 
 ---
 Previous look (explainer v6, until 30 Nov 2026):

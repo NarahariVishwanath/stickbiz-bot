@@ -60,7 +60,9 @@ svg text { fill: var(--text-secondary); font-size: 11px; }
        border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 12px; line-height: 1.5;
        box-shadow: 0 4px 16px rgba(0,0,0,.15); display: none; z-index: 5; max-width: 280px; }
 #tip b { font-weight: 600; }
-.title-cell { max-width: 360px; overflow: hidden; text-overflow: ellipsis; }
+.title-cell { max-width: 420px; white-space: normal; min-width: 220px; }
+.meta { color: var(--text-secondary); font-size: 12px; margin-top: 3px; }
+.tag { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; margin: 2px 4px 0 0; font-size: 11px; }
 footer { color: var(--text-secondary); font-size: 12px; margin-top: 16px; }
 </style>
 </head>
@@ -92,6 +94,13 @@ footer { color: var(--text-secondary); font-size: 12px; margin-top: 16px; }
     <h2>Top Shorts this week</h2>
     <p class="sub">Most-viewed Shorts of all tracked channels, published in the last 7 days.</p>
     <div class="scroll"><table id="top"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Most-used tags this week</h2>
+    <p class="sub">Tags on the competitors' Shorts of the last 7 days, ranked by the views of the Shorts that use them.
+      Use one only when it truly describes your story (YouTube treats unrelated tags as spam).</p>
+    <div class="scroll"><table id="tags"></table></div>
   </section>
 
   <footer>
@@ -263,10 +272,31 @@ drawBars();
   const t = document.getElementById("top");
   if (!vids.length) { t.outerHTML = '<p class="empty">No Shorts from the tracked channels in the last 7 days.</p>'; return; }
   t.innerHTML = "<thead><tr><th>Short</th><th>Channel</th><th>Views</th><th>Likes</th><th>Comments</th><th>Age</th></tr></thead><tbody>" +
-    vids.map(v => `<tr class="${v.ch === D.own ? "own" : ""}"><td class="title-cell"><a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener" title="${esc(v.title)}">${esc(v.title)}</a></td>` +
+    vids.map(v => `<tr class="${v.ch === D.own ? "own" : ""}"><td class="title-cell"><a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener" title="${esc(v.title)}">${esc(v.title)}</a>` +
+      `<div class="meta">${esc(((v.description || "").split("\n").find(l => l.trim()) || "").slice(0, 140)) || "<i>no description</i>"}</div>` +
+      `<div class="meta">${(v.tags || []).length ? (v.tags || []).slice(0, 8).map(t => `<span class="tag">${esc(t)}</span>`).join("") : "<i>no tags</i>"}</div></td>` +
       `<td style="text-align:left"><span class="dot" style="background:${col(v.ch)}"></span>${esc(name(v.ch))}</td><td>${fmt(v.views)}</td>` +
       `<td>${v.likes == null ? '<span class="muted">hidden</span>' : fmt(v.likes)}</td><td>${fmt(v.comments)}</td>` +
       `<td>${ageDays(v.published) < 1 ? Math.round(ageDays(v.published) * 24) + " h" : Math.round(ageDays(v.published)) + " d"}</td></tr>`).join("") + "</tbody>";
+})();
+
+// ---------- most-used tags this week (competitors only), weighted by views
+(function () {
+  const agg = {};
+  D.order.filter(id => id !== D.own).forEach(id => ((D.latest.channels[id] || {}).recent || [])
+    .filter(v => v.seconds != null && v.seconds <= 180 && ageDays(v.published) <= 7).forEach(v => {
+      new Set((v.tags || []).map(t => t.toLowerCase().trim())).forEach(t => {
+        if (!t) return;
+        const a = agg[t] || (agg[t] = { views: 0, shorts: 0, ch: new Set() });
+        a.views += v.views; a.shorts += 1; a.ch.add(id);
+      });
+    }));
+  const list = Object.entries(agg).sort((a, b) => b[1].views - a[1].views).slice(0, 25);
+  const t = document.getElementById("tags");
+  if (!list.length) { t.outerHTML = '<p class="empty">No tags on the competitors\' Shorts this week.</p>'; return; }
+  t.innerHTML = "<thead><tr><th>Tag</th><th>Views of Shorts using it</th><th>Shorts</th><th>Channels</th></tr></thead><tbody>" +
+    list.map(([tag, a]) => `<tr><td>${esc(tag)}</td><td>${fmt(a.views)}</td><td>${a.shorts}</td><td style="text-align:left">` +
+      [...a.ch].map(id => `<span class="dot" style="background:${col(id)}" title="${esc(name(id))}"></span>`).join("") + "</td></tr>").join("") + "</tbody>";
 })();
 
 let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { drawGrowth(); drawBars(); }, 150); });

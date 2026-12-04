@@ -65,8 +65,12 @@ jobs:
       - name: Wait for the news cut-off
         if: steps.go.outputs.go == 'true' && !(inputs.skip_wait || inputs.post_now)
         run: python bot/slot.py wait-cutoff ${{ steps.s.outputs.slot }}
-      - name: Research (Trend Scout + full articles)
+      - name: Research (Trend Scout + full articles + competitors' best Shorts)
         if: steps.go.outputs.go == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python bot/research.py ${{ steps.s.outputs.slot }}
       - name: Claude writes the script, code checks it
         id: w
