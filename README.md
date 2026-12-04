@@ -136,20 +136,31 @@ the next is the 2nd story; with only one planned story, the 2nd is the day's big
   in the description if it is CC BY).
 
 ## The look
-`config.json` → `"look"` picks the renderer and `"look_from"` the first day it is used; `produce.yml` runs
-`bot/<look>.py`. Full description: [`docs/current_look.md`](docs/current_look.md).
+`config.json` → `"looks"` picks the renderer **per slot** from `"looks_from"` on (else `"look"` from `"look_from"`);
+`build_script.py` writes it into `script.json` and `produce.yml` runs `bot/<look>.py`. Change one slot in `"looks"` to
+switch it. Full description: [`docs/current_look.md`](docs/current_look.md).
 
 | Look | Renderer | Used |
 |---|---|---|
-| **Story Map** (default) | `bot/storymap.py` + `bot/flatdata.py` + `bot/editorial.py` | from 1 Dec 2026 |
+| **Newsroom** (B) | `bot/newsroom.py` + `bot/looks_common.py` | 8 AM, 4 PM, 9 PM news Shorts from 5 Dec 2026 |
+| **Cards** (C) | `bot/cards.py` + `bot/looks_common.py` | 12:30 PM IPO + 5:30 PM commodity Shorts from 5 Dec 2026 |
+| Story Map | `bot/storymap.py` + `bot/flatdata.py` + `bot/editorial.py` | 1–4 Dec 2026; still the timing engine of B and C |
 | Explainer v6 | `bot/explainer.py` (+ `bot/bg_gags.py` skits) | before that; still draws the Quote of the Day |
+
+Newsroom (owner's pick, 4 Dec 2026): a real photo/clip fills the frame (one per segment, never repeated; picked in
+`build_script.pick_bg` from the story's clip beat or keywords, credited in the description), red tag + story bar,
+huge white/yellow headline, the beat's numbers as big bars/chips/tiles, bold word-by-word captions, "NEXT >" teaser,
+end card with the pinned-comment question + SUBSCRIBE. Cards: light page, navy brand pill + story dots, one white card
+per beat (kicker, navy headline, rounded bars / huge number / icon tiles / photo inset / gainers-losers rows), white
+pill captions, mascot bottom-right, recap cards + blue "your turn" card.
 
 Story Map in one line: a roadmap of today's stories up front, a progress map with a little 3D man running to the next
 story, chapter stamps, data beats on flat explainer pages (seesaw, dot grid, buildings + crate, step cards, calendar
 cards, the mascot presenting), story beats on dark poster pages (kinetic narration type), a red thread through every
 scene, "NEXT >" teasers, spoken Hinglish captions and a "map complete" recap — all aimed at keeping viewers to the end.
 
-Preview any look on a finished run: `cd bot && STICKBIZ_OUT=../run STICKBIZ_SCRIPT=../run/script.json python storymap.py preview 3 10 25`
+Preview any look on a finished run: `cd bot && STICKBIZ_OUT=../run STICKBIZ_SCRIPT=../run/script.json python newsroom.py preview 3 10 25`
+(`cards.py` / `storymap.py` the same; add `STICKBIZ_ESTIMATE=1` before the voice exists)
 (`part k n` renders one of n parts, as the workflow does).
 
 ## Tags and hashtags
@@ -254,7 +265,7 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
    You get the ntfy review message; reply `SKIP` the first time, then try a real `OK`.
 
 ## Changing things
-- `config.json`: slot times, news cut-offs, late limit, voice, music, **look** / `look_from`, your **holdings**
+- `config.json`: slot times, news cut-offs, late limit, voice, music, **looks** per slot / `looks_from`, your **holdings**
   (adds a disclosure line).
 - `prompts/write_script.md`: the writing rules (tone, length, SEBI, own words). In each beat's `note`, the phrases in
   `*stars*` become the giant words / red boxes on screen.

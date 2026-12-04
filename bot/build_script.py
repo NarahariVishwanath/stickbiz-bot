@@ -37,6 +37,64 @@ def media_list():
     return rows
 
 
+# Look "newsroom" (4 Dec 2026): every news segment sits on a full-frame real photo/clip. The story's own clip beat wins;
+# otherwise the first keyword match below (in order), skipping backgrounds already used in this Short.
+BG_KEYS = [
+    (r"\bIPOs?\b|listing|allotment|\bGMP\b|\bSME\b", ["bse", "nse", "dalal"]),
+    (r"\bRBI\b|repo rate|monetary policy|inflation|rupee", ["rbi", "rupee_notes"]),
+    (r"\bSEBI\b", ["sebi_bhavan"]),
+    (r"\bgold\b|silver|bullion", ["gold"]),
+    (r"Nvidia|semiconductor|\bchips?\b", ["nvidia_hq"]),
+    (r"\bFed\b|Powell|Wall Street|\bDow\b|Nasdaq|S&P", ["nyse", "nasdaq", "fed_eccles"]),
+    (r"Tata Steel|\bsteel\b", ["tata_steel", "tata_steel_jsr"]),
+    (r"\bTata\b", ["bombay_house"]),
+    (r"\bLIC\b|insurance", ["lic"]),
+    (r"Maruti|car sales|\bauto\b", ["maruti"]),
+    (r"\bJio\b|Airtel|telecom", ["telecom_tower", "jio_sim"]),
+    (r"solar|renewable", ["solar"]),
+    (r"\bcoal\b", ["coal_mine", "coal_plant"]),
+    (r"\bpower\b|electricity|\bgrid\b", ["transmission"]),
+    (r"\bAI\b|data cent", ["ai_datacenter"]),
+    (r"Sensex|Nifty|market|stocks?|shares|\bFII|\bFPI", ["candle_screen", "bse", "dalal", "nse", "order_book"]),
+]
+BG_DEFAULT = ["dalal", "bse", "nse", "candle_screen", "order_book"]
+
+
+def media_kind(slug):
+    if (MEDIA / "videos" / f"{slug}.mp4").exists():
+        return "video"
+    return "image" if (MEDIA / "images" / f"{slug}.jpg").exists() else None
+
+
+def bg_entry(slug, used):
+    used.append(slug)
+    kind = media_kind(slug) or "image"
+    c = credits().get(slug, {})
+    lic = c.get("license", "")
+    who = (c.get("artist") or "").split("(")[0].strip()[:34]
+    credit = ("Video: " if kind == "video" else "Photo: ") + (
+        "Pexels" if lic == "Pexels License" else "Public domain" if lic == "Public domain" else f"{who} · {lic}".strip(" ·"))
+    return {kind: slug, "credit": credit}
+
+
+def pick_bg(text, beats, used):
+    """-> {"image"|"video": slug, "credit": line} for a newsroom segment background (used = slugs taken so far)."""
+    for b in beats:
+        sc = b.get("scene") or {}
+        slug = sc.get("video") or sc.get("image") if sc.get("type") == "clip" else None
+        if slug and slug not in used and media_kind(slug):
+            return bg_entry(slug, used)
+    for rx, slugs in BG_KEYS:
+        if re.search(rx, text, re.I):
+            for slug in slugs:
+                if slug not in used and media_kind(slug):
+                    return bg_entry(slug, used)
+    for slug in BG_DEFAULT:
+        if slug not in used and media_kind(slug):
+            return bg_entry(slug, used)
+    return bg_entry("dalal", used)
+
+
 DISCLAIMER = "Yeh sirf information ke liye hai, investment advice nahi."
 DISCLAIMER_VOICE = "यह सिर्फ़ information के लिए है, investment advice नहीं।"   # spoken form (Devanagari, terms in English)
 
@@ -157,14 +215,26 @@ def build(slot):
     slot_time = {"am": "8 AM", "ipo": "12:30 PM", "pm": "4 PM", "commodity": "5:30 PM", "night": "9 PM"}[slot]
     # renderer: the Story Map fusion look from config "look_from" on (produce.yml runs bot/<look>.py)
     look = CONFIG.get("look", "explainer") if now.date().isoformat() >= CONFIG.get("look_from", "0000") else "explainer"
+    # 4 Dec 2026: a look per slot (owner's pick: newsroom for the news Shorts, cards for IPO + commodity)
+    if now.date().isoformat() >= CONFIG.get("looks_from", "9999"):
+        look = CONFIG.get("looks", {}).get(slot, look)
+    bg_used = []
+    if look == "newsroom":
+        for g in segs:
+            if g["id"] in ("outro", "recap"):
+                continue
+            text = " ".join([g.get("tag", ""), g.get("headline", ""), g.get("cap", "")] +
+                            [" ".join(b.get("head", [])) for b in g.get("beats", [])])
+            g["bg"] = pick_bg(text, g.get("beats", []), bg_used)     # hook, then each story: never the same photo twice
     script = {"title": f"{d['titles'][0]} | StickBiz Brief | {now:%d %b %Y}", "voice_provider": "elevenlabs", "look": look,
               "elevenlabs": CONFIG["elevenlabs"], "date_label": f"{now:%d %b %Y}".upper() + f" · {slot_time}",
               "ticker": d.get("ticker", [])[:8], "captions": False, "gap": 0.35, "lead_in": 0.8, "music": CONFIG["music"],
-              "quote": quote, "cold_open": True, "segments": segs}
+              "quote": quote, "cold_open": True, "segments": segs, "slot": slot,
+              "ask_en": d.get("pinned_comment", "")}
     (RUN / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # publishing kit
-    used, cred = [], credits()
+    used, cred = list(bg_used), credits()
     for g in segs:
         for b in g.get("beats", []):
             sc = b.get("scene") or {}

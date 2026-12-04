@@ -87,7 +87,7 @@ jobs:
           STICKBIZ_SCRIPT: ${{ github.workspace }}/run/script.json
         run: |
           LOOK=$(python -c "import json,os;print(json.load(open(os.environ['STICKBIZ_SCRIPT'],encoding='utf-8')).get('look','explainer'))")
-          case "$LOOK" in storymap|explainer) ;; *) LOOK=explainer ;; esac
+          case "$LOOK" in storymap|explainer|newsroom|cards) ;; *) LOOK=explainer ;; esac
           echo "look: $LOOK"
           cd bot && python "$LOOK.py" part ${{ matrix.part }} 4
       - name: Hand this part to the publish step

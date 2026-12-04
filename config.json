@@ -22,5 +22,8 @@
  "_youtube_channel_note": "4 Dec 2026: research.py reads this channel's public uploads feed so the writer avoids repeating a story",
   "look": "storymap",
   "_look_note": "Story Map fusion look (bot/storymap.py) from look_from on; before that the explainer look",
-  "look_from": "2026-12-01"
+  "look_from": "2026-12-01",
+  "looks": {"am": "newsroom", "pm": "newsroom", "night": "newsroom", "ipo": "cards", "commodity": "cards"},
+  "_looks_note": "4 Dec 2026 owner pick: newsroom (bot/newsroom.py, B) for news Shorts, cards (bot/cards.py, C) for IPO + commodity; change one slot here to switch it",
+  "looks_from": "2026-12-05"
 }

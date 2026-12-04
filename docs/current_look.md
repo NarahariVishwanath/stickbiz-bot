@@ -1,3 +1,29 @@
+# Current look of StickBiz Brief Shorts (from 5 Dec 2026: Newsroom for news, Cards for IPO + commodity)
+
+Owner's pick on 4 Dec 2026 ("B news + C IPO") from the samples in the content folder
+`youtube_growth/template_samples_2026-12-04`. `config.json` "looks" maps each slot to a look; both reuse the Story Map
+timing (render2.py segments, beats, caption chunks, mouth sync) and only change what is drawn.
+
+**Newsroom** (`bot/newsroom.py`, slots am / pm / night)
+- Every frame: a real photo or clip, darkened, slow pan (segment `bg`, chosen by `build_script.pick_bg`: the story's
+  own clip beat first, else keyword map `BG_KEYS`, never the same one twice in a Short; credited in the description).
+- Top: red tag (BREAKING · NIGHT NEWS / STORY 1/2 · tag) + "STICKBIZ BRIEF · 9 PM", yellow per-story progress bar.
+- Headline: Bebas Neue, line 1 white, line 2 yellow. Data: compare → big bars, bignum → yellow chip, icons/flow →
+  dark tiles with arrows, movers → green/red rows, clip → the photo becomes the background + red label.
+- Captions: Poppins ExtraBold, white with black outline, the word being said in yellow. "NEXT >" teaser before each
+  story change. Footer: photo credit (hook) or the story's sources.
+- Thought of the day: blurred photo, quote in white, author in yellow, SUBSCRIBE, mascot.
+- Recap "IN 10 SECONDS": one line per story, yellow box with the pinned-comment question, SUBSCRIBE, mascot, disclaimer.
+
+**Cards** (`bot/cards.py`, slots ipo / commodity)
+- Light blue-grey page, navy brand pill with the slot pill (IPO WATCH · 12:30 PM), story dots.
+- One white shadowed card per beat: blue kicker (Story 1 of 2 · tag), two-line navy/blue headline, then rounded bars,
+  a huge number, icon tiles, a rounded photo/clip inset or gainers/losers rows; sources at the card foot.
+- Captions in a white pill (said word blue), mascot bottom-right. Hook: big number card + red question card.
+- Quote card, recap cards with icons, blue YOUR TURN card with the pinned-comment question, SUBSCRIBE, disclaimer.
+
+---
+
 # Current look of StickBiz Brief Shorts (Story Map fusion, from 1 Dec 2026)
 
 Renderer: `bot/storymap.py` (chosen by config.json "look"/"look_from"; produce.yml runs bot/<look>.py). Built to keep

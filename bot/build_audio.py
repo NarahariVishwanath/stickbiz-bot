@@ -502,7 +502,7 @@ def card_sfx(fx, s, t, k):
             place(fx, chime() * (1.3 if s["id"] == "outro" else 1.0), t - 0.3)
         return
     if s["id"] == "hook":
-        if SCRIPT.get("look") == "storymap":            # the number slams in at 0.82 s of the video
+        if SCRIPT.get("look") in ("storymap", "newsroom", "cards"):            # the number slams in at 0.82 s of the video
             r = pack_sfx("riser")
             place(fx, r[-int(0.8 * SR):] * 0.8, 0.0)
             place(fx, pack_sfx("impact", 0), 0.80)
@@ -533,7 +533,7 @@ def beat_times(seg_script, seg_tl):
 
 
 def story_sfx(fx, segs):
-    if SCRIPT.get("look") != "storymap" or pack_sfx("whoosh") is None:
+    if SCRIPT.get("look") not in ("storymap", "newsroom", "cards") or pack_sfx("whoosh") is None:
         return
     by_id = {s["id"]: s for s in SEGS}
     k = 0
