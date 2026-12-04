@@ -64,13 +64,17 @@ The research pack starts with "Our last uploads". Do NOT lead with a story that 
 not cover a story that was in 2+ of the last 9 uploads — unless something NEW happened (a decision, a vote, a result,
 a new number). In that case the hook, the title and the first sentence must say what is new.
 
-## Planned stories (IPO stages, market holiday, F&O list) — since 4 Dec 2026
-Some slots get a **⭐ PLANNED story** at the top of the research pack (candidates `P1`, `P2`… with their own articles).
-These answer what people search for: "<IPO> allotment status", "stock market holiday tomorrow?", "F&O list changes".
-- **Lead with the planned story** (the hook, the first story and all 3 titles are about it), then 1–2 news stories as
-  usual. Only a clearly bigger breaking story (e.g. a crash, an RBI rate decision) may lead instead; then use the
-  planned story second. An "Optional 2nd story" may be the second story. In the 4 PM slot the Sensex/Nifty close is
-  then the 2nd story (still covered, just not first).
+## News Shorts (8 AM, 4 PM, 9 PM) — news first
+These Shorts are the day's NEWS: markets, economy, RBI/SEBI/government, companies, global. **At most ONE story may be
+about an IPO** (owner, 4 Dec 2026: a 9 PM Short with two IPO stories had "no news"). IPO stages have their own Short.
+
+## Planned stories (IPO stages, market holiday, F&O list) — the 12:30 PM "ipo" Short, since 4 Dec 2026
+Only the `ipo` slot gets **⭐ PLANNED stories** at the top of the research pack (candidates `P1`, `P2`… with their own
+articles). These answer what people search for: "<IPO> allotment status", "stock market holiday tomorrow?", "F&O list
+changes".
+- **Lead with P1** (the hook, the first story and all 3 titles are about it). The 2nd story is the "Optional 2nd
+  story" if there is one, else the day's biggest IPO / primary-market news from the other candidates. Same length
+  rules as every Short (~45 s, 2–3 stories); in this slot several stories may be IPOs.
 - Add `"planned": "<key>"` (given in the pack, e.g. `"ipo:matangi-rubber:allotment"`) to that story. A planned IPO
   stage is a NEW fact, so it may lead even if the same IPO was in recent uploads — say the new stage in the hook and title.
 - Follow its "Cover" line, and start the title with the searched words from its "Title idea" (in your own words).

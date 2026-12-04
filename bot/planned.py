@@ -81,7 +81,7 @@ def multi_search(queries, max_age_h, now):
 
 
 # advice/prediction pages are not news sources (SEBI): never opened
-ADVICE_TITLE = r"prediction|should (you|investors|short[- ]term investors|one).{0,30}(apply|subscribe|buy)|apply or (not|avoid|skip)|subscribe or (not|avoid|skip)|buy or (not|sell)|review:"
+ADVICE_TITLE = r"prediction|should (you|investors|short[- ]term investors|one)\b.{0,30}(apply|subscribe|buy)|apply or (not|avoid|skip)|subscribe or (not|avoid|skip)|\bbuy or (not|sell)\b|review:"
 # newsrooms first when choosing which publishers' articles to open
 NEWSROOMS = ["Economic Times", "Mint", "Moneycontrol", "Business Standard", "Hindu BusinessLine", "NDTV Profit", "CNBC TV18",
              "CNBCTV18", "Financial Express", "Business Today", "India Today", "Hindustan Times", "Times of India", "News18",
@@ -254,12 +254,12 @@ STAGE_WORDS = {"opens": r"open|subscri|gmp|apply|price band", "allotment": r"all
 def ipo_stage(dates, today, slot, hol):
     if dates.get("listing") == today:
         return "listing"
-    if dates.get("allotment") == today and slot in ("pm", "night"):
+    if dates.get("allotment") == today and slot in ("ipo", "pm", "night"):
         return "allotment"
     if dates.get("open") == today:
         return "opens"
     lst = dates.get("listing")
-    if lst and slot in ("pm", "night") and is_trading(today, hol) and next_trading(lst, hol, 1) <= today <= next_trading(lst, hol, 2):
+    if lst and slot in ("ipo", "pm", "night") and is_trading(today, hol) and next_trading(lst, hol, 1) <= today <= next_trading(lst, hol, 2):
         return "after_listing"
     return None
 
@@ -374,7 +374,7 @@ HOLIDAY_NOT = r"\blist\b|calendar|full list|holidays (in|for) 20\d\d|20\d\d holi
 
 
 def holiday_plans(today, slot, now, recent, hol, log):
-    if slot not in ("pm", "night") or not is_trading(today, hol):
+    if slot not in ("ipo", "pm", "night") or not is_trading(today, hol):
         return []
     nxt = today + dt.timedelta(days=1)
     while nxt.weekday() >= 5:

@@ -192,6 +192,17 @@ def test_checks_apply_advice_blocked():
     assert any("SEBI" in b and "apply" in b for b in block), block
 
 
+def test_news_short_max_one_ipo():
+    # 4 Dec 2026, owner: a 9 PM Short with two IPO stories had "no news" - IPO stages have their own 12:30 Short
+    d, r = sample()
+    d["stories"][0]["tag"], d["stories"][1]["tag"] = "ACME POWER IPO", "BETA LABS IPO"
+    code, block, _ = run_checks(d, r)                          # the 12:30 "ipo" slot may have several IPO stories
+    assert not any("IPO stories" in b for b in block), block
+    r["slot"] = "night"
+    code, block, _ = run_checks(d, r)
+    assert any("News Short with 2 IPO stories" in b for b in block), block
+
+
 def test_checks_planned_stage_may_repeat():
     d, r = sample()
     r["recent"] = [{"title": "Acme Power IPO Opens Today: Price Band and Dates 📅", "published": "2026-12-04T02:30"},

@@ -160,6 +160,11 @@ def main():
     icons = {p.stem for p in (MEDIA / "icons").glob("*.png")}
     if not 2 <= len(d.get("stories", [])) <= 3:
         block.append(f"Need 2-3 stories (a ~45 s Short), got {len(d.get('stories', []))}.")
+    ipo_stories = [s.get("id", "?") for s in d.get("stories", [])
+                   if re.search(r"\bIPOs?\b", " ".join([s.get("tag", ""), s.get("headline", "")]), re.I)]
+    if res.get("slot") in ("am", "pm", "night") and len(ipo_stories) > 1:      # IPO stages have their own 12:30 Short
+        block.append(f"News Short with {len(ipo_stories)} IPO stories ({', '.join(ipo_stories)}) - keep at most 1 IPO story "
+                     "and cover the day's other news (markets, economy, RBI/SEBI, companies, global).")
     hk = d.get("hook") or {}
     hs = hk.get("scene") or {}
     if hs.get("type") != "hook" or not hs.get("value") or len(hk.get("head") or []) != 2:

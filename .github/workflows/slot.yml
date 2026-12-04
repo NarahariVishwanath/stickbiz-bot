@@ -6,7 +6,9 @@
 #                (facts in 2+ publishers, own words, SEBI, length, titles, repeats) and builds the publishing kit.
 # Starts when  : cron-job.org alarm clock at 06:45 / 15:15 / 19:45 IST (main trigger), GitHub's own timers as a
 #                backup (3 tries per slot; extra tries stop by themselves), or by hand (Run workflow).
-# Inputs       : slot      - am | pm | night; blank = picked from the current time
+#                The 12:30 PM "ipo" Short (IPO stages, market holiday, F&O list) runs on GitHub's timers (+ an
+#                optional 10:55 IST cron-job.org alarm) and stops quietly, with no issue, on days with nothing planned.
+# Inputs       : slot      - am | ipo | pm | night; blank = picked from the current time
 #                skip_wait - start now instead of waiting for the news cut-off
 #                post_now  - manual Short, posted as soon as you approve (not tied to a slot time)
 # Output       : a "[date-slot] Short for review" GitHub issue with the script + checks, the slot's files saved on
@@ -24,6 +26,8 @@ on:
     - cron: "50 0 * * *"    # 06:20 IST  \
     - cron: "15 1 * * *"    # 06:45 IST   > 8 AM Short (cut-off 07:20)
     - cron: "40 1 * * *"    # 07:10 IST  /
+    - cron: "50 4 * * *"    # 10:20 IST      - cron: "25 5 * * *"    # 10:55 IST   > 12:30 PM IPO & calendar Short (cut-off 11:50; only when something is planned)
+    - cron: "55 5 * * *"    # 11:25 IST  /
     - cron: "50 8 * * *"    # 14:20 IST  \
     - cron: "25 9 * * *"    # 14:55 IST   > 4 PM Short (cut-off 15:40)
     - cron: "55 9 * * *"    # 15:25 IST  /
@@ -32,7 +36,7 @@ on:
     - cron: "45 14 * * *"   # 20:15 IST  /
   workflow_dispatch:
     inputs:
-      slot: {description: "Which Short: am (8 AM) · pm (4 PM) · night (9 PM). Leave blank to pick by the current time", required: false, default: ""}
+      slot: {description: "Which Short: am (8 AM) · ipo (12:30 PM IPO & calendar) · pm (4 PM) · night (9 PM). Leave blank to pick by the current time", required: false, default: ""}
       skip_wait: {description: "Start now — don't wait for the news cut-off", type: boolean, default: false}
       post_now: {description: "Post as soon as I approve (extra Short, not tied to a slot time)", type: boolean, default: false}
 
@@ -55,7 +59,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Work out the slot (am / pm / night)
+      - name: Work out the slot (am / ipo / pm / night)
         id: s
         run: python bot/slot.py detect "${{ inputs.slot }}" >> "$GITHUB_OUTPUT"
       - name: Should this run go ahead? (not too early, not too late, not already written)
@@ -90,15 +94,21 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python bot/research.py ${{ steps.s.outputs.slot }}
+        id: r
+        run: |
+          python bot/research.py ${{ steps.s.outputs.slot }}
+          if [ -f run/nothing_planned.txt ]; then
+            echo "No IPO stage, market holiday or F&O change today - no 12:30 Short. Tracker notes:"; cat run/nothing_planned.txt
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else echo "go=true" >> "$GITHUB_OUTPUT"; fi
       - name: Claude writes the script, code checks it
         id: w
-        if: steps.go.outputs.go == 'true'
+        if: steps.go.outputs.go == 'true' && steps.r.outputs.go == 'true'
         run: |
           python bot/build_script.py media
           if python bot/write.py ${{ steps.s.outputs.slot }}; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
       - name: Build the publishing kit and the review page
-        if: steps.go.outputs.go == 'true'
+        if: steps.go.outputs.go == 'true' && steps.r.outputs.go == 'true'
         run: |
           python bot/build_script.py build ${{ steps.s.outputs.slot }} || true
           KEY="${{ steps.s.outputs.date }}-${{ steps.s.outputs.slot }}"
@@ -106,7 +116,7 @@ jobs:
           KEY="$KEY" POST_NOW="${{ inputs.post_now }}" python bot/review.py ${{ steps.s.outputs.slot }} ${{ steps.s.outputs.date }}
           echo "KEY=$KEY" >> "$GITHUB_ENV"
       - name: Save the slot's files, open the review issue, alert my phone
-        if: steps.go.outputs.go == 'true'
+        if: steps.go.outputs.go == 'true' && steps.r.outputs.go == 'true'
         run: |
           bash bot/state.sh push "$KEY"
           gh label create short-review --color FF5722 --force >/dev/null

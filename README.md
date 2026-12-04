@@ -53,20 +53,23 @@ presence lift, light compression) and music that steps further back under speech
 ### Planned Shorts: IPO stages, market holidays, F&O list (4 Dec 2026)
 The audit's best organic Short answered a searched question ("market closed tomorrow?": 1,536 views, 22 subscribers),
 the F&O list changes Short was watched 74% of the way, and the closest competitor gets most views from one Short per
-IPO stage. So before every slot `bot/planned.py` looks for stories we know are coming and puts them at the top of the
-research pack as priority candidates `P1`, `P2`… (with their own full articles) plus a "⭐ PLANNED story" note:
+IPO stage. So `bot/planned.py` looks for stories we know are coming. **Since 4 Dec 2026 (evening) they have their own
+Short, the 12:30 PM `ipo` slot** (owner: the 9 PM Short had two IPO stories and "no news"). That slot's research pack
+has only these stories, as `P1`, `P2`… (with their own full articles) plus a "⭐ PLANNED story" note; on a day with
+nothing planned the 12:30 run stops quietly: no issue, no alert, no Short. The **8 AM / 4 PM / 9 PM Shorts are news
+only** and `checks.py` blocks one with more than 1 IPO story.
 
 | Kind | When | Title idea |
 |---|---|---|
-| IPO opens | open date, any slot | "<IPO> IPO Opens Today: Price Band, Lot Size, Dates 📅" |
-| IPO allotment | allotment date, pm/night | "<IPO> IPO Allotment Status Out? ✅ How to Check" |
-| IPO listing | listing date, any slot | "<IPO> IPO Listing Today: Premium or Discount? 📈" |
-| IPO follow-up | 1st–2nd trading day after listing, pm/night | "<IPO> Share Price After Listing: What Happened? 📊" |
-| Market holiday | last trading day before an NSE/BSE holiday, pm/night | "Stock Market Holiday Tomorrow? 📅 NSE, BSE Closed …" |
+| IPO opens | open date | "<IPO> IPO Opens Today: Price Band, Lot Size, Dates 📅" |
+| IPO allotment | allotment date | "<IPO> IPO Allotment Status Out? ✅ How to Check" |
+| IPO listing | listing date | "<IPO> IPO Listing Today: Premium or Discount? 📈" |
+| IPO follow-up | 1st–2nd trading day after listing | "<IPO> Share Price After Listing: What Happened? 📊" |
+| Market holiday | last trading day before an NSE/BSE holiday | "Stock Market Holiday Tomorrow? 📅 NSE, BSE Closed …" |
 | F&O list changes | 2+ publishers report NSE adding/dropping F&O stocks (last 48 h) | "F&O List Changes: NSE Adds … Stocks 🔄" |
 
 If several are due, the order is holiday, IPO listing, F&O, IPO allotment, IPO opens, follow-up; the first leads and
-the next is offered as an optional 2nd story. In the 4 PM slot the Sensex/Nifty close then becomes the 2nd story.
+the next is the 2nd story; with only one planned story, the 2nd is the day's biggest IPO / primary-market news.
 - **Sources (free, no login):** Bing News RSS search (India edition; direct publisher links + dates) and the
   publishers' own article pages. NSE/BSE APIs need a browser session and are not used. IPOs are found from the last
   10 days' IPO headlines; their open/close/allotment/listing dates are read from the articles (the date most
@@ -80,8 +83,8 @@ the next is offered as an optional 2nd story. In the 4 PM slot the Sensex/Nifty 
 - **Same rules as every story:** a planned story is "ready" only with 2+ publishers' articles, and every date,
   price band, subscription figure and listing price must be in 2+ publishers' texts (`checks.py`, unchanged).
   The dates the tracker found are only triggers. Still ~45 s, 2–3 stories, titles about the planned lead only, a
-  closing `ask`. A stage one of the last 9 uploads already covered is skipped. If the tracker fails, the slot runs as
-  a normal roundup.
+  closing `ask`. A stage one of the last 9 uploads already covered is skipped. If the tracker fails, the 12:30 Short
+  is skipped that day (the news Shorts are not affected).
 - **The draft** marks the story with `"planned": "<key>"` (e.g. `ipo:matangi-rubber:allotment`). `checks.py` then
   lets a new IPO stage lead even if the same IPO was in recent uploads (each stage is a new fact), warns when the pack
   had a planned lead and the draft ignored it, and blocks an unknown `planned` key.
@@ -135,7 +138,7 @@ cron-job.org and the reply workflows start them by file name.
 
 | Actions name | File | Starts | What it does → next |
 |---|---|---|---|
-| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 15:15 / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
+| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 10:55 (IPO Short) / 15:15 / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
 | 2 · Daily Short — your reply | `review.yml` | your comment on a review issue | OK → **3** · SKIP · STOP · changes (Claude revises) |
 | 3 · Daily Short — make video & post | `produce.yml` | **2** after your OK | Voice, render on 4 machines, preview, post at slot time → result on the issue |
 | 4 · Competitor dashboard (nightly) | `competitors.yml` | daily 23:00 IST | Public YouTube stats of `data/competitors.json` channels → `stats` branch page + phone alert (see below) |
@@ -206,9 +209,9 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
 3. **YouTube audit** — until Google audits your API project, API uploads stay **private**. Request the audit:
    https://support.google.com/youtube/contact/yt_api_form . Until then, switch each Short to public in Studio.
 4. **Alarm clock (required)** — GitHub's own schedules start hours late (often 3–8 h), so each slot is started by
-   **cron-job.org** (time zone Asia/Kolkata): 3 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
+   **cron-job.org** (time zone Asia/Kolkata): 4 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
    with header `Authorization: Bearer <fine-grained token with Actions: read and write>` and body
-   `{"ref":"main","inputs":{"slot":"am"}}` (`pm`, `night`) at **06:45, 15:15 and 19:45** — use 24-hour times
+   `{"ref":"main","inputs":{"slot":"am"}}` (`ipo`, `pm`, `night`) at **06:45, 10:55, 15:15 and 19:45** — use 24-hour times
    (15:15, not 3:15). A second job per slot ~10 minutes later is a safe backup: a slot that is already written stops
    itself. The GitHub schedules in `slot.yml` stay as a last-resort backup.
 5. **Test** — Actions → "1 · Daily Short — write script" → Run workflow → slot `night`, tick "Start now".

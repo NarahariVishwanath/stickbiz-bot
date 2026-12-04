@@ -1,11 +1,12 @@
 """Step 1 of a slot: pull the latest news and pack the full article texts for the script writer.
 
-    python bot/research.py <slot>          # slot = am | pm | night
+    python bot/research.py <slot>          # slot = am | ipo | pm | night
 
 Runs Trend Scout (feeds + verification) and the Story Builder, then opens up to 6 articles per
 candidate story so the writer (Claude) can check every fact against 2+ different publishers.
-Planned stories (bot/planned.py: IPO stages, "stock market holiday tomorrow?", F&O list changes) go first as priority
-candidates "P1", "P2"... with their own articles and a note at the top of the pack.
+Planned stories (bot/planned.py: IPO stages, "stock market holiday tomorrow?", F&O list changes) are only for the
+12:30 "ipo" slot: candidates "P1", "P2"... with their own articles and a note at the top of the pack. With nothing
+planned that slot writes run/nothing_planned.txt and stops (no Short that day). am/pm/night packs are news only.
 Writes run/research.json (machine) and run/research.md (what Claude reads).
 """
 import concurrent.futures, datetime as dt, html, json, re, sys, urllib.request
@@ -19,6 +20,7 @@ sys.path.insert(0, str(HERE))
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 SLOT_FOCUS = {
+    "ipo": "IPO & market calendar (12:30 PM IST): ONLY the planned stories below (IPO opens / allotment / listing / after listing, market holiday tomorrow, F&O list changes). Lead with P1; the 2nd story is the next planned one, else the day's biggest IPO or primary-market news from the candidates.",
     "am": "Morning (8 AM IST): overnight US/global markets and their effect on India, India pre-market news, results and policy news from the evening/night.",
     "pm": "Afternoon (4 PM IST): today's Sensex/Nifty close (always lead with it), sector moves, rupee, the day's biggest India company and policy news.",
     "night": "Night (9 PM IST): evening wrap - policy, regulator (SEBI/RBI), corporate deals, results after hours, and any big global news of the day.",
@@ -59,6 +61,25 @@ def recent_uploads(limit=9):
 def main(slot):
     import trend_scout, story_builder, planned
     t0 = dt.datetime.now(IST)
+    try:
+        recent = recent_uploads()
+    except Exception as e:                       # the feed being down never blocks a slot
+        print("recent uploads skipped:", e, flush=True)
+        recent = []
+    # planned stories (IPO stages, holiday tomorrow, F&O list changes) have their OWN Short, the 12:30 "ipo" slot
+    # (4 Dec 2026, owner: the news Shorts had become IPO-only). The am/pm/night Shorts are news only.
+    plans, plan_log = [], []
+    if slot == "ipo":
+        try:
+            plans, plan_log = planned.find(slot, dt.datetime.now(IST), recent)
+        except Exception as e:
+            print("planned stories failed:", e, flush=True)
+            plan_log = [f"tracker failed: {e}"]
+        if not any(p["ready"] for p in plans):
+            (RUN / "nothing_planned.txt").write_text("\n".join(plan_log) or "nothing planned", encoding="utf-8")
+            print("Nothing planned today (no IPO stage, holiday or F&O change with 2+ publishers) - no IPO Short.")
+            print("\n".join(plan_log))
+            return
     print(f"[{t0:%H:%M} IST] Trend Scout...", flush=True)
     sys.argv = ["trend_scout.py"]
     trend_scout.main()
@@ -90,17 +111,6 @@ def main(slot):
             if a and len(arts.setdefault(n, [])) < 6:
                 arts[n].append(a)
 
-    try:
-        recent = recent_uploads()
-    except Exception as e:                       # the feed being down never blocks a slot
-        print("recent uploads skipped:", e, flush=True)
-        recent = []
-    # planned stories (IPO stages, holiday tomorrow, F&O list changes): priority candidates ahead of the roundup
-    try:
-        plans, plan_log = planned.find(slot, dt.datetime.now(IST), recent)
-    except Exception as e:                       # the tracker failing never blocks a slot
-        print("planned stories skipped:", e, flush=True)
-        plans, plan_log = [], [f"tracker failed: {e}"]
     for i, p in enumerate(plans):
         p["n"] = f"P{i + 1}"
     # competitors' best Shorts + tags this week (ideas only; trend_tags.py reads run/competitors.json too)

@@ -2,6 +2,7 @@
  "_note": "Bot settings. holdings: company names you own shares in (a disclosure line is added when a story mentions one).",
  "slots": {
   "am":    {"post": "08:00", "news_cutoff": "07:20"},
+  "ipo":   {"post": "12:30", "news_cutoff": "11:50", "_note": "4 Dec 2026: IPO & market-calendar Short - planned stories only; no Short on days with nothing planned"},
   "pm":    {"post": "16:00", "news_cutoff": "15:40"},
   "night": {"post": "21:00", "news_cutoff": "20:20"}
  },
