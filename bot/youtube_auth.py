@@ -39,8 +39,21 @@ def main(cid, secret):
     data = urllib.parse.urlencode({"code": got["code"], "client_id": cid, "client_secret": secret,
                                    "redirect_uri": redirect, "grant_type": "authorization_code"}).encode()
     tok = json.loads(urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data).read())
+    rt = tok.get("refresh_token", "").strip()
+    if not rt:
+        sys.exit("Google sent no refresh token - run this again and click Allow on every screen.")
+    copied = False
+    try:                                   # Windows: put it on the clipboard so nothing is lost when copying
+        import subprocess
+        subprocess.run(["clip"], input=rt.encode("utf-8"), check=True)
+        copied = True
+    except Exception:
+        pass
     print("\nYT_REFRESH_TOKEN (save as a GitHub secret, keep it private):\n")
-    print(tok["refresh_token"])
+    print(rt)
+    print("\n" + ("It is ALREADY ON YOUR CLIPBOARD. " if copied else "") +
+          "Now open https://github.com/NarahariVishwanath/stickbiz-bot/settings/secrets/actions/YT_REFRESH_TOKEN\n"
+          "click into the Value box, press Ctrl+V, then 'Update secret'. The list should then say 'Updated now'.")
 
 
 if __name__ == "__main__":
