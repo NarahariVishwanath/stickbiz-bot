@@ -121,7 +121,7 @@ YouTube's spam policy.) The first
 3 hashtags (shown above the title) are the hottest story tags, then the fixed core set
 `#StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief`. If a source is down, the post still goes out.
 Since 4 Dec 2026 a 4th source: the tags on the **tracked competitors' best Shorts of the week** (`run/competitors.json`,
-see below) — same 60% rule and the same cap of 3 added terms, so only their tags that describe our own stories get in.
+see below) — same 60% rule and the same cap of 3 added terms, so only their tags that describe our own stories get in. Advice-style tags ("apply or avoid", "buy", "target", "listing gain", "prediction", "tips") are never added from any source (SEBI).
 
 ## Other workflows
 | Workflow | Schedule | What it does |

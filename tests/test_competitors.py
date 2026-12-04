@@ -71,6 +71,9 @@ def ideas_and_tags():
     assert "matangi rubber ipo" in tags and "ipo allotment status" in tags, tags
     assert "cricket live" not in tags and "ipo review" not in tags, tags        # not about our story -> never added
     assert "competitors" in why["matangi rubber ipo"] and tags[-1] == "stickbiz brief"
+    src["competitors"].append({"title": "x", "tags": ["matangi rubber ipo apply or avoid", "matangi rubber ipo listing gain"], "views": 99999})
+    tags, _ = TT.rank(["matangi rubber ipo allotment", "stickbiz brief"], "Matangi Rubber IPO allotment status out", src)
+    assert not any("apply" in t or "listing gain" in t for t in tags), tags   # advice tags never added (SEBI)
     print("OK   competitor ideas + tags (60% rule)")
 
 

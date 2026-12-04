@@ -140,8 +140,15 @@ MAX_ADDED = 3           # at most this many hot terms, placed AFTER the story's 
 def about_story(term, ctx_w):
     """4 Dec fix: one shared word was enough before, so 'how china became superpower', 'skylab falls on australia' and
     'rice price hike control telugu' got onto market Shorts. Now most of the term must be about our stories."""
+    if re.search(ADVICE_TAG, term, re.I):
+        return False
     tw = key_words(term)
     return bool(tw) and len(tw & ctx_w) / len(tw) >= MATCH_SHARE
+
+
+# advice/prediction tags are never added (SEBI; competitors' tags include "<ipo> apply or avoid", 4 Dec 2026)
+ADVICE_TAG = (r"\bapply\b|\bavoid\b|\bbuy\b|\bsell\b|\btarget|\bmultibagger|\bprediction|\bpredict|\bstop ?loss|\btips?\b"
+              r"|\blisting gain|\bjackpot|\bguarantee|\bsure ?shot|\bkharid|\bbech")
 
 
 def rank(base_tags, ctx, src):
