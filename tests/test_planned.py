@@ -223,9 +223,11 @@ def test_checks_planned_stage_may_repeat():
 
 
 def test_movers_board():
-    # 4 Dec 2026, owner: top gainers/losers at the close in the 4 PM Short; each row = name + % in 2+ publishers
+    # 4 Dec 2026, owner: top gainers/losers at the close, own 4:30 PM "movers" Short; each row = name + % in 2+ publishers
     d, r = sample()
-    r["slot"] = "pm"
+    r["slot"] = "movers"
+    code, block, warn = run_checks(d, r)
+    assert any("needs the gainers/losers board" in x for x in block), block
     text = ("Sensex and Nifty closed higher on Friday, December 4. Among the top gainers, Axis Bank rose 3.50% and HCL "
             "Technologies gained 2.96%, Kotak Mahindra Bank added 2.10%. UltraTech Cement was the top loser, down 2.90 per "
             "cent, while Bajaj Finance fell 2.80% and Trent slipped 1.15%.")
@@ -244,9 +246,10 @@ def test_movers_board():
     board["gainers"][0]["pct"] = "3.60"
     code, block, warn = run_checks(d, r)
     assert any("Axis Bank 3.6%" in x for x in block), block
-    r["slot"] = "night"
-    code, block, warn = run_checks(d, r)
-    assert any("only for the 4 PM" in x for x in block), block
+    for other in ("pm", "night"):
+        r["slot"] = other
+        code, block, warn = run_checks(d, r)
+        assert any("only for the 4:30 PM movers" in x for x in block), block
 
 
 if __name__ == "__main__":

@@ -57,7 +57,7 @@ def grams(t, n=8, names=frozenset()):
     return out
 
 
-SCENE_TYPES = {"flow", "compare", "bignum", "icons", "clip", "movers"}   # movers: 4 PM gainers/losers board (4 Dec 2026)
+SCENE_TYPES = {"flow", "compare", "bignum", "icons", "clip", "movers"}   # movers: the 4:30 PM gainers/losers board (4 Dec 2026)
 
 
 def mover_rows(sc):
@@ -189,6 +189,10 @@ def main():
     if res.get("slot") in ("am", "pm", "night") and len(ipo_stories) > 1:      # IPO stages have their own 12:30 Short
         block.append(f"News Short with {len(ipo_stories)} IPO stories ({', '.join(ipo_stories)}) - keep at most 1 IPO story "
                      "and cover the day's other news (markets, economy, RBI/SEBI, companies, global).")
+    if res.get("slot") == "movers":                                # the 4:30 PM Short exists for the board
+        first = (d.get("stories") or [{}])[0]
+        if not any(((b.get("scene") or {}).get("type") == "movers") for b in first.get("beats", [])):
+            block.append("Movers Short: story 1 needs the gainers/losers board (a beat with scene type 'movers').")
     hk = d.get("hook") or {}
     hs = hk.get("scene") or {}
     if hs.get("type") != "hook" or not hs.get("value") or len(hk.get("head") or []) != 2:
@@ -293,8 +297,8 @@ def main():
                     block.append(f"[{sid}] beat {k + 1}: unknown icon {ic!r}.")
             if sc.get("type") == "movers":
                 rows = mover_rows(sc)
-                if res.get("slot") != "pm":
-                    block.append(f"[{sid}] beat {k + 1}: the gainers/losers board is only for the 4 PM Short.")
+                if res.get("slot") != "movers":
+                    block.append(f"[{sid}] beat {k + 1}: the gainers/losers board is only for the 4:30 PM movers Short.")
                 if not (2 <= len(sc.get("gainers") or []) <= 3 and 2 <= len(sc.get("losers") or []) <= 3):
                     block.append(f"[{sid}] beat {k + 1}: the board needs 2-3 gainers and 2-3 losers.")
                 arts_all = [(FC.publisher(a["publisher"]), a["text"]) for a in all_arts]

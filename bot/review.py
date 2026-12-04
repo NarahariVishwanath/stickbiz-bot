@@ -7,7 +7,7 @@ from pathlib import Path
 
 RUN = Path(__import__("os").environ.get("STICKBIZ_RUN", Path(__file__).parent.parent / "run"))
 CONFIG = json.loads((Path(__file__).parent.parent / "config.json").read_text(encoding="utf-8"))
-LABEL = {"am": "8 AM", "ipo": "12:30 PM IPO & calendar", "pm": "4 PM", "commodity": "5:30 PM Commodities", "night": "9 PM"}
+LABEL = {"am": "8 AM", "ipo": "12:30 PM IPO & calendar", "pm": "4 PM", "movers": "4:30 PM Top Gainers & Losers", "commodity": "5:30 PM Commodities", "night": "9 PM"}
 
 
 def main(slot, date):

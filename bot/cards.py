@@ -1,4 +1,4 @@
-"""Look "cards" (C, owner's pick on 4 Dec 2026 for the 12:30 PM IPO Short; also used for the 5:30 PM commodity Short).
+"""Look "cards" (C, owner's pick on 4 Dec 2026 for the 12:30 PM IPO Short; also the 4:30 PM movers and 5:30 PM commodity Shorts).
 
 A light blue-grey page with a navy top pill (brand + slot), one big white card per beat (kicker, two-line navy
 headline, the beat's data as rounded bars / a huge number / icon tiles / the photo inset / movers rows), word-by-word
@@ -128,6 +128,9 @@ def flow(fr, sc, lt, y):
 def movers(fr, sc, lt, y):
     d = ImageDraw.Draw(fr, "RGBA")
     i = 0
+    n = len(sc.get("gainers", [])[:3]) + len(sc.get("losers", [])[:3])
+    pitch = min(82, (CARD[3] - 80 - y - 2 * 54 - 32) / max(1, n))    # 3 + 3 rows still end above the sources line
+    rh = pitch - 12
     for title, items, col, up in (("Top gainers", sc.get("gainers", [])[:3], GREEN, True),
                                   ("Top losers", sc.get("losers", [])[:3], RED, False)):
         d.text((110, y), title.upper(), font=PSB(34), fill=col)
@@ -136,13 +139,13 @@ def movers(fr, sc, lt, y):
             k = pop(lt, 0.25 + 0.18 * i)
             i += 1
             if k > 0:
-                d.rounded_rectangle([110, y, 970, y + 70], 35, fill=LIGHT)
+                d.rounded_rectangle([110, y, 970, y + rh], rh / 2, fill=LIGHT)
                 name = str(r.get("name", ""))
-                d.text((140, y + 35), name, font=L.fit(d, name, PB, 38, 560, 22), fill=NAVY, anchor="lm")
+                d.text((140, y + rh / 2), name, font=L.fit(d, name, PB, int(min(38, rh * 0.55)), 560, 22), fill=NAVY, anchor="lm")
                 pct = str(r.get("pct", "")).strip().lstrip("+-−")
                 pct = ("+" if up else "-") + (pct if pct.endswith("%") else pct + "%")
-                d.text((940, y + 35), pct, font=PXB(42), fill=col, anchor="rm")
-            y += 82
+                d.text((940, y + rh / 2), pct, font=PXB(int(min(42, rh * 0.62))), fill=col, anchor="rm")
+            y += pitch
         y += 16
 
 
@@ -299,7 +302,7 @@ def glow_button(fr, t, x, y, w, h):
 def subscribe(fr, t, y):
     glow_button(fr, t, 60, y, 520, 104)
     d = ImageDraw.Draw(fr, "RGBA")
-    d.text((64, y + 104 + 30), "Daily · 8 AM · 12:30 · 4 PM · 5:30 · 9 PM", font=PSB(32), fill=GREY)
+    d.text((64, y + 104 + 30), "Daily · 8 AM · 12:30 · 4 · 4:30 · 5:30 · 9 PM", font=PSB(32), fill=GREY)
 
 
 def recap_frame(t, si, seg):

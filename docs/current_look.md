@@ -1,4 +1,4 @@
-# Current look of StickBiz Brief Shorts (from 5 Dec 2026: Newsroom for news, Cards for IPO + commodity)
+# Current look of StickBiz Brief Shorts (from 5 Dec 2026: Newsroom for news, Cards for IPO + movers + commodity)
 
 Owner's pick on 4 Dec 2026 ("B news + C IPO") from the samples in the content folder
 `youtube_growth/template_samples_2026-12-04`. `config.json` "looks" maps each slot to a look; both reuse the Story Map
@@ -15,7 +15,7 @@ timing (render2.py segments, beats, caption chunks, mouth sync) and only change 
 - Thought of the day: blurred photo, quote in white, author in yellow, SUBSCRIBE, mascot.
 - Recap "IN 10 SECONDS": one line per story, yellow box with the pinned-comment question, SUBSCRIBE, mascot, disclaimer.
 
-**Cards** (`bot/cards.py`, slots ipo / commodity)
+**Cards** (`bot/cards.py`, slots ipo / movers / commodity)
 - Light blue-grey page, navy brand pill with the slot pill (IPO WATCH · 12:30 PM), story dots.
 - One white shadowed card per beat: blue kicker (Story 1 of 2 · tag), two-line navy/blue headline, then rounded bars,
   a huge number, icon tiles, a rounded photo/clip inset or gainers/losers rows; sources at the card foot.
@@ -57,6 +57,8 @@ it reads each part's `voice` text (Hindi in Devanagari, names/terms in English);
   question to viewers ("… Comment mein batao!") after the disclaimer; the pinned comment asks the same.
 - Since 4 Dec 2026 (evening): planned stories have their own 12:30 PM "IPO & market calendar" Short (slot `ipo`, only on
   days with something planned); the 8 AM / 4 PM / 9 PM Shorts are news only, at most 1 IPO story.
+- Since 4 Dec 2026 (night): a 4:30 PM top gainers & losers Short (slot `movers`, Mon–Fri): the Nifty 50
+  board (2–3 green gainers, 2–3 red losers, adaptive row height) + why the top gainer/loser moved; #TopGainers #TopLosers.
 - Since 4 Dec 2026 (night): a 5:30 PM commodity Short (slot `commodity`, Mon–Fri): the biggest MCX movers (gold, silver,
   crude, gas, metals), by how much in ₹, why, and other commodity news; hashtags #Commodities #MCX #GoldPrice #CrudeOil.
 - Since 4 Dec 2026 (night): the 4 PM Short's Sensex/Nifty close story can have a "movers" board beat (flatdata.py

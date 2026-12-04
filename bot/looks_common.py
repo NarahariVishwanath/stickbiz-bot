@@ -33,7 +33,7 @@ INK = (20, 20, 22)
 WHITE = (255, 255, 255)
 NAVY = (18, 32, 74)
 BLUE = (46, 86, 214)
-SLOT_TAG = {"am": "MORNING NEWS", "pm": "MARKET CLOSE", "night": "NIGHT NEWS", "ipo": "IPO WATCH", "commodity": "COMMODITIES"}
+SLOT_TAG = {"am": "MORNING NEWS", "pm": "MARKET CLOSE", "night": "NIGHT NEWS", "ipo": "IPO WATCH", "movers": "TOP MOVERS", "commodity": "COMMODITIES"}
 
 
 def slot():

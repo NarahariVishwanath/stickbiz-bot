@@ -50,19 +50,22 @@ presence lift, light compression) and music that steps further back under speech
   uploads and warns when it was in 2 of the last 9 (a story is matched by its `tag` names). If the feed is down, the
   slot still runs without this check.
 
-### 4 PM: top gainers & losers board (4 Dec 2026)
-Owner's request: the day's top movers right after the close, keeping the 4 PM post time.
-- **Source:** the publishers' closing-bell reports (`bot/close_movers.py`, searched LAST in the 4 PM research so the
-  reports have the most time to come out; Bing News RSS + full articles). NSE/BSE data is licensed and their sites
-  are not scraped. Bing's dates were 7–8 h off on 4 Dec, so "today's close" is decided from the article text (close
-  words + today's date or weekday); opening / mid-day / prediction pieces are skipped by title.
-- **Script:** with 2+ closing reports the pack has candidate `M1`; the Sensex/Nifty close story gets one extra beat
-  with scene `{"type": "movers", "gainers": [...], "losers": [...]}` (2–3 each). The voice names only the biggest
-  gainer and loser (+ the reason if 2+ reports give one), so the Short stays ~45–50 s. Fewer than 2 reports by the
-  cut-off → no board that day.
+### Top gainers & losers Short, 4:30 PM (slot `movers`, 4 Dec 2026)
+Owner's request: the day's top Nifty 50 movers right after the close — first as a board in the 4 PM Short, then
+(same evening) as **its own Short** at 4:30 PM (cut-off 16:05, look Cards). The 4 PM Short no longer has the board.
+- **Source:** the publishers' closing-bell reports (`bot/close_movers.py` `find`; Bing News RSS + full articles).
+  NSE/BSE data is licensed and their sites are not scraped. Bing's dates were 7–8 h off on 4 Dec, so "today's close"
+  is decided from the article text (close words + today's date or weekday); opening / mid-day / prediction pieces are
+  skipped by title. Fewer than 2 reports → wait 4 min and try again (3 tries), then no Short that day (weekends and
+  market holidays stop the same way, quietly, with no issue).
+- **Why it moved:** `close_movers.reasons` takes the 4 Nifty 50 stocks named next to a % in the most closing reports
+  (`NIFTY50` = a search hint list) and opens today's articles about each (candidates `R1`–`R4`).
+- **Script:** hook = the day's biggest move; story 1 "Nifty 50 today" = index close + the board scene
+  `{"type": "movers", "gainers": [...], "losers": [...]}` (2–3 each); stories 2–3 = why the top gainer / loser
+  moved, only with a reason 2+ publishers give (the closing reports count). Hashtags #TopGainers #TopLosers #Nifty50.
 - **Checks:** every row's stock name and % must sit next to each other in 2+ publishers' texts (`mover_confirmed`, to
-  0.01); the board is blocked outside the 4 PM Short. The SEBI/advice checks apply as always: report only, no
-  "stocks to watch", targets or buy/sell.
+  0.01); the movers Short must have the board in story 1; the board is blocked in every other Short. The SEBI/advice
+  checks apply as always: report only, no "stocks to watch", targets or buy/sell.
 - **Rules followed:** factual reporting of the day's moves (not a recommendation, so no SEBI registration needed),
   numbers from publishers' reports (not NSE/BSE data), holdings disclosure via `config.json` `holdings`, disclaimer
   in the description and the recap.
@@ -143,7 +146,7 @@ switch it. Full description: [`docs/current_look.md`](docs/current_look.md).
 | Look | Renderer | Used |
 |---|---|---|
 | **Newsroom** (B) | `bot/newsroom.py` + `bot/looks_common.py` | 8 AM, 4 PM, 9 PM news Shorts from 5 Dec 2026 |
-| **Cards** (C) | `bot/cards.py` + `bot/looks_common.py` | 12:30 PM IPO + 5:30 PM commodity Shorts from 5 Dec 2026 |
+| **Cards** (C) | `bot/cards.py` + `bot/looks_common.py` | 12:30 PM IPO, 4:30 PM movers + 5:30 PM commodity Shorts from 5 Dec 2026 |
 | Story Map | `bot/storymap.py` + `bot/flatdata.py` + `bot/editorial.py` | 1–4 Dec 2026; still the timing engine of B and C |
 | Explainer v6 | `bot/explainer.py` (+ `bot/bg_gags.py` skits) | before that; still draws the Quote of the Day |
 
@@ -186,7 +189,7 @@ cron-job.org and the reply workflows start them by file name.
 
 | Actions name | File | Starts | What it does → next |
 |---|---|---|---|
-| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 10:55 (IPO) / 15:15 / 16:25 (commodity) / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
+| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 10:55 (IPO) / 15:15 / 15:35 (movers) / 16:25 (commodity) / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
 | 2 · Daily Short — your reply | `review.yml` | your comment on a review issue | OK → **3** · SKIP · STOP · changes (Claude revises) |
 | 3 · Daily Short — make video & post | `produce.yml` | **2** after your OK | Voice, render on 4 machines, preview, post at slot time → result on the issue |
 | 4 · Competitor dashboard (nightly) | `competitors.yml` | daily 23:00 IST | Public YouTube stats of `data/competitors.json` channels → `stats` branch page + phone alert (see below) |
@@ -259,7 +262,7 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
 4. **Alarm clock (required)** — GitHub's own schedules start hours late (often 3–8 h), so each slot is started by
    **cron-job.org** (time zone Asia/Kolkata): 5 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
    with header `Authorization: Bearer <fine-grained token with Actions: read and write>` and body
-   `{"ref":"main","inputs":{"slot":"am"}}` (`ipo`, `pm`, `commodity`, `night`) at **06:45, 10:55, 15:15, 16:25 and 19:45** — use 24-hour times
+   `{"ref":"main","inputs":{"slot":"am"}}` (`ipo`, `pm`, `movers`, `commodity`, `night`) at **06:45, 10:55, 15:15, 15:35, 16:25 and 19:45** — use 24-hour times
    (15:15, not 3:15). A second job per slot ~10 minutes later is a safe backup: a slot that is already written stops
    itself. The GitHub schedules in `slot.yml` stay as a last-resort backup.
 5. **Test** — Actions → "1 · Daily Short — write script" → Run workflow → slot `night`, tick "Start now".

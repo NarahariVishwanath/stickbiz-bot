@@ -14,7 +14,7 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 sys.path.insert(0, str(HERE))
 from hindi_numbers import speak_numbers
 
-SLOT_LABEL = {"am": "Morning", "ipo": "IPO Watch", "pm": "Afternoon", "commodity": "Commodities", "night": "Night"}
+SLOT_LABEL = {"am": "Morning", "ipo": "IPO Watch", "pm": "Afternoon", "movers": "Top Movers", "commodity": "Commodities", "night": "Night"}
 MONTHS = "January February March April May June July August September October November December".split()
 ORD = {"one": "first", "two": "second", "three": "third", "four": "fourth", "five": "fifth", "six": "sixth",
        "seven": "seventh", "eight": "eighth", "nine": "ninth", "ten": "tenth", "eleven": "eleventh", "twelve": "twelfth",
@@ -102,7 +102,7 @@ DISCLAIMER_VOICE = "यह सिर्फ़ information के लिए ह�
 def quote_of_the_day(now, slot):
     """A famous quote for the side card, rotating by date and slot (never investment advice)."""
     qs = json.loads((ROOT / "quotes.json").read_text(encoding="utf-8"))
-    return qs[(now.toordinal() * 3 + ["am", "pm", "night", "ipo", "commodity"].index(slot)) % len(qs)]
+    return qs[(now.toordinal() * 3 + ["am", "pm", "night", "ipo", "commodity", "movers"].index(slot)) % len(qs)]
 
 
 def icon_list():
@@ -212,10 +212,10 @@ def build(slot):
                  "tts": say(rc, (DISCLAIMER + " " + ask_cap).strip(), (DISCLAIMER_VOICE + " " + ask_voice).strip()),
                  "beats": [{"head": ["THAT'S", "THE NEWS"], "kicker": "In 15 seconds", "tone": "neutral",
                             "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []})
-    slot_time = {"am": "8 AM", "ipo": "12:30 PM", "pm": "4 PM", "commodity": "5:30 PM", "night": "9 PM"}[slot]
+    slot_time = {"am": "8 AM", "ipo": "12:30 PM", "pm": "4 PM", "movers": "4:30 PM", "commodity": "5:30 PM", "night": "9 PM"}[slot]
     # renderer: the Story Map fusion look from config "look_from" on (produce.yml runs bot/<look>.py)
     look = CONFIG.get("look", "explainer") if now.date().isoformat() >= CONFIG.get("look_from", "0000") else "explainer"
-    # 4 Dec 2026: a look per slot (owner's pick: newsroom for the news Shorts, cards for IPO + commodity)
+    # 4 Dec 2026: a look per slot (owner's pick: newsroom for the news Shorts, cards for IPO + movers + commodity)
     if now.date().isoformat() >= CONFIG.get("looks_from", "9999"):
         look = CONFIG.get("looks", {}).get(slot, look)
     bg_used = []
@@ -278,6 +278,7 @@ def build(slot):
                 "Do your own research or consult a SEBI-registered investment adviser.", "",
                 "👉 Follow StickBiz Brief for daily market news! 🔔", "",
                 "#Commodities #MCX #GoldPrice #CrudeOil #Shorts #StickBizBrief" if slot == "commodity" else
+                "#TopGainers #TopLosers #Nifty50 #StockMarket #Shorts #StickBizBrief" if slot == "movers" else
                 "#StockMarket #Sensex #Nifty #MarketNews #Shorts #StickBizBrief"]
         return "\n".join(out)
 

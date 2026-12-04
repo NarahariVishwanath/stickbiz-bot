@@ -8,8 +8,9 @@
 #                backup (3 tries per slot; extra tries stop by themselves), or by hand (Run workflow).
 #                The 12:30 PM "ipo" Short (IPO stages, market holiday, F&O list) runs on GitHub's timers (+ an
 #                optional 10:55 IST cron-job.org alarm) and stops quietly, with no issue, on days with nothing planned.
+#                The 4:30 PM "movers" Short (top Nifty 50 gainers & losers at the close + why): cron-job.org 15:35 IST.
 #                The 5:30 PM "commodity" Short (biggest MCX movers, why, other commodity news): cron-job.org 16:25 IST.
-# Inputs       : slot      - am | ipo | pm | commodity | night; blank = picked from the current time
+# Inputs       : slot      - am | ipo | pm | movers | commodity | night; blank = picked from the current time
 #                skip_wait - start now instead of waiting for the news cut-off
 #                post_now  - manual Short, posted as soon as you approve (not tied to a slot time)
 # Output       : a "[date-slot] Short for review" GitHub issue with the script + checks, the slot's files saved on
@@ -33,15 +34,18 @@ on:
     - cron: "50 8 * * *"    # 14:20 IST  \
     - cron: "25 9 * * *"    # 14:55 IST   > 4 PM Short (cut-off 15:40)
     - cron: "55 9 * * *"    # 15:25 IST  /
-    - cron: "40 10 * * *"   # 16:10 IST  \
-    - cron: "55 10 * * *"   # 16:25 IST   > 5:30 PM Commodity Short (cut-off 16:50)
-    - cron: "15 11 * * *"   # 16:45 IST  /
+    - cron: "38 10 * * *"   # 16:08 IST  \
+    - cron: "45 10 * * *"   # 16:15 IST   > 4:30 PM Top gainers & losers Short (cut-off 16:05; by time 16:06-16:35 = movers)
+    - cron: "52 10 * * *"   # 16:22 IST  /
+    - cron: "10 11 * * *"   # 16:40 IST  \
+    - cron: "20 11 * * *"   # 16:50 IST   > 5:30 PM Commodity Short (cut-off 16:50; by time from 16:36 = commodity)
+    - cron: "30 11 * * *"   # 17:00 IST  /
     - cron: "50 13 * * *"   # 19:20 IST  \
     - cron: "20 14 * * *"   # 19:50 IST   > 9 PM Short (cut-off 20:20)
     - cron: "45 14 * * *"   # 20:15 IST  /
   workflow_dispatch:
     inputs:
-      slot: {description: "Which Short: am (8 AM) · ipo (12:30 PM IPO & calendar) · pm (4 PM) · commodity (5:30 PM) · night (9 PM). Leave blank to pick by the current time", required: false, default: ""}
+      slot: {description: "Which Short: am (8 AM) · ipo (12:30 PM IPO & calendar) · pm (4 PM) · movers (4:30 PM gainers & losers) · commodity (5:30 PM) · night (9 PM). Leave blank to pick by the current time", required: false, default: ""}
       skip_wait: {description: "Start now — don't wait for the news cut-off", type: boolean, default: false}
       post_now: {description: "Post as soon as I approve (extra Short, not tied to a slot time)", type: boolean, default: false}
 
@@ -64,7 +68,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Work out the slot (am / ipo / pm / commodity / night)
+      - name: Work out the slot (am / ipo / pm / movers / commodity / night)
         id: s
         run: python bot/slot.py detect "${{ inputs.slot }}" >> "$GITHUB_OUTPUT"
       - name: Should this run go ahead? (not too early, not too late, not already written)
@@ -103,7 +107,7 @@ jobs:
         run: |
           python bot/research.py ${{ steps.s.outputs.slot }}
           if [ -f run/nothing_planned.txt ]; then
-            echo "Nothing to make today for the ${{ steps.s.outputs.slot }} Short (no planned story / MCX closed) - stopping. Notes:"; cat run/nothing_planned.txt
+            echo "Nothing to make today for the ${{ steps.s.outputs.slot }} Short (no planned story / market or MCX closed / no closing reports) - stopping. Notes:"; cat run/nothing_planned.txt
             echo "go=false" >> "$GITHUB_OUTPUT"
           else echo "go=true" >> "$GITHUB_OUTPUT"; fi
       - name: Claude writes the script, code checks it

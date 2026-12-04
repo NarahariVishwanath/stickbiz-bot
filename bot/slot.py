@@ -1,6 +1,6 @@
 """Slot timing helpers (all times IST).
 
-    python bot/slot.py detect [slot]        -> prints am | ipo | pm | commodity | night (from the input, or from the current time)
+    python bot/slot.py detect [slot]        -> prints am | ipo | pm | movers | commodity | night (from the input, or from the current time)
     python bot/slot.py wait-cutoff <slot>   -> sleeps until the slot's news cut-off
     python bot/slot.py wait-post <slot> <date>  -> sleeps until post time; exit 3 if already past the late limit
     python bot/slot.py window <slot> <date> -> exit 0 if approval is still in time, 3 if too late

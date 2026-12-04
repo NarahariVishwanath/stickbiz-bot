@@ -68,17 +68,25 @@ a new number). In that case the hook, the title and the first sentence must say 
 These Shorts are the day's NEWS: markets, economy, RBI/SEBI/government, companies, global. **At most ONE story may be
 about an IPO** (owner, 4 Dec 2026: a 9 PM Short with two IPO stories had "no news"). IPO stages have their own Short.
 
-### 4 PM: top gainers & losers board (since 4 Dec 2026)
-When the pack has candidate `M1` (today's top Nifty 50 gainers and losers at the close), the Sensex/Nifty close story
-gets ONE extra beat with this scene (put the beat right after the index move; list M1's articles in that story's
-`sources`):
-`{"type": "movers", "label": "NIFTY 50 TODAY", "gainers": [{"name": "Axis Bank", "pct": "3.50"}, ...3], "losers": [{"name": "UltraTech Cement", "pct": "2.90"}, ...3]}`
-- 2–3 gainers and 2–3 losers, the CLOSING % exactly as 2+ of the M1 reports give it (no sign needed; the board adds
+## Top gainers & losers Short (4:30 PM, slot `movers`) — since 4 Dec 2026
+Its own Short (owner, 4 Dec 2026), only about today's biggest Nifty 50 movers at the close. The pack has `M1` (the
+publishers' closing reports) and `R1`…`R4` (today's articles about the most-named movers). No other news.
+- **Hook:** the day's biggest move, e.g. head ["AXIS BANK +3.5%", "TOP GAINER TODAY"], value "+3.50%".
+- **Story 1 (always):** "Nifty 50 today" — one line on how Sensex/Nifty closed, then a beat with the board scene
+  (list M1's articles in this story's `sources`):
+  `{"type": "movers", "label": "NIFTY 50 TODAY", "gainers": [{"name": "Axis Bank", "pct": "3.50"}, ...3], "losers": [{"name": "UltraTech Cement", "pct": "2.90"}, ...3]}`
+  2–3 gainers and 2–3 losers, the CLOSING % exactly as 2+ of the M1 reports give it (no sign needed; the board adds
   + / −). Short common names (max ~18 characters: "HUL", "M&M", "Tata Motors"). Intraday "trading at" lines don't count.
-- Voice only the biggest gainer and the biggest loser in one sentence, plus the reason if 2+ reports give one. The
-  board shows the rest, so the Short stays ~45–50 s.
-- Report only: never "buy the gainers", "stocks to watch tomorrow", targets or rocket emojis next to a stock (SEBI).
-- No `M1` in the pack (fewer than 2 closing reports yet) → no board today; write the close story as usual.
+  Voice only the top gainer and top loser; the board shows the rest.
+- **Stories 2–3: WHY they moved** — the top gainer and the top loser (or the next one with a clear reason): the reason
+  exactly as 2+ publishers give it (results, an order win, a brokerage note, block deal, sector news), with that
+  candidate's articles as `sources`. The M1 closing reports often give the reason too ("IT stocks rebound", "RBI hike
+  lifts banks"): they count as publishers for it (list them in `sources` as well). No reason in 2+ publishers → pick the next mover that has one, or write only 2
+  stories. Never guess a reason.
+- Report only: never "buy the gainers", "stocks to watch tomorrow", targets, "will it rise tomorrow?" or rocket emojis
+  next to a stock (SEBI). The `ask` asks for opinions on the news, never on buying/selling, e.g. "Aapke portfolio mein
+  inme se koi stock hai? Comment mein batao!"
+- Titles with the searched words, e.g. "Top Gainers & Losers Today: Axis Bank +3.5%, UltraTech −2.9% 📊".
 
 ## Commodity Short (5:30 PM, slot `commodity`) — since 4 Dec 2026
 Only commodities: MCX gold, silver, crude oil, natural gas, base metals (copper, aluminium, zinc), and agri (NCDEX)
@@ -193,7 +201,7 @@ Every beat (on-screen moment) is one scene.
     idea (cause → effect with arrows, or three parallel items without arrows).
   - `{"type": "clip", "video": "<slug>" | "image": "<slug>", "label": "..."}` — a real clip/photo in a card,
     1–2 per Short, so it feels real.
-  - `{"type": "movers", ...}` — ONLY the 4 PM gainers/losers board (see "4 PM: top gainers & losers board").
+  - `{"type": "movers", ...}` — ONLY the 4:30 PM movers Short's board (see "Top gainers & losers Short").
 - Icons: only slugs from the "Icons" table in `run/media.md`. Clips/photos: only slugs from the "Clips & photos" table.
   Never invent a slug.
 

@@ -1,6 +1,6 @@
 """Step 1 of a slot: pull the latest news and pack the full article texts for the script writer.
 
-    python bot/research.py <slot>          # slot = am | ipo | pm | commodity | night
+    python bot/research.py <slot>          # slot = am | ipo | pm | movers | commodity | night
 
 Runs Trend Scout (feeds + verification) and the Story Builder, then opens up to 6 articles per
 candidate story so the writer (Claude) can check every fact against 2+ different publishers.
@@ -23,6 +23,7 @@ SLOT_FOCUS = {
     "ipo": "IPO & market calendar (12:30 PM IST): ONLY the planned stories below (IPO opens / allotment / listing / after listing, market holiday tomorrow, F&O list changes). Lead with P1; the 2nd story is the next planned one, else the day's biggest IPO or primary-market news from the candidates.",
     "am": "Morning (8 AM IST): overnight US/global markets and their effect on India, India pre-market news, results and policy news from the evening/night.",
     "pm": "Afternoon (4 PM IST): today's Sensex/Nifty close (always lead with it), sector moves, rupee, the day's biggest India company and policy news.",
+    "movers": "Top gainers & losers (4:30 PM IST): today's top Nifty 50 gainers and losers at the close (the board, from M1) and WHY the biggest ones moved (R1..R4, only reasons 2+ publishers give). Only these stocks - no other news.",
     "commodity": "Commodities (5:30 PM IST): the day's biggest commodity moves in India (MCX: gold, silver, crude oil, natural gas, base metals; agri if big) - which moved most, by how much in ₹, WHY (dollar, Fed, OPEC, supply, demand, duties - as the articles say) and any other big commodity news. No stock-market stories.",
     "night": "Night (9 PM IST): evening wrap - policy, regulator (SEBI/RBI), corporate deals, results after hours, and any big global news of the day.",
 }
@@ -83,6 +84,8 @@ def main(slot):
             return
     if slot == "commodity":
         return commodity_pack(slot, recent, t0)
+    if slot == "movers":
+        return movers_pack(slot, recent, t0)
     print(f"[{t0:%H:%M} IST] Trend Scout...", flush=True)
     sys.argv = ["trend_scout.py"]
     trend_scout.main()
@@ -153,25 +156,60 @@ def main(slot):
                f"Source headline (DO NOT copy): {c['headline']}", f"Brief: {c.get('brief', '')}", ""]
         for x in a:
             md += [f"### [{x['publisher']}] {x['title']}", f"Link: {x['link']}", "", x["text"][:5000], ""]
-    if slot == "pm":                             # top Nifty 50 gainers/losers at the close, searched last (most time
-        try:                                     # for the closing reports to come out) - owner's request 4 Dec 2026
-            import close_movers
-            mc, mlog = close_movers.find()
-        except Exception as e:
-            mc, mlog = None, [f"closing movers failed: {e}"]
-        print("\n".join(mlog), flush=True)
-        if mc:
-            out["stories"].append(mc)
-            md += [f"## Candidate {mc['n']} — TODAY'S TOP GAINERS & LOSERS (Nifty 50, at the close) — {len(mc['publishers'])} "
-                   "publishers opened", f"Brief: {mc['brief']}", "Use CLOSING figures only - ignore intraday 'trading at' lines.", ""]
-            for x in mc["articles"]:
-                md += [f"### [{x['publisher']}] {x['title']}", f"Link: {x['link']}", "", x["text"][:6000], ""]
-        else:
-            md += ["## No gainers/losers board today: " + " / ".join(mlog), ""]
+    # (4 Dec 2026: the gainers/losers board moved from this 4 PM pack to its own 4:30 PM "movers" Short - movers_pack)
     (RUN / "research.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     (RUN / "research.md").write_text("\n".join(md), encoding="utf-8")
     print(f"{len(cands)} candidates, {sum(len(v) for v in arts.values())} articles opened "
           f"in {(dt.datetime.now(IST) - t0).seconds}s", flush=True)
+
+
+def movers_pack(slot, recent, t0):
+    """The 4:30 PM movers Short (owner, 4 Dec 2026): the closing reports' top Nifty 50 gainers & losers (M1, the board)
+    + today's articles on why the most-named movers moved (R1..R4). No Short on weekends / holidays / when fewer than 2
+    publishers have a closing report even after waiting a little."""
+    import close_movers, time
+    if dt.datetime.now(IST).weekday() >= 5:
+        (RUN / "nothing_planned.txt").write_text("weekend - market closed, no movers Short", encoding="utf-8")
+        print("Weekend: the market is closed - no movers Short today.")
+        return
+    mc, mlog = None, []
+    for attempt in range(3):                     # closing reports keep coming out until ~16:15
+        try:
+            mc, mlog = close_movers.find()
+        except Exception as e:
+            mc, mlog = None, [f"closing movers failed: {e}"]
+        print("\n".join(mlog), flush=True)
+        if mc or attempt == 2:
+            break
+        print("waiting 4 min for more closing reports...", flush=True)
+        time.sleep(240)
+    if not mc:
+        (RUN / "nothing_planned.txt").write_text("\n".join(mlog) + "\n(holiday, or the closing reports are late)", encoding="utf-8")
+        print("No movers Short today: fewer than 2 publishers have a closing report.")
+        return
+    try:
+        why = close_movers.reasons(mc["articles"])
+    except Exception as e:
+        print("why-it-moved search failed:", e, flush=True)
+        why = []
+    out = {"slot": slot, "focus": SLOT_FOCUS[slot], "generated_ist": dt.datetime.now(IST).isoformat(timespec="minutes"),
+           "recent": recent, "planned": [], "competitor_titles": [], "stories": [mc] + why}
+    md = [f"# Research pack — {slot.upper()} slot — {dt.datetime.now(IST):%d %b %Y %H:%M} IST", "", f"Slot focus: {SLOT_FOCUS[slot]}", ""]
+    if recent:
+        md += ["## Our last uploads (newest first) — do NOT lead with these stories again unless there is a NEW fact", ""]
+        md += [f"- {r['published'].replace('T', ' ')} UTC — {r['title']}" for r in recent] + [""]
+    md += [f"## Candidate {mc['n']} — TODAY'S TOP GAINERS & LOSERS (Nifty 50, at the close) — {len(mc['publishers'])} "
+           "publishers opened", f"Brief: {mc['brief']}", "Use CLOSING figures only - ignore intraday 'trading at' lines.", ""]
+    for x in mc["articles"]:
+        md += [f"### [{x['publisher']}] {x['title']}", f"Link: {x['link']}", "", x["text"][:6000], ""]
+    for c in why:
+        md += [f"## Candidate {c['n']} — {c['headline']} — {len(c['publishers'])} publishers opened", f"Brief: {c['brief']}", ""]
+        for x in c["articles"]:
+            md += [f"### [{x['publisher']}] {x['title']}", f"Link: {x['link']}", "", x["text"][:4000], ""]
+    (RUN / "research.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    (RUN / "research.md").write_text("\n".join(md), encoding="utf-8")
+    print(f"movers pack: board from {len(mc['publishers'])} publishers, {len(why)} why-candidates, "
+          f"{sum(len(c['articles']) for c in why)} articles in {(dt.datetime.now(IST) - t0).seconds}s", flush=True)
 
 
 def commodity_pack(slot, recent, t0):
