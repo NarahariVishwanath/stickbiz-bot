@@ -146,6 +146,12 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
   rate of the latest 15 Shorts), subscriber growth in % since tracking began (one scale for small and big
   channels, hover for the real numbers), average views per Short, the week's top Shorts across all channels with each
   one's description opening and tags, and the competitors' most-used tags of the week ranked by views.
+  **What each channel posts about** (since 4 Dec 2026): every upload of the last 30 days gets one topic from its
+  title and tags (keyword rules in `TOPICS` in `bot/competitors_page.html`: IPOs & GMP, market today & outlook,
+  stock lists & portfolios, company & stock news, gold/silver/oil, economy/RBI/policy, global & tech, money basics &
+  business ideas, festivals, other), shown as a channel × topic share grid, a "which topics get views" table with
+  each topic's best upload, and the latest uploads with their topic. A **channel filter** at the top (all or one
+  channel, kept in the link as `#ch=<id>`) filters every section.
   Light/dark, works on a phone. (YouTube's API does not give another channel's spoken hook or captions; the title and
   first description line are the visible hook.)
 - **The bot uses it every slot** (`bot/competitor_ideas.py`, called by `research.py` with the YouTube login): the
