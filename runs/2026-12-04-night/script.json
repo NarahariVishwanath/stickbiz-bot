@@ -1,0 +1,304 @@
+{
+ "title": "Matangi Rubber IPO Allotment Today: 218x Subscribed 📈 | StickBiz Brief | 04 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "storymap",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"
+ },
+ "date_label": "04 DEC 2026 · 9 PM",
+ "ticker": [
+  "Matangi Rubber IPO subscribed 218.26 times; listing on 8 December",
+  "Integris Medtech IPO opens, 8% booked on day 1"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Lost time is never found again.",
+  "by": "Benjamin Franklin",
+  "hi": "खोया हुआ समय, फिर कभी वापस नहीं मिलता।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Matangi IPO: 218x bids",
+   "broll": "hook",
+   "cap": "Matangi Rubber IPO 218.26 times bhara! Allotment aaj, lekin listing kab hai?",
+   "tts": "Matangi Rubber IPO two hundred eighteen point two six times भरा! Allotment आज, लेकिन listing कब है?",
+   "beats": [
+    {
+     "head": [
+      "218.26X DEMAND",
+      "WHEN IS LISTING?"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "218.26X",
+      "icon": "chart_increasing",
+      "tone": "up",
+      "label": "MATANGI RUBBER IPO",
+      "tape": "BIG STORY · MATANGI IPO"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "matangi",
+   "tag": "MATANGI RUBBER IPO",
+   "headline": "Matangi IPO: 218x bids",
+   "broll": "stocks",
+   "cap": "Matangi Rubber IPO ka allotment aaj 4 December ko hona hai. Retail category 115.63 times bhari, aur NII 527.15 times. Shares 8 December ko NSE aur BSE par list honge.",
+   "tts": "Matangi Rubber IPO का allotment आज चार December को होना है। Retail category one hundred fifteen point six three times भरी, और NII five hundred twenty-seven point one five times। Shares आठ December को NSE और BSE पर list होंगे।",
+   "beats": [
+    {
+     "head": [
+      "ALLOTMENT",
+      "TODAY"
+     ],
+     "kicker": "Matangi Rubber IPO",
+     "tone": "neutral",
+     "note": "The *allotment* of the ₹125.16 crore issue is due to be *finalised today.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "clipboard",
+        "label": "ALLOTMENT"
+       },
+       {
+        "icon": "calendar",
+        "label": "4 DECEMBER"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "BIDS POUR IN",
+      "218.26X"
+     ],
+     "kicker": "Subscription",
+     "tone": "up",
+     "note": "Retail was *115.63 times* subscribed, and the NII category *527.15 times.*",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_increasing",
+      "left": {
+       "label": "RETAIL",
+       "value": "115.63X",
+       "tone": "up"
+      },
+      "right": {
+       "label": "NII",
+       "value": "527.15X",
+       "tone": "up"
+      }
+     },
+     "at": "Retail category"
+    },
+    {
+     "head": [
+      "LISTING DAY",
+      "8 DECEMBER"
+     ],
+     "kicker": "Where it lists",
+     "tone": "neutral",
+     "note": "The shares are set to *list on NSE and BSE* on *8 December*, not today.",
+     "scene": {
+      "type": "clip",
+      "image": "nse",
+      "label": "NSE AND BSE LISTING",
+      "credit": "Photo: 312user · CC BY-SA 4.0"
+     },
+     "at": "Shares 8 December"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Upstox",
+     "title": "Matangi Rubber IPO allotment: How to check status online on Bigshare Services, NSE, BSE; listing date, time revealed",
+     "link": "https://upstox.com/news/market-news/ipo/matangi-rubber-ipo-allotment-how-to-check-status-online-on-nse-bse-bigshare-services-listing-date-time-here/article-204444/"
+    },
+    {
+     "publisher": "IndiaInfoline",
+     "title": "Matangi Rubber IPO Allotment Status Check Online: Steps, GMP, Listing Expectations",
+     "link": "https://www.indiainfoline.com/news/ipo/matangi-rubber-ipo-allotment-status-check-online-steps-gmp-listing-expectations"
+    },
+    {
+     "publisher": "Zee Business",
+     "title": "Matangi Rubber IPO Allotment: How to check status on NSE, BSE & Bigshare Services",
+     "link": "https://www.zeebiz.com/markets/ipo/news-matangi-rubber-ipo-allotment-how-to-check-status-on-nse-bse-bigshare-services-listing-date-and-other-details-406501"
+    }
+   ]
+  },
+  {
+   "id": "integris",
+   "tag": "INTEGRIS MEDTECH IPO",
+   "headline": "Integris IPO opens",
+   "broll": "stocks",
+   "cap": "Integris Medtech ka IPO aaj khula, aur pehle din 8% subscribe hua. Retail investors ne apne hisse ka 31% bhara, aur price band ₹450-473 hai. Issue 8 December ko band hoga.",
+   "tts": "Integris Medtech का IPO आज खुला, और पहले दिन आठ percent subscribe हुआ। Retail investors ने अपने हिस्से का इकतीस percent भरा, और price band चार सौ पचास से चार सौ तिहत्तर रुपये है। Issue आठ December को बंद होगा।",
+   "beats": [
+    {
+     "head": [
+      "IPO OPENS",
+      "8% BOOKED"
+     ],
+     "kicker": "Day 1",
+     "tone": "neutral",
+     "note": "The issue *opened today* and was *8% subscribed* on day one.",
+     "scene": {
+      "type": "bignum",
+      "icon": "bar_chart",
+      "value": "8%",
+      "tone": "neutral",
+      "label": "DAY 1 SUBSCRIPTION"
+     }
+    },
+    {
+     "head": [
+      "RETAIL LEADS",
+      "31% BOOKED"
+     ],
+     "kicker": "Price band",
+     "tone": "up",
+     "note": "Retail booked *31%* of its quota, and the *price band* is *₹450-473* a share.",
+     "scene": {
+      "type": "compare",
+      "icon": "coin",
+      "left": {
+       "label": "OVERALL",
+       "value": "8%",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "RETAIL",
+       "value": "31%",
+       "tone": "up"
+      }
+     },
+     "at": "Retail investors"
+    },
+    {
+     "head": [
+      "BIDDING ENDS",
+      "8 DECEMBER"
+     ],
+     "kicker": "Last day",
+     "tone": "neutral",
+     "note": "Bidding stays *open until 8 December* for this *medical devices* company.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "CLOSES 8 DEC"
+       },
+       {
+        "icon": "pill",
+        "label": "MEDTECH"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Issue 8 December"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Integris Medtech IPO subscribed 8% on opening day; retail portion booked 31%",
+     "link": "https://www.moneycontrol.com/news/business/ipo/integris-medtech-ipo-subscription-status-and-listing-expectations-should-you-apply-14096001.html"
+    },
+    {
+     "publisher": "Rediff Money",
+     "title": "Integris Medtech IPO Day 1: 8% Subscribed, Rs 1,113 Cr Issue",
+     "link": "https://money.rediff.com/news/market/integris-medtech-ipo-day-1-8-subscribed-rs-1-113-cr-issue/59359420261204"
+    },
+    {
+     "publisher": "The Economic Times",
+     "title": "Integris Medtech IPO booked 8% on Day 1",
+     "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/mukul-agrawal-backed-integris-medtech-ipo-invites-bids-from-price-band-to-key-dates-heres-all-you-need-to-know/articleshow/136438034.cms"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. खोया हुआ समय, फिर कभी वापस नहीं मिलता। बेंजामिन फ्रैंकलिन.",
+   "tts": "आज का Thought of the Day. खोया हुआ समय, फिर कभी वापस नहीं मिलता। बेंजामिन फ्रैंकलिन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Matangi IPO 218.26 times bhara, listing 8 December. Integris IPO pehle din 8% bhara. Yeh sirf information ke liye hai, investment advice nahi. Kya aapne Matangi Rubber IPO mein apply kiya tha? Comment mein batao!",
+   "tts": "Quick recap. Matangi IPO two hundred eighteen point two six times भरा, listing आठ December। Integris IPO पहले दिन आठ percent भरा। यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आपने Matangi Rubber IPO में apply किया था? Comment में बताओ!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_increasing",
+        "text": "Matangi IPO 218.26x; lists 8 Dec"
+       },
+       {
+        "icon": "pill",
+        "text": "Integris IPO 8% on day 1"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

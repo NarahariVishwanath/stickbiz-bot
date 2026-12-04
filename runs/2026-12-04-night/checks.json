@@ -1,0 +1,9 @@
+{
+ "blocking": [
+  "[hook] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).",
+  "[recap] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).",
+  "[matangi] voice: mostly English letters - write the Hindi words in Devanagari (names and terms may stay English).",
+  "Too long: about 59 s (842 spoken characters). Aim for ~45 s - 2 stories, 2-3 short sentences each (all story voice texts together 280-420 characters)."
+ ],
+ "warnings": []
+}

@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "8th pay commission inflation impact",
+  "kelly piquet max verstappen",
+  "upessc",
+  "dv vs sw",
+  "us job data today",
+  "us data today",
+  "al-ahli vs al-faisaly",
+  "super tet answer key 2026",
+  "gukesh vs sindarov game 9",
+  "jellykit"
+ ],
+ "top_news": [
+  "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
+  "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike",
+  "Gold and Silver Price Forecast: Crypto Selloff Fuels Rally Before NFP",
+  "Plastic Notes Coming To India? RBI Governor Sanjay Malhotra Gives Big Update",
+  "Walmart-owned Flipkart seeks RBI nod to transfer NBFC licence to PhonePe",
+  "Air India probes executives over corruption, procurement irregularities: Report",
+  "Nvidia CEO says he had sex with suspected Chinese spy but was 'not in love'",
+  "In October 2026, French manufacturing output increased sharply (+2.2%)",
+  "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+  "Four changes, fewer hurdles: RBI guv Sanjay Malhotra rolls out measures to boost foreign investment in In"
+ ],
+ "tags": [
+  "ipo news today",
+  "ipo news hindi",
+  "ipo allotment",
+  "matangi rubber ipo",
+  "integris medtech ipo",
+  "integris medtech ipo day 1",
+  "matangi rubber ipo subscription",
+  "matangi rubber ipo listing date",
+  "matangi rubber ipo allotment status",
+  "stock market news",
+  "india business news",
+  "share market news",
+  "new ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "ipo news today": "story tag, hype 81.0",
+  "ipo news hindi": "story tag, hype 41.5",
+  "ipo allotment": "story tag, hype 40.5",
+  "matangi rubber ipo": "story tag, hype 28.3",
+  "integris medtech ipo": "story tag, hype 27.7",
+  "integris medtech ipo day 1": "story tag, hype 23.2",
+  "matangi rubber ipo subscription": "story tag, hype 21.2",
+  "matangi rubber ipo listing date": "story tag, hype 18.4",
+  "matangi rubber ipo allotment status": "story tag, hype 17.0",
+  "stock market news": "story tag, hype 8.5",
+  "india business news": "story tag, hype 4.0",
+  "share market news": "story tag, hype 3.0",
+  "new ipo": "tag on competitors' top Shorts this week (3,412 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#IpoNewsToday",
+  "#IpoNewsHindi",
+  "#IpoAllotment",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
