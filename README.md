@@ -152,7 +152,8 @@ Newsroom (owner's pick, 4 Dec 2026): a real photo/clip fills the frame (one per 
 huge white/yellow headline, the beat's numbers as big bars/chips/tiles, bold word-by-word captions, "NEXT >" teaser,
 end card with the pinned-comment question + SUBSCRIBE. Cards: light page, navy brand pill + story dots, one white card
 per beat (kicker, navy headline, rounded bars / huge number / icon tiles / photo inset / gainers-losers rows), white
-pill captions, mascot bottom-right, recap cards + blue "your turn" card.
+pill captions, mascot bottom-right, a glowing SUBSCRIBE button (red glow breathes, shine sweep, bell rings) on every
+frame, recap cards + blue "your turn" card.
 
 Story Map in one line: a roadmap of today's stories up front, a progress map with a little 3D man running to the next
 story, chapter stamps, data beats on flat explainer pages (seesaw, dot grid, buildings + crate, step cards, calendar

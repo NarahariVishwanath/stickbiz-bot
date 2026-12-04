@@ -20,6 +20,9 @@ timing (render2.py segments, beats, caption chunks, mouth sync) and only change 
 - One white shadowed card per beat: blue kicker (Story 1 of 2 · tag), two-line navy/blue headline, then rounded bars,
   a huge number, icon tiles, a rounded photo/clip inset or gainers/losers rows; sources at the card foot.
 - Captions in a white pill (said word blue), mascot bottom-right. Hook: big number card + red question card.
+- Glowing SUBSCRIBE button (owner, 4 Dec 2026) under the caption on every hook/story frame (y 1450, above the
+  Shorts title overlay) and bigger on the quote and recap: red glow breathes every 1.6 s, a shine sweeps every 3 s,
+  the bell rings (`cards.glow_button`).
 - Quote card, recap cards with icons, blue YOUR TURN card with the pinned-comment question, SUBSCRIBE, disclaimer.
 
 ---

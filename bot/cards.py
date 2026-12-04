@@ -6,7 +6,8 @@ captions in a white pill, and the mascot in the bottom-right corner. The quote a
 blue "your turn" card and SUBSCRIBE. Run:  python cards.py preview 1 8 20 | part k n | full
 """
 import math
-from PIL import Image, ImageDraw
+from functools import lru_cache
+from PIL import Image, ImageDraw, ImageFilter
 import looks_common as L
 from looks_common import (R, FW, FH, ease, pop, PXB, PB, PSB, PM, RED, GREEN, WHITE, NAVY, BLUE)
 
@@ -15,7 +16,8 @@ GREY = (90, 98, 120)
 LIGHT = (230, 235, 245)
 CARD = (60, 200, 1020, 1110)
 CAP_Y = 1180
-CAP_X, CAP_W = 430, 700                  # caption pill sits left of the mascot
+CAP_X, CAP_W = 430, 700
+SUB_Y = 1450                             # small glowing SUBSCRIBE under the caption, above the Shorts title overlay                  # caption pill sits left of the mascot
 
 
 def base(t):
@@ -206,6 +208,7 @@ def hook_frame(t, si, seg, beat):
         d = ImageDraw.Draw(fr, "RGBA")
         d.text((540, 1035), head[1], font=L.fit(d, head[1], PXB, 70, 880, 36), fill=WHITE + (int(255 * q),), anchor="mm")
     corner_mascot(fr, t, 0.9, 0.62)
+    glow_button(fr, t, 60, SUB_Y, 430, 92)
     L.draw_caption(fr, si, t, CAP_Y + 30, 58, "pill", CAP_W, CAP_X)
     return fr
 
@@ -221,6 +224,7 @@ def story_frame(t, si, seg, bi, beat, bstart, lt):
     data_panel(fr, sc, lt, max(520, y + 30))
     card_footer(fr, sc.get("credit") if sc.get("type") == "clip" else L.sources_line(seg))
     corner_mascot(fr, t, 0.95, 0.62)
+    glow_button(fr, t, 60, SUB_Y, 430, 92)
     L.draw_caption(fr, si, t, CAP_Y, 56, "pill", CAP_W, CAP_X)
     return fr
 
@@ -245,13 +249,57 @@ def quote_frame(t, si, seg):
     return fr
 
 
+@lru_cache(maxsize=8)
+def _halo(w, h, spread):
+    """Soft red glow around a pill button (full strength; faded per frame)."""
+    g = Image.new("RGBA", (w + 2 * spread, h + 2 * spread), RED + (0,))     # red even where clear: no grey fringe
+    ImageDraw.Draw(g).rounded_rectangle([spread, spread, spread + w, spread + h], h // 2, fill=RED + (255,))
+    g = g.filter(ImageFilter.GaussianBlur(spread / 2.2))
+    g.putalpha(g.getchannel("A").point(lambda v: min(255, int(v * 1.6))))
+    return g
+
+
+@lru_cache(maxsize=4)
+def _shine(h):
+    """A slanted white streak that sweeps across the button."""
+    s = Image.new("RGBA", (h, h), (0, 0, 0, 0))
+    ImageDraw.Draw(s).polygon([(h * 0.35, 0), (h * 0.65, 0), (h * 0.45, h), (h * 0.15, h)], fill=(255, 255, 255, 110))
+    return s.filter(ImageFilter.GaussianBlur(4))
+
+
+def glow_button(fr, t, x, y, w, h):
+    """Owner's ask (4 Dec 2026): a glowing SUBSCRIBE button so viewers are reminded to subscribe. The red glow breathes
+    every 1.6 s, a shine sweeps across every 3 s and the bell rings."""
+    w, h = int(w), int(h)
+    q = 0.5 + 0.5 * math.sin(t * 2 * math.pi / 1.6)                 # 0..1 breathing
+    spread = 34
+    halo = _halo(w, h, spread)
+    a = halo.getchannel("A").point(lambda v: int(v * (0.35 + 0.65 * q)))
+    halo = halo.copy()
+    halo.putalpha(a)
+    fr.alpha_composite(halo, (int(x - spread), int(y - spread)))
+    btn = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(btn)
+    bd.rounded_rectangle([0, 0, w - 1, h - 1], h // 2, fill=RED + (255,))
+    ph = (t % 3.0) / 0.7                                             # shine sweep in the first 0.7 s of every 3 s
+    if ph < 1:
+        btn.alpha_composite(_shine(h), (int(-h + (w + h) * ph), 0))
+        mask = Image.new("L", (w, h), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, w - 1, h - 1], h // 2, fill=255)
+        btn.putalpha(mask)
+    bs = int(h * 0.56)
+    bell = L.icon("bell", bs).rotate(18 * math.sin(t * 2 * math.pi * 3) * (1 if (t % 3.0) < 0.6 else 0), resample=Image.BICUBIC)
+    btn.alpha_composite(bell, (int(h * 0.32), (h - bs) // 2))
+    f = PXB(int(h * 0.46))
+    bd = ImageDraw.Draw(btn)
+    bd.text((h * 0.32 + bs + (w - h * 0.32 - bs) / 2 - h * 0.1, h / 2), "SUBSCRIBE", font=f, fill=WHITE, anchor="mm")
+    fr.alpha_composite(btn, (int(x), int(y)))
+
+
 def subscribe(fr, t, y):
-    p = 1 + 0.05 * max(0.0, math.sin(t * 2 * math.pi / 2.6)) ** 6
-    w, h = 500 * p, 100 * p
-    L.card(fr, (60, y, 60 + w, y + h), r=50, fill=RED)
+    glow_button(fr, t, 60, y, 520, 104)
     d = ImageDraw.Draw(fr, "RGBA")
-    d.text((60 + w / 2, y + h / 2), "SUBSCRIBE", font=PXB(int(48 * p)), fill=WHITE, anchor="mm")
-    d.text((64, y + h + 30), "Daily · 8 AM · 12:30 · 4 PM · 5:30 · 9 PM", font=PSB(32), fill=GREY)
+    d.text((64, y + 104 + 30), "Daily · 8 AM · 12:30 · 4 PM · 5:30 · 9 PM", font=PSB(32), fill=GREY)
 
 
 def recap_frame(t, si, seg):
