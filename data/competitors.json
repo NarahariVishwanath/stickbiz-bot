@@ -1,0 +1,14 @@
+{
+ "_note": "Channels on the competitor dashboard (bot/competitors.py, daily via competitors.yml). Max 8 incl. our own (one colour each). Add or swap a channel: put its YouTube channel id (starts with UC) here. Picked from the vidIQ search of 4 Dec 2026.",
+ "own": "UC-2Fw_IjceIB0hLv2XP8DAQ",
+ "channels": [
+  {"id": "UC-2Fw_IjceIB0hLv2XP8DAQ", "name": "StickBiz Brief (you)"},
+  {"id": "UCGd0RyKuRDKjPr9uuCeNNZw", "name": "Vizu Stock Market Hints"},
+  {"id": "UCzFcmsnTenuIb1gjQzZcuzA", "name": "StockBox"},
+  {"id": "UCDcczYyyxZmGn-6GOQo5QRA", "name": "Market India Hub"},
+  {"id": "UCbbN5YRyp67tnhMnuSpvz9A", "name": "Naren RKP"},
+  {"id": "UCZ0foMJ0Tscr-iFVSHRy9Og", "name": "News Concept Vikas"},
+  {"id": "UCxkC6BPNhzk3kA3UoUmeKgA", "name": "IPO Guru"},
+  {"id": "UCVZPjaBx2O4gOwT6d5_nXew", "name": "Invest With Sarthak"}
+ ]
+}

@@ -129,6 +129,29 @@ YouTube's spam policy.) The first
 | `instagram_refresh.yml` | Mondays 10:00 IST | Renews the Instagram token |
 | `instagram_check.yml`, `youtube_test.yml` | on demand | Connection tests |
 | `cleanup.yml` | Sundays 02:00 IST | Deletes old preview releases, old per-slot state on the `runs` branch and old run records |
+| `competitors.yml` | daily 23:00 IST | Competitor dashboard: public YouTube stats of the channels in `data/competitors.json` → `stats` branch (see below) |
+
+## Competitor dashboard (free, no vidIQ credits)
+`bot/competitors.py` reads public stats straight from the YouTube Data API with the bot's own YouTube login (its
+`youtube.force-ssl` scope can read public data; a `YT_API_KEY` secret also works). About 3 API units per channel a
+night out of the free 10,000 a day (each Short upload uses ~1,600), so it never gets in the way of posting.
+- **Channels:** `data/competitors.json` — up to 8 including ours (one colour each). Set from the vidIQ search of
+  4 Dec 2026: Vizu Stock Market Hints, StockBox, Market India Hub, Naren RKP, News Concept Vikas, IPO Guru,
+  Invest With Sarthak. Swap one by pasting its channel id (starts with `UC`).
+- **Every night** `competitors.yml` adds one row per channel to `history.json` (subscribers, views, videos), saves
+  the latest 20 uploads with views/likes/comments in `latest.json`, and rebuilds `index.html`, all on the `stats` branch.
+- **The page:** a table (subscribers, 7- and 30-day change, uploads in 7 days, average views/likes/comments and like
+  rate of the latest 15 Shorts), subscriber growth in % since tracking began (one scale for small and big
+  channels, hover for the real numbers), average views per Short, and the week's top Shorts across all channels.
+  Light/dark, works on a phone.
+- **One-time setup to view it:** repo → Settings → Pages → Build and deployment: *Deploy from a branch*, branch
+  `stats`, folder `/ (root)` → Save. The dashboard is then at `https://<owner>.github.io/stickbiz-bot/` (public, like
+  the repo; it only shows public YouTube numbers). Run the workflow once by hand (Actions → "Competitor dashboard" →
+  Run workflow) to get the first day; the growth lines start from the second night.
+- **Limits:** YouTube rounds subscriber counts to 3 significant figures (60,300), so a big channel's small daily
+  change can show as 0; likes are missing when a creator hides them. History builds up from the first run (no backfill).
+- Offline check: `python bot/competitors.py sample <folder>` writes 30 days of made-up data and the page;
+  `python tests/test_competitors.py` tests fetch/save/render with fake API answers.
 
 ## One-time setup
 1. **GitHub repository** — create a new **public** repo (unlimited free Actions minutes; secrets stay

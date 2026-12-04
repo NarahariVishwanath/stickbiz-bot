@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitor Tracker</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f6f4; --surface-1: #ffffff; --line: #e4e4e0; --grid: #ececea;
+  --text-primary: #191919; --text-secondary: #666666; --accent-row: #eef5fd;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600;
+  --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+  --up: #0f7b2e; --down: #c4322c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #111111; --surface-1: #191919; --line: #2e2e2e; --grid: #262626;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --accent-row: #17263a;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+    --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+    --up: #3ccf6b; --down: #f0716b;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111111; --surface-1: #191919; --line: #2e2e2e; --grid: #262626;
+  --text-primary: #efefef; --text-secondary: #9c9c9c; --accent-row: #17263a;
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+  --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+  --up: #3ccf6b; --down: #f0716b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text-primary);
+       font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 40px; }
+h1 { font-size: 22px; margin: 0 0 2px; }
+h2 { font-size: 16px; margin: 0 0 2px; }
+.sub { color: var(--text-secondary); font-size: 13px; margin: 0 0 12px; }
+.card { background: var(--surface-1); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-top: 16px; }
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+th { font-size: 12px; font-weight: 600; color: var(--text-secondary); cursor: pointer; user-select: none; }
+th:first-child, td:first-child { text-align: left; }
+tr.own td { background: var(--accent-row); font-weight: 600; }
+td a { color: var(--text-primary); text-decoration: none; }
+td a:hover { text-decoration: underline; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: -1px; }
+.up { color: var(--up); } .down { color: var(--down); } .muted { color: var(--text-secondary); font-weight: 400; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 8px 0 4px; }
+.legend button { background: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px 3px 8px;
+                 color: var(--text-primary); font: inherit; font-size: 12px; cursor: pointer; }
+.legend button[aria-pressed="false"] { opacity: .4; }
+svg { display: block; width: 100%; overflow: visible; }
+svg text { fill: var(--text-secondary); font-size: 11px; }
+.empty { color: var(--text-secondary); padding: 24px 0; text-align: center; }
+#tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary);
+       border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 12px; line-height: 1.5;
+       box-shadow: 0 4px 16px rgba(0,0,0,.15); display: none; z-index: 5; max-width: 280px; }
+#tip b { font-weight: 600; }
+.title-cell { max-width: 360px; overflow: hidden; text-overflow: ellipsis; }
+footer { color: var(--text-secondary); font-size: 12px; margin-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Competitor Tracker</h1>
+  <p class="sub" id="updated"></p>
+
+  <section class="card">
+    <h2>Channels today</h2>
+    <p class="sub">Shorts = videos up to 3 minutes from the last 30 days (latest 15). Click a column to sort.</p>
+    <div class="scroll"><table id="chan"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Subscriber growth since tracking began</h2>
+    <p class="sub">% change from each channel's first day on this page — one scale, so small and big channels compare fairly. Hover for the real numbers.</p>
+    <div class="legend" id="legend"></div>
+    <div id="growth"></div>
+  </section>
+
+  <section class="card">
+    <h2>Average views per Short</h2>
+    <p class="sub">Latest 15 Shorts of the last 30 days.</p>
+    <div id="bars"></div>
+  </section>
+
+  <section class="card">
+    <h2>Top Shorts this week</h2>
+    <p class="sub">Most-viewed Shorts of all tracked channels, published in the last 7 days.</p>
+    <div class="scroll"><table id="top"></table></div>
+  </section>
+
+  <footer>
+    Data: YouTube Data API (public stats), read once a night by the StickBiz bot. YouTube rounds subscriber counts to
+    3 significant figures (60,300 can mean 60,250–60,349), so small daily changes of big channels may show as 0.
+    "hidden" = the creator hides like counts. Channel list: data/competitors.json.
+  </footer>
+</main>
+<div id="tip" role="tooltip"></div>
+<script>
+const D = /*__DATA__*/null;
+const fmt = n => n == null ? "—" : n.toLocaleString("en-IN");
+const short = n => n == null ? "—" : n >= 1e7 ? (n/1e7).toFixed(1) + " Cr" : n >= 1e5 ? (n/1e5).toFixed(1) + " L" : n >= 1e3 ? (n/1e3).toFixed(1) + "K" : String(n);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const col = id => `var(--s${D.order.indexOf(id) + 1})`;
+const name = id => D.names[id] || (D.latest.channels[id] || {}).title || id;
+const now = new Date(D.latest.updated);
+const ageDays = iso => (now - new Date(iso)) / 864e5;
+const days = Object.keys(D.history).sort();
+const tip = document.getElementById("tip");
+function showTip(html, x, y) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(x + 14, innerWidth - w - 8) + "px";
+  tip.style.top = Math.max(8, Math.min(y + 14, innerHeight - h - 8)) + "px";
+}
+const hideTip = () => tip.style.display = "none";
+
+document.getElementById("updated").textContent =
+  `Public YouTube stats · updated ${now.toLocaleString("en-IN", {dateStyle: "medium", timeStyle: "short"})} IST · ${days.length} day${days.length === 1 ? "" : "s"} of history`;
+
+// ---------- per-channel numbers
+function subsAgo(id, n) {
+  const last = days[days.length - 1], cut = new Date(last); cut.setDate(cut.getDate() - n);
+  const old = days.filter(d => new Date(d) <= cut).pop();
+  const a = old && D.history[old][id], b = D.history[last][id];
+  return a && b && a.subs != null && b.subs != null ? b.subs - a.subs : null;
+}
+const rows = D.order.filter(id => D.latest.channels[id]).map(id => {
+  const c = D.latest.channels[id];
+  const shorts = c.recent.filter(v => v.seconds != null && v.seconds <= 180 && ageDays(v.published) <= 30)
+                         .sort((a, b) => b.published.localeCompare(a.published)).slice(0, 15);
+  const withLikes = shorts.filter(v => v.likes != null);
+  const sum = (arr, k) => arr.reduce((s, v) => s + (v[k] || 0), 0);
+  const up7 = c.recent.filter(v => ageDays(v.published) <= 7).length;
+  return { id, subs: c.subs, d7: subsAgo(id, 7), d30: subsAgo(id, 30),
+           uploads: up7, uploadsCapped: up7 === c.recent.length && c.recent.length >= 20,
+           shorts: shorts.length,
+           avgViews: shorts.length ? Math.round(sum(shorts, "views") / shorts.length) : null,
+           avgLikes: withLikes.length ? Math.round(sum(withLikes, "likes") / withLikes.length) : null,
+           likesHidden: shorts.length > 0 && !withLikes.length,
+           likeRate: withLikes.length && sum(withLikes, "views") ? sum(withLikes, "likes") / sum(withLikes, "views") : null,
+           avgComments: shorts.length ? Math.round(sum(shorts, "comments") / shorts.length * 10) / 10 : null };
+});
+
+// ---------- table 1
+const COLS = [
+  ["Channel", r => r.id, r => `<span class="dot" style="background:${col(r.id)}"></span><a href="https://www.youtube.com/channel/${r.id}" target="_blank" rel="noopener">${esc(name(r.id))}</a>`],
+  ["Subscribers", r => r.subs, r => fmt(r.subs)],
+  ["7 days", r => r.d7, r => delta(r.d7)],
+  ["30 days", r => r.d30, r => delta(r.d30)],
+  ["Uploads (7 d)", r => r.uploads, r => r.uploads + (r.uploadsCapped ? "+" : "")],
+  ["Avg views / Short", r => r.avgViews, r => fmt(r.avgViews)],
+  ["Avg likes", r => r.avgLikes, r => r.likesHidden ? '<span class="muted">hidden</span>' : fmt(r.avgLikes)],
+  ["Like rate", r => r.likeRate, r => r.likeRate == null ? (r.likesHidden ? '<span class="muted">hidden</span>' : "—") : (r.likeRate * 100).toFixed(1) + "%"],
+  ["Avg comments", r => r.avgComments, r => r.avgComments == null ? "—" : r.avgComments],
+];
+function delta(n) { return n == null ? '<span class="muted">—</span>' : n > 0 ? `<span class="up">+${fmt(n)}</span>` : n < 0 ? `<span class="down">${fmt(n)}</span>` : "0"; }
+let sortK = 1, sortDir = -1;
+function drawTable() {
+  const t = document.getElementById("chan");
+  const sorted = [...rows].sort((a, b) => {
+    const x = COLS[sortK][1](a), y = COLS[sortK][1](b);
+    if (x == null) return 1; if (y == null) return -1;
+    return (typeof x === "string" ? x.localeCompare(y) : x - y) * sortDir;
+  });
+  t.innerHTML = "<thead><tr>" + COLS.map((c, i) => `<th data-k="${i}" aria-sort="${i === sortK ? (sortDir > 0 ? "ascending" : "descending") : "none"}">${c[0]}${i === sortK ? (sortDir > 0 ? " ▲" : " ▼") : ""}</th>`).join("") + "</tr></thead><tbody>" +
+    sorted.map(r => `<tr class="${r.id === D.own ? "own" : ""}">` + COLS.map(c => `<td>${c[2](r)}</td>`).join("") + "</tr>").join("") + "</tbody>";
+  t.querySelectorAll("th").forEach(th => th.onclick = () => { const k = +th.dataset.k; sortDir = k === sortK ? -sortDir : -1; sortK = k; drawTable(); });
+}
+drawTable();
+
+// ---------- growth chart (indexed %, one axis)
+const shown = new Set(D.order);
+const legend = document.getElementById("legend");
+D.order.filter(id => D.latest.channels[id]).forEach(id => {
+  const b = document.createElement("button");
+  b.setAttribute("aria-pressed", "true");
+  b.innerHTML = `<span class="dot" style="background:${col(id)}"></span>${esc(name(id))}`;
+  b.onclick = () => { shown.has(id) ? shown.delete(id) : shown.add(id); b.setAttribute("aria-pressed", shown.has(id)); drawGrowth(); };
+  legend.appendChild(b);
+});
+function series(id) {
+  const pts = days.map(d => ({ d, s: (D.history[d][id] || {}).subs })).filter(p => p.s != null);
+  if (pts.length < 2 || !pts[0].s) return null;
+  return pts.map(p => ({ d: p.d, s: p.s, pct: (p.s / pts[0].s - 1) * 100 }));
+}
+function niceStep(range) { const r = range / 5, p = Math.pow(10, Math.floor(Math.log10(r))); return [1, 2, 2.5, 5, 10].map(m => m * p).find(s => s >= r) || p * 10; }
+function drawGrowth() {
+  const box = document.getElementById("growth");
+  const ss = D.order.filter(id => shown.has(id)).map(id => [id, series(id)]).filter(x => x[1]);
+  if (days.length < 2) { box.innerHTML = '<p class="empty">The growth lines appear after the second nightly update.</p>'; return; }
+  if (!ss.length) { box.innerHTML = '<p class="empty">Pick at least one channel above.</p>'; return; }
+  const W = Math.max(320, box.clientWidth), H = 300, m = { l: 48, r: 12, t: 12, b: 28 };
+  const all = ss.flatMap(([, s]) => s.map(p => p.pct));
+  let lo = Math.min(0, ...all), hi = Math.max(0, ...all); if (hi - lo < 1) hi = lo + 1;
+  const step = niceStep(hi - lo); lo = Math.floor(lo / step) * step; hi = Math.ceil(hi / step) * step;
+  const x = d => m.l + days.indexOf(d) / (days.length - 1) * (W - m.l - m.r);
+  const y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+  let g = "";
+  for (let v = lo; v <= hi + 1e-9; v += step)
+    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)" stroke-width="1"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${(+v.toFixed(1))}%</text>`;
+  const ticks = Math.min(6, days.length);
+  for (let i = 0; i < ticks; i++) {
+    const d = days[Math.round(i * (days.length - 1) / Math.max(1, ticks - 1))];
+    g += `<text x="${x(d)}" y="${H - 8}" text-anchor="middle">${new Date(d).toLocaleDateString("en-IN", { day: "numeric", month: "short" })}</text>`;
+  }
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(0)}" y2="${y(0)}" stroke="var(--text-secondary)" stroke-width="1" opacity=".5"/>`;
+  for (const [id, s] of ss) {
+    g += `<path d="${s.map((p, i) => (i ? "L" : "M") + x(p.d).toFixed(1) + " " + y(p.pct).toFixed(1)).join(" ")}" fill="none" stroke="${col(id)}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    const e = s[s.length - 1];
+    g += `<circle cx="${x(e.d)}" cy="${y(e.pct)}" r="4" fill="${col(id)}" stroke="var(--surface-1)" stroke-width="2"/>`;
+  }
+  g += `<line id="xh" y1="${m.t}" y2="${H - m.b}" stroke="var(--text-secondary)" stroke-width="1" opacity="0"/>`;
+  g += `<rect x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent" id="hit"/>`;
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Subscriber growth in percent per channel">${g}</svg>`;
+  const svg = box.querySelector("svg"), xh = svg.querySelector("#xh"), hit = svg.querySelector("#hit");
+  hit.onmousemove = ev => {
+    const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) * W / r.width;
+    const i = Math.max(0, Math.min(days.length - 1, Math.round((px - m.l) / (W - m.l - m.r) * (days.length - 1)))), d = days[i];
+    xh.setAttribute("x1", x(d)); xh.setAttribute("x2", x(d)); xh.setAttribute("opacity", ".6");
+    const lines = ss.map(([id, s]) => [id, s.find(p => p.d === d)]).filter(v => v[1]).sort((a, b) => b[1].pct - a[1].pct)
+      .map(([id, p]) => `<div><span class="dot" style="background:${col(id)}"></span>${esc(name(id))}: <b>${p.pct >= 0 ? "+" : ""}${p.pct.toFixed(1)}%</b> (${fmt(p.s)})</div>`).join("");
+    showTip(`<b>${new Date(d).toLocaleDateString("en-IN", { dateStyle: "medium" })}</b>${lines}`, ev.clientX, ev.clientY);
+  };
+  hit.onmouseleave = () => { xh.setAttribute("opacity", "0"); hideTip(); };
+}
+drawGrowth();
+
+// ---------- bars: average views per Short
+function drawBars() {
+  const box = document.getElementById("bars");
+  const rs = rows.filter(r => r.avgViews != null).sort((a, b) => b.avgViews - a.avgViews);
+  if (!rs.length) { box.innerHTML = '<p class="empty">No Shorts in the last 30 days.</p>'; return; }
+  const W = Math.max(320, box.clientWidth), bh = 22, gap = 10, lw = Math.min(170, W * 0.38), vw = 62;
+  const H = rs.length * (bh + gap), max = Math.max(...rs.map(r => r.avgViews));
+  let g = "";
+  rs.forEach((r, i) => {
+    const y0 = i * (bh + gap), w = Math.max(4, (W - lw - vw) * r.avgViews / max);
+    const label = name(r.id).length > 24 ? name(r.id).slice(0, 23) + "…" : name(r.id);
+    g += `<text x="${lw - 8}" y="${y0 + bh / 2 + 4}" text-anchor="end" style="fill:var(--text-primary);${r.id === D.own ? "font-weight:600" : ""}">${esc(label)}</text>`;
+    g += `<path d="M${lw} ${y0} h${w - 4} a4 4 0 0 1 4 4 v${bh - 8} a4 4 0 0 1 -4 4 h-${w - 4} z" fill="${col(r.id)}" data-i="${i}"/>`;
+    g += `<text x="${lw + w + 6}" y="${y0 + bh / 2 + 4}" style="fill:var(--text-primary)">${short(r.avgViews)}</text>`;
+    g += `<rect x="0" y="${y0 - gap / 2}" width="${W}" height="${bh + gap}" fill="transparent" data-i="${i}"/>`;
+  });
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Average views per Short per channel">${g}</svg>`;
+  box.querySelectorAll("rect[data-i]").forEach(el => {
+    el.onmousemove = ev => { const r = rs[+el.dataset.i];
+      showTip(`<b>${esc(name(r.id))}</b><div>${fmt(r.avgViews)} avg views over ${r.shorts} Shorts</div><div>Avg likes: ${r.likesHidden ? "hidden" : fmt(r.avgLikes)} · comments: ${r.avgComments}</div>`, ev.clientX, ev.clientY); };
+    el.onmouseleave = hideTip;
+  });
+}
+drawBars();
+
+// ---------- top Shorts this week
+(function () {
+  const vids = D.order.flatMap(id => ((D.latest.channels[id] || {}).recent || []).map(v => ({ ...v, ch: id })))
+    .filter(v => v.seconds != null && v.seconds <= 180 && ageDays(v.published) <= 7).sort((a, b) => b.views - a.views).slice(0, 15);
+  const t = document.getElementById("top");
+  if (!vids.length) { t.outerHTML = '<p class="empty">No Shorts from the tracked channels in the last 7 days.</p>'; return; }
+  t.innerHTML = "<thead><tr><th>Short</th><th>Channel</th><th>Views</th><th>Likes</th><th>Comments</th><th>Age</th></tr></thead><tbody>" +
+    vids.map(v => `<tr class="${v.ch === D.own ? "own" : ""}"><td class="title-cell"><a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener" title="${esc(v.title)}">${esc(v.title)}</a></td>` +
+      `<td style="text-align:left"><span class="dot" style="background:${col(v.ch)}"></span>${esc(name(v.ch))}</td><td>${fmt(v.views)}</td>` +
+      `<td>${v.likes == null ? '<span class="muted">hidden</span>' : fmt(v.likes)}</td><td>${fmt(v.comments)}</td>` +
+      `<td>${ageDays(v.published) < 1 ? Math.round(ageDays(v.published) * 24) + " h" : Math.round(ageDays(v.published)) + " d"}</td></tr>`).join("") + "</tbody>";
+})();
+
+let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { drawGrowth(); drawBars(); }, 150); });
+</script>
+</body>
+</html>
