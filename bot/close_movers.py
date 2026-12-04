@@ -50,8 +50,8 @@ def find(now=None):
     if now < close:
         return None, ["before the market close - no closing reports yet"]
     # Bing's pubDate is unreliable (4 Dec 2026: Times Now's closing report, published 15:39 IST, was dated 6 h 53 min
-    # earlier, India TV's 7 h 35 min earlier), so search the last day and decide "today's close" from the article text.
-    items = [it for it in P.multi_search(QUERIES, 24, now) if not re.search(NOT_CLOSE_TITLE, it["title"], re.I)]
+    # earlier, India TV's 7 h 35 min earlier), so search ~the last day (15 h + planned.BING_SLACK_H) and decide "today's close" from the article text.
+    items = [it for it in P.multi_search(QUERIES, 15, now) if not re.search(NOT_CLOSE_TITLE, it["title"], re.I)]
     arts = [a for a in P.open_many(items, must=MUST, limit=10) if todays_close(a["text"], now.date())][:6]
     pubs = sorted({P.publisher(a["publisher"]) for a in arts})
     log = [f"closing reports today: {len(items)} found, {len(arts)} opened with a gainers/losers list ({', '.join(pubs) or 'none'})"]

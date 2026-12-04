@@ -102,6 +102,10 @@ only** and `checks.py` blocks one with more than 1 IPO story.
 
 If several are due, the order is holiday, IPO listing, F&O, IPO allotment, IPO opens, follow-up; the first leads and
 the next is the 2nd story; with only one planned story, the 2nd is the day's biggest IPO / primary-market news.
+- **Bing dates are approximate:** on 4 Dec 2026, 8 of 18 articles had a Bing date exactly 8 h earlier than the
+  publisher's own time (the rest −6 h to +9 h). Every Bing age window gets 9 h slack (`BING_SLACK_H` in planned.py),
+  so fresh articles are no longer dropped as "too old"; what must be *today* is read from the article text.
+  The commodity and closing-report searches ask for shorter windows so that, with the slack, they still cover ~1 day.
 - **Sources (free, no login):** Bing News RSS search (India edition; direct publisher links + dates) and the
   publishers' own article pages. NSE/BSE APIs need a browser session and are not used. IPOs are found from the last
   10 days' IPO headlines; their open/close/allotment/listing dates are read from the articles (the date most

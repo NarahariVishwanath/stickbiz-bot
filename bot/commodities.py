@@ -71,7 +71,7 @@ def find(now=None):
     for m in mv:
         if m["symbol"] == RUPEE[0]:
             continue
-        m["items"] = P.multi_search([m["query"], m["name"].split(" (")[0] + " prices news"], 30, now)
+        m["items"] = P.multi_search([m["query"], m["name"].split(" (")[0] + " prices news"], 18, now)   # +9 h Bing slack = ~27 h
         m["news_pubs"] = len({P.publisher(it["publisher"]) for it in m["items"] if re.search(m["must"], it["title"], re.I)})
         m["rank"] = round(abs(m["pct"]) + 0.5 * min(m["news_pubs"], 8), 2)
     ranked = sorted([m for m in mv if m["symbol"] != RUPEE[0]], key=lambda m: -m["rank"])
@@ -97,7 +97,7 @@ def find(now=None):
                       "publishers": pubs, "articles": arts, "mover": m})
         if len(pubs) < 2:
             log.append(f"{m['name']}: only {len(pubs)} publisher(s) opened - not usable unless 2+")
-    items = P.multi_search(GENERAL_QUERIES, 24, now)
+    items = P.multi_search(GENERAL_QUERIES, 15, now)          # +9 h Bing slack = ~24 h
     items = [it for it in items if not any(re.search(c["mover"]["must"], it["title"], re.I) for c in cands)]
     arts = P.open_many(items, must=r"commodit|crude|gold|silver|metal|OPEC|MCX|NCDEX|wheat|sugar|cotton|edible oil", limit=6)
     cands.append({"n": f"C{len(cands) + 1}", "segment": "commodity news", "score": None, "mark": "NEWS",

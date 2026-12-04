@@ -34,8 +34,16 @@ MON = {m[:3].lower(): i + 1 for i, m in enumerate(MONTHS)}
 # ---------------------------------------------------------------- sources (tests replace search / open_article)
 
 
+# Bing's pubDate is often EARLIER than the real publish time: on 4 Dec 2026, 8 of 18 articles checked against the
+# publishers' own published_time were dated exactly 8 h early (US Pacific time labelled GMT), the rest -6 h to +9 h
+# off. So every age window gets this much slack (fresh articles were being dropped as "too old"); anything that must
+# be TODAY is decided from the article text (close_movers.todays_close, the dates read by ipo_dates).
+BING_SLACK_H = 9
+
+
 def search(query, max_age_h=36, now=None):
-    """Bing News RSS (India edition): [{title, link, publisher, date}] newest first, only the last max_age_h hours."""
+    """Bing News RSS (India edition): [{title, link, publisher, date}] newest first, only the last max_age_h hours
+    (+ BING_SLACK_H, see above). `date` is Bing's date as given - approximate."""
     now = now or dt.datetime.now(IST)
     url = "https://www.bing.com/news/search?" + urllib.parse.urlencode({"q": query, "format": "rss", "mkt": "en-IN"})
     raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=20).read().decode("utf-8", "replace")
@@ -48,7 +56,7 @@ def search(query, max_age_h=36, now=None):
             date = dt.datetime.strptime(get("pubDate"), "%a, %d %b %Y %H:%M:%S %Z").replace(tzinfo=dt.timezone.utc)
         except ValueError:
             continue
-        if (now - date).total_seconds() > max_age_h * 3600:
+        if (now - date).total_seconds() > (max_age_h + BING_SLACK_H) * 3600:
             continue
         out.append({"title": get("title"), "link": link, "publisher": get("News:Source") or urllib.parse.urlparse(link).netloc,
                     "date": date.isoformat()})
@@ -316,7 +324,7 @@ def ipo_plans(today, slot, now, recent, hol, log):
         dates, inferred = vote_dates(arts, today, hol)
         stage = ipo_stage(dates, today, slot, hol)
         if not stage:
-            fresh = [it["title"] for it in e["items"] if (now - dt.datetime.fromisoformat(it["date"])).total_seconds() < 20 * 3600]
+            fresh = [it["title"] for it in e["items"] if (now - dt.datetime.fromisoformat(it["date"])).total_seconds() < (20 + BING_SLACK_H) * 3600]
             stage = headline_stage(fresh) if fresh and not dates else None
         shown = ", ".join(f"{f} {fmt(d)}{' (inferred)' if f in inferred else ''}" for f, d in sorted(dates.items(), key=lambda x: x[1]))
         if not stage:
