@@ -26,6 +26,10 @@ it reads each part's `voice` text (Hindi in Devanagari, names/terms in English);
   "Animated Human" (CC0) run/idle/fall frames in media/toons/runner3d.
 - Since 4 Dec 2026: ~45 s with 2 stories (3 at most), titles about the lead story only, and the last spoken line is a
   question to viewers ("… Comment mein batao!") after the disclaimer; the pinned comment asks the same.
+- Since 4 Dec 2026, planned Shorts (bot/planned.py): on an IPO stage day (opens, allotment, listing, follow-up after
+  listing), the day before an NSE/BSE holiday, or when NSE changes the F&O list, that story leads the Short with a
+  searched-question title ("… IPO Allotment Status Out? ✅", "Stock Market Holiday Tomorrow? 📅"); the look is the same.
+  Any GMP figure on screen comes with a beat saying it is unofficial and unregulated (SEBI caution).
 - Tags/hashtags: bot/trend_tags.py ranks the script's tags by today's Google Trends India, the most-covered business
   headlines and YouTube's most-watched Indian news (a term is added only if 60%+ of its words are in our stories; max 3, after the story tags); first 3 hashtags = hottest story tags.
 

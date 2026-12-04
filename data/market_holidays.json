@@ -1,0 +1,7 @@
+{
+ "_note": "NSE/BSE equity trading holidays that fall on a weekday (weekends are closed anyway). bot/planned.py plans a 'Stock market holiday tomorrow?' Short for the last trading day before each one. Copy each year's list from the NSE circular 'Holidays for the year <YYYY>' (published every December) - the research pack warns when the coming year is missing. A holiday announced at short notice (e.g. an election day) is also caught from the news, so a missing entry never loses the Short.",
+ "_updated": "2026-12-04: only the rest of 2026 listed; add 2027 when NSE publishes it",
+ "2026": [
+  {"date": "2026-12-25", "name": "Christmas"}
+ ]
+}

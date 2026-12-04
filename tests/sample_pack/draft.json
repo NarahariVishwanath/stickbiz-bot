@@ -1,0 +1,226 @@
+{
+ "hook": {
+  "cap": "Acme Power IPO ka allotment aaj final hone wala hai! Kya aapko shares mile?",
+  "voice": "Acme Power IPO का allotment आज final होने वाला है! क्या आपको shares मिले?",
+  "head": [
+   "ALLOTMENT DAY",
+   "DID YOU GET IT?"
+  ],
+  "kicker": "Tonight's big story",
+  "scene": {
+   "type": "hook",
+   "value": "42.5X",
+   "icon": "check_mark_button",
+   "tone": "up",
+   "label": "ACME POWER IPO",
+   "tape": "IPO · ALLOTMENT"
+  }
+ },
+ "stories": [
+  {
+   "id": "acme",
+   "tag": "ACME POWER",
+   "headline": "Acme allotment day",
+   "planned": "ipo:acme-power:allotment",
+   "cap": "Acme Power IPO ko 42.5 times bids mili thi, aur allotment 8 December ko final hoga. Status aap registrar ki website ya BSE par dekh sakte ho. Dhyan rahe, GMP ek unofficial number hai aur SEBI ise regulate nahi karta. Shares 10 December ko list honge.",
+   "voice": "Acme Power IPO को 42.5 गुना bids मिली थीं, और allotment 8 December को final होगा. Status आप registrar की website या BSE पर देख सकते हो. ध्यान रहे, GMP एक unofficial number है और SEBI इसे regulate नहीं करता. Shares 10 December को list होंगे.",
+   "beats": [
+    {
+     "at": null,
+     "head": [
+      "42.5X",
+      "OVERSUBSCRIBED"
+     ],
+     "kicker": "Acme Power IPO",
+     "tone": "up",
+     "note": "Investors bid for *42.5 times* the shares that were offered.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "42.5X",
+      "tone": "up",
+      "label": "TIMES SUBSCRIBED"
+     }
+    },
+    {
+     "at": "Status aap",
+     "head": [
+      "CHECK YOUR",
+      "STATUS ONLINE"
+     ],
+     "kicker": "How to check",
+     "tone": "neutral",
+     "note": "Enter your *PAN* on the *registrar's site* or the BSE page.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "REGISTRAR"
+       },
+       {
+        "icon": "check_mark_button",
+        "label": "STATUS"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "at": "Dhyan rahe,",
+     "head": [
+      "GMP IS",
+      "UNOFFICIAL"
+     ],
+     "kicker": "SEBI caution",
+     "tone": "neutral",
+     "note": "GMP is an *unofficial, unregulated* number, not a promise of listing gains.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "exclamation_question_mark",
+        "label": "UNOFFICIAL"
+       }
+      ],
+      "arrows": false
+     }
+    },
+    {
+     "at": "Shares 10",
+     "head": [
+      "LISTING ON",
+      "10 DECEMBER"
+     ],
+     "kicker": "What next",
+     "tone": "up",
+     "note": "Trading in the new shares should *begin on 10 December*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "10 DEC",
+      "tone": "up",
+      "label": "LISTING DAY"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Mint",
+     "title": "Acme Power share sale: basis of allotment due on Monday",
+     "link": "https://www.livemint.com/sample/acme-allot"
+    },
+    {
+     "publisher": "Moneycontrol",
+     "title": "Acme Power issue sees strong demand from institutions",
+     "link": "https://www.moneycontrol.com/sample/acme-demand"
+    }
+   ],
+   "summary": {
+    "emoji": "✅",
+    "line": "Acme Power IPO allotment due; listing set for 10 December"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "MARKET CLOSE",
+   "headline": "Sensex new peak",
+   "cap": "Sensex aaj 1.2% upar band hua aur 85,000 ke paar pahunch gaya. Banking shares ne index ko sabse zyada support diya.",
+   "voice": "Sensex आज 1.2% ऊपर बंद हुआ और 85,000 के पार पहुंच गया. Banking shares ने index को सबसे ज़्यादा support दिया.",
+   "beats": [
+    {
+     "at": null,
+     "head": [
+      "SENSEX UP",
+      "1.2% TODAY"
+     ],
+     "kicker": "Market close",
+     "tone": "up",
+     "note": "Buying in *bank stocks* lifted the index past *85,000*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "1.2%",
+      "tone": "up",
+      "label": "SENSEX"
+     }
+    },
+    {
+     "at": "Banking shares",
+     "head": [
+      "BANKS LEAD",
+      "THE RALLY"
+     ],
+     "kicker": "Why it rose",
+     "tone": "up",
+     "note": "Big lenders gave the index its *biggest push* today.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "BANKS"
+       },
+       {
+        "icon": "chart_increasing",
+        "label": "SENSEX"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Economic Times",
+     "title": "Sensex hits new peak on lender rally",
+     "link": "https://economictimes.indiatimes.com/sample/sensex"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Markets end higher; banks outperform",
+     "link": "https://www.business-standard.com/sample/markets"
+    }
+   ],
+   "summary": {
+    "emoji": "📈",
+    "line": "Sensex gains 1.2% and crosses 85,000 on bank buying"
+   }
+  }
+ ],
+ "recap": {
+  "cap": "Quick recap. Acme Power IPO ko 42.5 times bids mili aur allotment aaj hai. Sensex aaj 1.2% upar band hua.",
+  "voice": "Quick recap. Acme Power IPO को 42.5 गुना bids मिलीं और allotment आज है. Sensex आज 1.2% ऊपर बंद हुआ.",
+  "items": [
+   {
+    "icon": "check_mark_button",
+    "text": "Acme Power IPO: 42.5x subscribed"
+   },
+   {
+    "icon": "chart_increasing",
+    "text": "Sensex up 1.2%, past 85,000"
+   }
+  ]
+ },
+ "ask": {
+  "cap": "Kya aapko Acme Power IPO ka allotment mila? Comment mein batao!",
+  "voice": "क्या आपको Acme Power IPO का allotment मिला? Comment में बताओ!"
+ },
+ "ticker": [
+  "Acme Power IPO allotment due today",
+  "Sensex ends 1.2% higher above 85,000"
+ ],
+ "titles": [
+  "Acme Power IPO Allotment Status Out? ✅ How to Check",
+  "Acme Power IPO Allotment Today, Listing on 10 Dec 📅",
+  "Acme Power IPO: 42.5x Bids, Allotment Day ✅"
+ ],
+ "thumbnail_texts": [
+  "ALLOTMENT DAY",
+  "DID YOU GET IT?",
+  "42.5X BIDS"
+ ],
+ "pinned_comment": "Did you get Acme Power IPO shares? 🤞 Tell us in the comments!",
+ "tags": "acme power ipo,acme power ipo allotment,ipo allotment status,ipo allotment,how to check ipo allotment,ipo listing date,sensex today,stock market news,ipo news india,hinglish market news,share market news,stickbiz brief",
+ "description_intro": "✅ Acme Power IPO allotment day, plus the Sensex close 📈"
+}

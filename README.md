@@ -48,6 +48,46 @@ presence lift, light compression) and music that steps further back under speech
   lists the last 9 titles at the top of the research pack. `checks.py` blocks a lead story that was in 2 of the last 3
   uploads and warns when it was in 2 of the last 9 (a story is matched by its `tag` names). If the feed is down, the
   slot still runs without this check.
+
+### Planned Shorts: IPO stages, market holidays, F&O list (4 Dec 2026)
+The audit's best organic Short answered a searched question ("market closed tomorrow?": 1,536 views, 22 subscribers),
+the F&O list changes Short was watched 74% of the way, and the closest competitor gets most views from one Short per
+IPO stage. So before every slot `bot/planned.py` looks for stories we know are coming and puts them at the top of the
+research pack as priority candidates `P1`, `P2`… (with their own full articles) plus a "⭐ PLANNED story" note:
+
+| Kind | When | Title idea |
+|---|---|---|
+| IPO opens | open date, any slot | "<IPO> IPO Opens Today: Price Band, Lot Size, Dates 📅" |
+| IPO allotment | allotment date, pm/night | "<IPO> IPO Allotment Status Out? ✅ How to Check" |
+| IPO listing | listing date, any slot | "<IPO> IPO Listing Today: Premium or Discount? 📈" |
+| IPO follow-up | 1st–2nd trading day after listing, pm/night | "<IPO> Share Price After Listing: What Happened? 📊" |
+| Market holiday | last trading day before an NSE/BSE holiday, pm/night | "Stock Market Holiday Tomorrow? 📅 NSE, BSE Closed …" |
+| F&O list changes | 2+ publishers report NSE adding/dropping F&O stocks (last 48 h) | "F&O List Changes: NSE Adds … Stocks 🔄" |
+
+If several are due, the order is holiday, IPO listing, F&O, IPO allotment, IPO opens, follow-up; the first leads and
+the next is offered as an optional 2nd story. In the 4 PM slot the Sensex/Nifty close then becomes the 2nd story.
+- **Sources (free, no login):** Bing News RSS search (India edition; direct publisher links + dates) and the
+  publishers' own article pages. NSE/BSE APIs need a browser session and are not used. IPOs are found from the last
+  10 days' IPO headlines; their open/close/allotment/listing dates are read from the articles (the date most
+  publishers agree on wins; a missing allotment/listing date is inferred from the close date as T+1/T+3 and only
+  triggers a story). **Mainboard only:** an IPO whose headlines or articles call it SME (NSE Emerge, BSE SME) is skipped.
+  "Prediction / should you apply" pages are never opened.
+- **Holidays:** `data/market_holidays.json` — add each year's list from the NSE circular (published every December;
+  the pack warns when the coming year is missing). A holiday announced at short notice is caught from the news.
+- **Same rules as every story:** a planned story is "ready" only with 2+ publishers' articles, and every date,
+  price band, subscription figure and listing price must be in 2+ publishers' texts (`checks.py`, unchanged).
+  The dates the tracker found are only triggers. Still ~45 s, 2–3 stories, titles about the planned lead only, a
+  closing `ask`. A stage one of the last 9 uploads already covered is skipped. If the tracker fails, the slot runs as
+  a normal roundup.
+- **The draft** marks the story with `"planned": "<key>"` (e.g. `ipo:matangi-rubber:allotment`). `checks.py` then
+  lets a new IPO stage lead even if the same IPO was in recent uploads (each stage is a new fact), warns when the pack
+  had a planned lead and the draft ignored it, and blocks an unknown `planned` key.
+- **SEBI:** any GMP (grey-market premium) mention must say in the same story that GMP is an unofficial, unregulated
+  number (`checks.py` blocks it otherwise, also when only the hook/title mentions GMP); "apply karo", "should you
+  apply" and sure-listing-gain wording are blocked.
+- **Try it:** `python bot/planned.py pm` (today) or `python bot/planned.py night 2026-12-24` prints what a slot would
+  get. Offline tests with a sample research pack (`tests/sample_pack/`): `python tests/test_planned.py`.
+
 - **No-voiceover videos:** set `"voice_provider": "none"` in `script.json`. Each part then lasts as long as its caption
   takes to read (`"reading_cps"`, default 14 characters/second); captions, beats, music and sound effects follow that.
   A music file can be used instead of the generated bed: `"music": {"file": "<path to mp3>", "level": 1.0}` (credit it

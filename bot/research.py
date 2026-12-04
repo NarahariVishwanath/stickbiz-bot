@@ -4,6 +4,8 @@
 
 Runs Trend Scout (feeds + verification) and the Story Builder, then opens up to 6 articles per
 candidate story so the writer (Claude) can check every fact against 2+ different publishers.
+Planned stories (bot/planned.py: IPO stages, "stock market holiday tomorrow?", F&O list changes) go first as priority
+candidates "P1", "P2"... with their own articles and a note at the top of the pack.
 Writes run/research.json (machine) and run/research.md (what Claude reads).
 """
 import concurrent.futures, datetime as dt, html, json, re, sys, urllib.request
@@ -55,7 +57,7 @@ def recent_uploads(limit=9):
 
 
 def main(slot):
-    import trend_scout, story_builder
+    import trend_scout, story_builder, planned
     t0 = dt.datetime.now(IST)
     print(f"[{t0:%H:%M} IST] Trend Scout...", flush=True)
     sys.argv = ["trend_scout.py"]
@@ -93,12 +95,30 @@ def main(slot):
     except Exception as e:                       # the feed being down never blocks a slot
         print("recent uploads skipped:", e, flush=True)
         recent = []
+    # planned stories (IPO stages, holiday tomorrow, F&O list changes): priority candidates ahead of the roundup
+    try:
+        plans, plan_log = planned.find(slot, dt.datetime.now(IST), recent)
+    except Exception as e:                       # the tracker failing never blocks a slot
+        print("planned stories skipped:", e, flush=True)
+        plans, plan_log = [], [f"tracker failed: {e}"]
+    for i, p in enumerate(plans):
+        p["n"] = f"P{i + 1}"
     out = {"slot": slot, "focus": SLOT_FOCUS[slot], "generated_ist": dt.datetime.now(IST).isoformat(timespec="minutes"),
-           "recent": recent, "stories": []}
+           "recent": recent, "planned": [{k: v for k, v in p.items() if k != "articles"} for p in plans], "stories": []}
     md = [f"# Research pack — {slot.upper()} slot — {dt.datetime.now(IST):%d %b %Y %H:%M} IST", "", f"Slot focus: {SLOT_FOCUS[slot]}", ""]
     if recent:
         md += ["## Our last uploads (newest first) — do NOT lead with these stories again unless there is a NEW fact", ""]
         md += [f"- {r['published'].replace('T', ' ')} UTC — {r['title']}" for r in recent] + [""]
+    md += planned.pack_md(plans, plan_log)
+    for p in plans:
+        if not p["ready"]:
+            continue
+        out["stories"].append({"n": p["n"], "segment": "planned", "score": None, "mark": "PLANNED", "planned": p["key"],
+                               "headline": p["headline"], "brief": p["angle"], "publishers": p["publishers"], "articles": p["articles"]})
+        md += [f"## Candidate {p['n']} — PLANNED {p['kind']} · {p['stage']} — {p['name']} — {len(p['publishers'])} publishers opened",
+               f"What: {p['headline']}", f"Write `\"planned\": \"{p['key']}\"` in this story if you use it.", ""]
+        for x in p["articles"]:
+            md += [f"### [{x['publisher']}] {x['title']}", f"Link: {x['link']}", "", x["text"][:5000], ""]
     for c in cands:
         a = arts.get(c["n"], [])
         pubs = sorted({x["publisher"] for x in a})

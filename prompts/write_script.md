@@ -64,6 +64,32 @@ The research pack starts with "Our last uploads". Do NOT lead with a story that 
 not cover a story that was in 2+ of the last 9 uploads — unless something NEW happened (a decision, a vote, a result,
 a new number). In that case the hook, the title and the first sentence must say what is new.
 
+## Planned stories (IPO stages, market holiday, F&O list) — since 4 Dec 2026
+Some slots get a **⭐ PLANNED story** at the top of the research pack (candidates `P1`, `P2`… with their own articles).
+These answer what people search for: "<IPO> allotment status", "stock market holiday tomorrow?", "F&O list changes".
+- **Lead with the planned story** (the hook, the first story and all 3 titles are about it), then 1–2 news stories as
+  usual. Only a clearly bigger breaking story (e.g. a crash, an RBI rate decision) may lead instead; then use the
+  planned story second. An "Optional 2nd story" may be the second story. In the 4 PM slot the Sensex/Nifty close is
+  then the 2nd story (still covered, just not first).
+- Add `"planned": "<key>"` (given in the pack, e.g. `"ipo:matangi-rubber:allotment"`) to that story. A planned IPO
+  stage is a NEW fact, so it may lead even if the same IPO was in recent uploads — say the new stage in the hook and title.
+- Follow its "Cover" line, and start the title with the searched words from its "Title idea" (in your own words).
+  Use its "Closing question idea" for `ask` (rephrase if you like).
+- The dates the tracker found are triggers, NOT facts: every date, price band, subscription number and listing price
+  still needs 2+ publishers' article texts, like any other fact. If they disagree, leave the figure out.
+- "Not ready" items have fewer than 2 publishers: never use them.
+- **IPO Shorts:** report the stage (opens / allotment / listing / after listing). Never say whether to apply, never
+  predict the listing price, never call a listing gain likely. Mainboard IPOs only (the tracker skips SME issues).
+- **GMP (grey-market premium):** only if 2+ publishers give the same figure, and the SAME story must say SEBI's
+  caution in plain words — it is an unofficial number from an unregulated grey market, not an exchange or SEBI figure,
+  and it can change any time (cap e.g. "Dhyan rahe, GMP ek unofficial number hai, SEBI ise regulate nahi karta.",
+  plus a beat `note` like "GMP is an *unofficial, unregulated* number, not a promise of listing gains.").
+  `checks.py` blocks a GMP mention without "unofficial"/"unregulated". Keep GMP out of the hook slam number.
+- **Holiday Short:** answer the question first (closed or not, which day, why), then which segments are shut and when
+  trading resumes — as the articles say. Title like "Stock Market Holiday Tomorrow? 📅 NSE, BSE Closed …".
+- **F&O list Short:** explain F&O once ("futures and options — contracts to trade a stock at a price fixed for a
+  future date"), then how many stocks are added/dropped, the biggest names, from when, and why (NSE's rules), report only.
+
 ## Picking stories (double verification — the most important rule)
 - Use ONLY facts stated in the research pack articles. Never use your own knowledge for facts, figures or dates.
 - A story qualifies only if at least **2 different publishers** in the pack report it, and every number,
@@ -98,6 +124,8 @@ a new number). In that case the hook, the title and the first sentence must say 
 - Report what happened and why (if the sources say why). Never tell viewers what to do.
 - Balanced: when a story has a downside or a condition (e.g. "17% with a deal, up to 25% without"), say it.
 - Avoid single-stock share prices unless the story is about that move; index levels are fine.
+- IPOs: no "apply karo", "should you apply", sure listing gains or listing-price predictions. GMP only with the
+  unofficial/unregulated caution (see Planned stories).
 
 ## The look: full-screen explainer scenes
 The video opens cold on the biggest story (animated number slam), the news plays as full-screen animated
@@ -178,3 +206,4 @@ overwrite `run/draft.json`.
 }
 ```
 `id`: short lower-case word per story (market, tariff, flipkart...). Each story needs 2+ `sources` from different publishers.
+A story built on a planned candidate also has `"planned": "<key from the research pack>"` (leave it out otherwise).

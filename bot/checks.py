@@ -9,6 +9,8 @@
    that is a near-copy of a source headline.
 4. SEBI: no buy/sell calls, targets, return promises or hype words.
 5. Length: spoken text within the Short's range.
+6. Planned stories (bot/planned.py): a grey-market premium (GMP) needs SEBI's caution that it is unofficial; a planned
+   IPO stage may lead even when the same IPO was in recent uploads (each stage is a new fact).
 """
 import difflib, json, re, sys
 from pathlib import Path
@@ -27,6 +29,13 @@ COUNTING_HI = r"\b(pehli|pehla|doosri|dusri|teesri|tisri|chauthi|agli|aakhri) (k
 # Hinglish advice/hype words (SEBI)
 SEBI += [r"\bpakka (return|profit|munafa)\b", r"\babhi (kharido|kharid lo|le lo|bech do)\b", r"\bbech do\b",
          r"\bkharid (lo|lijiye)\b", r"\bpais[ae] double\b", r"\bguarantee\b"]
+# IPO advice (planned IPO Shorts, 4 Dec 2026): never tell viewers to apply, never promise a listing gain
+SEBI += [r"\b(apply|subscribe) (karo|kar do|kar lo|kijiye|karna chahiye|zaroor)\b", r"\bshould (you |investors )?(apply|subscribe)\b",
+         r"\b(sure|pakka|guaranteed) listing gain", r"\blisting gain pakka\b"]
+# GMP (grey-market premium) must come with SEBI's caution: an unofficial, unregulated number
+GMP_RX = r"\bgmp\b|grey[- ]market|gray[- ]market"
+GMP_CAUTION = (r"unofficial|un-official|unregulated|not official|official nahi|regulated nahi|regulate nahi|not regulated"
+               r"|sebi .{0,40}(caution|warn)")
 # numbers spelled out in Hindi words (they must be digits; the voice step says them in Hindi)
 HI_NUM_WORDS = (r"\b(ek|do|teen|chaar|char|paanch|panch|chhah|saat|aath|nau|das|bees|pachaas|sau|hazaar|hazar)"
                 r"\s+(lakh|crore|hazaar|hazar|sau|percent|pratishat|mahine|saal|din)\b")
@@ -180,7 +189,11 @@ def main():
                 break
     # repeats (4 Dec 2026): the same story led ~8 Shorts in 9 days and views fell
     recent = [r["title"] for r in res.get("recent", [])]
-    if d.get("stories") and recent:
+    planned_keys = {p["key"] for p in res.get("planned", []) if p.get("ready")}
+    lead_planned = bool(d.get("stories")) and d["stories"][0].get("planned") in planned_keys
+    if d.get("stories") and recent and lead_planned:
+        notes.append(f"[repeat] lead is the planned story {d['stories'][0]['planned']} - a new stage, so earlier uploads of it are fine")
+    elif d.get("stories") and recent:
         lead = d["stories"][0]
         led = [t for t in recent[:3] if same_story(lead, t)]
         seen9 = [t for t in recent[:9] if same_story(lead, t)]
@@ -189,6 +202,29 @@ def main():
                          f"lead with a different story, or put a clearly NEW fact in the hook and title.")
         elif len(seen9) >= 2:
             warn.append(f"[repeat] the lead story ({lead.get('tag')}) was in {len(seen9)} of the last 9 uploads - is there something new?")
+    # planned stories: the writer should lead with the ready one (warning only - a bigger breaking story may win)
+    ready = [p for p in res.get("planned", []) if p.get("ready")]
+    if ready and d.get("stories") and not lead_planned:
+        warn.append(f"[planned] the research pack had a planned lead ({ready[0]['key']}: {ready[0]['headline']}) but the lead "
+                    f"story is not it - fine only if a bigger story broke.")
+    for s in d.get("stories", []):
+        if s.get("planned") and s["planned"] not in planned_keys:
+            block.append(f"[{s.get('id', '?')}] planned {s['planned']!r} is not a ready planned story in the research pack.")
+    # GMP: every story that mentions it must carry the unofficial-number caution; so must the lead if the hook/title does
+    for s in d.get("stories", []):
+        txt = " ".join([s.get("cap", "")] + [beat_text(b) for b in s.get("beats", [])])
+        if re.search(GMP_RX, txt, re.I) and not re.search(GMP_CAUTION, txt, re.I):
+            block.append(f"[{s.get('id', '?')}] mentions GMP / grey market without SEBI's caution - add that GMP is an "
+                         f"unofficial, unregulated number (e.g. 'GMP ek unofficial number hai, SEBI ise regulate nahi karta').")
+    outer = " ".join([hk.get("cap", ""), " ".join(hk.get("head") or []), scene_text(hs), ask.get("cap", ""),
+                      d.get("pinned_comment", "")] + d.get("titles", []) + d.get("thumbnail_texts", []))
+    if re.search(GMP_RX, outer, re.I):
+        st0 = (d.get("stories") or [{}])[0]
+        lead_txt = " ".join([st0.get("cap", "")] + [beat_text(b) for b in st0.get("beats", [])])
+        if not re.search(GMP_CAUTION, lead_txt, re.I):
+            block.append("[hook/title] mentions GMP but the lead story never says it is unofficial and unregulated.")
+        else:
+            warn.append("[hook/title] GMP in the hook/title/thumbnail: keep it a search word, never a promise of listing gains.")
     # the spoken `voice` text (since 1 Dec 2026): same sentences and numbers as the caption, Hindi in Devanagari
     for label, part in [("hook", hk), ("recap", rc), ("ask", ask)] + [(s.get("id", "?"), s) for s in d.get("stories", [])]:
         if label == "ask" and not ask.get("cap"):

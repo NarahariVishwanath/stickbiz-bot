@@ -1,0 +1,86 @@
+{
+ "slot": "night",
+ "focus": "sample",
+ "generated_ist": "2026-12-08T20:20+05:30",
+ "recent": [],
+ "planned": [
+  {
+   "key": "ipo:acme-power:allotment",
+   "kind": "ipo",
+   "stage": "allotment",
+   "name": "Acme Power",
+   "dates": {
+    "open": "2026-12-01",
+    "close": "2026-12-03",
+    "allotment": "2026-12-08",
+    "listing": "2026-12-10"
+   },
+   "inferred": [],
+   "headline": "Acme Power IPO allotment status is due today (8 December); listing 10 December.",
+   "angle": "Say: how to check the allotment status ...",
+   "title_hint": "Acme Power IPO Allotment Status Out? ✅ How to Check",
+   "ask_hint": "Kya aapko Acme Power IPO ka allotment mila? Comment mein batao!",
+   "n": "P1",
+   "publishers": [
+    "Mint",
+    "Moneycontrol"
+   ],
+   "ready": true
+  }
+ ],
+ "stories": [
+  {
+   "n": "P1",
+   "segment": "planned",
+   "score": null,
+   "mark": "PLANNED",
+   "planned": "ipo:acme-power:allotment",
+   "headline": "Acme Power IPO allotment status is due today (8 December); listing 10 December.",
+   "brief": "Say: how to check the allotment status ...",
+   "publishers": [
+    "Mint",
+    "Moneycontrol"
+   ],
+   "articles": [
+    {
+     "publisher": "Mint",
+     "title": "Acme Power share sale: basis of allotment due on Monday",
+     "link": "https://www.livemint.com/sample/acme-allot",
+     "text": "Acme Power share sale: basis of allotment due on Monday\nAcme Power Ltd's initial public offering drew bids for 42.5 times the shares on offer when bidding ended on Wednesday. The basis of allotment is expected to be finalised on 8 December, and the shares are scheduled to list on the BSE and NSE on 10 December. Applicants can see whether they received shares on the registrar portal or on the BSE website by entering their PAN. In the grey market, unlisted shares traded at a premium of Rs 35, though such quotes are unofficial and carry no regulatory backing. The company plans to use the proceeds to repay debt and expand its solar capacity in Rajasthan."
+    },
+    {
+     "publisher": "Moneycontrol",
+     "title": "Acme Power issue sees strong demand from institutions",
+     "link": "https://www.moneycontrol.com/sample/acme-demand",
+     "text": "Acme Power issue sees strong demand from institutions\nThe Rs 1,200 crore issue of Acme Power was subscribed 42.5 times overall, with the qualified institutional portion seeing the strongest demand. Allotment is likely on 8 December. Listing is set for 10 December on both exchanges. Retail investors may visit the registrar's site or the BSE page to view their status. Market observers caution that the grey market premium is not an official indicator. Refunds for unsuccessful applicants will be started the day after allotment."
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "segment": "India",
+   "score": 30,
+   "mark": "verified",
+   "headline": "Sensex hits new peak on lender rally",
+   "brief": "",
+   "publishers": [
+    "Business Standard",
+    "Economic Times"
+   ],
+   "articles": [
+    {
+     "publisher": "Economic Times",
+     "title": "Sensex hits new peak on lender rally",
+     "link": "https://economictimes.indiatimes.com/sample/sensex",
+     "text": "Sensex hits new peak on lender rally\nThe Sensex climbed 1.2% on Friday and ended above 85,000 for the first time, as heavyweight lenders such as HDFC Bank and ICICI Bank attracted strong buying. Analysts said foreign inflows and easing bond yields helped sentiment across sectors."
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Markets end higher; banks outperform",
+     "link": "https://www.business-standard.com/sample/markets",
+     "text": "Markets end higher; banks outperform\nBenchmark index Sensex rose 1.2% to settle past the 85,000 mark as bank shares rallied, with the Nifty Bank index gaining the most among sectoral gauges. Broader markets also ended higher on the day."
+    }
+   ]
+  }
+ ]
+}

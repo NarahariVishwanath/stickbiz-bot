@@ -24,7 +24,7 @@ try:  # common Hinglish words (Pehla, Naye, Lagataar...) are never names
     HINGLISH = set(_HI)
 except Exception:
     HINGLISH = set()
-ACRONYMS_SKIP = {"IPO", "FPO", "QIP", "CEO", "AI", "OFS", "US", "UK"}
+ACRONYMS_SKIP = {"IPO", "FPO", "QIP", "CEO", "AI", "OFS", "US", "UK", "GMP"}
 
 
 SECTION_WORDS = r"\s+(technology|tech|business|markets?|companies|top news|news|global economy|economy|india|china|world|money|finance|politics)$"
