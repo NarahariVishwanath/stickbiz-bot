@@ -33,9 +33,21 @@ presence lift, light compression) and music that steps further back under speech
   `bot/hindi_numbers.py`). Example: `Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध!`
 - `bot/checks.py` blocks a draft whose `voice` is missing, has a different sentence count or different numbers from its
   `cap`, or is not mostly Devanagari. Old drafts without `voice` are spoken from the caption.
-- **Length: ~90 s.** The prompt budgets the `voice` texts (hook 70–95 characters, stories 650–850 together, recap
-  90–140); `bot/checks.py` estimates the finished length from the spoken text (~15.5 characters/second): over 93 s
-  warns, over 100 s sends the draft back to Claude to shorten.
+- **Length: ~45 s, 2 stories (3 at most)** since 4 Dec 2026 (was ~90 s with 4 stories: the 28–50 s Shorts were
+  watched 74–77% of the way, the 80–110 s ones 40–55%). The prompt budgets the `voice` texts (hook 60–85 characters,
+  stories 280–420 together, recap 50–90, question 30–60); `bot/checks.py` estimates the finished length from the spoken
+  text (~15.5 characters/second): over 52 s warns, over 56 s (or under 30 s) sends the draft back to Claude.
+
+### Growth rules (4 Dec 2026, from the channel audit)
+- **Titles are about the lead story only**, starting with the words people search ("RBI Policy Today: …",
+  "… IPO Allotment Status Out?"). `checks.py` blocks a title that names another story's company or topic (from its `tag`).
+- **Ends on a question.** The draft has an `ask` (`cap` + `voice`): one short Hinglish question about the lead story +
+  "Comment mein batao!", spoken after the disclaimer as the last line. The `pinned_comment` asks the same in English.
+  Never a buy/sell/hold question.
+- **No repeats.** `bot/research.py` reads the channel's public uploads feed (`config.json` → `youtube_channel_id`) and
+  lists the last 9 titles at the top of the research pack. `checks.py` blocks a lead story that was in 2 of the last 3
+  uploads and warns when it was in 2 of the last 9 (a story is matched by its `tag` names). If the feed is down, the
+  slot still runs without this check.
 - **No-voiceover videos:** set `"voice_provider": "none"` in `script.json`. Each part then lasts as long as its caption
   takes to read (`"reading_cps"`, default 14 characters/second); captions, beats, music and sound effects follow that.
   A music file can be used instead of the generated bed: `"music": {"file": "<path to mp3>", "level": 1.0}` (credit it

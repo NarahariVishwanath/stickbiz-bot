@@ -38,6 +38,22 @@ def article_text(url, limit=12000):
     return (head + "\n" + text)[:limit]
 
 
+def recent_uploads(limit=9):
+    """Our own latest uploads (public RSS feed, no key needed), newest first, so the writer does not lead with the
+    same story again (4 Dec 2026: the Tata Steel-APL deal led about 8 Shorts in 9 days and views fell to 29-100)."""
+    import xml.etree.ElementTree as ET
+    cid = json.loads((ROOT / "config.json").read_text(encoding="utf-8")).get("youtube_channel_id")
+    if not cid:
+        return []
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
+    root = ET.fromstring(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=20).read())
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    out = []
+    for e in root.findall("a:entry", ns)[:limit]:
+        out.append({"title": (e.findtext("a:title", "", ns) or "").strip(), "published": (e.findtext("a:published", "", ns) or "")[:16]})
+    return out
+
+
 def main(slot):
     import trend_scout, story_builder
     t0 = dt.datetime.now(IST)
@@ -72,9 +88,17 @@ def main(slot):
             if a and len(arts.setdefault(n, [])) < 6:
                 arts[n].append(a)
 
+    try:
+        recent = recent_uploads()
+    except Exception as e:                       # the feed being down never blocks a slot
+        print("recent uploads skipped:", e, flush=True)
+        recent = []
     out = {"slot": slot, "focus": SLOT_FOCUS[slot], "generated_ist": dt.datetime.now(IST).isoformat(timespec="minutes"),
-           "stories": []}
+           "recent": recent, "stories": []}
     md = [f"# Research pack — {slot.upper()} slot — {dt.datetime.now(IST):%d %b %Y %H:%M} IST", "", f"Slot focus: {SLOT_FOCUS[slot]}", ""]
+    if recent:
+        md += ["## Our last uploads (newest first) — do NOT lead with these stories again unless there is a NEW fact", ""]
+        md += [f"- {r['published'].replace('T', ' ')} UTC — {r['title']}" for r in recent] + [""]
     for c in cands:
         a = arts.get(c["n"], [])
         pubs = sorted({x["publisher"] for x in a})

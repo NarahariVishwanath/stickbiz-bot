@@ -16,6 +16,8 @@
  "music": {"style": "warm", "bpm": 112, "level": 0.55, "duck": 0.9},
  "holdings": [],
  "post_to": {"youtube": true, "instagram": true},
+ "youtube_channel_id": "UC-2Fw_IjceIB0hLv2XP8DAQ",
+ "_youtube_channel_note": "4 Dec 2026: research.py reads this channel's public uploads feed so the writer avoids repeating a story",
   "look": "storymap",
   "_look_note": "Story Map fusion look (bot/storymap.py) from look_from on; before that the explainer look",
   "look_from": "2026-12-01"

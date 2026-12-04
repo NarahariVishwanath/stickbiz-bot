@@ -37,11 +37,11 @@ sound from one video to the next, so the hook, every story and the recap each ge
 - Example — `cap`: "Tata Sons ke IPO plan par board ka bada faisla, aur Noel Tata ka virodh! 11 December ki RBI
   deadline se pehle ab kya hoga?" → `voice`: "Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध!
   11 December की RBI deadline से पहले अब क्या होगा?"
-- Length: about **90 seconds** in total (owner, 1 Dec 2026: shorter is better for watching to the end). 4 stories
-  (3 if the news is thin, 5 only if every story is short). Budget for the `voice` texts:
-  hook 70–95 characters; all story `voice`s together 650–850 characters, no single story over ~220; recap 90–140.
-  That means 2–4 short sentences per story: the fact, the number, why it matters — cut background and repetition.
-  `checks.py` estimates the finished length from the `voice` texts: over ~93 s is a warning, over 100 s is sent back.
+- Length: about **45 seconds** in total (owner, 4 Dec 2026: our 28–50 s Shorts are watched 74–77% of the way, the
+  80–110 s ones only 40–55%). **2 stories, 3 at most.** Budget for the `voice` texts:
+  hook 60–85 characters; all story `voice`s together 280–420 characters, no single story over ~200; recap 50–90;
+  `ask` 30–60. That means 2–3 short sentences per story: the fact, the number, why it matters — nothing else.
+  `checks.py` estimates the finished length from the `voice` texts: over ~52 s is a warning, over 56 s is sent back.
 
 ## Structure (approved 29 Nov 2026 — keep it exactly)
 1. **Cold open (`hook`)** — NO host, NO "aaj ki top news". The video starts straight on the MOST HYPED story with an
@@ -54,6 +54,15 @@ sound from one video to the next, so the hook, every story and the recap each ge
 4. **Quick recap (`recap`)** — the host is back. `recap.cap` starts with "Quick recap." then ONE short Hinglish line per
    story in the same order (about 5–7 words each, with the key number). `recap.items`: one row per story, same order, `{"icon": "<slug>", "text": "English, max 44 characters, with the key number"}`.
    The disclaimer is appended by the code. Do not write an outro.
+5. **The question (`ask`)** — the very last line, after the disclaimer: ONE short Hinglish question to viewers about the
+   LEAD story that is easy to answer in a comment, ending with "Comment mein batao!" (e.g. "Kya aapne Mahanadi IPO ke
+   liye apply kiya? Comment mein batao!"). `ask` has `cap` and `voice` like the hook. Never ask whether to buy, sell or
+   hold, or for a price guess (SEBI). The `pinned_comment` asks the SAME question in simple English with an emoji.
+
+## Don't repeat yourself
+The research pack starts with "Our last uploads". Do NOT lead with a story that led any of the last 3 uploads, and do
+not cover a story that was in 2+ of the last 9 uploads — unless something NEW happened (a decision, a vote, a result,
+a new number). In that case the hook, the title and the first sentence must say what is new.
 
 ## Picking stories (double verification — the most important rule)
 - Use ONLY facts stated in the research pack articles. Never use your own knowledge for facts, figures or dates.
@@ -118,9 +127,12 @@ Every beat (on-screen moment) is one scene.
   Never invent a slug.
 
 ## Publishing text (own words, emojis welcome, India-first)
-- 3 `titles` (max 70 characters each, 1–2 emojis, search keyword early, no "BUY NOW", no guarantees).
+- 3 `titles` (max 70 characters each, 1–2 emojis, no "BUY NOW", no guarantees) — **about the LEAD story only**
+  (4 Dec 2026: titles listing several stories match no search). Never name another story's company or topic in a title.
+  Start with the words people type into YouTube search, e.g. "RBI Policy Today: Repo Rate Hiked 25 bps 🏦",
+  "Mahanadi IPO Allotment Status Out? ✅", "Stock Market Holiday Tomorrow? 📅", "Tata Steel Share News: APL Deal Scrapped 📉".
 - 3 `thumbnail_texts` (max 20 characters, CAPITALS).
-- `pinned_comment`: a question to viewers with an emoji.
+- `pinned_comment`: the same question as `ask`, in simple English, with an emoji.
 - `summary` per story: one line for the description (emoji + your own sentence with the key facts).
 - `tags`: comma-separated, lower case, 12–16 tags, last one "stickbiz brief".
 - `ticker`: one short line per story for the TOP NEWS scroller (own words, key number, e.g. "RBI clears NSE corporate bond index futures").
@@ -157,6 +169,8 @@ overwrite `run/draft.json`.
             "voice": "Quick recap. Tata और APL deal पर SEBI की नज़र. US tariff में India को edge. ...",
             "items": [{"icon": "magnifying_glass_tilted_left", "text": "SEBI eyes the ₹28,000 cr Tata–APL deal"},
                       {"icon": "ship", "text": "US tariff plan: India 17%, rivals 18–20%"}]},
+  "ask": {"cap": "Tata aur APL deal par SEBI ki nazar sahi hai? Comment mein batao!",
+          "voice": "Tata और APL deal पर SEBI की नज़र सही है? Comment में बताओ!"},
   "ticker": ["SEBI may examine the Tata Steel–APL Apollo deal", "..."],
   "titles": ["...", "...", "..."], "thumbnail_texts": ["...", "...", "..."],
   "pinned_comment": "...", "tags": "...,stickbiz brief",

@@ -147,8 +147,11 @@ def build(slot):
                  f"आज का Thought of the Day. {quote['hi']} {quote.get('by_hi') or quote['by']}.",
                  "beats": [{"head": ["THOUGHT OF", "THE DAY"], "kicker": "StickBiz Brief", "tone": "neutral"}], "refs": []})
     rc = d["recap"]
-    rcap = rc["cap"].rstrip() + " " + DISCLAIMER
-    segs.append({"id": "recap", "tag": "QUICK RECAP", "headline": "Quick recap", "broll": "outro", "cap": rcap, "tts": say(rc, DISCLAIMER, DISCLAIMER_VOICE),
+    ask = d.get("ask") or {}              # 4 Dec 2026: end on a question to viewers (comments help the next Short travel)
+    ask_cap, ask_voice = (ask.get("cap") or "").strip(), (ask.get("voice") or ask.get("cap") or "").strip()
+    rcap = (rc["cap"].rstrip() + " " + DISCLAIMER + " " + ask_cap).strip()
+    segs.append({"id": "recap", "tag": "QUICK RECAP", "headline": "Quick recap", "broll": "outro", "cap": rcap,
+                 "tts": say(rc, (DISCLAIMER + " " + ask_cap).strip(), (DISCLAIMER_VOICE + " " + ask_voice).strip()),
                  "beats": [{"head": ["THAT'S", "THE NEWS"], "kicker": "In 15 seconds", "tone": "neutral",
                             "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []})
     slot_time = {"am": "8 AM", "pm": "4 PM", "night": "9 PM"}[slot]
@@ -171,7 +174,7 @@ def build(slot):
     hold = [h for h in CONFIG.get("holdings", []) if any(h.lower() in (s["cap"] + s["headline"]).lower() for s in d["stories"])]
 
     def make_desc(n_src, links_in_credits):
-        out = [d.get("description_intro", ""), "⏱️ Today's market news in under 90 seconds, ✅ every fact checked across 2+ news outlets.", "",
+        out = [d.get("description_intro", ""), "⏱️ Today's market news in under 60 seconds, ✅ every fact checked across 2+ news outlets.", "",
                f"📰 Today's stories ({now:%d %b %Y}):"]
         out += [f"{s['summary']['emoji']} {s['summary']['line']}" for s in d["stories"]]
         out += ["", "🔗 Sources:"]

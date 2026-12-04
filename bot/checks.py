@@ -50,6 +50,35 @@ def grams(t, n=8, names=frozenset()):
 
 SCENE_TYPES = {"flow", "compare", "bignum", "icons", "clip"}
 
+# words too common to tell two stories apart
+COMMON = {"india", "indian", "market", "markets", "stock", "stocks", "share", "shares", "news", "today", "deal", "plan",
+          "new", "big", "the", "and", "for", "with", "sensex", "nifty", "ipo", "rbi", "sebi", "bank", "govt", "us", "usa"}
+
+
+def story_words(s):
+    """The names that identify a story, from its tag and headline (e.g. 'TATA STEEL × APL' -> tata, steel, apl)."""
+    return {w for w in re.findall(r"[a-z0-9]+", (s.get("tag", "") + " " + s.get("headline", "")).lower())
+            if len(w) > 2 and not w.isdigit() and w not in COMMON}
+
+
+def other_story_words(d):
+    """Words that name the 2nd/3rd stories but not the lead one: a title must not contain them."""
+    st = d.get("stories") or []
+    if not st:
+        return set()
+    lead = story_words(st[0])
+    names = lambda s: {w for w in re.findall(r"[a-z0-9]+", s.get("tag", "").lower()) if len(w) > 2 and not w.isdigit() and w not in COMMON}
+    return {w for s in st[1:] for w in names(s)} - lead       # tags only: they are names, headlines have ordinary words
+
+
+def same_story(story, title):
+    """True when most of the story's name words are in an earlier upload's title."""
+    tag_w = {w for w in re.findall(r"[a-z0-9]+", story.get("tag", "").lower()) if len(w) > 2 and w not in COMMON}
+    if not tag_w:
+        return False
+    tw = set(re.findall(r"[a-z0-9]+", title.lower()))
+    return len(tag_w & tw) / len(tag_w) >= 0.6
+
 
 def scene_text(sc):
     sc = sc or {}
@@ -111,8 +140,8 @@ def main():
     # 1. format
     clips = {p.stem for p in (MEDIA / "videos").glob("*.mp4")} | {p.stem for p in (MEDIA / "images").glob("*.jpg")}
     icons = {p.stem for p in (MEDIA / "icons").glob("*.png")}
-    if not 3 <= len(d.get("stories", [])) <= 6:
-        block.append(f"Need 3-6 stories, got {len(d.get('stories', []))}.")
+    if not 2 <= len(d.get("stories", [])) <= 3:
+        block.append(f"Need 2-3 stories (a ~45 s Short), got {len(d.get('stories', []))}.")
     hk = d.get("hook") or {}
     hs = hk.get("scene") or {}
     if hs.get("type") != "hook" or not hs.get("value") or len(hk.get("head") or []) != 2:
@@ -131,15 +160,46 @@ def main():
             block.append(f"[recap] unknown icon {it.get('icon')!r}.")
         if len(it.get("text", "")) > 48:
             warn.append(f"[recap] row is long ({len(it.get('text', ''))} chars): {it.get('text')!r}")
+    # the closing question (4 Dec 2026): short, a real question, asks for a comment
+    ask = d.get("ask") or {}
+    if not ask.get("cap"):
+        block.append("ask: missing - end with ONE short Hinglish question about the lead story + 'Comment mein batao!'.")
+    else:
+        if "?" not in ask["cap"]:
+            block.append(f"ask: must be a question: {ask['cap']!r}")
+        if len(ask["cap"]) > 90:
+            warn.append(f"ask: long ({len(ask['cap'])} chars) - keep it under ~70.")
+        if not re.search(r"comment", ask["cap"], re.I):
+            warn.append("ask: should end with 'Comment mein batao!'")
+    if "?" not in d.get("pinned_comment", ""):
+        block.append("pinned_comment must be a question to viewers (the same one as `ask`).")
+    for t in d.get("titles", []):
+        for w in other_story_words(d):
+            if re.search(r"\b" + re.escape(w) + r"\b", t, re.I):
+                block.append(f"[title] {t!r} names another story ({w!r}) - titles are about the lead story only.")
+                break
+    # repeats (4 Dec 2026): the same story led ~8 Shorts in 9 days and views fell
+    recent = [r["title"] for r in res.get("recent", [])]
+    if d.get("stories") and recent:
+        lead = d["stories"][0]
+        led = [t for t in recent[:3] if same_story(lead, t)]
+        seen9 = [t for t in recent[:9] if same_story(lead, t)]
+        if len(led) >= 2:
+            block.append(f"[repeat] the lead story ({lead.get('tag')}) was in {len(led)} of the last 3 uploads: {led[0]!r} - "
+                         f"lead with a different story, or put a clearly NEW fact in the hook and title.")
+        elif len(seen9) >= 2:
+            warn.append(f"[repeat] the lead story ({lead.get('tag')}) was in {len(seen9)} of the last 9 uploads - is there something new?")
     # the spoken `voice` text (since 1 Dec 2026): same sentences and numbers as the caption, Hindi in Devanagari
-    for label, part in [("hook", hk), ("recap", rc)] + [(s.get("id", "?"), s) for s in d.get("stories", [])]:
+    for label, part in [("hook", hk), ("recap", rc), ("ask", ask)] + [(s.get("id", "?"), s) for s in d.get("stories", [])]:
+        if label == "ask" and not ask.get("cap"):
+            continue
         for msg in voice_problems(part.get("cap", ""), part.get("voice", "")):
             block.append(f"[{label}] voice: {msg}")
     # every number in the hook and the recap must also be in the stories (those are fact-checked)
     story_text = " ".join(s["cap"] + " " + " ".join(beat_text(b) for b in s["beats"]) for s in d["stories"])
     story_nums = {n.replace(",", "") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", story_text)}
     extra = " ".join([hk.get("cap", ""), " ".join(hk.get("head") or []), scene_text(hs), hs.get("tape", ""),
-                      rc.get("cap", "")] + [it.get("text", "") for it in rc.get("items") or []])
+                      rc.get("cap", ""), ask.get("cap", "")] + [it.get("text", "") for it in rc.get("items") or []])
     for n in re.findall(r"\d[\d,]*(?:\.\d+)?", extra):
         if n.replace(",", "") not in story_nums:
             block.append(f"[hook/recap] number {n} is not in any story — use the same figures as the stories.")
@@ -210,7 +270,7 @@ def main():
 
     # 3. own words
     texts = [("hook", d["hook"]["cap"])] + [(s["id"], s["cap"]) for s in d["stories"]] + \
-            [("recap", (d.get("recap") or {}).get("cap", ""))] + \
+            [("recap", (d.get("recap") or {}).get("cap", "")), ("ask", (d.get("ask") or {}).get("cap", ""))] + \
             [("recap row", it.get("text", "")) for it in (d.get("recap") or {}).get("items") or []] + \
             [("hook headline", " ".join(d["hook"].get("head") or []) + " . " + scene_text(d["hook"].get("scene")))] + \
             [(s["id"] + " headline", " ".join(b.get("head", []))) for s in d["stories"] for b in s["beats"]] + \
@@ -248,18 +308,19 @@ def main():
         if m:
             block.append(f"[{where}] spells a number in words (“{m.group(0)}”) — write digits (e.g. 5 lakh, 3 mahine).")
 
-    # 5. length - estimated from what is actually spoken (numbers expanded), ~90 s target since 1 Dec 2026.
-    # Shyam at speed 1.12 says ~15.5 characters a second; + ~115 chars for the quote and disclaimer, + ~4.5 s of gaps.
+    # 5. length - estimated from what is actually spoken (numbers expanded), ~45 s target since 4 Dec 2026
+    # (was ~90 s). Shyam at speed 1.12 says ~15.5 characters a second; + ~115 chars for the quote and disclaimer,
+    # + ~4.5 s of gaps.
     from hindi_numbers import speak_numbers
-    parts = [hk, rc] + d.get("stories", [])
+    parts = [hk, rc, ask] + d.get("stories", [])
     spoken_chars = sum(len(speak_numbers(p.get("voice") or p.get("cap", ""), lang="hi")) for p in parts) + 115
     est = spoken_chars / 15.5 + 4.5
-    if est > 100:
-        block.append(f"Too long: about {est:.0f} s ({spoken_chars} spoken characters). Aim for ~90 s - cut each story to "
-                     f"2-4 short sentences (all story voice texts together 650-850 characters).")
-    elif est > 93:
-        warn.append(f"A bit long: about {est:.0f} s - aim for ~90 s.")
-    elif est < 60:
+    if est > 56:
+        block.append(f"Too long: about {est:.0f} s ({spoken_chars} spoken characters). Aim for ~45 s - 2 stories, "
+                     f"2-3 short sentences each (all story voice texts together 280-420 characters).")
+    elif est > 52:
+        warn.append(f"A bit long: about {est:.0f} s - aim for ~45 s.")
+    elif est < 30:
         block.append(f"Too short: about {est:.0f} s ({spoken_chars} spoken characters).")
     notes.append(f"Estimated length: about {est:.0f} s")
 
