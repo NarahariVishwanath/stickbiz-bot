@@ -1,6 +1,6 @@
 """Step 1 of a slot: pull the latest news and pack the full article texts for the script writer.
 
-    python bot/research.py <slot>          # slot = am | ipo | pm | night
+    python bot/research.py <slot>          # slot = am | ipo | pm | commodity | night
 
 Runs Trend Scout (feeds + verification) and the Story Builder, then opens up to 6 articles per
 candidate story so the writer (Claude) can check every fact against 2+ different publishers.
@@ -23,6 +23,7 @@ SLOT_FOCUS = {
     "ipo": "IPO & market calendar (12:30 PM IST): ONLY the planned stories below (IPO opens / allotment / listing / after listing, market holiday tomorrow, F&O list changes). Lead with P1; the 2nd story is the next planned one, else the day's biggest IPO or primary-market news from the candidates.",
     "am": "Morning (8 AM IST): overnight US/global markets and their effect on India, India pre-market news, results and policy news from the evening/night.",
     "pm": "Afternoon (4 PM IST): today's Sensex/Nifty close (always lead with it), sector moves, rupee, the day's biggest India company and policy news.",
+    "commodity": "Commodities (5:30 PM IST): the day's biggest commodity moves in India (MCX: gold, silver, crude oil, natural gas, base metals; agri if big) - which moved most, by how much in ₹, WHY (dollar, Fed, OPEC, supply, demand, duties - as the articles say) and any other big commodity news. No stock-market stories.",
     "night": "Night (9 PM IST): evening wrap - policy, regulator (SEBI/RBI), corporate deals, results after hours, and any big global news of the day.",
 }
 
@@ -80,6 +81,8 @@ def main(slot):
             print("Nothing planned today (no IPO stage, holiday or F&O change with 2+ publishers) - no IPO Short.")
             print("\n".join(plan_log))
             return
+    if slot == "commodity":
+        return commodity_pack(slot, recent, t0)
     print(f"[{t0:%H:%M} IST] Trend Scout...", flush=True)
     sys.argv = ["trend_scout.py"]
     trend_scout.main()
@@ -153,6 +156,37 @@ def main(slot):
     (RUN / "research.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     (RUN / "research.md").write_text("\n".join(md), encoding="utf-8")
     print(f"{len(cands)} candidates, {sum(len(v) for v in arts.values())} articles opened "
+          f"in {(dt.datetime.now(IST) - t0).seconds}s", flush=True)
+
+
+def commodity_pack(slot, recent, t0):
+    """The 5:30 PM commodity Short: movers (global benchmark + Indian coverage) and their articles, from commodities.py."""
+    import commodities
+    if dt.datetime.now(IST).weekday() >= 5:      # MCX is shut on Saturday and Sunday: no moves to report
+        (RUN / "nothing_planned.txt").write_text("weekend - MCX closed, no commodity Short", encoding="utf-8")
+        print("Weekend: MCX is closed - no commodity Short today.")
+        return
+    try:
+        cands, mv, log = commodities.find()
+    except Exception as e:
+        print("commodity research failed:", e, flush=True)
+        cands, mv, log = [], [], [f"commodity tracker failed: {e}"]
+    out = {"slot": slot, "focus": SLOT_FOCUS[slot], "generated_ist": dt.datetime.now(IST).isoformat(timespec="minutes"),
+           "recent": recent, "planned": [], "movers": mv, "competitor_titles": [], "stories": []}
+    md = [f"# Research pack — {slot.upper()} slot — {dt.datetime.now(IST):%d %b %Y %H:%M} IST", "", f"Slot focus: {SLOT_FOCUS[slot]}", ""]
+    if recent:
+        md += ["## Our last uploads (newest first) — do NOT lead with these stories again unless there is a NEW fact", ""]
+        md += [f"- {r['published'].replace('T', ' ')} UTC — {r['title']}" for r in recent] + [""]
+    md += commodities.pack_md(mv, log)
+    for c in cands:
+        out["stories"].append({k: v for k, v in c.items() if k != "mover"})
+        md += [f"## Candidate {c['n']} — {c['segment']} — {c['headline']} — {len(c['publishers'])} publishers opened",
+               f"Brief: {c['brief']}", ""]
+        for x in c["articles"]:
+            md += [f"### [{x['publisher']}] {x['title']}", f"Link: {x['link']}", "", x["text"][:5000], ""]
+    (RUN / "research.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    (RUN / "research.md").write_text("\n".join(md), encoding="utf-8")
+    print(f"{len(cands)} commodity candidates, {sum(len(c['articles']) for c in cands)} articles opened "
           f"in {(dt.datetime.now(IST) - t0).seconds}s", flush=True)
 
 

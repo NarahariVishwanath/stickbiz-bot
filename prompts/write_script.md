@@ -68,6 +68,22 @@ a new number). In that case the hook, the title and the first sentence must say 
 These Shorts are the day's NEWS: markets, economy, RBI/SEBI/government, companies, global. **At most ONE story may be
 about an IPO** (owner, 4 Dec 2026: a 9 PM Short with two IPO stories had "no news"). IPO stages have their own Short.
 
+## Commodity Short (5:30 PM, slot `commodity`) — since 4 Dec 2026
+Only commodities: MCX gold, silver, crude oil, natural gas, base metals (copper, aluminium, zinc), and agri (NCDEX)
+when it is big. No stock-market stories. The pack starts with a "Commodity movers" table (global benchmarks + how many
+Indian publishers cover each) and candidates `C1`, `C2`… with their articles.
+- **Lead with the commodity that moved most in India today** (the MCX move the articles report). Gold and silver often
+  move together: one story about both is fine. Then 1–2 more: the next mover or other commodity news (OPEC, import
+  duty, government rules, MCX/NCDEX changes).
+- For each mover say **how much** (₹ per 10 g / per kg / per barrel, or %) and **why**, exactly the reason the
+  articles give (dollar, US Fed / jobs data, OPEC, supply, demand, war, duty). Explain a term once (MCX = India's
+  commodity exchange; "futures" = a contract to buy or sell later at today's price).
+- The movers table is a TRIGGER only: global prices are in dollars and in another time zone. Every price, % move and
+  reason you say must be in 2+ publishers' texts. Prefer the MCX figure in ₹ over the global one.
+- Never advise: no "buy gold now", "good time to invest", price targets or "will rise/fall" (SEBI). Report only.
+- Titles: about the lead commodity with the searched words, e.g. "Gold Price Today: MCX Gold Falls ₹3,500 📉",
+  "Crude Oil Price Today: Brent Drops 5% 🛢️". `ask` e.g. "Gold ke daam girne se aap par kya asar padega? Comment mein batao!"
+
 ## Planned stories (IPO stages, market holiday, F&O list) — the 12:30 PM "ipo" Short, since 4 Dec 2026
 Only the `ipo` slot gets **⭐ PLANNED stories** at the top of the research pack (candidates `P1`, `P2`… with their own
 articles). These answer what people search for: "<IPO> allotment status", "stock market holiday tomorrow?", "F&O list

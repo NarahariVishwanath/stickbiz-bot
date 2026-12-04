@@ -4,6 +4,7 @@
   "am":    {"post": "08:00", "news_cutoff": "07:20"},
   "ipo":   {"post": "12:30", "news_cutoff": "11:50", "_note": "4 Dec 2026: IPO & market-calendar Short - planned stories only; no Short on days with nothing planned"},
   "pm":    {"post": "16:00", "news_cutoff": "15:40"},
+  "commodity": {"post": "17:30", "news_cutoff": "16:50", "_note": "4 Dec 2026: commodity Short - biggest MCX movers, the reason, other commodity news"},
   "night": {"post": "21:00", "news_cutoff": "20:20"}
  },
  "max_late_minutes": 30,

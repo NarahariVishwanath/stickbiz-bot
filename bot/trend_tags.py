@@ -26,6 +26,8 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; StickBizBot/1.0)"}
 TRENDS_RSS = "https://trends.google.com/trending/rss?geo=IN"
 NEWS_RSS = "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en"
 CORE = ["StockMarket", "Nifty", "Sensex", "MarketNews", "Shorts", "StickBizBrief"]
+CORE_COMMODITY = ["Commodities", "MCX", "GoldPrice", "CrudeOil", "Shorts", "StickBizBrief"]   # 5:30 PM commodity Short
+SLOT = ""               # set by apply() from run/kit.json
 FINANCE = {"sensex", "nifty", "stock", "stocks", "share", "shares", "market", "markets", "ipo", "rbi", "sebi", "gst", "rupee",
            "gold", "silver", "crude", "oil", "bank", "banks", "banking", "budget", "tax", "income", "inflation", "repo",
            "mutual", "fund", "funds", "sip", "dividend", "bonus", "split", "results", "earnings", "profit", "fii", "dii",
@@ -223,7 +225,8 @@ def hashtags(tags, why, n_story=3):
     ok = [t for t in tags if t != "stickbiz brief" and len(ht(t)) <= 24]
     story = ([t for t in ok if not generic(t)] + [t for t in ok if generic(t)])[:n_story]
     out = []
-    for h in [ht(t) for t in story] + ["#" + c for c in CORE]:
+    core = CORE_COMMODITY if SLOT == "commodity" else CORE
+    for h in [ht(t) for t in story] + ["#" + c for c in core]:
         if h.lower() not in [x.lower() for x in out]:
             out.append(h)
     return out[:10]
@@ -233,6 +236,8 @@ def hashtags(tags, why, n_story=3):
 def apply(src=None, errors=None):
     kit_p = RUN / "kit.json"
     kit = json.loads(kit_p.read_text(encoding="utf-8"))
+    global SLOT
+    SLOT = kit.get("slot", "")
     base = kit.get("tags_written") or kit["tags"]                  # always start from Claude's original tags
     kit["tags_written"] = base
     if src is None:

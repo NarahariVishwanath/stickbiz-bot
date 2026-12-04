@@ -50,6 +50,21 @@ presence lift, light compression) and music that steps further back under speech
   uploads and warns when it was in 2 of the last 9 (a story is matched by its `tag` names). If the feed is down, the
   slot still runs without this check.
 
+### Commodity Short, 5:30 PM (slot `commodity`, 4 Dec 2026)
+Owner's request: "commodity markets, most moved, reason and any news regarding it". `bot/commodities.py` builds the
+research pack instead of Trend Scout:
+- **Movers:** free Yahoo Finance chart data for the global benchmarks (gold, silver, WTI and Brent crude, natural gas,
+  copper, aluminium) + the rupee, and how many Indian publishers cover each in the last 30 h (Bing News RSS).
+  Rank = global % move + 0.5 × publishers (max 8). (The first dry run showed why: at night global gold was +0.2% while
+  Indian outlets led with "MCX gold down ₹3,500, silver crashes 5.6%".) The table is a trigger only.
+- **Candidates:** the top 3 commodities (one oil story at most) with up to 5 publishers' full articles each, plus a
+  "other commodity news" candidate (OPEC, duties, MCX/NCDEX, agri, metals).
+- **Writer rules** (`prompts/write_script.md`, "Commodity Short"): lead with the biggest move in India, say how much in ₹
+  and why exactly as the articles say, no stock stories, never advice or predictions. Same length, 2-publisher,
+  SEBI and voice checks as every Short. Hashtags: #Commodities #MCX #GoldPrice #CrudeOil #Shorts #StickBizBrief.
+- **Mon–Fri only:** on Saturday and Sunday (MCX closed) the run stops quietly, like the 12:30 Short with nothing planned.
+- Try it: `python bot/commodities.py` prints today's movers and candidates.
+
 ### Planned Shorts: IPO stages, market holidays, F&O list (4 Dec 2026)
 The audit's best organic Short answered a searched question ("market closed tomorrow?": 1,536 views, 22 subscribers),
 the F&O list changes Short was watched 74% of the way, and the closest competitor gets most views from one Short per
@@ -138,7 +153,7 @@ cron-job.org and the reply workflows start them by file name.
 
 | Actions name | File | Starts | What it does → next |
 |---|---|---|---|
-| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 10:55 (IPO Short) / 15:15 / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
+| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 10:55 (IPO) / 15:15 / 16:25 (commodity) / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
 | 2 · Daily Short — your reply | `review.yml` | your comment on a review issue | OK → **3** · SKIP · STOP · changes (Claude revises) |
 | 3 · Daily Short — make video & post | `produce.yml` | **2** after your OK | Voice, render on 4 machines, preview, post at slot time → result on the issue |
 | 4 · Competitor dashboard (nightly) | `competitors.yml` | daily 23:00 IST | Public YouTube stats of `data/competitors.json` channels → `stats` branch page + phone alert (see below) |
@@ -209,9 +224,9 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
 3. **YouTube audit** — until Google audits your API project, API uploads stay **private**. Request the audit:
    https://support.google.com/youtube/contact/yt_api_form . Until then, switch each Short to public in Studio.
 4. **Alarm clock (required)** — GitHub's own schedules start hours late (often 3–8 h), so each slot is started by
-   **cron-job.org** (time zone Asia/Kolkata): 4 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
+   **cron-job.org** (time zone Asia/Kolkata): 5 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
    with header `Authorization: Bearer <fine-grained token with Actions: read and write>` and body
-   `{"ref":"main","inputs":{"slot":"am"}}` (`ipo`, `pm`, `night`) at **06:45, 10:55, 15:15 and 19:45** — use 24-hour times
+   `{"ref":"main","inputs":{"slot":"am"}}` (`ipo`, `pm`, `commodity`, `night`) at **06:45, 10:55, 15:15, 16:25 and 19:45** — use 24-hour times
    (15:15, not 3:15). A second job per slot ~10 minutes later is a safe backup: a slot that is already written stops
    itself. The GitHub schedules in `slot.yml` stay as a last-resort backup.
 5. **Test** — Actions → "1 · Daily Short — write script" → Run workflow → slot `night`, tick "Start now".
