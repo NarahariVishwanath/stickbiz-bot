@@ -148,7 +148,8 @@ channels, with their titles, opening lines and tags. They are YouTube data, not 
 - This applies to EVERYTHING on screen too: headlines, notes, chips and scene values.
 - India first: Indian market/close, policy, regulators, big Indian companies. Then at most 1–2 global stories
   that matter to Indian viewers.
-- Follow the slot focus line at the top of the research pack (e.g. the 4 PM slot always covers the Sensex/Nifty close).
+- Follow the slot focus line at the top of the research pack (e.g. the 4 PM slot covers the Sensex/Nifty close on trading days; on weekends and market holidays the focus line
+  says the market is closed - then never report a Sensex/Nifty move for that day).
   The close does not have to be first: order by hype, unless the close itself is the biggest story.
 - Skip celebrity, games, gadgets and anything without a money/markets angle.
 

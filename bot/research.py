@@ -128,10 +128,16 @@ def main(slot):
         comp = None
     if comp:
         (RUN / "competitors.json").write_text(json.dumps(comp, ensure_ascii=False, indent=1), encoding="utf-8")
-    out = {"slot": slot, "focus": SLOT_FOCUS[slot], "generated_ist": dt.datetime.now(IST).isoformat(timespec="minutes"),
+    focus = SLOT_FOCUS[slot]
+    if dt.datetime.now(IST).weekday() >= 5 and slot in ("am", "pm"):
+        # 5 Dec 2026 flow test: on Saturday/Sunday there is no Sensex/Nifty close or pre-market to lead with
+        focus += (" WEEKEND: the Indian stock market is closed today - do NOT report a Sensex/Nifty move or close for "
+                  "today; lead with the day's biggest India business/economy/policy news, or the week's market wrap if "
+                  "2+ publishers have one.")
+    out = {"slot": slot, "focus": focus, "generated_ist": dt.datetime.now(IST).isoformat(timespec="minutes"),
            "recent": recent, "planned": [{k: v for k, v in p.items() if k != "articles"} for p in plans],
            "competitor_titles": (comp or {}).get("all_titles", []), "stories": []}
-    md = [f"# Research pack — {slot.upper()} slot — {dt.datetime.now(IST):%d %b %Y %H:%M} IST", "", f"Slot focus: {SLOT_FOCUS[slot]}", ""]
+    md = [f"# Research pack — {slot.upper()} slot — {dt.datetime.now(IST):%d %b %Y %H:%M} IST", "", f"Slot focus: {focus}", ""]
     if recent:
         md += ["## Our last uploads (newest first) — do NOT lead with these stories again unless there is a NEW fact", ""]
         md += [f"- {r['published'].replace('T', ' ')} UTC — {r['title']}" for r in recent] + [""]
