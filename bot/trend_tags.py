@@ -7,7 +7,8 @@ Sources (free, no new keys):
   - YouTube most popular News videos in India (Data API)        -> what is most watched (only when YT_* secrets exist)
 How tags are picked:
   - every tag Claude wrote for the script gets a "hype score" = how often the hot lists mention it; sorted by it;
-  - hot terms are ADDED only when they share a name/topic word with our headlines, story tags or on-screen heads.
+  - hot terms are ADDED (at most 3, after the story tags) only when at least 60% of their name/topic words appear in
+    our headlines, story tags or on-screen heads (4 Dec: one shared word let unrelated trends in).
     Unrelated trends (cricket, films...) are never added: misleading tags break YouTube's spam policy.
   - hashtags: the 3 hottest story terms first (YouTube shows the first 3 above the title), then the core channel tags.
 Writes run/trends.json (what was found and why each tag was picked) and updates run/kit.json + run/description.txt.
@@ -122,6 +123,17 @@ def story_context():
     return " ".join(parts)
 
 
+MATCH_SHARE = 0.6       # a hot term is about our story only if >= 60% of its key words appear in the story
+MAX_ADDED = 3           # at most this many hot terms, placed AFTER the story's own tags
+
+
+def about_story(term, ctx_w):
+    """4 Dec fix: one shared word was enough before, so 'how china became superpower', 'skylab falls on australia' and
+    'rice price hike control telugu' got onto market Shorts. Now most of the term must be about our stories."""
+    tw = key_words(term)
+    return bool(tw) and len(tw & ctx_w) / len(tw) >= MATCH_SHARE
+
+
 def rank(base_tags, ctx, src):
     ctx_w = key_words(ctx)
     hot_text = " ".join([t["term"] + " " + " ".join(t["news"]) for t in src["trends"]] + src["news"] +
@@ -139,15 +151,13 @@ def rank(base_tags, ctx, src):
         why[t] = f"story tag, hype {hype(t):.1f}"
     added = []
     for tr in sorted(src["trends"], key=lambda x: -x["traffic"]):    # searched right now, and about our stories / markets
-        tw = key_words(tr["term"])
-        if tw and tw & ctx_w and tr["term"].lower() not in [a.lower() for a in added + scored]:
+        if about_story(tr["term"], ctx_w) and tr["term"].lower() not in [a.lower() for a in added + scored]:
             added.append(tr["term"].lower())
             why[tr["term"].lower()] = f"Google Trends India ({tr['traffic']:,}+ searches)"
     pop = {}
     for v in src["youtube"]:                                       # most-watched news videos: their tags that match our stories
         for tg in v["tags"]:
-            tw = key_words(tg)
-            if tw and tw & ctx_w and len(tg) <= 30:
+            if about_story(tg, ctx_w) and len(tg) <= 30:
                 pop[tg.lower()] = pop.get(tg.lower(), 0) + v["views"]
     for tg, views in sorted(pop.items(), key=lambda x: -x[1])[:5]:
         if tg not in [a.lower() for a in added + scored]:
@@ -155,7 +165,7 @@ def rank(base_tags, ctx, src):
             why[tg] = f"tag on most-watched YouTube news ({views:,} views)"
     tail = [t for t in scored if t.lower() == "stickbiz brief"]
     body = [t for t in scored if t.lower() != "stickbiz brief"]
-    tags = added[:6] + body + (tail or ["stickbiz brief"])
+    tags = body + added[:MAX_ADDED] + (tail or ["stickbiz brief"])    # story tags lead; hot terms only top them up
     seen, out = set(), []
     for t in tags:
         k = t.lower().strip()

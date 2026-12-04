@@ -25,7 +25,7 @@ it reads each part's `voice` text (Hindi in Devanagari, names/terms in English);
 - Fonts (OFL): Anton, Poppins, Great Vibes, Space Mono, Bebas Neue. Sprites: Fluent Emoji 3D (MIT), Quaternius
   "Animated Human" (CC0) run/idle/fall frames in media/toons/runner3d.
 - Tags/hashtags: bot/trend_tags.py ranks the script's tags by today's Google Trends India, the most-covered business
-  headlines and YouTube's most-watched Indian news (only related terms are added); first 3 hashtags = hottest story tags.
+  headlines and YouTube's most-watched Indian news (a term is added only if 60%+ of its words are in our stories; max 3, after the story tags); first 3 hashtags = hottest story tags.
 
 ---
 Previous look (explainer v6, until 30 Nov 2026):

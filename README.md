@@ -62,8 +62,10 @@ Preview any look on a finished run: `cd bot && STICKBIZ_OUT=../run STICKBIZ_SCRI
 `bot/trend_tags.py` re-ranks the tags Claude wrote by what is hot **right now**: Google Trends India, the most-covered
 business headlines (Google News; ET Markets + Mint feeds if it refuses) and YouTube's most-watched Indian news
 (publish step only, it needs the YouTube login). It runs when the script is built (your review shows a `TRENDING:` line
-with the reason for each tag) and again just before upload. Trending terms are added only when they share a name or
-topic with the day's stories — unrelated trends are never used (misleading tags break YouTube's spam policy). The first
+with the reason for each tag) and again just before upload. A trending term is added only when at least 60% of its
+name/topic words appear in the day's stories, at most 3 of them, placed after Claude's own story tags. (Until 4 Dec one
+shared word was enough, which let tags like "how china became superpower" onto market Shorts; misleading tags break
+YouTube's spam policy.) The first
 3 hashtags (shown above the title) are the hottest story tags, then the fixed core set
 `#StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief`. If a source is down, the post still goes out.
 
