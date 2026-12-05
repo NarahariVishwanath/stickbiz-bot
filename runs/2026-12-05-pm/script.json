@@ -1,0 +1,306 @@
+{
+ "title": "US Stock Market 23-Hour Trading: India Timings 🌍 | StickBiz Brief | 05 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"
+ },
+ "date_label": "05 DEC 2026 · 4 PM",
+ "ticker": [
+  "Five US exchanges go 23 hours a day from 6 December",
+  "SEBI's new F&O settlement rules start 7 December"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Early to bed and early to rise makes a man healthy, wealthy and wise.",
+  "by": "Benjamin Franklin",
+  "hi": "जल्दी सोना और जल्दी उठना, इंसान को सेहतमंद, अमीर और समझदार बनाता है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "US markets go 23 hours",
+   "broll": "hook",
+   "cap": "Wall Street ab 23 ghante khulega, aur India mein subah 7:30 se! Kya badal jayega?",
+   "tts": "Wall Street अब तेईस घंटे खुलेगा, और India में सुबह सात: तीस से! क्या बदल जाएगा?",
+   "beats": [
+    {
+     "head": [
+      "23-HOUR",
+      "WALL STREET?"
+     ],
+     "kicker": "Big change this weekend",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "23 HRS",
+      "icon": "stopwatch",
+      "tone": "neutral",
+      "label": "US STOCKS NON-STOP",
+      "tape": "BIG STORY · WALL STREET 23/5"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "wallstreet",
+   "tag": "WALL STREET 23/5",
+   "headline": "US markets go 23 hours",
+   "broll": "stocks",
+   "cap": "Nasdaq samet 5 US exchanges 6 December se 23 ghante, hafte mein 5 din trading karengi. India mein pehla session subah 7:30 am IST par shuru hoga. Lekin overnight session mein liquidity kam ho sakti hai, isliye risk zyada hai.",
+   "tts": "Nasdaq समेत पाँच US exchanges छह December से तेईस घंटे, हफ़्ते में पाँच दिन trading करेंगी। India में पहला session सुबह सात: तीस am IST पर शुरू होगा। लेकिन overnight session में liquidity कम हो सकती है, इसलिए risk ज़्यादा है।",
+   "beats": [
+    {
+     "head": [
+      "US STOCKS",
+      "23 HOURS A DAY"
+     ],
+     "kicker": "From 6 December",
+     "tone": "neutral",
+     "note": "Five US exchanges, including *Nasdaq*, move to *23 hours a day*, five days a week.",
+     "scene": {
+      "type": "bignum",
+      "icon": "stopwatch",
+      "value": "23/5",
+      "tone": "neutral",
+      "label": "HOURS × DAYS"
+     }
+    },
+    {
+     "head": [
+      "INDIA'S DAY",
+      "WINDOW"
+     ],
+     "kicker": "Indian viewers",
+     "tone": "up",
+     "note": "The first overnight session opens at *7:30 am IST*, so Indians can trade in *daytime hours.*",
+     "scene": {
+      "type": "clip",
+      "image": "nasdaq",
+      "label": "NASDAQ · 7:30 AM IST",
+      "credit": "Photo: Luca Marfè at Italia all'ONU · CC BY 2.0"
+     },
+     "at": "India mein pehla"
+    },
+    {
+     "head": [
+      "THIN TRADING",
+      "MORE RISK"
+     ],
+     "kicker": "The catch",
+     "tone": "down",
+     "note": "Fewer buyers and sellers at night means *low liquidity* and *sharper price swings.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "down_arrow",
+        "label": "LESS LIQUIDITY"
+       },
+       {
+        "icon": "warning",
+        "label": "MORE RISK"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Lekin overnight session"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Wall Street's 23-hour trading shift: What it means for investors and the risks ahead",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/slideshow/136471294.cms"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "Wall Street's big change from Dec 6! How will 23/5 trading work for 5 US exchanges?",
+     "link": "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html"
+    },
+    {
+     "publisher": "BBC Business",
+     "title": "Wall Street to launch all-night share trading",
+     "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "bg": {
+    "image": "nasdaq",
+    "credit": "Photo: Luca Marfè at Italia all'ONU · CC BY 2.0"
+   }
+  },
+  {
+   "id": "sebicas",
+   "tag": "SEBI F&O RULES",
+   "headline": "New F&O settlement rule",
+   "broll": "stocks",
+   "cap": "SEBI ke naye F&O rules 7 December se lagu honge. Expiring contracts ab closing auction ki jagah 3 pm se 3:30 pm ke VWAP par settle honge. Expiring index contracts ki trading 3:30 pm par band ho jayegi.",
+   "tts": "SEBI के नए F&O rules सात December से लागू होंगे। Expiring contracts अब closing auction की जगह तीन pm से तीन: तीस pm के VWAP पर settle होंगे। Expiring index contracts की trading तीन: तीस pm पर बंद हो जाएगी।",
+   "beats": [
+    {
+     "head": [
+      "NEW F&O",
+      "RULES"
+     ],
+     "kicker": "From 7 December",
+     "tone": "neutral",
+     "note": "SEBI's revised *closing auction* framework changes how *expiring F&O contracts* are settled.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "SEBI"
+       },
+       {
+        "icon": "calendar",
+        "label": "7 DECEMBER"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "SETTLEMENT",
+      "VIA VWAP"
+     ],
+     "kicker": "What changes",
+     "tone": "neutral",
+     "note": "*VWAP* is an average price weighted by volume, so one *sharp auction move* matters less.",
+     "scene": {
+      "type": "compare",
+      "icon": "balance_scale",
+      "left": {
+       "label": "BEFORE",
+       "value": "AUCTION",
+       "tone": "down"
+      },
+      "right": {
+       "label": "NOW",
+       "value": "3-3:30 VWAP",
+       "tone": "up"
+      }
+     },
+     "at": "Expiring contracts ab"
+    },
+    {
+     "head": [
+      "INDEX F&O",
+      "STOPS 3:30 PM"
+     ],
+     "kicker": "Expiry day",
+     "tone": "down",
+     "note": "Expiring index contracts stop at *3:30 pm*, so traders must *close or adjust* earlier.",
+     "scene": {
+      "type": "bignum",
+      "icon": "hourglass_done",
+      "value": "3:30 PM",
+      "tone": "down",
+      "label": "EXPIRING INDEX CUT-OFF"
+     },
+     "at": "Expiring index contracts"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Sebi's new CAS rules kick in December 7: Here's what F&O traders should know",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "SEBI shares details of revised market framework: CAS, F&O trading hours, expiry-day settlement",
+     "link": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html"
+    }
+   ],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. जल्दी सोना और जल्दी उठना, इंसान को सेहतमंद, अमीर और समझदार बनाता है। बेंजामिन फ्रैंकलिन.",
+   "tts": "आज का Thought of the Day. जल्दी सोना और जल्दी उठना, इंसान को सेहतमंद, अमीर और समझदार बनाता है। बेंजामिन फ्रैंकलिन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Wall Street ab 23 ghante trading. SEBI ke F&O rules 7 December se. Yeh sirf information ke liye hai, investment advice nahi. Kya aap US stocks ki overnight trading ke baare mein jaante the? Comment mein batao!",
+   "tts": "Quick recap. Wall Street अब तेईस घंटे trading. SEBI के F&O rules सात December से. यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आप US stocks की overnight trading के बारे में जानते थे? Comment में बताओ!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "stopwatch",
+        "text": "US stocks trade 23 hours, 5 days a week"
+       },
+       {
+        "icon": "classical_building",
+        "text": "SEBI's new F&O settlement from 7 Dec"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Did you know US stocks will now trade 23 hours a day? Tell us in the comments! 🌍"
+}

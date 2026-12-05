@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "rockstar games gta vi",
+  "ಶ್ರೇಯಸ್ ಐಯ್ಯರ್",
+  "बच्चा",
+  "కపిల్ దేవ్",
+  "devdutt padikkal gf",
+  "ಸೂರ್ಯ",
+  "బస్సు",
+  "pakistan u19 vs england u19",
+  "suriya",
+  "grand theft gta"
+ ],
+ "top_news": [
+  "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+  "Five takeaways from Jensen Huang’s closed-door House testimony",
+  "India's SpiceJet to halt scheduled flights for six days amid cash crunch",
+  "8th Pay Commission: Pensioners seek 20% interim relief and 50% DR merger before revised pension payouts in 2027",
+  "Markets end higher amid volatility; RBI rate hike, rupee volatility keep investors on edge",
+  "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts By Reuters",
+  "Gold auctions should be the last resort, no stress seen in systemic level, RBI says",
+  "Amid Intense Hearing, Trump Says Nvidia Could Collapse Without Jensen Huang",
+  "Gold Rate Today December 4: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Why There Will Never Be Another Warren Buffett"
+ ],
+ "tags": [
+  "23 hour trading",
+  "wall street 23/5 trading",
+  "stock market news today",
+  "us stock market timings india",
+  "share market news",
+  "sebi f&o rules",
+  "sebi closing auction session",
+  "nasdaq overnight trading",
+  "us stocks india time",
+  "f&o expiry rules",
+  "vwap settlement",
+  "stickbiz brief"
+ ],
+ "why": {
+  "23 hour trading": "lead story tag, hype 1.0",
+  "wall street 23/5 trading": "lead story tag, hype 0.7",
+  "stock market news today": "story tag, hype 7.5",
+  "us stock market timings india": "story tag, hype 5.3",
+  "share market news": "story tag, hype 3.5",
+  "sebi f&o rules": "story tag, hype 1.0",
+  "sebi closing auction session": "story tag, hype 1.0",
+  "nasdaq overnight trading": "story tag, hype 0.7",
+  "us stocks india time": "story tag, hype 0.5",
+  "f&o expiry rules": "story tag, hype 0.5",
+  "vwap settlement": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#23HourTrading",
+  "#WallStreet235Trading",
+  "#SebiFORules",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
