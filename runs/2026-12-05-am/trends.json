@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "प्रधानमंत्री किसान सन्मान निधी योजना",
+  "jamie raskin",
+  "संजय सिंह",
+  "অভিষেক শর্মা",
+  "சிலை",
+  "vetrimaaran",
+  "സല്മാന് ഖാന്",
+  "పొంగులేటి శ్రీనివాస రెడ్డి",
+  "स्कूटर",
+  "rti"
+ ],
+ "top_news": [
+  "Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
+  "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+  "India's SpiceJet to halt scheduled flights for six days amid cash crunch",
+  "Four changes, fewer hurdles: RBI guv Sanjay Malhotra rolls out measures to boost foreign investment in In",
+  "\"Nothing Criminal\": Trump Backs Jensen Huang, Wants Senate Hearing To End",
+  "InCred fixes IPO price band at Rs 123-130 for its Rs 1,494 Cr IPO",
+  "Nvidia CEO says he had sex with suspected Chinese spy but was 'not in love'",
+  "Tech giants sound alarm over AI threat to encryption: What you need to know",
+  "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+  "Musk's Starlink says met India security norms amid Ambani rivalry"
+ ],
+ "tags": [
+  "chip stocks",
+  "stock market news",
+  "share market news",
+  "india business news",
+  "nifty today",
+  "rbi rate hike",
+  "market wrap",
+  "openai revenue",
+  "nvidia share news",
+  "sensex today",
+  "ai stocks sell-off",
+  "stickbiz brief"
+ ],
+ "why": {
+  "chip stocks": "lead story tag, hype 0.0",
+  "stock market news": "story tag, hype 7.5",
+  "share market news": "story tag, hype 4.0",
+  "india business news": "story tag, hype 4.0",
+  "nifty today": "story tag, hype 3.0",
+  "rbi rate hike": "story tag, hype 3.0",
+  "market wrap": "story tag, hype 3.0",
+  "openai revenue": "story tag, hype 2.5",
+  "nvidia share news": "story tag, hype 2.0",
+  "sensex today": "story tag, hype 2.0",
+  "ai stocks sell-off": "story tag, hype 0.7",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#ChipStocks",
+  "#IndiaBusinessNews",
+  "#NiftyToday",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

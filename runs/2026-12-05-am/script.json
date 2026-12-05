@@ -1,0 +1,263 @@
+{
+ "title": "AI Stocks Crash: OpenAI Revenue Miss Hits Nvidia 📉 | StickBiz Brief | 05 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"
+ },
+ "date_label": "05 DEC 2026 · 8 AM",
+ "ticker": [
+  "OpenAI November revenue nearly 20% below internal target",
+  "Sensex ends Friday at 83,796.94, banks lead"
+ ],
+ "captions": false,
+ "gap": 0.35,
+ "lead_in": 0.8,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Diligence is the mother of good luck.",
+  "by": "Benjamin Franklin",
+  "hi": "मेहनत ही अच्छी किस्मत की माँ है।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "OpenAI miss rattles tech",
+   "broll": "hook",
+   "cap": "OpenAI ka revenue target se lagbhag 20% neeche, aur AI stocks mein sell-off! Ab aage kya hoga?",
+   "tts": "OpenAI का revenue target से लगभग बीस percent नीचे, और AI stocks में sell-off! अब आगे क्या होगा?",
+   "beats": [
+    {
+     "head": [
+      "AI BOOM",
+      "UNDER PRESSURE?"
+     ],
+     "kicker": "Overnight big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "20%",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "OPENAI REVENUE MISS",
+      "tape": "BIG STORY · AI SELL-OFF"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "ai_datacenter",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "aiselloff",
+   "tag": "AI STOCKS SELL-OFF",
+   "headline": "OpenAI miss rattles tech",
+   "broll": "stocks",
+   "cap": "OpenAI ka November revenue internal target se lagbhag 20% kam raha. Is se Nvidia aur AMD gire, aur Nikkei 2.7% neeche gaya.",
+   "tts": "OpenAI का November revenue internal target से लगभग बीस percent कम रहा. इससे Nvidia और AMD गिरे, और Nikkei two point seven percent नीचे गया.",
+   "beats": [
+    {
+     "head": [
+      "OPENAI MISSES",
+      "ITS TARGET"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "A report says November revenue ran *nearly 20% below* the company's own *internal outlook.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "~20%",
+      "tone": "down",
+      "label": "BELOW INTERNAL TARGET"
+     }
+    },
+    {
+     "head": [
+      "CHIP STOCKS",
+      "SLIDE"
+     ],
+     "kicker": "Market reaction",
+     "tone": "down",
+     "note": "Investors worry if huge *AI spending* will bring *enough returns*, so chip shares and Japan's Nikkei fell.",
+     "scene": {
+      "type": "clip",
+      "image": "nvidia_hq",
+      "label": "NVIDIA, AMD FALL",
+      "credit": "Photo: Coolcaesar · CC BY-SA 4.0"
+     },
+     "at": "Is se Nvidia"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Guardian Business",
+     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+     "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+    },
+    {
+     "publisher": "CNBC Technology",
+     "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+     "link": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
+    },
+    {
+     "publisher": "BBC Technology",
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "bg": {
+    "image": "nvidia_hq",
+    "credit": "Photo: Coolcaesar · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "week",
+   "tag": "INDIA WEEK WRAP",
+   "headline": "Sensex ends week higher",
+   "broll": "stocks",
+   "cap": "Friday ko Sensex 83,796.94 aur Nifty 25,698.90 par close hua. RBI ke 50 bps hike ke baad bhi banks ne market ko sahara diya.",
+   "tts": "Friday को Sensex तिरासी हज़ार सात सौ छियानवे.94 और Nifty पच्चीस हज़ार छह सौ अट्ठानवे.90 पर close हुआ. RBI के पचास bps hike के बाद भी banks ने market को सहारा दिया.",
+   "beats": [
+    {
+     "head": [
+      "SENSEX HOLDS",
+      "AFTER RBI HIKE"
+     ],
+     "kicker": "Friday close",
+     "tone": "up",
+     "note": "Indian shares *rose for the first time in four days*, even after the RBI's bigger-than-expected hike.",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "SENSEX",
+       "value": "83,796.94",
+       "tone": "up"
+      },
+      "right": {
+       "label": "NIFTY",
+       "value": "25,698.90",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "BANKS LEAD",
+      "THE RECOVERY"
+     ],
+     "kicker": "After RBI hike",
+     "tone": "up",
+     "note": "The RBI raised the repo rate by *50 bps to 6%*, and *banking stocks* led the gains.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "bank",
+       "label": "RBI"
+      },
+      "to": {
+       "icon": "chart_increasing",
+       "label": "BANK STOCKS"
+      },
+      "chip": "50 BPS"
+     },
+     "at": "RBI ke 50"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint Markets",
+     "title": "Pulse of the Street: Stocks shrug off RBI's sharp 50-bps hike, post weekly gains",
+     "link": "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Banks shrug off RBI's 50 bps hike, lead market recovery",
+     "link": "https://www.thehindubusinessline.com/markets/banks-shrug-off-rbis-50-bps-hike-lead-market-recovery/article71777103.ece"
+    }
+   ],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. मेहनत ही अच्छी किस्मत की माँ है। बेंजामिन फ्रैंकलिन.",
+   "tts": "आज का Thought of the Day. मेहनत ही अच्छी किस्मत की माँ है। बेंजामिन फ्रैंकलिन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. OpenAI ka revenue lagbhag 20% target se kam. Sensex 83,796.94 par close. Yeh sirf information ke liye hai, investment advice nahi. AI stocks ke sell-off ka kya aapke portfolio par asar dikha? Comment mein batao!",
+   "tts": "Quick recap. OpenAI का revenue लगभग बीस percent target से कम. Sensex तिरासी हज़ार सात सौ छियानवे.94 पर close. यह सिर्फ़ information के लिए है, investment advice नहीं। AI stocks के sell-off का क्या आपके portfolio पर असर दिखा? Comment में बताओ!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "text": "OpenAI revenue ~20% below target"
+       },
+       {
+        "icon": "bank",
+        "text": "Sensex ends Friday at 83,796.94"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "Did the AI stocks sell-off show up in your portfolio? Tell us in the comments 👇"
+}

@@ -1,0 +1,70 @@
+{
+  "hook": {
+    "cap": "OpenAI ka revenue target se lagbhag 20% neeche, aur AI stocks mein sell-off! Ab aage kya hoga?",
+    "voice": "OpenAI का revenue target से लगभग 20% नीचे, और AI stocks में sell-off! अब आगे क्या होगा?",
+    "head": ["AI BOOM", "UNDER PRESSURE?"],
+    "kicker": "Overnight big story",
+    "scene": {"type": "hook", "value": "20%", "icon": "chart_decreasing", "tone": "down", "label": "OPENAI REVENUE MISS", "tape": "BIG STORY · AI SELL-OFF"}
+  },
+  "stories": [
+    {
+      "id": "aiselloff",
+      "tag": "AI STOCKS SELL-OFF",
+      "headline": "OpenAI miss rattles tech",
+      "cap": "OpenAI ka November revenue internal target se lagbhag 20% kam raha. Is se Nvidia aur AMD gire, aur Nikkei 2.7% neeche gaya.",
+      "voice": "OpenAI का November revenue internal target से लगभग 20% कम रहा. इससे Nvidia और AMD गिरे, और Nikkei 2.7% नीचे गया.",
+      "beats": [
+        {"at": null, "head": ["OPENAI MISSES", "ITS TARGET"], "kicker": "Why it matters", "tone": "down",
+         "note": "A report says November revenue ran *nearly 20% below* the company's own *internal outlook.*",
+         "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "~20%", "tone": "down", "label": "BELOW INTERNAL TARGET"}},
+        {"at": "Is se Nvidia", "head": ["CHIP STOCKS", "SLIDE"], "kicker": "Market reaction", "tone": "down",
+         "note": "Investors worry if huge *AI spending* will bring *enough returns*, so chip shares and Japan's Nikkei fell.",
+         "scene": {"type": "clip", "image": "nvidia_hq", "label": "NVIDIA, AMD FALL"}}
+      ],
+      "sources": [
+        {"publisher": "Guardian Business", "title": "Fears over OpenAI missing revenue targets prompt tech sell-off", "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"},
+        {"publisher": "CNBC Technology", "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures", "link": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"},
+        {"publisher": "BBC Technology", "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns", "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"}
+      ],
+      "summary": {"emoji": "📉", "line": "OpenAI's November revenue ran nearly 20% below its internal target, hitting chip stocks and the Nikkei."}
+    },
+    {
+      "id": "week",
+      "tag": "INDIA WEEK WRAP",
+      "headline": "Sensex ends week higher",
+      "cap": "Friday ko Sensex 83,796.94 aur Nifty 25,698.90 par close hua. RBI ke 50 bps hike ke baad bhi banks ne market ko sahara diya.",
+      "voice": "Friday को Sensex 83,796.94 और Nifty 25,698.90 पर close हुआ. RBI के 50 bps hike के बाद भी banks ने market को सहारा दिया.",
+      "beats": [
+        {"at": null, "head": ["SENSEX HOLDS", "AFTER RBI HIKE"], "kicker": "Friday close", "tone": "up",
+         "note": "Indian shares *rose for the first time in four days*, even after the RBI's bigger-than-expected hike.",
+         "scene": {"type": "compare", "icon": "bar_chart", "left": {"label": "SENSEX", "value": "83,796.94", "tone": "up"}, "right": {"label": "NIFTY", "value": "25,698.90", "tone": "up"}}},
+        {"at": "RBI ke 50", "head": ["BANKS LEAD", "THE RECOVERY"], "kicker": "After RBI hike", "tone": "up",
+         "note": "The RBI raised the repo rate by *50 bps to 6%*, and *banking stocks* led the gains.",
+         "scene": {"type": "flow", "from": {"icon": "bank", "label": "RBI"}, "to": {"icon": "chart_increasing", "label": "BANK STOCKS"}, "chip": "50 BPS"}}
+      ],
+      "sources": [
+        {"publisher": "Mint Markets", "title": "Pulse of the Street: Stocks shrug off RBI's sharp 50-bps hike, post weekly gains", "link": "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Banks shrug off RBI's 50 bps hike, lead market recovery", "link": "https://www.thehindubusinessline.com/markets/banks-shrug-off-rbis-50-bps-hike-lead-market-recovery/article71777103.ece"}
+      ],
+      "summary": {"emoji": "📊", "line": "Sensex closed Friday at 83,796.94 and Nifty at 25,698.90, led by banks after the RBI's 50 bps hike."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. OpenAI ka revenue lagbhag 20% target se kam. Sensex 83,796.94 par close.",
+    "voice": "Quick recap. OpenAI का revenue लगभग 20% target से कम. Sensex 83,796.94 पर close.",
+    "items": [
+      {"icon": "chart_decreasing", "text": "OpenAI revenue ~20% below target"},
+      {"icon": "bank", "text": "Sensex ends Friday at 83,796.94"}
+    ]
+  },
+  "ask": {
+    "cap": "AI stocks ke sell-off ka kya aapke portfolio par asar dikha? Comment mein batao!",
+    "voice": "AI stocks के sell-off का क्या आपके portfolio पर असर दिखा? Comment में बताओ!"
+  },
+  "ticker": ["OpenAI November revenue nearly 20% below internal target", "Sensex ends Friday at 83,796.94, banks lead"],
+  "titles": ["AI Stocks Crash: OpenAI Revenue Miss Hits Nvidia 📉", "OpenAI Revenue Target Miss: Nvidia, AMD Fall 🤖", "Nvidia Share News: OpenAI Worry Rattles Chips 📉"],
+  "thumbnail_texts": ["AI SELL-OFF", "OPENAI MISS?", "NVIDIA FALLS"],
+  "pinned_comment": "Did the AI stocks sell-off show up in your portfolio? Tell us in the comments 👇",
+  "tags": "openai revenue,nvidia share news,ai stocks sell-off,chip stocks,sensex today,nifty today,rbi rate hike,stock market news,share market news,market wrap,india business news,stickbiz brief",
+  "description_intro": "🤖📉 OpenAI's revenue miss rattles AI stocks, plus the Sensex-Nifty close after the RBI hike!"
+}
