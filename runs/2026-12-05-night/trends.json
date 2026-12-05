@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "man utd vs coventry",
+  "aston villa vs palace",
+  "zee5",
+  "adkr vs gg",
+  "estêvão willian",
+  "emmanuel emegha",
+  "leeds vs ipswich town",
+  "bournemouth vs hull",
+  "शरद कपूर",
+  "dalimb movie review"
+ ],
+ "top_news": [
+  "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+  "Tata dispute must be settled indoors and at earliest, don’t want Tata brand to be affected: FM...",
+  "India's SpiceJet to halt scheduled flights for six days amid cash crunch",
+  "'Wages will have to improve': Sitharaman to 'nudge' India Inc after PM Modi's message",
+  "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+  "5 new details about Jensen Huang's affair, from who made the first move to hooking up in China",
+  "India finds expired flavouring at Reliance bottler of ex-cricketer Muralitharan",
+  "Gold Rate Today December 5: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Gold loans: RBI urges lenders to take ‘empathetic view’ of borrowers, says auction should only be used as ‘last resort’",
+  "Tech giants sound alarm over AI threat to encryption: What you need to know"
+ ],
+ "tags": [
+  "nvidia news",
+  "nvidia sec filing",
+  "us tech stocks",
+  "stock market news",
+  "market news today",
+  "rbi repo rate",
+  "jensen huang",
+  "share market news hindi",
+  "nvidia share news today",
+  "nvidia 10-q delay",
+  "rbi policy",
+  "nvidia investigation",
+  "stickbiz brief"
+ ],
+ "why": {
+  "nvidia news": "lead story tag, hype 3.0",
+  "nvidia sec filing": "lead story tag, hype 1.3",
+  "us tech stocks": "story tag, hype 14.5",
+  "stock market news": "story tag, hype 10.0",
+  "market news today": "story tag, hype 7.0",
+  "rbi repo rate": "story tag, hype 5.0",
+  "jensen huang": "story tag, hype 4.5",
+  "share market news hindi": "story tag, hype 3.7",
+  "nvidia share news today": "story tag, hype 2.0",
+  "nvidia 10-q delay": "story tag, hype 2.0",
+  "rbi policy": "story tag, hype 2.0",
+  "nvidia investigation": "story tag, hype 1.5",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#NvidiaNews",
+  "#NvidiaSecFiling",
+  "#UsTechStocks",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+  "hook": {
+    "cap": "Nvidia ki report late, aur board ki investigation! 9 December se pehle kya hoga?",
+    "voice": "Nvidia की report late, और board की investigation! 9 December से पहले क्या होगा?",
+    "head": ["REPORT LATE", "BOARD PROBE"],
+    "kicker": "Tonight's big story",
+    "scene": {"type": "hook", "value": "9 DEC", "icon": "magnifying_glass_tilted_left", "tone": "down",
+              "label": "NVIDIA FILING DEADLINE", "tape": "BIG STORY · NVIDIA"}
+  },
+  "stories": [
+    {
+      "id": "nvidia",
+      "tag": "NVIDIA FILING",
+      "headline": "Nvidia files late, probe on",
+      "cap": "Nvidia ne SEC mein report late file ki! Board ab CEO Jensen Huang ke conduct ki investigation kar raha hai. Company ne internal controls mein material weaknesses maani hain, aur report 9 December tak aani hai.",
+      "voice": "Nvidia ने SEC में report late file की! Board अब CEO Jensen Huang के conduct की investigation कर रहा है। Company ने internal controls में material weaknesses मानी हैं, और report 9 December तक आनी है।",
+      "beats": [
+        {"at": null, "head": ["REPORT", "FILED LATE"], "kicker": "Nvidia × SEC", "tone": "down",
+         "note": "The quarterly *10-Q report* was due Friday, but Nvidia asked the SEC for *more time.*",
+         "scene": {"type": "flow", "from": {"icon": "office_building", "label": "NVIDIA"}, "to": {"icon": "scroll", "label": "SEC REPORT"}, "chip": "LATE"}},
+        {"at": "Board ab", "head": ["BOARD", "INVESTIGATES"], "kicker": "Jensen Huang probe", "tone": "down",
+         "note": "The board is checking whether the CEO's conduct *broke US law* or *export control rules.*",
+         "scene": {"type": "clip", "image": "huang", "label": "CEO JENSEN HUANG"}},
+        {"at": "Company ne", "head": ["WEAK", "CONTROLS"], "kicker": "Why it matters", "tone": "down",
+         "note": "Nvidia admits *material weaknesses* in its financial controls; new due date is *9 December.*",
+         "scene": {"type": "bignum", "icon": "calendar", "value": "9 DEC", "tone": "down", "label": "NEW FILING DEADLINE"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Nvidia to delay SEC report in wake of Jensen Huang scandal", "link": "https://www.thehindubusinessline.com/companies/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal/article71780021.ece"},
+        {"publisher": "TechCrunch", "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues", "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"},
+        {"publisher": "SCMP Tech", "title": "Nvidia crisis deepens as 'material weaknesses' in financial controls emerge, delays filing", "link": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"},
+        {"publisher": "Mint", "title": "Google surpasses Nvidia in market cap as Jensen Huang's company delayed an SEC quarterly filing", "link": "https://www.livemint.com/companies/news/google-surpasses-nvidia-in-market-cap-as-jensen-huangs-company-delayed-an-sec-quarterly-filing-over-material-weakness-11796437144277.html"}
+      ],
+      "summary": {"emoji": "🔍", "line": "Nvidia delayed its quarterly SEC filing, citing a board probe into CEO Jensen Huang and weak internal controls; new due date is 9 December."}
+    },
+    {
+      "id": "rbi",
+      "tag": "RBI REPO RATE",
+      "headline": "RBI hike bigger than expected",
+      "cap": "India mein RBI ne repo rate 50 bps badha kar 6% kar diya, jo expectation se bada hai. Phir bhi rupee dollar ke saamne almost unchanged close hua.",
+      "voice": "India में RBI ने repo rate 50 bps बढ़ाकर 6% कर दिया, जो expectation से बड़ा है। फिर भी rupee dollar के सामने almost unchanged close हुआ।",
+      "beats": [
+        {"at": null, "head": ["REPO RATE", "NOW 6%"], "kicker": "RBI policy", "tone": "neutral",
+         "note": "The RBI raised its key rate by *50 basis points*, bigger than the hike many people *expected.*",
+         "scene": {"type": "bignum", "icon": "bank", "value": "6%", "tone": "neutral", "label": "REPO RATE, UP 50 BPS"}},
+        {"at": "Phir bhi", "head": ["RUPEE", "HOLDS STEADY"], "kicker": "Currency reaction", "tone": "up",
+         "note": "The *rupee closed nearly unchanged* against the dollar despite a firmer dollar.",
+         "scene": {"type": "clip", "image": "rbi", "label": "RESERVE BANK OF INDIA"}}
+      ],
+      "sources": [
+        {"publisher": "Economic Times Markets", "title": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms"},
+        {"publisher": "Mint Markets", "title": "RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs?", "link": "https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html"},
+        {"publisher": "Hindu BusinessLine", "title": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research", "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-governors-policy-tone-softens-despite-50-bps-rate-hike-signalling-possible-pause-sbi-research/article71780443.ece"}
+      ],
+      "summary": {"emoji": "🏦", "line": "RBI raised the repo rate by 50 bps to 6%, more than expected, yet the rupee closed nearly unchanged."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Nvidia ki report 9 December tak late. RBI ka repo rate 6%.",
+    "voice": "Quick recap. Nvidia की report 9 December तक late. RBI का repo rate 6%.",
+    "items": [
+      {"icon": "magnifying_glass_tilted_left", "text": "Nvidia's report now due 9 December"},
+      {"icon": "bank", "text": "RBI hikes repo rate 50 bps to 6%"}
+    ]
+  },
+  "ask": {
+    "cap": "Nvidia ki investigation par aapka kya khayal hai? Comment mein batao!",
+    "voice": "Nvidia की investigation पर आपका क्या ख़याल है? Comment में बताओ!"
+  },
+  "ticker": [
+    "Nvidia delays SEC report, board probes CEO Huang",
+    "RBI hikes repo rate 50 bps to 6%, rupee steady"
+  ],
+  "titles": [
+    "Nvidia Share News: SEC Filing Delayed, Board Probe 📉",
+    "Nvidia Delays 10-Q Report: What Happens Next? 🔍",
+    "Jensen Huang News Today: Nvidia Files Late ⚠️"
+  ],
+  "thumbnail_texts": ["NVIDIA FILES LATE", "HUANG PROBE", "9 DEC DEADLINE"],
+  "pinned_comment": "What do you think about the board's investigation at Nvidia? Tell us below 👇",
+  "tags": "nvidia news,nvidia share news today,jensen huang,nvidia sec filing,nvidia 10-q delay,rbi repo rate,rbi policy,stock market news,share market news hindi,market news today,nvidia investigation,us tech stocks,stickbiz brief",
+  "description_intro": "🔍 Nvidia files its report late as the board probes CEO Jensen Huang, and the RBI hike lands at 6%! 🏦"
+}
