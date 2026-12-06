@@ -57,7 +57,7 @@ def grams(t, n=8, names=frozenset()):
     return out
 
 
-SCENE_TYPES = {"flow", "compare", "bignum", "icons", "clip", "movers"}   # movers: the 4:30 PM gainers/losers board (4 Dec 2026)
+SCENE_TYPES = {"flow", "compare", "bignum", "icons", "clip", "movers", "chain"}   # movers: the 4:30 PM gainers/losers board (4 Dec 2026); chain: the 7 PM explainer's why-chain (6 Dec 2026)
 
 
 def mover_rows(sc):
@@ -182,7 +182,19 @@ def main():
     # 1. format
     clips = {p.stem for p in (MEDIA / "videos").glob("*.mp4")} | {p.stem for p in (MEDIA / "images").glob("*.jpg")}
     icons = {p.stem for p in (MEDIA / "icons").glob("*.png")}
-    if not 2 <= len(d.get("stories", [])) <= 3:
+    EXPLAIN = res.get("slot") == "explain"           # 6 Dec 2026: the 7 PM single-question explainer
+    if EXPLAIN:
+        q = str(d.get("question") or "")
+        if len(d.get("stories", [])) != 1:
+            block.append(f"Explainer: exactly 1 story (one question answered), got {len(d.get('stories', []))}.")
+        elif not 4 <= len(d["stories"][0].get("beats") or []) <= 6:
+            block.append(f"Explainer: the story needs 4-6 beats (number, 2-3 reasons, twist, what it means), "
+                         f"got {len(d['stories'][0].get('beats') or [])}.")
+        if not q.endswith("?") or len(q) > 60:
+            block.append(f"Explainer: 'question' must be one English question ending with '?', max 60 characters (got {q!r}).")
+        if re.search(r"\b(should|will)\b.*\b(buy|sell|invest|rise|fall|go up|go down)\b", q, re.I):
+            block.append(f"Explainer: {q!r} asks for a prediction or advice (SEBI) - explain why/how something happened.")
+    elif not 2 <= len(d.get("stories", [])) <= 3:
         block.append(f"Need 2-3 stories (a ~45 s Short), got {len(d.get('stories', []))}.")
     ipo_stories = [s.get("id", "?") for s in d.get("stories", [])
                    if re.search(r"\bIPOs?\b", " ".join([s.get("tag", ""), s.get("headline", "")]), re.I)]
@@ -202,9 +214,14 @@ def main():
     if len(str(hs.get("value", ""))) > 12:
         warn.append(f"[hook] slam number is long: {hs.get('value')!r}")
     rc = d.get("recap") or {}
-    if not rc.get("cap", "").lower().startswith("quick recap"):
+    if EXPLAIN:
+        if not rc.get("cap", "").lower().startswith("ek line mein"):
+            block.append("Explainer: recap.cap must start with 'Ek line mein:' (the takeaway).")
+        if not 1 <= len(rc.get("items") or []) <= 3:
+            block.append(f"Explainer: recap needs 1-3 items, got {len(rc.get('items') or [])}.")
+    elif not rc.get("cap", "").lower().startswith("quick recap"):
         block.append("recap.cap must start with 'Quick recap.'")
-    if len(rc.get("items") or []) != len(d.get("stories", [])):
+    if not EXPLAIN and len(rc.get("items") or []) != len(d.get("stories", [])):
         block.append(f"recap needs one item per story ({len(rc.get('items') or [])} items, {len(d.get('stories', []))} stories).")
     for it in rc.get("items") or []:
         if it.get("icon") not in icons:
@@ -292,6 +309,12 @@ def main():
             sc = b.get("scene") or {}
             if sc.get("type") not in SCENE_TYPES:
                 block.append(f"[{sid}] beat {k + 1}: scene type {sc.get('type')!r} is not one of {sorted(SCENE_TYPES)}.")
+            if sc.get("type") == "chain":
+                its = sc.get("items") or []
+                if res.get("slot") != "explain":
+                    block.append(f"[{sid}] beat {k + 1}: the 'chain' scene is only for the 7 PM explainer.")
+                if not 1 <= len(its) <= 4 or any(len(str(it.get("label", ""))) > 30 for it in its):
+                    block.append(f"[{sid}] beat {k + 1}: a chain needs 1-4 steps (it grows beat by beat), each label max 30 characters.")
             for ic in scene_icons(sc):
                 if ic not in icons:
                     block.append(f"[{sid}] beat {k + 1}: unknown icon {ic!r}.")
@@ -417,11 +440,20 @@ def main():
     # + ~4.5 s of gaps.
     from hindi_numbers import speak_numbers
     parts = [hk, rc, ask] + d.get("stories", [])
-    spoken_chars = sum(len(speak_numbers(p.get("voice") or p.get("cap", ""), lang="hi")) for p in parts) + 220
+    # the explainer has no quote card: only the disclaimer + the "follow" line are added (~130 chars)
+    spoken_chars = sum(len(speak_numbers(p.get("voice") or p.get("cap", ""), lang="hi")) for p in parts) + (130 if EXPLAIN else 220)
     # 6 Dec 2026 (measured): Shyam at speed 1.2 says ~14.8 chars/s on typical scripts (16+ on short punchy lines);
     # +220 chars = quote + disclaimer + the "follow" line; +2.4 s = 0.25 s lead-in, 0.2 s gaps, tail
     est = spoken_chars / 14.8 + 2.4
-    if est > 56:
+    if EXPLAIN:                                       # 50-60 s target: warn over 62 s, block over 66 s
+        if est > 66:
+            block.append(f"Too long: about {est:.0f} s ({spoken_chars} spoken characters). An explainer is 50-60 s: "
+                         "the story's voice ~600-750 characters - cut a reason or shorten sentences.")
+        elif est > 62:
+            warn.append(f"A bit long: about {est:.0f} s - aim for 50-60 s.")
+        elif est < 40:
+            block.append(f"Too short: about {est:.0f} s ({spoken_chars} spoken characters) - explain the why chain fully.")
+    elif est > 56:
         block.append(f"Too long: about {est:.0f} s ({spoken_chars} spoken characters). Aim for ~45 s - 2 stories, "
                      f"2-3 short sentences each (all story voice texts together 280-420 characters).")
     elif est > 52:

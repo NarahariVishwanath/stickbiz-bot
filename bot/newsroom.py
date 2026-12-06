@@ -146,6 +146,30 @@ def movers(fr, sc, lt, y):
         y += 18
 
 
+def chain(fr, sc, lt, y):
+    """The 7 PM explainer's why-chain (6 Dec 2026): 2-4 steps stacked top to bottom with yellow down-arrows, popping
+    in one by one; the last step (where the voice is now) gets the yellow outline. Other looks draw `items` as tiles."""
+    d = ImageDraw.Draw(fr, "RGBA")
+    items = (sc.get("items") or [])[:4]
+    rh, ah = 112, 46
+    for i, it in enumerate(items):
+        k = pop(lt, 0.2 + 0.28 * i)
+        if k <= 0:
+            continue
+        last = i == len(items) - 1
+        d.rounded_rectangle([60, y, FW - 60, y + rh], 18, fill=(0, 0, 0, 175),
+                            outline=YEL + (255,) if last else (255, 255, 255, 80), width=4 if last else 2)
+        ic = L.icon(it.get("icon", "red_question_mark"), int(84 * min(1.0, k)))
+        fr.alpha_composite(ic, (int(84 + (84 - ic.width) / 2), int(y + (rh - ic.height) / 2)))
+        lab = str(it.get("label", "")).upper()
+        d.text((200, y + rh / 2), lab, font=L.fit(d, lab, PB, 46, FW - 300, 26), fill=YEL if last else WHITE, anchor="lm")
+        y += rh
+        if i < len(items) - 1 and k > 0.8:
+            cx = FW / 2
+            d.polygon([(cx - 26, y + 8), (cx + 26, y + 8), (cx, y + ah - 6)], fill=YEL)
+        y += ah
+
+
 def clip_label(fr, sc, lt):
     d = ImageDraw.Draw(fr, "RGBA")
     if sc.get("label") and lt > 0.3:
@@ -166,6 +190,8 @@ def data_panel(fr, sc, lt):
         flow(fr, sc, lt, DATA_Y + 160)
     elif ty == "movers":
         movers(fr, sc, lt, DATA_Y - 20)
+    elif ty == "chain":
+        chain(fr, sc, lt, DATA_Y)
     elif ty == "clip":
         clip_label(fr, sc, lt)
     else:
@@ -202,7 +228,8 @@ def footer(fr, text):
 def hook_frame(t, si, seg, beat):
     sc = beat.get("scene") or {}
     fr = base(seg.get("bg"), t, 0.36)
-    tag_bar(fr, "BREAKING · " + L.SLOT_TAG.get(L.slot(), "NEWS"))
+    EX = L.slot() == "explain"                    # 7 PM explainer (6 Dec 2026): one question, no "breaking"
+    tag_bar(fr, "EXPLAINED" if EX else "BREAKING · " + L.SLOT_TAG.get(L.slot(), "NEWS"))
     progress(fr, t)
     lt = t
     headline(fr, beat.get("head"), lt - 0.1)
@@ -212,7 +239,8 @@ def hook_frame(t, si, seg, beat):
     if lt > 1.4:
         k = ease((lt - 1.4) / 0.4)
         n = len(L.NEWS)
-        d.text((60, 1240), f"{n} STORIES · STAY TILL THE END", font=BEBAS(64), fill=WHITE + (int(255 * k),))
+        d.text((60, 1240), "THE ANSWER IN 60 SECONDS" if EX else f"{n} STORIES · STAY TILL THE END",
+               font=BEBAS(64), fill=WHITE + (int(255 * k),))
     L.draw_caption(fr, si, t, CAP_Y, 74, "stroke")
     footer(fr, (seg.get("bg") or {}).get("credit", ""))
     if lt < 0.22:
@@ -228,7 +256,7 @@ def story_frame_b(t, si, seg, bi, beat, bstart, lt):
     slt = L.seg_lt(si, t)
     fr = base(bg, slt if bg is seg.get("bg") else lt, 0.5 if sc.get("type") != "clip" else 0.3)
     i = L.NEWS_IDX.get(seg["id"], 0)
-    tag_bar(fr, f"STORY {i + 1}/{len(L.NEWS)} · " + (seg.get("tag") or "").upper()[:22])
+    tag_bar(fr, ("EXPLAINED · " if L.slot() == "explain" else f"STORY {i + 1}/{len(L.NEWS)} · ") + (seg.get("tag") or "").upper()[:22])
     progress(fr, t)
     headline(fr, beat.get("head"), lt)
     data_panel(fr, sc, lt)
@@ -264,13 +292,13 @@ def sub(fr, t, y):
     w, h = 520 * p, 108 * p
     d.rectangle([60, y, 60 + w, y + h], fill=RED)
     d.text((60 + w / 2, y + h / 2), "SUBSCRIBE", font=PXB(int(54 * p)), fill=WHITE, anchor="mm")
-    d.text((60, y + h + 30), "News daily · 8 AM · 4 PM · 9 PM", font=PSB(36), fill=WHITE)
+    d.text((60, y + h + 30), "Daily · 8 · 12:30 · 4 · 4:30 · 5:30 · 7 · 9", font=PSB(36), fill=WHITE)
 
 
 def recap_frame(t, si, seg):
     lt = L.seg_lt(si, t)
     fr = base(L.NEWS and L.NEWS[-1].get("bg"), lt, 0.6)
-    tag_bar(fr, "IN 10 SECONDS")
+    tag_bar(fr, "IN ONE LINE" if L.slot() == "explain" else "IN 10 SECONDS")
     progress(fr, t)
     d = ImageDraw.Draw(fr, "RGBA")
     items = L.recap_items()

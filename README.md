@@ -1,6 +1,6 @@
 # StickBiz Brief bot
 
-Daily market-news Shorts at **8 AM, 4 PM and 9 PM IST**, written by Claude from news double-verified
+Daily market-news Shorts at **8 AM, 4 PM and 9 PM IST** (plus IPO 12:30, movers 4:30, commodity 5:30 and a one-question explainer at 7 PM), written by Claude from news double-verified
 across 2+ publishers, approved by you on your phone, then posted to **YouTube** and **Instagram**.
 Runs entirely on GitHub Actions — your PC can stay off.
 
@@ -91,6 +91,23 @@ research pack instead of Trend Scout:
 - **Mon–Fri only:** on Saturday and Sunday (MCX closed) the run stops quietly, like the 12:30 Short with nothing planned.
 - Try it: `python bot/commodities.py` prints today's movers and candidates.
 
+### Explainer Short, 7 PM (slot `explain`, 6 Dec 2026)
+Owner's pick after studying a 347K-subscriber Hindi finance channel whose single-question explainers (50–62 s) get
+50–100× the views of its daily news: one **"why / how" money question** a day, every day (weekends too).
+- **Research:** the normal Trend Scout pack (cut-off 18:20), plus **"Past explainers"**: the explainer titles of the
+  last 30 days, read from the scripts saved on the `runs` branch (`research.past_explainers`) — no question twice.
+- **Writer rules** (`prompts/write_script.md`, "Explainer Short"): a top-level `question` ("Why is the rupee
+  falling?"), the hook asks it, then exactly 1 story of 4–6 beats: the hard number → 2–3 reasons as a growing
+  **`chain`** scene → a twist ("lekin kamaal ki baat…") → what it means for ordinary people. No quote card; the recap
+  is "Ek line mein: …" (1–3 rows), then the disclaimer, the question to viewers and the follow line.
+- **Checks:** 1 story, 4–6 beats, `question` ends with "?" and asks no prediction/advice, recap rules, `chain` only in
+  this slot (1–4 steps, growing beat by beat; labels ≤ 30 chars); length 50–60 s (warn > 62 s, block > 66 s, < 40 s). Every link of the
+  chain needs 2+ publishers like any fact; same SEBI and voice checks.
+- **Look:** Newsroom; the `chain` scene stacks the steps top to bottom with yellow arrows, the newest step outlined.
+  Hashtags #Explained #StockMarket #Finance #MoneyMatters #Shorts #StickBizBrief. Titles = the searched question.
+- **Alarm:** cron-job.org **18:05 IST** with body `{"ref":"main","inputs":{"slot":"explain"}}`; GitHub backups at
+  17:40 / 17:55 / 18:10 IST (by time 17:36–19:05 = explain).
+
 ### Planned Shorts: IPO stages, market holidays, F&O list (4 Dec 2026)
 The audit's best organic Short answered a searched question ("market closed tomorrow?": 1,536 views, 22 subscribers),
 the F&O list changes Short was watched 74% of the way, and the closest competitor gets most views from one Short per
@@ -151,7 +168,7 @@ switch it. Full description: [`docs/current_look.md`](docs/current_look.md).
 
 | Look | Renderer | Used |
 |---|---|---|
-| **Newsroom** (B) | `bot/newsroom.py` + `bot/looks_common.py` | 8 AM, 4 PM, 9 PM news Shorts from 5 Dec 2026 |
+| **Newsroom** (B) | `bot/newsroom.py` + `bot/looks_common.py` | 8 AM, 4 PM, 9 PM news Shorts from 5 Dec 2026; 7 PM explainer from 6 Dec 2026 |
 | **Cards** (C) | `bot/cards.py` + `bot/looks_common.py` | 12:30 PM IPO, 4:30 PM movers + 5:30 PM commodity Shorts from 5 Dec 2026 |
 | Story Map | `bot/storymap.py` + `bot/flatdata.py` + `bot/editorial.py` | 1–4 Dec 2026; still the timing engine of B and C |
 | Explainer v6 | `bot/explainer.py` (+ `bot/bg_gags.py` skits) | before that; still draws the Quote of the Day |
@@ -195,7 +212,7 @@ cron-job.org and the reply workflows start them by file name.
 
 | Actions name | File | Starts | What it does → next |
 |---|---|---|---|
-| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 10:55 (IPO) / 15:15 / 15:35 (movers) / 16:25 (commodity) / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
+| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 10:55 (IPO) / 15:15 / 15:35 (movers) / 16:25 (commodity) / 18:05 (explain) / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
 | 2 · Daily Short — your reply | `review.yml` | your comment on a review issue | OK → **3** · SKIP · STOP · changes (Claude revises) |
 | 3 · Daily Short — make video & post | `produce.yml` | **2** after your OK | Voice, render on 4 machines, preview, post at slot time → result on the issue |
 | 4 · Competitor dashboard (nightly) | `competitors.yml` | daily 23:00 IST | Public YouTube stats of `data/competitors.json` channels → `stats` branch page + phone alert (see below) |
@@ -266,9 +283,9 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
 3. **YouTube audit** — until Google audits your API project, API uploads stay **private**. Request the audit:
    https://support.google.com/youtube/contact/yt_api_form . Until then, switch each Short to public in Studio.
 4. **Alarm clock (required)** — GitHub's own schedules start hours late (often 3–8 h), so each slot is started by
-   **cron-job.org** (time zone Asia/Kolkata): 6 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
+   **cron-job.org** (time zone Asia/Kolkata): 7 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
    with header `Authorization: Bearer <fine-grained token with Actions: read and write>` and body
-   `{"ref":"main","inputs":{"slot":"am"}}` (`ipo`, `pm`, `movers`, `commodity`, `night`) at **06:45, 10:55, 15:15, 15:35, 16:25 and 19:45** — use 24-hour times
+   `{"ref":"main","inputs":{"slot":"am"}}` (`ipo`, `pm`, `movers`, `commodity`, `explain`, `night`) at **06:45, 10:55, 15:15, 15:35, 16:25, 18:05 and 19:45** — use 24-hour times
    (15:15, not 3:15). A second job per slot ~10 minutes later is a safe backup: a slot that is already written stops
    itself. The GitHub schedules in `slot.yml` stay as a last-resort backup.
 5. **Test** — Actions → "1 · Daily Short — write script" → Run workflow → slot `night`, tick "Start now".

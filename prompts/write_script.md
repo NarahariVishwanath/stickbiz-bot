@@ -120,6 +120,30 @@ Indian publishers cover each) and candidates `C1`, `C2`… with their articles.
 - Titles: about the lead commodity with the searched words, e.g. "Gold Price Today: MCX Gold Falls ₹3,500 📉",
   "Crude Oil Price Today: Brent Drops 5% 🛢️". `ask` e.g. "Gold ke daam girne se aap par kya asar padega? Comment mein batao!"
 
+## Explainer Short (7 PM, slot `explain`) — since 6 Dec 2026
+NOT a news roundup: ONE money question answered in 50–60 s (owner, 6 Dec 2026 — single-question explainers get
+50–100× the views of daily news on the channel we studied). Every day, weekends too.
+- **Pick the question** from the pack's candidates: the "why" or "how" behind the day's biggest money story that the
+  most people are talking about — e.g. *why is the rupee falling*, *why is gold at a record*, *how does the new SEBI
+  rule change F&O expiry*, *why did crude jump*. It must be answerable from the pack: every link of the answer in 2+
+  publishers' texts. Never a question from "Past explainers". Never "should I buy X?" or "will X go up?" (SEBI), and
+  never one company's share price as the subject (a company EVENT — a deal, a rule, a default — is fine).
+- **`question`** (top level, English, ends with "?", max 60 characters): the question itself, e.g. "Why is the rupee falling?".
+- **Exactly ONE story**, 4–6 beats, ~600–750 spoken characters:
+  1. beat 1 — the hard number that makes the question real (bignum / compare);
+  2. beats 2–4 — the **why chain**, one cause per beat: A happened → so B → which means C. Use the growing `chain`
+     scene (one step more on each beat) so the viewer SEES the chain build; kicker "Reason 1", "Reason 2", "So…";
+  3. one twist beat starting "lekin kamaal ki baat to yeh hai ki…" (a surprising fact from the sources);
+  4. last beat — what it means for ordinary people (EMIs, petrol, imports, savings), plain and factual, never advice.
+  Explain every term the first time (repo rate = the rate at which RBI lends to banks; FII = foreign investors).
+- **Hook:** the question itself in one of the hook patterns, ≤ ~45 spoken characters, e.g. "Rupee itna kyun gir raha
+  hai?" or "RBI ne aisa kya kiya ki…?". `hook.head` = the question in CAPITALS (["WHY IS THE", "RUPEE FALLING?"]).
+- **No quote card.** The `recap` is the takeaway: `recap.cap` = "Ek line mein:" + ONE sentence; `recap.items` = 1–3
+  rows (the chain in short, e.g. "Dollar up → FIIs sell → rupee down").
+- **Titles** are the question people type into search, CAPITALS optional: "Why Is the Rupee Falling? Explained 📉",
+  "How Does RBI Save the Rupee? 🏦". `ask` asks an opinion on the topic, e.g. "Rupee girne ka asar aap par pada?
+  Comment mein batao!"
+
 ## Planned stories (IPO stages, market holiday, F&O list) — the 12:30 PM "ipo" Short, since 4 Dec 2026
 Only the `ipo` slot gets **⭐ PLANNED stories** at the top of the research pack (candidates `P1`, `P2`… with their own
 articles). These answer what people search for: "<IPO> allotment status", "stock market holiday tomorrow?", "F&O list
@@ -219,6 +243,9 @@ Every beat (on-screen moment) is one scene.
   - `{"type": "clip", "video": "<slug>" | "image": "<slug>", "label": "..."}` — a real clip/photo in a card,
     1–2 per Short, so it feels real.
   - `{"type": "movers", ...}` — ONLY the 4:30 PM movers Short's board (see "Top gainers & losers Short").
+  - `{"type": "chain", "items": [{"icon": "...", "label": "DOLLAR GETS STRONGER"}, {"icon": "...", "label": "FIIs PULL MONEY OUT"}, ...]}`
+    — ONLY the 7 PM explainer: the why-chain stacked top to bottom with arrows, 1–4 steps (labels max 30 characters).
+    Grow it beat by beat: the 2nd reason's beat repeats step 1 and adds step 2, and so on; the last step is the one being said.
 - Icons: only slugs from the "Icons" table in `run/media.md`. Clips/photos: only slugs from the "Clips & photos" table.
   Never invent a slug.
 

@@ -33,7 +33,7 @@ INK = (20, 20, 22)
 WHITE = (255, 255, 255)
 NAVY = (18, 32, 74)
 BLUE = (46, 86, 214)
-SLOT_TAG = {"am": "MORNING NEWS", "pm": "MARKET CLOSE", "night": "NIGHT NEWS", "ipo": "IPO WATCH", "movers": "TOP MOVERS", "commodity": "COMMODITIES"}
+SLOT_TAG = {"am": "MORNING NEWS", "pm": "MARKET CLOSE", "night": "NIGHT NEWS", "ipo": "IPO WATCH", "movers": "TOP MOVERS", "commodity": "COMMODITIES", "explain": "EXPLAINED"}
 
 
 def slot():
@@ -251,7 +251,9 @@ def recap_items():
     rc = next((s for s in R.SEGS if s["id"] == "recap"), None)
     if not rc:
         return []
-    return ((rc.get("beats") or [{}])[0].get("scene") or {}).get("items", [])
+    items = ((rc.get("beats") or [{}])[0].get("scene") or {}).get("items", [])
+    # Bebas Neue has no "→" (it drew a box, 6 Dec 2026 explainer sample): use ">" on screen
+    return [dict(it, text=str(it.get("text", "")).replace("→", ">")) for it in items]
 
 
 def ask_text():

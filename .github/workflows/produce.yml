@@ -7,7 +7,7 @@
 # Starts when  : started by "2 · Daily Short — your reply" when you reply OK. Can be run by hand with the
 #                same inputs (copy them from the review issue).
 # Inputs       : issue - the review issue number        key  - the slot's ID, e.g. 2026-12-04-pm
-#                slot  - am | ipo | pm | movers | commodity | night date - the slot's date, e.g. 2026-12-04
+#                slot  - am | ipo | pm | movers | commodity | explain | night date - the slot's date, e.g. 2026-12-04
 #                test  - "true" = preview only, post nothing
 #                now   - "true" = post as soon as the video is ready (manual Shorts)
 # Output       : preview link + final YouTube / Instagram links as comments on the review issue (which is then
@@ -23,7 +23,7 @@ on:
     inputs:
       issue: {description: "Review issue number (e.g. 42)", required: true}
       key: {description: "Slot ID from the review issue title (e.g. 2026-12-04-pm)", required: true}
-      slot: {description: "am · ipo · pm · movers · commodity · night", required: true}
+      slot: {description: "am · ipo · pm · movers · commodity · explain · night", required: true}
       date: {description: "Slot date, YYYY-MM-DD", required: true}
       test: {description: "true = make the video + preview only, post nothing", required: false, default: "false"}
       now: {description: "true = post as soon as the video is ready (manual run)", required: false, default: "false"}

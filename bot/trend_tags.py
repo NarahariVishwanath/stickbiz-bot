@@ -28,6 +28,7 @@ NEWS_RSS = "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-I
 CORE = ["StockMarket", "Nifty", "Sensex", "MarketNews", "Shorts", "StickBizBrief"]
 CORE_COMMODITY = ["Commodities", "MCX", "GoldPrice", "CrudeOil", "Shorts", "StickBizBrief"]   # 5:30 PM commodity Short
 CORE_MOVERS = ["TopGainers", "TopLosers", "Nifty50", "StockMarket", "Shorts", "StickBizBrief"]   # 4:30 PM movers Short
+CORE_EXPLAIN = ["Explained", "StockMarket", "Finance", "MoneyMatters", "Shorts", "StickBizBrief"]   # 7 PM explainer Short
 SLOT = ""               # set by apply() from run/kit.json
 FINANCE = {"sensex", "nifty", "stock", "stocks", "share", "shares", "market", "markets", "ipo", "rbi", "sebi", "gst", "rupee",
            "gold", "silver", "crude", "oil", "bank", "banks", "banking", "budget", "tax", "income", "inflation", "repo",
@@ -226,7 +227,7 @@ def hashtags(tags, why, n_story=3):
     ok = [t for t in tags if t != "stickbiz brief" and len(ht(t)) <= 24]
     story = ([t for t in ok if not generic(t)] + [t for t in ok if generic(t)])[:n_story]
     out = []
-    core = CORE_COMMODITY if SLOT == "commodity" else CORE_MOVERS if SLOT == "movers" else CORE
+    core = CORE_COMMODITY if SLOT == "commodity" else CORE_MOVERS if SLOT == "movers" else CORE_EXPLAIN if SLOT == "explain" else CORE
     for h in [ht(t) for t in story] + ["#" + c for c in core]:
         if h.lower() not in [x.lower() for x in out]:
             out.append(h)

@@ -1,6 +1,6 @@
 """Step 1 of a slot: pull the latest news and pack the full article texts for the script writer.
 
-    python bot/research.py <slot>          # slot = am | ipo | pm | movers | commodity | night
+    python bot/research.py <slot>          # slot = am | ipo | pm | movers | commodity | explain | night
 
 Runs Trend Scout (feeds + verification) and the Story Builder, then opens up to 6 articles per
 candidate story so the writer (Claude) can check every fact against 2+ different publishers.
@@ -25,6 +25,7 @@ SLOT_FOCUS = {
     "pm": "Afternoon (4 PM IST): today's Sensex/Nifty close (always lead with it), sector moves, rupee, the day's biggest India company and policy news.",
     "movers": "Top gainers & losers (4:30 PM IST): today's top Nifty 50 gainers and losers at the close (the board, from M1) and WHY the biggest ones moved (R1..R4, only reasons 2+ publishers give). Only these stocks - no other news.",
     "commodity": "Commodities (5:30 PM IST): the day's biggest commodity moves in India (MCX: gold, silver, crude oil, natural gas, base metals; agri if big) - which moved most, by how much in ₹, WHY (dollar, Fed, OPEC, supply, demand, duties - as the articles say) and any other big commodity news. No stock-market stories.",
+    "explain": "Explainer (7 PM IST): ONE 'why' or 'how' question behind the day's biggest money story (rupee, gold, crude, a rate move, a SEBI/RBI rule, a big company event) - answered as a cause-and-effect chain, every link from 2+ publishers. Not a news roundup. See 'Past explainers' - never repeat a question from the last 30 days.",
     "night": "Night (9 PM IST): evening wrap - policy, regulator (SEBI/RBI), corporate deals, results after hours, and any big global news of the day.",
 }
 
@@ -42,6 +43,30 @@ def article_text(url, limit=12000):
     title = re.search(r"(?is)<title[^>]*>(.*?)</title>", raw)
     head = html.unescape(title.group(1)).strip() if title else ""
     return (head + "\n" + text)[:limit]
+
+
+def past_explainers(days=30):
+    """Titles of our 7 PM explainers in the last `days` days, from the scripts saved on the "runs" branch
+    (runs/<date>-explain/draft.json), newest first - so the writer never answers the same question twice.
+    Anything going wrong returns [] (never blocks the slot)."""
+    import subprocess
+    git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    git("fetch", "-q", "--depth", "1", "origin", "runs")
+    keys = sorted({p.split("/")[1] for p in git("ls-tree", "-d", "--name-only", "FETCH_HEAD", "runs/").stdout.split()
+                   if p.endswith("-explain")}, reverse=True)
+    since = (dt.datetime.now(IST).date() - dt.timedelta(days=days)).isoformat()
+    out = []
+    for k in keys:
+        if k[:10] < since:
+            break
+        r = git("show", f"FETCH_HEAD:runs/{k}/draft.json")
+        if r.returncode == 0:
+            try:
+                d = json.loads(r.stdout)
+                out.append({"date": k[:10], "title": (d.get("titles") or [""])[0], "question": d.get("question", "")})
+            except ValueError:
+                pass
+    return out
 
 
 def recent_uploads(limit=9):
@@ -138,6 +163,16 @@ def main(slot):
            "recent": recent, "planned": [{k: v for k, v in p.items() if k != "articles"} for p in plans],
            "competitor_titles": (comp or {}).get("all_titles", []), "stories": []}
     md = [f"# Research pack — {slot.upper()} slot — {dt.datetime.now(IST):%d %b %Y %H:%M} IST", "", f"Slot focus: {focus}", ""]
+    if slot == "explain":                        # 6 Dec 2026: never answer the same question twice in 30 days
+        try:
+            past = past_explainers()
+        except Exception as e:
+            print("past explainers skipped:", e, flush=True)
+            past = []
+        out["past_explainers"] = past
+        md += ["## Past explainers (last 30 days, newest first) — do NOT answer any of these questions again", ""]
+        md += [f"- {p['date']} — {p['question'] or p['title']}" for p in past] or ["- (none yet)"]
+        md += [""]
     if recent:
         md += ["## Our last uploads (newest first) — do NOT lead with these stories again unless there is a NEW fact", ""]
         md += [f"- {r['published'].replace('T', ' ')} UTC — {r['title']}" for r in recent] + [""]

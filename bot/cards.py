@@ -302,7 +302,7 @@ def glow_button(fr, t, x, y, w, h):
 def subscribe(fr, t, y):
     glow_button(fr, t, 60, y, 520, 104)
     d = ImageDraw.Draw(fr, "RGBA")
-    d.text((64, y + 104 + 30), "Daily · 8 AM · 12:30 · 4 · 4:30 · 5:30 · 9 PM", font=PSB(32), fill=GREY)
+    d.text((64, y + 104 + 30), "Daily · 8 · 12:30 · 4 · 4:30 · 5:30 · 7 · 9", font=PSB(32), fill=GREY)
 
 
 def recap_frame(t, si, seg):

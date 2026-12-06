@@ -14,7 +14,7 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 sys.path.insert(0, str(HERE))
 from hindi_numbers import speak_numbers
 
-SLOT_LABEL = {"am": "Morning", "ipo": "IPO Watch", "pm": "Afternoon", "movers": "Top Movers", "commodity": "Commodities", "night": "Night"}
+SLOT_LABEL = {"am": "Morning", "ipo": "IPO Watch", "pm": "Afternoon", "movers": "Top Movers", "commodity": "Commodities", "explain": "Explained", "night": "Night"}
 MONTHS = "January February March April May June July August September October November December".split()
 ORD = {"one": "first", "two": "second", "three": "third", "four": "fourth", "five": "fifth", "six": "sixth",
        "seven": "seventh", "eight": "eighth", "nine": "ninth", "ten": "tenth", "eleven": "eleventh", "twelve": "twelfth",
@@ -102,7 +102,7 @@ DISCLAIMER_VOICE = "यह सिर्फ़ information के लिए ह�
 def quote_of_the_day(now, slot):
     """A famous quote for the side card, rotating by date and slot (never investment advice)."""
     qs = json.loads((ROOT / "quotes.json").read_text(encoding="utf-8"))
-    return qs[(now.toordinal() * 3 + ["am", "pm", "night", "ipo", "commodity", "movers"].index(slot)) % len(qs)]
+    return qs[(now.toordinal() * 3 + ["am", "pm", "night", "ipo", "commodity", "movers", "explain"].index(slot)) % len(qs)]
 
 
 def icon_list():
@@ -199,8 +199,10 @@ def build(slot):
                      "cap": s["cap"], "tts": say(s), "beats": beats, "refs": s["sources"]})
     # quote of the day, read in Hindi, while SUBSCRIBE / FOLLOW glow; then the host's quick recap + disclaimer
     quote = quote_of_the_day(now, slot)
+    # 6 Dec 2026: the 7 PM explainer has no quote card - one question answered in 50-60 s, straight to the takeaway
     qcap = f"Aaj ka thought of the day. {quote.get('hi') or quote['text']} {quote.get('by_hi') or quote['by']}."
-    segs.append({"id": "outro", "tag": "STICKBIZ BRIEF", "headline": "Thought of the day", "broll": "outro",
+    if slot != "explain":
+      segs.append({"id": "outro", "tag": "STICKBIZ BRIEF", "headline": "Thought of the day", "broll": "outro",
                  "cap": qcap, "tts": ("[excited] " + qcap) if not quote.get("hi") else
                  f"आज का Thought of the Day. {quote['hi']} {quote.get('by_hi') or quote['by']}.",
                  "beats": [{"head": ["THOUGHT OF", "THE DAY"], "kicker": "StickBiz Brief", "tone": "neutral"}], "refs": []})
@@ -213,9 +215,10 @@ def build(slot):
     rcap = (rc["cap"].rstrip() + " " + DISCLAIMER + " " + ask_cap).strip()
     segs.append({"id": "recap", "tag": "QUICK RECAP", "headline": "Quick recap", "broll": "outro", "cap": rcap,
                  "tts": say(rc, (DISCLAIMER + " " + ask_cap).strip(), (DISCLAIMER_VOICE + " " + ask_voice).strip()),
-                 "beats": [{"head": ["THAT'S", "THE NEWS"], "kicker": "In 15 seconds", "tone": "neutral",
+                 "beats": [{"head": ["IN ONE", "LINE"] if slot == "explain" else ["THAT'S", "THE NEWS"],
+                            "kicker": "The takeaway" if slot == "explain" else "In 15 seconds", "tone": "neutral",
                             "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []})
-    slot_time = {"am": "8 AM", "ipo": "12:30 PM", "pm": "4 PM", "movers": "4:30 PM", "commodity": "5:30 PM", "night": "9 PM"}[slot]
+    slot_time = {"am": "8 AM", "ipo": "12:30 PM", "pm": "4 PM", "movers": "4:30 PM", "commodity": "5:30 PM", "explain": "7 PM", "night": "9 PM"}[slot]
     # renderer: the Story Map fusion look from config "look_from" on (produce.yml runs bot/<look>.py)
     look = CONFIG.get("look", "explainer") if now.date().isoformat() >= CONFIG.get("look_from", "0000") else "explainer"
     # 4 Dec 2026: a look per slot (owner's pick: newsroom for the news Shorts, cards for IPO + movers + commodity)
@@ -233,7 +236,7 @@ def build(slot):
               "elevenlabs": CONFIG["elevenlabs"], "date_label": f"{now:%d %b %Y}".upper() + f" · {slot_time}",
               "ticker": d.get("ticker", [])[:8], "captions": False, "gap": 0.2, "lead_in": 0.25,   # 6 Dec: first word at ~0.25 s, tight gaps
                "music": CONFIG["music"],
-              "quote": quote, "cold_open": True, "segments": segs, "slot": slot,
+              "quote": quote if slot != "explain" else {}, "cold_open": True, "segments": segs, "slot": slot,
               "ask_en": d.get("pinned_comment", "")}
     (RUN / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -248,8 +251,9 @@ def build(slot):
     hold = [h for h in CONFIG.get("holdings", []) if any(h.lower() in (s["cap"] + s["headline"]).lower() for s in d["stories"])]
 
     def make_desc(n_src, links_in_credits):
-        out = [d.get("description_intro", ""), "⏱️ Today's market news in under 60 seconds, ✅ every fact checked across 2+ news outlets.", "",
-               f"📰 Today's stories ({now:%d %b %Y}):"]
+        out = [d.get("description_intro", ""), ("⏱️ One money question, explained in under 60 seconds" if slot == "explain" else "⏱️ Today's market news in under 60 seconds")
+               + ", ✅ every fact checked across 2+ news outlets.", "",
+               f"📰 {'Explained' if slot == 'explain' else 'Today' + chr(39) + 's stories'} ({now:%d %b %Y}):"]
         out += [f"{s['summary']['emoji']} {s['summary']['line']}" for s in d["stories"]]
         out += ["", "🔗 Sources:"]
         for s in d["stories"]:
@@ -283,6 +287,7 @@ def build(slot):
                 "👉 Follow StickBiz Brief for daily market news! 🔔", "",
                 "#Commodities #MCX #GoldPrice #CrudeOil #Shorts #StickBizBrief" if slot == "commodity" else
                 "#TopGainers #TopLosers #Nifty50 #StockMarket #Shorts #StickBizBrief" if slot == "movers" else
+                "#Explained #StockMarket #Finance #MoneyMatters #Shorts #StickBizBrief" if slot == "explain" else
                 "#StockMarket #Sensex #Nifty #MarketNews #Shorts #StickBizBrief"]
         return "\n".join(out)
 
@@ -309,7 +314,7 @@ def build(slot):
     except Exception as e:
         print("trend tags skipped:", e)
     chars = sum(len(g["tts"]) for g in segs)
-    print(f"script.json: {len(segs) - 3} stories, {chars} voice chars (~{chars / 18:.0f}s); description {len(desc)} chars")
+    print(f"script.json: {len(d['stories'])} stories, {chars} voice chars (~{chars / 18:.0f}s); description {len(desc)} chars")
 
 
 if __name__ == "__main__":
