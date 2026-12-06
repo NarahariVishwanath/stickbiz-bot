@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "সোনা",
+  "కాజల్ అగర్వాల్",
+  "ప్రధాన మంత్రి కిసాన్ సమ్మాన్ నిధి",
+  "సంజు శాంసన్",
+  "ಈರುಳ್ಳಿ",
+  "അറസ്റ്റ്",
+  "भजन",
+  "prakash raj",
+  "ఈనాడు రాశి ఫలాలు 2026",
+  "h-1b visa"
+ ],
+ "top_news": [
+  "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+  "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+  "Bland times for India's SpiceJet: Airline halts flights over cash woes",
+  "LTCG Relief On Cards? 'Lot Of Inputs Have Come, Looking At All,' Says Sitharaman | NDTV Exclusive",
+  "Gold loans: RBI urges lenders to take ‘empathetic view’ of borrowers, says auction should only be used as ‘last resort’",
+  "Warren Buffett buried in small ceremony, public tribute at next year’s Berkshire Hathaway annual meeting | Hindustan Times",
+  "Tata dispute must be settled privately at the earliest: FM Sitharaman",
+  "A chip off the old block? Trump shields Huang as Congress probes sexcapades and security",
+  "Tech giants sound alarm over AI threat to encryption: What you need to know",
+  "Microsoft Offers Exit Package To 60,000 Staff Amid AI Push, But There's A Catch"
+ ],
+ "tags": [
+  "7 december sebi",
+  "f&o settlement",
+  "sebi new rules",
+  "vwap settlement",
+  "stock market news",
+  "fed rate decision",
+  "f&o expiry rules",
+  "sebi circular",
+  "nifty expiry",
+  "us jobs data",
+  "closing auction session",
+  "stickbiz brief"
+ ],
+ "why": {
+  "7 december sebi": "lead story tag, hype 2.5",
+  "f&o settlement": "lead story tag, hype 1.0",
+  "sebi new rules": "lead story tag, hype 0.5",
+  "vwap settlement": "lead story tag, hype 0.5",
+  "stock market news": "story tag, hype 8.5",
+  "fed rate decision": "story tag, hype 1.3",
+  "f&o expiry rules": "story tag, hype 0.5",
+  "sebi circular": "story tag, hype 0.5",
+  "nifty expiry": "story tag, hype 0.5",
+  "us jobs data": "story tag, hype 0.5",
+  "closing auction session": "story tag, hype 0.3",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#7DecemberSebi",
+  "#FOSettlement",
+  "#SebiNewRules",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

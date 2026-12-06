@@ -1,0 +1,77 @@
+{
+  "hook": {
+    "cap": "Kal se F&O expiry ka settlement badal raha hai! 3:30 baje ke baad ab kya hoga?",
+    "voice": "कल से F&O expiry का settlement बदल रहा है! 3:30 बजे के बाद अब क्या होगा?",
+    "head": ["F&O RULES", "CHANGE TOMORROW"],
+    "kicker": "SEBI's big change",
+    "scene": {"type": "hook", "value": "7 DEC", "icon": "calendar", "tone": "neutral", "label": "SEBI NEW F&O RULES", "tape": "BIG STORY · F&O SETTLEMENT"}
+  },
+  "stories": [
+    {
+      "id": "cas",
+      "tag": "SEBI F&O RULES",
+      "headline": "F&O settlement changes",
+      "cap": "SEBI ke naye closing auction rules kal, 7 December se shuru ho rahe hain. Ab expiring F&O contracts ka settlement 3 pm se 3:30 pm ke VWAP se hoga, closing auction price se nahi. Aur expiry day par expiring index options 3:30 pm par hi band ho jayenge.",
+      "voice": "SEBI के नए closing auction rules कल, 7 December से शुरू हो रहे हैं। अब expiring F&O contracts का settlement 3 pm से 3:30 pm के VWAP से होगा, closing auction price से नहीं। और expiry day पर expiring index options 3:30 pm पर ही बंद हो जाएंगे।",
+      "beats": [
+        {"at": null, "head": ["NEW RULES", "FROM DEC 7"], "kicker": "SEBI closing auction", "tone": "neutral",
+         "note": "The closing auction is now *10 minutes* long, down from *20 minutes*.",
+         "scene": {"type": "clip", "image": "nse", "label": "NSE · NEW F&O RULES"}},
+        {"at": "Ab expiring", "head": ["NEW BASIS", "3–3:30 PM VWAP"], "kicker": "Expiry settlement", "tone": "up",
+         "note": "VWAP is the *volume-weighted average price*, so one sharp auction move *matters less.*",
+         "scene": {"type": "flow", "from": {"icon": "bar_chart", "label": "AUCTION PRICE"}, "to": {"icon": "stopwatch", "label": "3–3:30 PM VWAP"}, "chip": "NEW BASIS"}},
+        {"at": "Aur expiry", "head": ["INDEX F&O", "STOP AT 3:30"], "kicker": "Earlier cut-off", "tone": "down",
+         "note": "Traders must *close or adjust* expiring index positions *before 3:30 pm* on expiry day.",
+         "scene": {"type": "bignum", "icon": "stopwatch", "value": "3:30 PM", "tone": "down", "label": "EXPIRING INDEX F&O STOP"}}
+      ],
+      "sources": [
+        {"publisher": "Economic Times", "title": "Sebi's new CAS rules kick in December 7: Here's what F&O traders should know", "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms"},
+        {"publisher": "Mint", "title": "SEBI shares details of revised market framework: CAS, F&O trading hours, expiry-day settlement; check start date", "link": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html"}
+      ],
+      "summary": {"emoji": "📢", "line": "From 7 December, expiring F&O contracts settle on the 3–3:30 pm VWAP and expiring index F&O stop trading at 3:30 pm."}
+    },
+    {
+      "id": "usjobs",
+      "tag": "US JOBS · FED",
+      "headline": "US jobs fall, Fed next",
+      "cap": "US mein November mein 6,000 jobs ghat gayi, jabki badhne ki ummeed thi. Unemployment rate 4% par aa gaya. Ab agle hafte Fed ki meeting par sabki nazar hai, jahan rate hike ki ummeed hai.",
+      "voice": "US में November में 6,000 jobs घट गईं, जबकि बढ़ने की उम्मीद थी। Unemployment rate 4% पर आ गया। अब अगले हफ़्ते Fed की meeting पर सबकी नज़र है, जहाँ rate hike की उम्मीद है।",
+      "beats": [
+        {"at": null, "head": ["US LOST", "6,000 JOBS"], "kicker": "November jobs data", "tone": "down",
+         "note": "Economists had expected *new jobs*, but the US *shed jobs* instead, while unemployment fell to *4%.*",
+         "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "-6,000", "tone": "down", "label": "US JOBS IN NOVEMBER"}},
+        {"at": "Ab agle", "head": ["FED MEETS", "NEXT WEEK"], "kicker": "What comes next", "tone": "neutral",
+         "note": "The Fed is widely expected to *raise rates*, but weak jobs data *clouds the picture.*",
+         "scene": {"type": "clip", "image": "fed_eccles", "label": "US FED · RATE DECISION"}}
+      ],
+      "sources": [
+        {"publisher": "BBC", "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision", "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"},
+        {"publisher": "Mint", "title": "MCX gold recovers ₹3,300 from day's low, silver pares losses; what changed after US jobs data ahead of US Fed meet?", "link": "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html"},
+        {"publisher": "Economic Times", "title": "Wall Street Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound", "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms"}
+      ],
+      "summary": {"emoji": "🇺🇸", "line": "The US unexpectedly lost 6,000 jobs in November, with unemployment at 4%, ahead of next week's Fed meeting."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Kal 7 December se F&O settlement VWAP par hoga. US mein 6,000 jobs ghat gayi.",
+    "voice": "Quick recap. कल 7 December से F&O settlement VWAP पर होगा। US में 6,000 jobs घट गईं।",
+    "items": [
+      {"icon": "calendar", "text": "F&O expiry settles on 3–3:30 pm VWAP"},
+      {"icon": "chart_decreasing", "text": "US lost 6,000 jobs in November"}
+    ]
+  },
+  "ask": {
+    "cap": "Kya aapko F&O ke naye settlement rules ki jaankari thi? Comment mein batao!",
+    "voice": "क्या आपको F&O के नए settlement rules की जानकारी थी? Comment में बताओ!"
+  },
+  "ticker": ["SEBI's new F&O settlement rules start 7 December", "US lost 6,000 jobs in November before Fed meeting"],
+  "titles": [
+    "SEBI New F&O Rules From 7 Dec: Expiry Settlement Changes 📢",
+    "F&O Expiry Settlement Rule: VWAP Replaces Auction Price ⏰",
+    "SEBI Closing Auction Session: Index F&O Stop at 3:30 PM 📊"
+  ],
+  "thumbnail_texts": ["F&O RULES CHANGE", "NEW VWAP RULE", "DEC 7 SEBI"],
+  "pinned_comment": "Did you know about SEBI's new F&O settlement rules starting 7 December? Tell us below! 👇",
+  "tags": "sebi new rules,f&o settlement,closing auction session,vwap settlement,f&o expiry rules,sebi circular,7 december sebi,nifty expiry,us jobs data,fed rate decision,stock market news,stickbiz brief",
+  "description_intro": "📢 SEBI's new F&O settlement rules start tomorrow, plus the US jobs surprise before the Fed meeting! 🇺🇸"
+}
