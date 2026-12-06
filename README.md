@@ -26,7 +26,7 @@ removed on 30 Nov 2026.
 
 ## The voice
 Since 1 Dec 2026 (picked by the owner from a 9-way A/B): **Shyam – Strong and Authoritative** on ElevenLabs
-`eleven_multilingual_v2`, native speed 1.12 (no speed-up afterwards), plus a clarity chain on the voice (rumble/mud cut,
+`eleven_multilingual_v2`, native speed 1.2 = ElevenLabs max (6 Dec; no speed-up afterwards), plus a clarity chain on the voice (rumble/mud cut,
 presence lift, light compression) and music that steps further back under speech (`config.json` → `elevenlabs`, `music`).
 - Every caption (`cap`, Roman Hinglish, shown on screen) has a `voice` twin that is what gets spoken: the same sentences,
   Hindi in **Devanagari**, names/brands/terms in **English letters**, numbers as digits (spoken in Hindi by
@@ -34,10 +34,16 @@ presence lift, light compression) and music that steps further back under speech
 - `bot/checks.py` blocks a draft whose `voice` is missing, has a different sentence count or different numbers from its
   `cap`, has Hindi grammar words in English letters (hai, ka, ne, mein…) or no Devanagari at all (4 Dec: a
   "mostly Devanagari" letter count wrongly blocked correct lines full of names). Old drafts without `voice` are spoken from the caption.
+- **Hook and delivery (6 Dec 2026)**, learned from a 347K-subscriber Hindi finance Shorts channel (hits at ~240 words/min,
+  first word at 0.0 s): the first word now comes at 0.25 s and parts are 0.2 s apart; the prompt asks for a ~3 s
+  one-line hook in one of 5 patterns (one event → big result, "X ne aisa kya kiya?", paradox, "yeh company…" + twist,
+  a comparison the sources make), the hard number by the 2nd sentence, 6–12-word sentences, spoken connectors
+  ("lekin kamaal ki baat to yeh hai…") and one takeaway line per story. Every Short ends with the question and then
+  `config.json` → `follow_line` ("… StickBiz Brief ko follow karo!").
 - **Length: ~45 s, 2 stories (3 at most)** since 4 Dec 2026 (was ~90 s with 4 stories: the 28–50 s Shorts were
   watched 74–77% of the way, the 80–110 s ones 40–55%). The prompt budgets the `voice` texts (hook 60–85 characters,
   stories 280–420 together, recap 50–90, question 30–60); `bot/checks.py` estimates the finished length from the spoken
-  text (~15.5 characters/second): over 52 s warns, over 56 s (or under 30 s) sends the draft back to Claude.
+  text (~14.8 characters/second at speed 1.2, + quote, disclaimer and follow line): over 52 s warns, over 56 s (or under 30 s) sends the draft back to Claude.
 
 ### Growth rules (4 Dec 2026, from the channel audit)
 - **Titles are about the lead story only**, starting with the words people search ("RBI Policy Today: …",

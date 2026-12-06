@@ -504,7 +504,7 @@ def card_sfx(fx, s, t, k):
     if s["id"] == "hook":
         if SCRIPT.get("look") in ("storymap", "newsroom", "cards"):            # the number slams in at 0.82 s of the video
             r = pack_sfx("riser")
-            place(fx, r[-int(0.8 * SR):] * 0.8, 0.0)
+            place(fx, r[-int(0.8 * SR):] * 0.4, 0.0)      # softer: the voice now starts at 0.25 s
             place(fx, pack_sfx("impact", 0), 0.80)
         else:
             place(fx, pack_sfx("riser") * 0.8, t - 1.35)

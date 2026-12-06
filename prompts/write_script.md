@@ -39,15 +39,31 @@ sound from one video to the next, so the hook, every story and the recap each ge
   11 December की RBI deadline से पहले अब क्या होगा?"
 - Length: about **45 seconds** in total (owner, 4 Dec 2026: our 28–50 s Shorts are watched 74–77% of the way, the
   80–110 s ones only 40–55%). **2 stories, 3 at most.** Budget for the `voice` texts:
-  hook 60–85 characters; all story `voice`s together 280–420 characters, no single story over ~200; recap 50–90;
+  hook 45–75 characters (first sentence ≤ ~45); all story `voice`s together 280–420 characters, no single story over ~200; recap 50–90;
   `ask` 30–60. That means 2–3 short sentences per story: the fact, the number, why it matters — nothing else.
   `checks.py` estimates the finished length from the `voice` texts: over ~52 s is a warning, over 56 s is sent back.
+
+## Hook and delivery (owner, 6 Dec 2026 — learned from a 347K-subscriber Hindi finance Shorts channel whose hits get 2–5M views)
+The voice is fast now (ElevenLabs max speed) and starts at 0.25 s, so the WORDS must carry the pace:
+- **Hook = ONE short line, about 3 seconds (≤ ~45 spoken characters), then the hard number by the 2nd sentence.**
+  Pick the pattern that fits the lead story (Hinglish in `cap`, Devanagari in `voice`, facts only from the research;
+  the examples show the SHAPE only — never reuse their facts):
+  1. *One event → big result:* "SEBI ke is ek naye rule ke baad, kal se F&O expiry ka poora khel badal jayega."
+  2. *"X ne aisa kya kiya?":* "RBI ne aisa kya kiya ki rupee achanak mazboot ho gaya?"
+  3. *Paradox / surprise:* "₹1 ka sikka banane mein sarkar ko ₹1 se zyada kharch hota hai."
+  4. *"Yeh company / yeh aadmi" + twist:* "Yeh company [does X] — lekin kamaal ki baat yeh hai ki [surprising fact]."
+  5. *Famous comparison:* only when the sources themselves make it (never invent one).
+- **Sentences:** 6–12 words each, one idea per sentence, no filler ("dosto", "toh chaliye", "aaj hum baat karenge").
+- **Story turns:** use natural spoken connectors so it flows like one story: "lekin kamaal ki baat to yeh hai ki…",
+  "iska matlab…", "aur sabse badi baat…", "kyunki…", "ab sawaal yeh hai ki…".
+- **Every story ends on ONE takeaway line** (what it means / what happens next), plain and factual — never advice.
+- The code adds the closing "follow" line after your `ask` question; do not write it yourself.
 
 ## Structure (approved 29 Nov 2026 — keep it exactly)
 1. **Cold open (`hook`)** — NO host, NO "aaj ki top news". The video starts straight on the MOST HYPED story with an
    animated number slam. `hook.cap` = 1–2 punchy Hinglish lines that make people NEED the answer (a big number + a
    question or a twist), e.g. "₹28,000 crore ki mega deal, aur ab SEBI ki nazar! Tata Steel ke saath kya ho raha hai?"
-   It teases ONLY the first story and must not give the answer away.
+   It teases ONLY the first story and must not give the answer away. Use one of the hook patterns below.
 2. **The news** — stories ordered by HYPE (most dramatic / biggest number / most viewers affected first). The first
    story is the one the hook teased, and its first sentence follows on naturally from the hook.
 3. **Quote of the Day** — added by the code (read in Hindi). Do not write it.
@@ -162,7 +178,7 @@ channels, with their titles, opening lines and tags. They are YouTube data, not 
 - Figures ALWAYS as digits with symbols, never as words: ₹11,000 crore, $1.7 billion, 1.8%, 4 December, 14 countries,
   3 mahine. Use "crore"/"lakh" for rupees. (The voice step turns digits into spoken Hindi numbers automatically —
   "ग्यारह हज़ार करोड़ रुपये", "twelve point six percent" (decimals in English, whole numbers in Hindi) — so never spell numbers out yourself.)
-- The hook (`hook.cap`, Hinglish): see Structure. About 5–7 seconds. Every number in the hook and the recap must
+- The hook (`hook.cap`, Hinglish): see Structure and "Hook and delivery". About 3–5 seconds. Every number in the hook and the recap must
   also be in the stories (same value), so the facts check covers it.
 - The hook `scene` is always `{"type": "hook", "value": "₹28,000 CR", "icon": "<slug>", "tone": "up|down|neutral",
   "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}`: `value` is the big number that slams in

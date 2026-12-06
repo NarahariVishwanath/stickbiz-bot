@@ -12,8 +12,8 @@
  "approve_by_minutes_before": -20,
  "elevenlabs": {"voice_id": "ZuwDzHyjerDGOsNEDssb", "voice_name": "Shyam - Strong and Authoritative", "model": "eleven_multilingual_v2", "keep_model": true,
                 "language_code": "hi", "tempo": 1.0, "clear": true,
-                "settings": {"stability": 0.55, "similarity_boost": 0.85, "style": 0.25, "use_speaker_boost": true, "speed": 1.12},
-                "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.12 (owner: a bit faster), no speed-up afterwards, clear mix"},
+                "settings": {"stability": 0.55, "similarity_boost": 0.85, "style": 0.25, "use_speaker_boost": true, "speed": 1.2},
+                "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"},
  "language": "hinglish",
  "numbers_spoken_in": "hi",
  "music": {"style": "warm", "bpm": 112, "level": 0.55, "duck": 0.9},
@@ -26,5 +26,7 @@
   "look_from": "2026-12-01",
   "looks": {"am": "newsroom", "pm": "newsroom", "night": "newsroom", "ipo": "cards", "movers": "cards", "commodity": "cards"},
   "_looks_note": "4 Dec 2026 owner pick: newsroom (bot/newsroom.py, B) for news Shorts, cards (bot/cards.py, C) for IPO + movers + commodity; change one slot here to switch it",
-  "looks_from": "2026-12-05"
+  "looks_from": "2026-12-05",
+  "follow_line": "Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+  "follow_line_voice": "ऐसे और market updates के लिए StickBiz Brief को follow करो!"
 }

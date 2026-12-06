@@ -417,8 +417,10 @@ def main():
     # + ~4.5 s of gaps.
     from hindi_numbers import speak_numbers
     parts = [hk, rc, ask] + d.get("stories", [])
-    spoken_chars = sum(len(speak_numbers(p.get("voice") or p.get("cap", ""), lang="hi")) for p in parts) + 115
-    est = spoken_chars / 15.5 + 4.5
+    spoken_chars = sum(len(speak_numbers(p.get("voice") or p.get("cap", ""), lang="hi")) for p in parts) + 220
+    # 6 Dec 2026 (measured): Shyam at speed 1.2 says ~14.8 chars/s on typical scripts (16+ on short punchy lines);
+    # +220 chars = quote + disclaimer + the "follow" line; +2.4 s = 0.25 s lead-in, 0.2 s gaps, tail
+    est = spoken_chars / 14.8 + 2.4
     if est > 56:
         block.append(f"Too long: about {est:.0f} s ({spoken_chars} spoken characters). Aim for ~45 s - 2 stories, "
                      f"2-3 short sentences each (all story voice texts together 280-420 characters).")

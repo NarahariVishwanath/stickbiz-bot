@@ -207,6 +207,9 @@ def build(slot):
     rc = d["recap"]
     ask = d.get("ask") or {}              # 4 Dec 2026: end on a question to viewers (comments help the next Short travel)
     ask_cap, ask_voice = (ask.get("cap") or "").strip(), (ask.get("voice") or ask.get("cap") or "").strip()
+    fl_cap, fl_voice = CONFIG.get("follow_line", ""), CONFIG.get("follow_line_voice", "")   # "follow for more" close
+    if fl_cap and fl_voice:
+        ask_cap, ask_voice = (ask_cap + " " + fl_cap).strip(), (ask_voice + " " + fl_voice).strip()
     rcap = (rc["cap"].rstrip() + " " + DISCLAIMER + " " + ask_cap).strip()
     segs.append({"id": "recap", "tag": "QUICK RECAP", "headline": "Quick recap", "broll": "outro", "cap": rcap,
                  "tts": say(rc, (DISCLAIMER + " " + ask_cap).strip(), (DISCLAIMER_VOICE + " " + ask_voice).strip()),
@@ -228,7 +231,8 @@ def build(slot):
             g["bg"] = pick_bg(text, g.get("beats", []), bg_used)     # hook, then each story: never the same photo twice
     script = {"title": f"{d['titles'][0]} | StickBiz Brief | {now:%d %b %Y}", "voice_provider": "elevenlabs", "look": look,
               "elevenlabs": CONFIG["elevenlabs"], "date_label": f"{now:%d %b %Y}".upper() + f" · {slot_time}",
-              "ticker": d.get("ticker", [])[:8], "captions": False, "gap": 0.35, "lead_in": 0.8, "music": CONFIG["music"],
+              "ticker": d.get("ticker", [])[:8], "captions": False, "gap": 0.2, "lead_in": 0.25,   # 6 Dec: first word at ~0.25 s, tight gaps
+               "music": CONFIG["music"],
               "quote": quote, "cold_open": True, "segments": segs, "slot": slot,
               "ask_en": d.get("pinned_comment", "")}
     (RUN / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
