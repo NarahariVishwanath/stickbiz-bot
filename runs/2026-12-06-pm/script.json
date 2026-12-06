@@ -1,0 +1,287 @@
+{
+ "title": "SpiceJet Loss News: ₹1,843 Crore FY26 Loss, Flights Paused ✈️ | StickBiz Brief | 06 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "06 DEC 2026 · 4 PM",
+ "ticker": [
+  "SpiceJet posts ₹1,843 crore FY26 loss; auditor doubts survival",
+  "Adani Ports completes ₹682 crore Karanja Terminal buyout"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+  "by": "Thomas Edison",
+  "hi": "प्रतिभा में एक हिस्सा प्रेरणा है, और निन्यानवे हिस्से मेहनत।",
+  "by_hi": "थॉमस एडिसन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "SpiceJet's deep FY26 loss",
+   "broll": "hook",
+   "cap": "SpiceJet ko ₹1,843 crore ka loss, aur flights bhi band! Ab airline ka kya hoga?",
+   "tts": "SpiceJet को एक हज़ार आठ सौ तैंतालीस करोड़ रुपये का loss, और flights भी बंद! अब airline का क्या होगा?",
+   "beats": [
+    {
+     "head": [
+      "₹1,843 CR LOSS",
+      "FLIGHTS PAUSED"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "₹1,843 CR",
+      "icon": "airplane",
+      "tone": "down",
+      "label": "SPICEJET FY26 LOSS",
+      "tape": "BIG STORY · SPICEJET"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "spicejet",
+   "tag": "SPICEJET",
+   "headline": "SpiceJet's deep FY26 loss",
+   "broll": "stocks",
+   "cap": "SpiceJet ne FY26 mein ₹1,843 crore ka loss bataya, jabki pichhle saal ₹58 crore ka profit tha. Auditor ne going concern par doubt jataya. Flights 11 December se resume hongi.",
+   "tts": "SpiceJet ने FY26 में एक हज़ार आठ सौ तैंतालीस करोड़ रुपये का loss बताया, जबकि पिछले साल अट्ठावन करोड़ रुपये का profit था. Auditor ने going concern पर doubt जताया. Flights ग्यारह December से resume होंगी.",
+   "beats": [
+    {
+     "head": [
+      "₹58 CR PROFIT",
+      "NOW ₹1,843 CR LOSS"
+     ],
+     "kicker": "FY26 results",
+     "tone": "down",
+     "note": "The airline swung from a *small profit* last year to a *huge full-year loss.*",
+     "scene": {
+      "type": "compare",
+      "icon": "airplane",
+      "left": {
+       "label": "FY25 PROFIT",
+       "value": "₹58 CR",
+       "tone": "up"
+      },
+      "right": {
+       "label": "FY26 LOSS",
+       "value": "₹1,843 CR",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "AUDITOR",
+      "RAISES DOUBT"
+     ],
+     "kicker": "Going concern",
+     "tone": "down",
+     "note": "The auditor says it has *significant doubt* the airline can *keep running* as a business.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "AUDITOR"
+       },
+       {
+        "icon": "warning",
+        "label": "SURVIVAL DOUBT"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Auditor ne going"
+    },
+    {
+     "head": [
+      "FLIGHTS BACK",
+      "11 DECEMBER"
+     ],
+     "kicker": "What next",
+     "tone": "neutral",
+     "note": "Scheduled flights are *paused till 10 December* while the airline tries to *raise fresh funds.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "11 DEC",
+      "tone": "neutral",
+      "label": "SCHEDULED FLIGHTS RESUME"
+     },
+     "at": "Flights 11 December"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties",
+     "link": "https://www.thehindubusinessline.com/companies/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "SpiceJet posts Rs 705 cr March qtr loss",
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-posts-rs-705-cr-march-qtr-loss-ajay-singh-says-co-in-process-of-raising-funds/articleshow/136496975.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "SpiceJet posts ₹1,843 crore FY26 loss; auditor flags doubts over airline's survival",
+     "link": "https://www.livemint.com/companies/news/spicejet-posts-1-843-crore-fy26-loss-auditor-flags-doubts-over-airlines-survival-11796530628534.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "adani",
+   "tag": "ADANI PORTS",
+   "headline": "Adani Ports buys Karanja",
+   "broll": "stocks",
+   "cap": "Adani Ports ne Karanja Terminal ₹682 crore mein khareed liya. Ab 10 saal mein ₹2,000 crore se zyada invest hoga.",
+   "tts": "Adani Ports ने Karanja Terminal छह सौ बयासी करोड़ रुपये में खरीद लिया. अब दस साल में दो हज़ार करोड़ रुपये से ज़्यादा invest होगा.",
+   "beats": [
+    {
+     "head": [
+      "ADANI BUYS",
+      "KARANJA PORT"
+     ],
+     "kicker": "Insolvency deal",
+     "tone": "up",
+     "note": "The port near Mumbai came through *insolvency*, and Adani now owns *100%* of it.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "ship",
+       "label": "KARANJA TERMINAL"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "ADANI PORTS"
+      },
+      "chip": "₹682 CR"
+     }
+    },
+    {
+     "head": [
+      "₹2,000 CR+",
+      "IN 10 YEARS"
+     ],
+     "kicker": "Expansion plan",
+     "tone": "up",
+     "note": "The money will *modernise the port* and *expand its capacity* over the next *10 years.*",
+     "scene": {
+      "type": "clip",
+      "video": "shipping_containers",
+      "label": "PORT EXPANSION",
+      "credit": "Video: Pexels"
+     },
+     "at": "Ab 10 saal"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Adani Ports & SEZ completes ₹682-cr acquisition of Karanja Terminal near Mumbai; plans ₹2,000-cr expansion",
+     "link": "https://www.thehindubusinessline.com/economy/logistics/adani-ports-sez-completes-682-cr-acquisition-of-karanja-terminal-near-mumbai-plans-2000-cr-expansion/article71783321.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Adani Ports acquires Karanja Terminal for ₹682 crore; plans ₹2,000-crore investment over next decade",
+     "link": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html"
+    }
+   ],
+   "bg": {
+    "video": "shipping_containers",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. प्रतिभा में एक हिस्सा प्रेरणा है, और निन्यानवे हिस्से मेहनत। थॉमस एडिसन.",
+   "tts": "आज का Thought of the Day. प्रतिभा में एक हिस्सा प्रेरणा है, और निन्यानवे हिस्से मेहनत। थॉमस एडिसन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. SpiceJet ka ₹1,843 crore ka loss. Adani Ports ka ₹682 crore ka deal. Yeh sirf information ke liye hai, investment advice nahi. SpiceJet ke flights band hone ka asar aap par pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. SpiceJet का एक हज़ार आठ सौ तैंतालीस करोड़ रुपये का loss. Adani Ports का छह सौ बयासी करोड़ रुपये का deal. यह सिर्फ़ information के लिए है, investment advice नहीं। SpiceJet के flights बंद होने का असर आप पर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "airplane",
+        "text": "SpiceJet FY26 loss: ₹1,843 crore"
+       },
+       {
+        "icon": "ship",
+        "text": "Adani Ports buys Karanja for ₹682 crore"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Did SpiceJet's flight pause affect you or someone you know? Tell us in the comments! ✈️"
+}

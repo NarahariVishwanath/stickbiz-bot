@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "தினகரன்",
+  "jackpot result",
+  "பரந்தூர் விமான நிலையம்",
+  "જાવેદ અખ્તર",
+  "कर्जमाफी",
+  "राष्ट्रीय राजमार्ग",
+  "android 18 beta program",
+  "mi emirates vs sharjah warriors",
+  "हरमनप्रीत कौर",
+  "ryan cornelius dubai"
+ ],
+ "top_news": [
+  "Seven IPOs to hit primary market next week to raise Rs 6,000 crore",
+  "Parsi elders, business leaders should help resolve Tata dispute: FM Nirmala Sitharaman",
+  "Berkshire Hathaway | The power of compounding",
+  "‘Better wages’: Sitharaman backs PM Modi's call, urges firms to share profits with staff | India News",
+  "FIIs are back: Read the hedge, not just the headline, says Shubham Agarwal",
+  "Bland times for India's SpiceJet as airline temporarily halts flights over cash woes",
+  "Gold price over ₹1.30 lakh: How RBI's interest rate hike impacts gold cost; check other factors affecting precious metal",
+  "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day",
+  "‘I made the first move’: What Jensen Huang told lawmakers about affair with Alice Huang",
+  "‘Talking to UK chancellor to fix Scotch issue’: Sitharaman"
+ ],
+ "tags": [
+  "spicejet news",
+  "spicejet loss",
+  "spicejet flights suspended",
+  "spicejet fy26",
+  "stock market news",
+  "share market news",
+  "business news india",
+  "airline news india",
+  "spicejet results",
+  "adani ports",
+  "karanja terminal",
+  "stickbiz brief"
+ ],
+ "why": {
+  "spicejet news": "lead story tag, hype 2.0",
+  "spicejet loss": "lead story tag, hype 1.0",
+  "spicejet flights suspended": "lead story tag, hype 1.0",
+  "spicejet fy26": "lead story tag, hype 1.0",
+  "stock market news": "story tag, hype 9.5",
+  "share market news": "story tag, hype 5.5",
+  "business news india": "story tag, hype 3.0",
+  "airline news india": "story tag, hype 2.0",
+  "spicejet results": "story tag, hype 1.5",
+  "adani ports": "story tag, hype 1.0",
+  "karanja terminal": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#SpicejetNews",
+  "#SpicejetLoss",
+  "#SpicejetFy26",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
