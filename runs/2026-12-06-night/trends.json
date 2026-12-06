@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "ibps rrb clerk prelims exam",
+  "slk",
+  "f1 standings",
+  "டிஎன்பிஎஸ்சி குரூப் 4",
+  "vijay hazare trophy",
+  "dc vs dv",
+  "desert vipers vs dubai capitals players",
+  "troyes vs ol",
+  "देवेंद्र फडणवीस",
+  "अनुपम खेर"
+ ],
+ "top_news": [
+  "SpiceJet is down but may not be out; potential investors are circling the cash-starved airline",
+  "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concern",
+  "Stock market trading hours change from Monday: What equity and F&O traders need to know",
+  "Commerce ministry recommends anti-dumping duty on two Chinese products",
+  "Seven IPOs to hit primary market next week to raise Rs 6,000 crore",
+  "FPIs invest Rs 12,733 crore in equities in first four trading days of December",
+  "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
+  "Narayana Murthy urges IT firms to ‘redeploy’ employees affected by AI, continue hiring freshers | Trending",
+  "Nvidia faces potential accounting restatement over Megaspeed transactions",
+  "Air India Passenger Says Pilot Was \"Not In Full Senses\" During Kolkata-Delhi Flight, Airline Refutes Claims"
+ ],
+ "tags": [
+  "crypto news today",
+  "cryptography",
+  "share market news",
+  "ai security",
+  "business news india",
+  "bitcoin news",
+  "openai",
+  "anthropic",
+  "crypto sell-off",
+  "standard chartered banking down",
+  "standard chartered outage",
+  "stickbiz brief"
+ ],
+ "why": {
+  "crypto news today": "lead story tag, hype 0.0",
+  "cryptography": "lead story tag, hype 0.0",
+  "share market news": "story tag, hype 4.5",
+  "ai security": "story tag, hype 3.0",
+  "business news india": "story tag, hype 3.0",
+  "bitcoin news": "story tag, hype 1.0",
+  "openai": "story tag, hype 1.0",
+  "anthropic": "story tag, hype 1.0",
+  "crypto sell-off": "story tag, hype 1.0",
+  "standard chartered banking down": "story tag, hype 0.5",
+  "standard chartered outage": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#CryptoNewsToday",
+  "#Cryptography",
+  "#AiSecurity",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

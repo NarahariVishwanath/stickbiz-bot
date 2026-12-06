@@ -1,0 +1,78 @@
+{
+  "hook": {
+    "cap": "AI ko internet security mein kamzori mili! Bitcoin kyun gira?",
+    "voice": "AI को internet security में कमज़ोरी मिली! Bitcoin क्यों गिरा?",
+    "head": ["AI FOUND A", "CRYPTO WEAK SPOT?"],
+    "kicker": "Tonight's big story",
+    "scene": {"type": "hook", "value": "AI ALERT", "icon": "locked", "tone": "down",
+              "label": "AI × INTERNET SECURITY", "tape": "BIG STORY · AI × CRYPTO"}
+  },
+  "stories": [
+    {
+      "id": "crypto",
+      "tag": "AI × CRYPTOGRAPHY",
+      "headline": "AI finds crypto weak spots",
+      "cap": "OpenAI aur Anthropic ke AI models ko cryptography mein kamzori mili. Dono ne kaha ki khatra abhi bada nahi hai, phir bhi crypto mein sell-off hua.",
+      "voice": "OpenAI और Anthropic के AI models को cryptography में कमज़ोरी मिली. दोनों ने कहा कि ख़तरा अभी बड़ा नहीं है, फिर भी crypto में sell-off हुआ.",
+      "beats": [
+        {"at": null, "head": ["AI FOUND", "A WEAK SPOT"], "kicker": "Cryptography alert", "tone": "down",
+         "note": "Both firms found *weaknesses* in some of the *cryptography* that protects the internet.",
+         "scene": {"type": "icons", "items": [{"icon": "laptop", "label": "AI MODELS"}, {"icon": "locked", "label": "CRYPTOGRAPHY"}], "arrows": true}},
+        {"at": "Dono ne kaha", "head": ["NOT AN", "IMMEDIATE THREAT"], "kicker": "Yet markets reacted", "tone": "neutral",
+         "note": "The companies say it is *not an immediate threat*, but *crypto traders sold off* anyway.",
+         "scene": {"type": "icons", "items": [{"icon": "shield", "label": "NO IMMEDIATE THREAT"}, {"icon": "chart_decreasing", "label": "CRYPTO SELL-OFF"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Anthropic", "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography", "link": "https://www.anthropic.com/news/joint-statement-cryptography"},
+        {"publisher": "CNBC", "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks", "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"},
+        {"publisher": "TechCrunch", "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities aren't an immediate threat", "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"}
+      ],
+      "summary": {"emoji": "🔐", "line": "OpenAI and Anthropic found weak spots in some internet cryptography and say there is no immediate threat, though crypto sold off."}
+    },
+    {
+      "id": "stanchart",
+      "tag": "STANDARD CHARTERED",
+      "headline": "Standard Chartered outage",
+      "cap": "Standard Chartered ki online banking India, Singapore aur Hong Kong mein down rahi. Website par maintenance notice hai, wajah nahi bataya gaya.",
+      "voice": "Standard Chartered की online banking India, Singapore और Hong Kong में down रही. Website पर maintenance notice है, वजह नहीं बताई गई.",
+      "beats": [
+        {"at": null, "head": ["BANKING APP", "DOWN IN ASIA"], "kicker": "Digital outage", "tone": "down",
+         "note": "Online and mobile banking was *disrupted* across *several Asian and African markets,* including India.",
+         "scene": {"type": "icons", "items": [{"icon": "bank", "label": "STANDARD CHARTERED"}, {"icon": "mobile_phone", "label": "APP DOWN"}], "arrows": true}},
+        {"at": "Website par", "head": ["NO CAUSE,", "NO TIME GIVEN"], "kicker": "What we know", "tone": "neutral",
+         "note": "Websites show *maintenance notices* but do not explain the *cause* or *how long* it will last.",
+         "scene": {"type": "icons", "items": [{"icon": "warning", "label": "MAINTENANCE NOTICE"}, {"icon": "red_question_mark", "label": "CAUSE UNKNOWN"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Standard Chartered suffers widespread digital banking outage", "link": "https://www.thehindubusinessline.com/money-and-banking/standard-chartered-suffers-widespread-digital-banking-outage/article71783171.ece"},
+        {"publisher": "Economic Times", "title": "Standard Chartered banking disrupted in India, others", "link": "https://economictimes.indiatimes.com/industry/banking/finance/banking/standard-chartered-banking-services-hit-by-outage-india-among-affected-markets/articleshow/136492191.cms"}
+      ],
+      "summary": {"emoji": "🏦", "line": "Standard Chartered's digital banking went down in India, Singapore and Hong Kong; no cause or time given on its websites."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. AI ne crypto mein kamzori dhoondhi. Standard Chartered banking down.",
+    "voice": "Quick recap. AI ने crypto में कमज़ोरी ढूँढी. Standard Chartered banking down.",
+    "items": [
+      {"icon": "locked", "text": "AI finds crypto weak spots, sell-off"},
+      {"icon": "bank", "text": "Standard Chartered banking outage in Asia"}
+    ]
+  },
+  "ask": {
+    "cap": "Kya AI se internet security ka darr lagta hai? Comment mein batao!",
+    "voice": "क्या AI से internet security का डर लगता है? Comment में बताओ!"
+  },
+  "ticker": [
+    "OpenAI, Anthropic find cryptography weak spots, say no immediate threat",
+    "Standard Chartered digital banking outage hits India and Asia"
+  ],
+  "titles": [
+    "Bitcoin Falls: AI Finds Crypto Weak Spots, OpenAI Anthropic Say 🔐",
+    "Why Crypto Sold Off: OpenAI & Anthropic Cryptography Warning 📉",
+    "AI Cryptography Risk Explained: Is the Internet Safe? 🔐"
+  ],
+  "thumbnail_texts": ["AI VS CRYPTO", "BITCOIN SELL-OFF?", "INTERNET AT RISK?"],
+  "pinned_comment": "Do you worry about AI and internet security? Tell us in the comments 🔐",
+  "tags": "bitcoin news,crypto news today,openai,anthropic,cryptography,ai security,crypto sell-off,standard chartered outage,standard chartered banking down,share market news,business news india,stickbiz brief",
+  "description_intro": "🔐 AI found weak spots in internet cryptography, crypto sold off, and Standard Chartered's banking went down. Your night market wrap! 📉"
+}

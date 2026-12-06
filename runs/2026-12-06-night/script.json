@@ -1,0 +1,280 @@
+{
+ "title": "Bitcoin Falls: AI Finds Crypto Weak Spots, OpenAI Anthropic Say 🔐 | StickBiz Brief | 06 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "06 DEC 2026 · 9 PM",
+ "ticker": [
+  "OpenAI, Anthropic find cryptography weak spots, say no immediate threat",
+  "Standard Chartered digital banking outage hits India and Asia"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Knowing is not enough; we must apply. Willing is not enough; we must do.",
+  "by": "Johann Wolfgang von Goethe",
+  "hi": "सिर्फ जानना काफी नहीं, उसे अपनाना होगा। सिर्फ चाहना काफी नहीं, करना होगा।",
+  "by_hi": "गेटे"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "AI finds crypto weak spots",
+   "broll": "hook",
+   "cap": "AI ko internet security mein kamzori mili! Bitcoin kyun gira?",
+   "tts": "AI को internet security में कमज़ोरी मिली! Bitcoin क्यों गिरा?",
+   "beats": [
+    {
+     "head": [
+      "AI FOUND A",
+      "CRYPTO WEAK SPOT?"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "AI ALERT",
+      "icon": "locked",
+      "tone": "down",
+      "label": "AI × INTERNET SECURITY",
+      "tape": "BIG STORY · AI × CRYPTO"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "ai_datacenter",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "crypto",
+   "tag": "AI × CRYPTOGRAPHY",
+   "headline": "AI finds crypto weak spots",
+   "broll": "stocks",
+   "cap": "OpenAI aur Anthropic ke AI models ko cryptography mein kamzori mili. Dono ne kaha ki khatra abhi bada nahi hai, phir bhi crypto mein sell-off hua.",
+   "tts": "OpenAI और Anthropic के AI models को cryptography में कमज़ोरी मिली. दोनों ने कहा कि ख़तरा अभी बड़ा नहीं है, फिर भी crypto में sell-off हुआ.",
+   "beats": [
+    {
+     "head": [
+      "AI FOUND",
+      "A WEAK SPOT"
+     ],
+     "kicker": "Cryptography alert",
+     "tone": "down",
+     "note": "Both firms found *weaknesses* in some of the *cryptography* that protects the internet.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI MODELS"
+       },
+       {
+        "icon": "locked",
+        "label": "CRYPTOGRAPHY"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "NOT AN",
+      "IMMEDIATE THREAT"
+     ],
+     "kicker": "Yet markets reacted",
+     "tone": "neutral",
+     "note": "The companies say it is *not an immediate threat*, but *crypto traders sold off* anyway.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "shield",
+        "label": "NO IMMEDIATE THREAT"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "CRYPTO SELL-OFF"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Dono ne kaha"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Anthropic",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "link": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+     "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+    },
+    {
+     "publisher": "TechCrunch",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities aren't an immediate threat",
+     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "stanchart",
+   "tag": "STANDARD CHARTERED",
+   "headline": "Standard Chartered outage",
+   "broll": "stocks",
+   "cap": "Standard Chartered ki online banking India, Singapore aur Hong Kong mein down rahi. Website par maintenance notice hai, wajah nahi bataya gaya.",
+   "tts": "Standard Chartered की online banking India, Singapore और Hong Kong में down रही. Website पर maintenance notice है, वजह नहीं बताई गई.",
+   "beats": [
+    {
+     "head": [
+      "BANKING APP",
+      "DOWN IN ASIA"
+     ],
+     "kicker": "Digital outage",
+     "tone": "down",
+     "note": "Online and mobile banking was *disrupted* across *several Asian and African markets,* including India.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "STANDARD CHARTERED"
+       },
+       {
+        "icon": "mobile_phone",
+        "label": "APP DOWN"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "NO CAUSE,",
+      "NO TIME GIVEN"
+     ],
+     "kicker": "What we know",
+     "tone": "neutral",
+     "note": "Websites show *maintenance notices* but do not explain the *cause* or *how long* it will last.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "MAINTENANCE NOTICE"
+       },
+       {
+        "icon": "red_question_mark",
+        "label": "CAUSE UNKNOWN"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Website par"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Standard Chartered suffers widespread digital banking outage",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/standard-chartered-suffers-widespread-digital-banking-outage/article71783171.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Standard Chartered banking disrupted in India, others",
+     "link": "https://economictimes.indiatimes.com/industry/banking/finance/banking/standard-chartered-banking-services-hit-by-outage-india-among-affected-markets/articleshow/136492191.cms"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. सिर्फ जानना काफी नहीं, उसे अपनाना होगा। सिर्फ चाहना काफी नहीं, करना होगा। गेटे.",
+   "tts": "आज का Thought of the Day. सिर्फ जानना काफी नहीं, उसे अपनाना होगा। सिर्फ चाहना काफी नहीं, करना होगा। गेटे.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. AI ne crypto mein kamzori dhoondhi. Standard Chartered banking down. Yeh sirf information ke liye hai, investment advice nahi. Kya AI se internet security ka darr lagta hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. AI ने crypto में कमज़ोरी ढूँढी. Standard Chartered banking down. यह सिर्फ़ information के लिए है, investment advice नहीं। क्या AI से internet security का डर लगता है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "locked",
+        "text": "AI finds crypto weak spots, sell-off"
+       },
+       {
+        "icon": "bank",
+        "text": "Standard Chartered banking outage in Asia"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "night",
+ "ask_en": "Do you worry about AI and internet security? Tell us in the comments 🔐"
+}
