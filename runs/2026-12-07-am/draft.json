@@ -1,0 +1,80 @@
+{
+  "hook": {
+    "cap": "US mein 6,000 jobs kam hui. Phir bhi kya Fed rate badhayega?",
+    "voice": "US में 6,000 jobs कम हुईं. फिर भी क्या Fed rate बढ़ाएगा?",
+    "head": ["6,000 JOBS LOST", "FED STILL HIKING?"],
+    "kicker": "Overnight big story",
+    "scene": {"type": "hook", "value": "6,000 JOBS", "icon": "chart_decreasing", "tone": "down", "label": "US JOBS CUT IN NOVEMBER", "tape": "BIG STORY · US JOBS"}
+  },
+  "stories": [
+    {
+      "id": "usjobs",
+      "tag": "US JOBS × FED",
+      "headline": "US cuts jobs, Fed in focus",
+      "cap": "US mein November mein employers ne 6,000 jobs kam kar di. AI valuations par doubt se Friday ko Wall Street gir gaya. Phir bhi is hafte Fed se 25 bps rate hike ki ummeed hai.",
+      "voice": "US में November में employers ने 6,000 jobs कम कर दीं. AI valuations पर doubt से Friday को Wall Street गिर गया. फिर भी इस हफ़्ते Fed से 25 bps rate hike की उम्मीद है.",
+      "beats": [
+        {"at": null, "head": ["US LOSES", "6,000 JOBS"], "kicker": "November jobs data", "tone": "down",
+         "note": "Economists expected *job gains*, but US employers *unexpectedly cut* jobs in November.",
+         "scene": {"type": "bignum", "icon": "briefcase", "value": "-6,000", "tone": "down", "label": "US JOBS, NOVEMBER"}},
+        {"at": "AI valuations par", "head": ["AI DOUBTS", "HIT WALL STREET"], "kicker": "Friday selloff", "tone": "down",
+         "note": "Fresh *doubts over AI valuations* added to the pressure, and US stocks fell on Friday.",
+         "scene": {"type": "icons", "items": [{"icon": "laptop", "label": "AI DOUBTS"}, {"icon": "chart_decreasing", "label": "WALL STREET FALLS"}], "arrows": true}},
+        {"at": "Phir bhi is", "head": ["FED MEETS", "THIS WEEK"], "kicker": "What next", "tone": "neutral",
+         "note": "Markets still expect the Fed to *raise rates by 25 bps* to fight *sticky inflation.*",
+         "scene": {"type": "clip", "image": "fed_eccles", "label": "US FED MEETING"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Stock market outlook today, 7 Dec", "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-7-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796603620913.html"},
+        {"publisher": "Economic Times", "title": "Fed rate hike seen next week, with two on tap in 2027", "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms"},
+        {"publisher": "Yahoo Finance", "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus", "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html"}
+      ],
+      "summary": {"emoji": "📉", "line": "US employers cut 6,000 jobs in November and AI doubts hit Wall Street, yet a 25 bps Fed hike is expected this week."}
+    },
+    {
+      "id": "sebitimings",
+      "tag": "NEW TRADING TIMINGS",
+      "headline": "New F&O timings from today",
+      "cap": "Aaj se naye SEBI rules lagu hain. Stock F&O 3:45 PM tak chalega, lekin expiry wale index contracts 3:30 PM par band honge.",
+      "voice": "आज से नए SEBI rules लागू हैं. Stock F&O 3:45 PM तक चलेगा, लेकिन expiry वाले index contracts 3:30 PM पर बंद होंगे.",
+      "beats": [
+        {"at": null, "head": ["NEW RULES", "START TODAY"], "kicker": "From 7 December", "tone": "neutral",
+         "note": "SEBI's revised framework for *closing prices* and *derivatives trading* applies from Monday.",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "SEBI"}, {"icon": "calendar", "label": "FROM 7 DEC"}], "arrows": true}},
+        {"at": "Stock F&O 3:45", "head": ["3:45 PM VS", "3:30 PM"], "kicker": "F&O cut-off", "tone": "neutral",
+         "note": "*Stock F&O* trades till 3:45 PM, but *expiring index contracts* stop at 3:30 PM.",
+         "scene": {"type": "compare", "icon": "stopwatch", "left": {"label": "STOCK F&O", "value": "3:45 PM", "tone": "up"}, "right": {"label": "EXPIRING INDEX", "value": "3:30 PM", "tone": "down"}}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained", "link": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Sensex today | Stock Market Live Updates, 7 December 2026", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece"}
+      ],
+      "summary": {"emoji": "🕒", "line": "From 7 December stock F&O trades till 3:45 PM, while expiring index contracts end at 3:30 PM."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. US mein 6,000 jobs kam hui. Stock F&O ab 3:45 PM tak.",
+    "voice": "Quick recap. US में 6,000 jobs कम हुईं. Stock F&O अब 3:45 PM तक.",
+    "items": [
+      {"icon": "chart_decreasing", "text": "US cuts 6,000 jobs; Fed hike expected"},
+      {"icon": "stopwatch", "text": "Stock F&O now trades till 3:45 PM"}
+    ]
+  },
+  "ask": {
+    "cap": "US jobs data ka asar India ke market par kitna padega? Comment mein batao!",
+    "voice": "US jobs data का असर India के market पर कितना पड़ेगा? Comment में बताओ!"
+  },
+  "ticker": [
+    "US employers cut 6,000 jobs in November; Fed hike still expected",
+    "Stock F&O trades till 3:45 PM from today"
+  ],
+  "titles": [
+    "US Jobs Data: 6,000 Jobs Cut, Fed Hike Still Coming? 📉",
+    "US Job Losses Hit Wall Street: What It Means for India 🌍",
+    "US Jobs Report Today: Fed Rate Hike Expected This Week 🏦"
+  ],
+  "thumbnail_texts": ["6,000 JOBS LOST", "FED HIKE NEXT?", "WALL STREET FALLS"],
+  "pinned_comment": "How much will the US jobs data affect India's market? Tell us below 👇📉",
+  "tags": "us jobs data,us jobs report november,fed rate hike,wall street today,us stock market,sensex today,nifty today,stock market news today,sebi f&o timings,share market news,stickbiz brief",
+  "description_intro": "📉 US employers cut 6,000 jobs, Wall Street slips and the Fed meets this week. Plus new F&O timings from today! 🇮🇳"
+}

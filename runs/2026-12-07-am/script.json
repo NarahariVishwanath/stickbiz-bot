@@ -1,0 +1,289 @@
+{
+ "title": "US Jobs Data: 6,000 Jobs Cut, Fed Hike Still Coming? 📉 | StickBiz Brief | 07 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "07 DEC 2026 · 8 AM",
+ "ticker": [
+  "US employers cut 6,000 jobs in November; Fed hike still expected",
+  "Stock F&O trades till 3:45 PM from today"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "The journey of a thousand miles begins with one step.",
+  "by": "Lao Tzu",
+  "hi": "हज़ार मील का सफ़र भी, एक कदम से शुरू होता है।",
+  "by_hi": "लाओ त्ज़ू"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "US cuts jobs, Fed in focus",
+   "broll": "hook",
+   "cap": "US mein 6,000 jobs kam hui. Phir bhi kya Fed rate badhayega?",
+   "tts": "US में छह हज़ार jobs कम हुईं. फिर भी क्या Fed rate बढ़ाएगा?",
+   "beats": [
+    {
+     "head": [
+      "6,000 JOBS LOST",
+      "FED STILL HIKING?"
+     ],
+     "kicker": "Overnight big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "6,000 JOBS",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "US JOBS CUT IN NOVEMBER",
+      "tape": "BIG STORY · US JOBS"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "usjobs",
+   "tag": "US JOBS × FED",
+   "headline": "US cuts jobs, Fed in focus",
+   "broll": "stocks",
+   "cap": "US mein November mein employers ne 6,000 jobs kam kar di. AI valuations par doubt se Friday ko Wall Street gir gaya. Phir bhi is hafte Fed se 25 bps rate hike ki ummeed hai.",
+   "tts": "US में November में employers ने छह हज़ार jobs कम कर दीं. AI valuations पर doubt से Friday को Wall Street गिर गया. फिर भी इस हफ़्ते Fed से पच्चीस bps rate hike की उम्मीद है.",
+   "beats": [
+    {
+     "head": [
+      "US LOSES",
+      "6,000 JOBS"
+     ],
+     "kicker": "November jobs data",
+     "tone": "down",
+     "note": "Economists expected *job gains*, but US employers *unexpectedly cut* jobs in November.",
+     "scene": {
+      "type": "bignum",
+      "icon": "briefcase",
+      "value": "-6,000",
+      "tone": "down",
+      "label": "US JOBS, NOVEMBER"
+     }
+    },
+    {
+     "head": [
+      "AI DOUBTS",
+      "HIT WALL STREET"
+     ],
+     "kicker": "Friday selloff",
+     "tone": "down",
+     "note": "Fresh *doubts over AI valuations* added to the pressure, and US stocks fell on Friday.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI DOUBTS"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "WALL STREET FALLS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "AI valuations par"
+    },
+    {
+     "head": [
+      "FED MEETS",
+      "THIS WEEK"
+     ],
+     "kicker": "What next",
+     "tone": "neutral",
+     "note": "Markets still expect the Fed to *raise rates by 25 bps* to fight *sticky inflation.*",
+     "scene": {
+      "type": "clip",
+      "image": "fed_eccles",
+      "label": "US FED MEETING",
+      "credit": "Photo: Public domain"
+     },
+     "at": "Phir bhi is"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Stock market outlook today, 7 Dec",
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-7-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796603620913.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Fed rate hike seen next week, with two on tap in 2027",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html"
+    }
+   ],
+   "bg": {
+    "image": "fed_eccles",
+    "credit": "Photo: Public domain"
+   }
+  },
+  {
+   "id": "sebitimings",
+   "tag": "NEW TRADING TIMINGS",
+   "headline": "New F&O timings from today",
+   "broll": "stocks",
+   "cap": "Aaj se naye SEBI rules lagu hain. Stock F&O 3:45 PM tak chalega, lekin expiry wale index contracts 3:30 PM par band honge.",
+   "tts": "आज से नए SEBI rules लागू हैं. Stock F&O तीन: पैंतालीस PM तक चलेगा, लेकिन expiry वाले index contracts तीन: तीस PM पर बंद होंगे.",
+   "beats": [
+    {
+     "head": [
+      "NEW RULES",
+      "START TODAY"
+     ],
+     "kicker": "From 7 December",
+     "tone": "neutral",
+     "note": "SEBI's revised framework for *closing prices* and *derivatives trading* applies from Monday.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "SEBI"
+       },
+       {
+        "icon": "calendar",
+        "label": "FROM 7 DEC"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "3:45 PM VS",
+      "3:30 PM"
+     ],
+     "kicker": "F&O cut-off",
+     "tone": "neutral",
+     "note": "*Stock F&O* trades till 3:45 PM, but *expiring index contracts* stop at 3:30 PM.",
+     "scene": {
+      "type": "compare",
+      "icon": "stopwatch",
+      "left": {
+       "label": "STOCK F&O",
+       "value": "3:45 PM",
+       "tone": "up"
+      },
+      "right": {
+       "label": "EXPIRING INDEX",
+       "value": "3:30 PM",
+       "tone": "down"
+      }
+     },
+     "at": "Stock F&O 3:45"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained",
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex today | Stock Market Live Updates, 7 December 2026",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece"
+    }
+   ],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. हज़ार मील का सफ़र भी, एक कदम से शुरू होता है। लाओ त्ज़ू.",
+   "tts": "आज का Thought of the Day. हज़ार मील का सफ़र भी, एक कदम से शुरू होता है। लाओ त्ज़ू.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. US mein 6,000 jobs kam hui. Stock F&O ab 3:45 PM tak. Yeh sirf information ke liye hai, investment advice nahi. US jobs data ka asar India ke market par kitna padega? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. US में छह हज़ार jobs कम हुईं. Stock F&O अब तीन: पैंतालीस PM तक. यह सिर्फ़ information के लिए है, investment advice नहीं। US jobs data का असर India के market पर कितना पड़ेगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "text": "US cuts 6,000 jobs; Fed hike expected"
+       },
+       {
+        "icon": "stopwatch",
+        "text": "Stock F&O now trades till 3:45 PM"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "How much will the US jobs data affect India's market? Tell us below 👇📉"
+}

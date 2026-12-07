@@ -1,0 +1,70 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "ਮੌਸਮ",
+  "ईठा",
+  "মমতা বন্দ্যোপাধ্যায়",
+  "बुध",
+  "अवकाश",
+  "మార్కెట్",
+  "यातायात",
+  "timberwolves vs clippers",
+  "meta ai",
+  "punjab"
+ ],
+ "top_news": [
+  "US stock markets switch to 23-hour trading to woo global investors",
+  "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+  "Stocks to Watch Today: Adani Ports, Brainbees, Zydus Lifesciences, Oswal Pumps, Saatvik Green Energy,...",
+  "Warren Buffett buried in small ceremony, public tribute at next year’s Berkshire Hathaway annual meeting | Hindustan Times",
+  "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+  "Kaku Nakhate (1967-2026): The banker who got foreign investors to bet on India",
+  "SpiceJet auditor flags four major accounting irregularities in FY26 results",
+  "Trade Setup for December 7: Top 15 things to know before the opening bell",
+  "FPIs invest Rs 12,733 crore in equities in first four trading days of December",
+  "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike"
+ ],
+ "tags": [
+  "wall street today",
+  "us stock market",
+  "stock market news today",
+  "share market news",
+  "fed rate hike",
+  "sensex today",
+  "nifty today",
+  "us jobs report november",
+  "us jobs data",
+  "sebi f&o timings",
+  "stickbiz brief"
+ ],
+ "why": {
+  "wall street today": "lead story tag, hype 0.5",
+  "us stock market": "story tag, hype 12.5",
+  "stock market news today": "story tag, hype 12.5",
+  "share market news": "story tag, hype 6.5",
+  "fed rate hike": "story tag, hype 3.0",
+  "sensex today": "story tag, hype 1.0",
+  "nifty today": "story tag, hype 1.0",
+  "us jobs report november": "story tag, hype 0.3",
+  "us jobs data": "story tag, hype 0.0",
+  "sebi f&o timings": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#WallStreetToday",
+  "#UsStockMarket",
+  "#FedRateHike",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
