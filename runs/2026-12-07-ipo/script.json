@@ -1,0 +1,286 @@
+{
+ "title": "Swara Baby Products IPO Allotment Status: How to Check ✅ | StickBiz Brief | 07 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "07 DEC 2026 · 12:30 PM",
+ "ticker": [
+  "Swara Baby IPO allotment today; issue 66% subscribed",
+  "Swara Baby IPO size cut to ₹631.69 crore",
+  "Gujarat Victory Forging ₹281.20 cr IPO opens"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "The roots of education are bitter, but the fruit is sweet.",
+  "by": "Aristotle",
+  "hi": "शिक्षा की जड़ें कड़वी होती हैं, पर उसका फल मीठा होता है।",
+  "by_hi": "अरस्तू"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Swara Baby allotment day",
+   "broll": "hook",
+   "cap": "Swara Baby IPO ko mile sirf 66% bids! Size bhi ghat gaya.",
+   "tts": "Swara Baby IPO को मिले सिर्फ़ छियासठ percent bids! Size भी घट गया.",
+   "beats": [
+    {
+     "head": [
+      "ONLY 66%",
+      "SUBSCRIBED!"
+     ],
+     "kicker": "Allotment day",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "66%",
+      "icon": "magnifying_glass_tilted_left",
+      "tone": "down",
+      "label": "SWARA BABY IPO",
+      "tape": "IPO ALLOTMENT · 7 DEC"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "swara",
+   "tag": "SWARA BABY IPO",
+   "headline": "Swara Baby allotment day",
+   "broll": "stocks",
+   "cap": "Swara Baby Products IPO ka allotment aaj final hoga. Issue sirf 66% subscribe hua, isliye size ₹800 crore se ghatkar ₹631.69 crore ho gaya. Listing 9 December ko hai.",
+   "tts": "Swara Baby Products IPO का allotment आज final होगा. Issue सिर्फ़ छियासठ percent subscribe हुआ, इसलिए size आठ सौ करोड़ रुपये से घटकर six hundred thirty-one point six nine crore rupees हो गया. Listing नौ December को है.",
+   "beats": [
+    {
+     "head": [
+      "ALLOTMENT",
+      "DAY TODAY"
+     ],
+     "kicker": "Swara Baby Products",
+     "tone": "neutral",
+     "note": "The *basis of allotment* is due to be finalised *today, 7 December.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "7 DECEMBER"
+       },
+       {
+        "icon": "check_mark_button",
+        "label": "ALLOTMENT"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "ONLY 66%",
+      "SUBSCRIBED"
+     ],
+     "kicker": "Weak response",
+     "tone": "down",
+     "note": "Bids came for *66%* of shares on offer, so the issue was *cut from ₹800 crore* to ₹631.69 crore.",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_decreasing",
+      "left": {
+       "label": "EARLIER SIZE",
+       "value": "₹800 CR",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "NEW SIZE",
+       "value": "₹631.69 CR",
+       "tone": "down"
+      }
+     },
+     "at": "Issue sirf"
+    },
+    {
+     "head": [
+      "LISTING",
+      "9 DECEMBER"
+     ],
+     "kicker": "What next",
+     "tone": "neutral",
+     "note": "Status can be checked on the registrar *MUFG Intime India*, *BSE* or *NSE*; listing is *9 December.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "MUFG INTIME"
+       },
+       {
+        "icon": "party_popper",
+        "label": "LISTING 9 DEC"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Listing 9 December"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Swara Baby Products IPO allotment likely today on BSE, NSE and registrar",
+     "link": "https://www.moneycontrol.com/news/business/ipo/swara-baby-products-ipo-allotment-likely-today-on-bse-nse-and-registrar-14097483.html"
+    },
+    {
+     "publisher": "Upstox",
+     "title": "Swara Baby Products IPO allotment: How to check status online",
+     "link": "https://upstox.com/news/market-news/ipo/swara-baby-products-ipo-allotment-how-to-check-status-online-on-mufg-intime-india-nse-bse-listing-date-time-revealed/article-204552/"
+    },
+    {
+     "publisher": "Business Today",
+     "title": "Brainbees shares fall after Swara Baby cuts IPO size",
+     "link": "https://www.businesstoday.in/markets/trending-stocks/story/brainbees-solutions-shares-crash-4-after-swara-baby-products-cuts-ipo-size-after-weak-response-571531-2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gujarat",
+   "tag": "GUJARAT VICTORY IPO",
+   "headline": "Gujarat Victory IPO opens",
+   "broll": "stocks",
+   "cap": "Gujarat Victory Forging ka ₹281.20 crore ka IPO aaj khul gaya. Yeh 9 December tak open rahega, aur price band ₹142-152 per share hai.",
+   "tts": "Gujarat Victory Forging का two hundred eighty-one point two zero crore rupees का IPO आज खुल गया. यह नौ December तक open रहेगा, और price band एक सौ बयालीस से एक सौ बावन रुपये per share है.",
+   "beats": [
+    {
+     "head": [
+      "NEW IPO",
+      "OPENS TODAY"
+     ],
+     "kicker": "Gujarat Victory Forging",
+     "tone": "neutral",
+     "note": "The *₹281.20 crore* issue is open for bidding *from 7 to 9 December.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "rocket",
+      "value": "₹281.20 CR",
+      "tone": "neutral",
+      "label": "IPO SIZE"
+     }
+    },
+    {
+     "head": [
+      "PRICE BAND",
+      "₹142-152"
+     ],
+     "kicker": "Bidding window",
+     "tone": "neutral",
+     "note": "Bidding stays open *until 9 December*, with a price band of *₹142 to ₹152* per share.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "7-9 DEC"
+       },
+       {
+        "icon": "receipt",
+        "label": "₹142-152"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Yeh 9 December"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "ET Now",
+     "title": "Upcoming IPOs this week: 5 mainboard issues from December 7",
+     "link": "https://www.etnownews.com/markets/upcoming-ipos-this-week-5-mainboard-issues-including-gujarat-victory-forging-and-mehta-hitech-industries-to-open-from-december-7-check-price-band-lot-size-and-minimum-investment-article-156620380"
+    },
+    {
+     "publisher": "Trade Brains",
+     "title": "Gujarat Victory Forging IPO: From Issue Details to Financials",
+     "link": "https://tradebrains.in/indian-markets/gujarat-victory-forging-ipo-from-issue-details-to-financials-heres-what-you-need-to-know-12866600"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. शिक्षा की जड़ें कड़वी होती हैं, पर उसका फल मीठा होता है। अरस्तू.",
+   "tts": "आज का Thought of the Day. शिक्षा की जड़ें कड़वी होती हैं, पर उसका फल मीठा होता है। अरस्तू.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Swara Baby IPO 66% subscribe hua. Gujarat Victory ka IPO khula. Yeh sirf information ke liye hai, investment advice nahi. Kya aapko Swara Baby IPO ka allotment mila? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Swara Baby IPO छियासठ percent subscribe हुआ. Gujarat Victory का IPO खुला. यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आपको Swara Baby IPO का allotment मिला? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "text": "Swara Baby IPO 66% subscribed, ₹631.69 cr"
+       },
+       {
+        "icon": "rocket",
+        "text": "Gujarat Victory IPO ₹281.20 cr opens"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "ipo",
+ "ask_en": "Did you get an allotment in the Swara Baby Products IPO? Tell us in the comments! 👶"
+}

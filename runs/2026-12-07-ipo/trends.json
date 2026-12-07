@@ -1,0 +1,80 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "taiwan index",
+  "समांथा रुथ प्रभु",
+  "उत्तर प्रदेश लोक सेवा आयोग",
+  "बेंगलुरु",
+  "વૃશ્ચિક",
+  "విమానం",
+  "trinity netflix",
+  "सुप्रिया सुळे",
+  "chennai",
+  "মোহনবাগান সুপার জায়ান্ট"
+ ],
+ "top_news": [
+  "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+  "What new stock market rules will come into effect from Monday?",
+  "Wall Street begins 23-hour trading",
+  "Gold gains 5% as Bitcoin drops 26% after NSA's quantum directive",
+  "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
+  "Tesla, Hyundai battery supplier LG Energy Solution shuts all plants globally after cyberattack",
+  "Adani Enterprises to raise up to Rs 1,000 crore through NCD issue; offers 9.25% yield",
+  "Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know",
+  "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day",
+  "Air India Passenger Says Pilot Was \"Not In Full Senses\" During Kolkata-Delhi Flight, Airline Refutes Claims"
+ ],
+ "tags": [
+  "ipo news today",
+  "ipo this week",
+  "how to check ipo allotment",
+  "ipo allotment status",
+  "swara baby products ipo",
+  "swara baby ipo allotment status",
+  "gujarat victory forging ipo",
+  "stock market india",
+  "share market news",
+  "brainbees",
+  "mufg intime",
+  "firstcry",
+  "encube ethicals ipo price band",
+  "milestone gears ipo price band",
+  "a j packaging ipo price band",
+  "stickbiz brief"
+ ],
+ "why": {
+  "ipo news today": "lead story tag, hype 113.0",
+  "ipo this week": "lead story tag, hype 57.5",
+  "how to check ipo allotment": "lead story tag, hype 38.7",
+  "ipo allotment status": "lead story tag, hype 38.3",
+  "swara baby products ipo": "lead story tag, hype 30.0",
+  "swara baby ipo allotment status": "lead story tag, hype 24.2",
+  "gujarat victory forging ipo": "story tag, hype 37.2",
+  "stock market india": "story tag, hype 10.5",
+  "share market news": "story tag, hype 5.5",
+  "brainbees": "story tag, hype 1.0",
+  "mufg intime": "story tag, hype 0.0",
+  "firstcry": "story tag, hype 0.0",
+  "encube ethicals ipo price band": "tag on competitors' top Shorts this week (55,182 views)",
+  "milestone gears ipo price band": "tag on competitors' top Shorts this week (6,607 views)",
+  "a j packaging ipo price band": "tag on competitors' top Shorts this week (3,570 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#IpoNewsToday",
+  "#IpoThisWeek",
+  "#HowToCheckIpoAllotment",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
