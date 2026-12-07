@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "gukesh vs sindarov game 11",
+  "தேர்வு",
+  "mie vs gg",
+  "योजना",
+  "national investigation agency",
+  "ആറ്റുകാല് പൊങ്കാല",
+  "ವಂದೇ ಭಾರತ ಎಕ್ಸ್ಪ್ರೆಸ್",
+  "chor nikal ke bhaga 2",
+  "bbc news हिन्दी",
+  "கொலை"
+ ],
+ "top_news": [
+  "Stock Market Highlights, Dec 7: Sensex rises 681 pts to close at 84,478, Nifty 50 jumps to 25,921; Tech Mahindra, HCL Tech top gainers",
+  "Gold, silver prices today, 7 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+  "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+  "Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms (TSLA)",
+  "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
+  "Global shares mostly decline as caution sets in over AI-related shares",
+  "Adani Group plans Rs 1 lakh crore investment in Telangana data centre business over 5 years",
+  "Accenture fires Americas CEO over undisclosed employee relationship",
+  "Fortis to acquire Gleneagles India in Rs 2,333-crore deal; IHH to infuse another Rs 2,000 crore",
+  "Rupee rises on softer dollar, Indian stocks shrug off AI jitters"
+ ],
+ "tags": [
+  "tata sons ipo",
+  "tata sons ipo news",
+  "tata trusts",
+  "stock market news",
+  "nifty today",
+  "hindi finance news",
+  "tata power",
+  "noel tata",
+  "tata steel",
+  "sensex today",
+  "indian hotels",
+  "rbi",
+  "new ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "tata sons ipo": "lead story tag, hype 44.7",
+  "tata sons ipo news": "lead story tag, hype 44.7",
+  "tata trusts": "lead story tag, hype 2.0",
+  "stock market news": "story tag, hype 6.0",
+  "nifty today": "story tag, hype 5.0",
+  "hindi finance news": "story tag, hype 4.0",
+  "tata power": "story tag, hype 3.0",
+  "noel tata": "story tag, hype 2.0",
+  "tata steel": "story tag, hype 2.0",
+  "sensex today": "story tag, hype 2.0",
+  "indian hotels": "story tag, hype 1.0",
+  "rbi": "story tag, hype 1.0",
+  "new ipo": "tag on competitors' top Shorts this week (3,602 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#TataSonsIpo",
+  "#TataSonsIpoNews",
+  "#TataTrusts",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

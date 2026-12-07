@@ -1,0 +1,293 @@
+{
+ "title": "Tata Sons IPO News: Group Firms May Sell Stake 🏛️ | StickBiz Brief | 07 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "07 DEC 2026 · 9 PM",
+ "ticker": [
+  "Tata Sons talks with group firms on stake sale in IPO",
+  "Sensex ends 681 points higher on IT buying"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "The superior man is modest in his speech, but exceeds in his actions.",
+  "by": "Confucius",
+  "hi": "महान इंसान बोलने में विनम्र होता है, पर करने में सबसे आगे।",
+  "by_hi": "कन्फ्यूशियस"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tata group firms may sell",
+   "broll": "hook",
+   "cap": "Tata Sons IPO mein group companies bhi shares bech sakti hain!",
+   "tts": "Tata Sons IPO में group companies भी shares बेच सकती हैं!",
+   "beats": [
+    {
+     "head": [
+      "TATA SONS IPO:",
+      "WHO SELLS?"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "66%",
+      "icon": "magnifying_glass_tilted_left",
+      "tone": "neutral",
+      "label": "TATA SONS IPO",
+      "tape": "BIG STORY · TATA SONS"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "tata",
+   "tag": "TATA SONS IPO",
+   "headline": "Tata group firms may sell",
+   "broll": "stocks",
+   "cap": "Report hai ki Tata Sons ne Tata Steel, Tata Power aur Indian Hotels se IPO mein stake bechne par baat shuru ki hai. Lekin Tata Trusts, jiske paas 66% stake hai, IPO ke khilaf hai. Board ne 30 November ko plan approve kiya.",
+   "tts": "Report है कि Tata Sons ने Tata Steel, Tata Power और Indian Hotels से IPO में stake बेचने पर बात शुरू की है. लेकिन Tata Trusts, जिसके पास छियासठ percent stake है, IPO के ख़िलाफ़ है. Board ने तीस November को plan approve किया.",
+   "beats": [
+    {
+     "head": [
+      "GROUP FIRMS",
+      "MAY SELL"
+     ],
+     "kicker": "Tata Sons IPO plan",
+     "tone": "neutral",
+     "note": "Talks have begun with *Tata Steel, Tata Power and Indian Hotels* about *selling part of their stake* in the IPO.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "TATA GROUP FIRMS"
+      },
+      "to": {
+       "icon": "classical_building",
+       "label": "TATA SONS IPO"
+      },
+      "chip": "STAKE SALE"
+     }
+    },
+    {
+     "head": [
+      "TRUSTS SAY",
+      "NO TO IPO"
+     ],
+     "kicker": "The opposition",
+     "tone": "down",
+     "note": "Tata Trusts holds *66%* of Tata Sons and *has opposed* taking the company public.",
+     "scene": {
+      "type": "bignum",
+      "icon": "balance_scale",
+      "value": "66%",
+      "tone": "down",
+      "label": "TATA TRUSTS STAKE"
+     },
+     "at": "Lekin Tata Trusts"
+    },
+    {
+     "head": [
+      "BOARD SAID",
+      "YES"
+     ],
+     "kicker": "What next",
+     "tone": "neutral",
+     "note": "The board *approved the IPO plan* on 30 November.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "check_mark_button",
+        "label": "BOARD OK"
+       },
+       {
+        "icon": "classical_building",
+        "label": "IPO PLAN"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Board ne 30"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Tata Sons said to seek stake sale by group firms in IPO plan",
+     "link": "https://www.thehindubusinessline.com/markets/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/article71787077.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Tata Sons IPO: Report reveals Tata Steel, Tata Motors, Tata Power among group firms that could cash in on listing",
+     "link": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Tata Sons said to seek stake sale by group firms in IPO plan",
+     "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "SENSEX CLOSE",
+   "headline": "Sensex ends 681 pts higher",
+   "broll": "stocks",
+   "cap": "Sensex aaj 681 points upar close hua. IT stocks mein heavy buying ne market ko sahara diya.",
+   "tts": "Sensex आज छह सौ इक्यासी points ऊपर close हुआ. IT stocks में heavy buying ने market को सहारा दिया.",
+   "beats": [
+    {
+     "head": [
+      "SENSEX UP",
+      "681 POINTS"
+     ],
+     "kicker": "Market close",
+     "tone": "up",
+     "note": "The Sensex ended the day *681 points higher*, its second straight day of gains.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "+681",
+      "tone": "up",
+      "label": "SENSEX POINTS"
+     }
+    },
+    {
+     "head": [
+      "IT STOCKS",
+      "LED THE WAY"
+     ],
+     "kicker": "Why it rose",
+     "tone": "up",
+     "note": "*Heavy buying in IT stocks* helped lift the market.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "IT STOCKS"
+       },
+       {
+        "icon": "up_arrow",
+        "label": "SENSEX UP"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "IT stocks mein"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex today | Stock Market Highlights: Sensex rises 681 pts to close at 84,478",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-7-december-2026/article71783458.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
+     "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Nifty IT index jumps 3% today",
+     "link": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. महान इंसान बोलने में विनम्र होता है, पर करने में सबसे आगे। कन्फ्यूशियस.",
+   "tts": "आज का Thought of the Day. महान इंसान बोलने में विनम्र होता है, पर करने में सबसे आगे। कन्फ्यूशियस.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Tata Sons IPO par baat. Sensex 681 points upar. Yeh sirf information ke liye hai, investment advice nahi. Tata Sons IPO par aapki kya raay hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Tata Sons IPO पर बात. Sensex छह सौ इक्यासी points ऊपर. यह सिर्फ़ information के लिए है, investment advice नहीं। Tata Sons IPO पर आपकी क्या राय है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "classical_building",
+        "text": "Tata Sons IPO: group firms may sell stake"
+       },
+       {
+        "icon": "chart_increasing",
+        "text": "Sensex ends 681 points higher"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "night",
+ "ask_en": "Tata Sons IPO: what is your view on the plan? Tell us below 👇"
+}
