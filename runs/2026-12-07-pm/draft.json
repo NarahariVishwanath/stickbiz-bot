@@ -1,0 +1,76 @@
+{
+  "hook": {
+    "cap": "India-Canada trade deal is hafte final? Target hai $70 billion!",
+    "voice": "India-Canada trade deal इस हफ़्ते final? Target है $70 billion!",
+    "head": ["INDIA × CANADA", "BIG TRADE DEAL?"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "$70 BN", "icon": "handshake", "tone": "up", "label": "INDIA × CANADA TRADE", "tape": "BIG STORY · INDIA × CANADA"}
+  },
+  "stories": [
+    {
+      "id": "canada",
+      "tag": "INDIA × CANADA",
+      "headline": "India-Canada trade deal",
+      "cap": "India aur Canada ka CEPA trade deal is hafte final hone ki ummeed hai. Dono countries 2030 tak saalana trade $70 billion karna chahti hain.",
+      "voice": "India और Canada का CEPA trade deal इस हफ़्ते final होने की उम्मीद है. दोनों countries 2030 तक सालाना trade $70 billion करना चाहती हैं.",
+      "beats": [
+        {"at": null, "head": ["TRADE DEAL", "THIS WEEK?"], "kicker": "India × Canada", "tone": "up",
+         "note": "Sources say both sides want to *announce the end of talks* on a trade pact called *CEPA* this week.",
+         "scene": {"type": "flow", "from": {"icon": "office_building", "label": "INDIA"}, "to": {"icon": "office_building", "label": "CANADA"}, "chip": "CEPA DEAL"}},
+        {"at": "Dono countries", "head": ["THE TARGET", "$70 BILLION"], "kicker": "By 2030", "tone": "up",
+         "note": "The goal is to take yearly trade between the two countries to *$70 billion* by *2030.*",
+         "scene": {"type": "bignum", "icon": "bar_chart", "value": "$70 BN", "tone": "up", "label": "YEARLY TRADE BY 2030"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week", "link": "https://www.thehindubusinessline.com/economy/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/article71786289.ece"},
+        {"publisher": "Economic Times", "title": "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week", "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/articleshow/136520033.cms"}
+      ],
+      "summary": {"emoji": "🤝", "line": "India and Canada are expected to finalise their CEPA trade deal this week, aiming for $70 billion in yearly trade by 2030."}
+    },
+    {
+      "id": "meil",
+      "tag": "MEIL × TELANGANA",
+      "headline": "MEIL's Telangana plan",
+      "cap": "MEIL Group ne Telangana mein ₹27,100 crore invest karne ka agreement kiya. Isme ₹16,000 crore energy storage aur ₹10,000 crore electric mobility mein jayenge.",
+      "voice": "MEIL Group ने Telangana में ₹27,100 crore invest करने का agreement किया. इसमें ₹16,000 crore energy storage और ₹10,000 crore electric mobility में जाएंगे.",
+      "beats": [
+        {"at": null, "head": ["₹27,100 CR", "FOR TELANGANA"], "kicker": "Invest Telangana Summit", "tone": "up",
+         "note": "MEIL signed agreements with the *Telangana government* for clean energy and *electric mobility.*",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "MEIL GROUP"}, "to": {"icon": "office_building", "label": "TELANGANA"}, "chip": "₹27,100 CR"}},
+        {"at": "Isme ₹16,000 crore", "head": ["STORAGE AND", "EVs GET MOST"], "kicker": "Where it goes", "tone": "neutral",
+         "note": "*₹16,000 crore* goes to energy storage projects and *₹10,000 crore* to an EV ecosystem.",
+         "scene": {"type": "compare", "icon": "battery", "left": {"label": "ENERGY STORAGE", "value": "₹16,000 CR", "tone": "up"}, "right": {"label": "EV ECOSYSTEM", "value": "₹10,000 CR", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "MEIL Group commits ₹27,100 crore across four initiatives at Invest Telangana Summit", "link": "https://www.thehindubusinessline.com/companies/meil-group-commits-27100-crore-across-four-initiatives-at-invest-telangana-summit/article71786291.ece"},
+        {"publisher": "Economic Times", "title": "MEIL to pump Rs 27,100 crore into Telangana", "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/meil-to-pump-rs-27100-crore-into-telangana-backs-energy-storage-and-ev-ecosystem/articleshow/136520547.cms"}
+      ],
+      "summary": {"emoji": "⚡", "line": "MEIL Group will invest ₹27,100 crore in Telangana, mostly in energy storage and EVs."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. India-Canada deal, $70 billion target. MEIL ka ₹27,100 crore plan.",
+    "voice": "Quick recap. India-Canada deal, $70 billion target. MEIL का ₹27,100 crore plan.",
+    "items": [
+      {"icon": "handshake", "text": "India–Canada trade deal eyes $70 bn by 2030"},
+      {"icon": "battery", "text": "MEIL to invest ₹27,100 cr in Telangana"}
+    ]
+  },
+  "ask": {
+    "cap": "India-Canada deal se faayda hoga? Comment mein batao!",
+    "voice": "India-Canada deal से फ़ायदा होगा? Comment में बताओ!"
+  },
+  "ticker": [
+    "India and Canada expected to finalise CEPA trade deal this week",
+    "MEIL to invest ₹27,100 crore in Telangana"
+  ],
+  "titles": [
+    "India Canada Trade Deal: CEPA Likely This Week 🤝",
+    "India-Canada CEPA News: $70 Billion Trade Target 🇮🇳🇨🇦",
+    "India Canada Trade Deal Explained: What CEPA Means 📦"
+  ],
+  "thumbnail_texts": ["INDIA × CANADA", "$70 BN TRADE DEAL", "CEPA THIS WEEK?"],
+  "pinned_comment": "Do you think the India-Canada trade deal will help both countries? Tell us below! 🤝",
+  "tags": "india canada trade deal,india canada cepa,cepa trade deal,india canada news,modi carney,meil telangana,invest telangana summit,india trade news,business news india,stock market news,hinglish news,stickbiz brief",
+  "description_intro": "🤝 India and Canada may finalise a big trade deal this week, and MEIL pledges ₹27,100 crore for Telangana! ⚡"
+}

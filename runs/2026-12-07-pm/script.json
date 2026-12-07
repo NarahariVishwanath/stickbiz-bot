@@ -1,0 +1,264 @@
+{
+ "title": "India Canada Trade Deal: CEPA Likely This Week 🤝 | StickBiz Brief | 07 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "07 DEC 2026 · 4 PM",
+ "ticker": [
+  "India and Canada expected to finalise CEPA trade deal this week",
+  "MEIL to invest ₹27,100 crore in Telangana"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Real knowledge is to know the extent of one's ignorance.",
+  "by": "Confucius",
+  "hi": "असली ज्ञान यह जानना है कि हम कितना नहीं जानते।",
+  "by_hi": "कन्फ्यूशियस"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "India-Canada trade deal",
+   "broll": "hook",
+   "cap": "India-Canada trade deal is hafte final? Target hai $70 billion!",
+   "tts": "India-Canada trade deal इस हफ़्ते final? Target है सत्तर अरब डॉलर!",
+   "beats": [
+    {
+     "head": [
+      "INDIA × CANADA",
+      "BIG TRADE DEAL?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "$70 BN",
+      "icon": "handshake",
+      "tone": "up",
+      "label": "INDIA × CANADA TRADE",
+      "tape": "BIG STORY · INDIA × CANADA"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "canada",
+   "tag": "INDIA × CANADA",
+   "headline": "India-Canada trade deal",
+   "broll": "stocks",
+   "cap": "India aur Canada ka CEPA trade deal is hafte final hone ki ummeed hai. Dono countries 2030 tak saalana trade $70 billion karna chahti hain.",
+   "tts": "India और Canada का CEPA trade deal इस हफ़्ते final होने की उम्मीद है. दोनों countries दो हज़ार तीस तक सालाना trade सत्तर अरब डॉलर करना चाहती हैं.",
+   "beats": [
+    {
+     "head": [
+      "TRADE DEAL",
+      "THIS WEEK?"
+     ],
+     "kicker": "India × Canada",
+     "tone": "up",
+     "note": "Sources say both sides want to *announce the end of talks* on a trade pact called *CEPA* this week.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "INDIA"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "CANADA"
+      },
+      "chip": "CEPA DEAL"
+     }
+    },
+    {
+     "head": [
+      "THE TARGET",
+      "$70 BILLION"
+     ],
+     "kicker": "By 2030",
+     "tone": "up",
+     "note": "The goal is to take yearly trade between the two countries to *$70 billion* by *2030.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "bar_chart",
+      "value": "$70 BN",
+      "tone": "up",
+      "label": "YEARLY TRADE BY 2030"
+     },
+     "at": "Dono countries"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week",
+     "link": "https://www.thehindubusinessline.com/economy/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/article71786289.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week",
+     "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/articleshow/136520033.cms"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "meil",
+   "tag": "MEIL × TELANGANA",
+   "headline": "MEIL's Telangana plan",
+   "broll": "stocks",
+   "cap": "MEIL Group ne Telangana mein ₹27,100 crore invest karne ka agreement kiya. Isme ₹16,000 crore energy storage aur ₹10,000 crore electric mobility mein jayenge.",
+   "tts": "MEIL Group ने Telangana में सत्ताईस हज़ार एक सौ करोड़ रुपये invest करने का agreement किया. इसमें सोलह हज़ार करोड़ रुपये energy storage और दस हज़ार करोड़ रुपये electric mobility में जाएंगे.",
+   "beats": [
+    {
+     "head": [
+      "₹27,100 CR",
+      "FOR TELANGANA"
+     ],
+     "kicker": "Invest Telangana Summit",
+     "tone": "up",
+     "note": "MEIL signed agreements with the *Telangana government* for clean energy and *electric mobility.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "MEIL GROUP"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "TELANGANA"
+      },
+      "chip": "₹27,100 CR"
+     }
+    },
+    {
+     "head": [
+      "STORAGE AND",
+      "EVs GET MOST"
+     ],
+     "kicker": "Where it goes",
+     "tone": "neutral",
+     "note": "*₹16,000 crore* goes to energy storage projects and *₹10,000 crore* to an EV ecosystem.",
+     "scene": {
+      "type": "compare",
+      "icon": "battery",
+      "left": {
+       "label": "ENERGY STORAGE",
+       "value": "₹16,000 CR",
+       "tone": "up"
+      },
+      "right": {
+       "label": "EV ECOSYSTEM",
+       "value": "₹10,000 CR",
+       "tone": "up"
+      }
+     },
+     "at": "Isme ₹16,000 crore"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "MEIL Group commits ₹27,100 crore across four initiatives at Invest Telangana Summit",
+     "link": "https://www.thehindubusinessline.com/companies/meil-group-commits-27100-crore-across-four-initiatives-at-invest-telangana-summit/article71786291.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "MEIL to pump Rs 27,100 crore into Telangana",
+     "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/meil-to-pump-rs-27100-crore-into-telangana-backs-energy-storage-and-ev-ecosystem/articleshow/136520547.cms"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. असली ज्ञान यह जानना है कि हम कितना नहीं जानते। कन्फ्यूशियस.",
+   "tts": "आज का Thought of the Day. असली ज्ञान यह जानना है कि हम कितना नहीं जानते। कन्फ्यूशियस.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. India-Canada deal, $70 billion target. MEIL ka ₹27,100 crore plan. Yeh sirf information ke liye hai, investment advice nahi. India-Canada deal se faayda hoga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. India-Canada deal, सत्तर अरब डॉलर target. MEIL का सत्ताईस हज़ार एक सौ करोड़ रुपये plan. यह सिर्फ़ information के लिए है, investment advice नहीं। India-Canada deal से फ़ायदा होगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "handshake",
+        "text": "India–Canada trade deal eyes $70 bn by 2030"
+       },
+       {
+        "icon": "battery",
+        "text": "MEIL to invest ₹27,100 cr in Telangana"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Do you think the India-Canada trade deal will help both countries? Tell us below! 🤝"
+}

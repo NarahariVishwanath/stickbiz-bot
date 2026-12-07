@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "supreme court",
+  "வட்டி விகிதம்",
+  "sensex moneycontrol",
+  "ಹಣ",
+  "മിസൈല്",
+  "telangana",
+  "mitchell starc",
+  "പൊന്കുന്നം",
+  "ఎల్ నినో",
+  "naomika saran"
+ ],
+ "top_news": [
+  "Nifty Realty index crashes 2.5% after RBI's 50 bps rate hike; Lodha, Prestige lead losses",
+  "Closing Bell: Nifty above 25,800, Sensex rises 468 pts; IT stocks shine, realty drag",
+  "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
+  "Adani Enterprises to raise up to Rs 1,000 crore through NCD issue; offers 9.25% yield",
+  "LIVE: Nifty IT Index hits 10-month high; TCS, Tech Mahindra, Infosys jump 3%",
+  "Passenger vehicle retail sales rise 11% in November, set monthly record: FADA",
+  "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+  "Gold, silver prices today, 7 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+  "How will Swara Baby list despite getting only 70% total subscription?",
+  "Top Air India Express officer axed for violating ethics code"
+ ],
+ "tags": [
+  "india canada trade deal",
+  "cepa trade deal",
+  "india canada news",
+  "india trade news",
+  "stock market news",
+  "invest telangana summit",
+  "business news india",
+  "meil telangana",
+  "india canada cepa",
+  "modi carney",
+  "hinglish news",
+  "telangana",
+  "stickbiz brief"
+ ],
+ "why": {
+  "india canada trade deal": "lead story tag, hype 0.0",
+  "cepa trade deal": "lead story tag, hype 0.0",
+  "india canada news": "lead story tag, hype 0.0",
+  "india trade news": "lead story tag, hype 0.0",
+  "stock market news": "story tag, hype 9.5",
+  "invest telangana summit": "story tag, hype 3.7",
+  "business news india": "story tag, hype 3.0",
+  "meil telangana": "story tag, hype 2.5",
+  "india canada cepa": "story tag, hype 0.0",
+  "modi carney": "story tag, hype 0.0",
+  "hinglish news": "story tag, hype 0.0",
+  "telangana": "Google Trends India (200+ searches)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#IndiaCanadaTradeDeal",
+  "#CepaTradeDeal",
+  "#IndiaCanadaNews",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
