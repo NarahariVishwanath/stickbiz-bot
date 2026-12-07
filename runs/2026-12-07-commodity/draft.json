@@ -1,0 +1,75 @@
+{
+  "hook": {
+    "cap": "Tanker attacks se crude oil phir bhadka! Brent $93 ke upar kyun gaya?",
+    "voice": "Tanker attacks से crude oil फिर भड़का! Brent $93 के ऊपर क्यों गया?",
+    "head": ["TANKER ATTACKS", "OIL ABOVE $93?"],
+    "kicker": "Today's big commodity story",
+    "scene": {"type": "hook", "value": "$93", "icon": "oil_drum", "tone": "down", "label": "BRENT CRUDE × TANKERS", "tape": "BIG STORY · BRENT CRUDE"}
+  },
+  "stories": [
+    {
+      "id": "crude",
+      "tag": "BRENT CRUDE",
+      "headline": "Brent jumps on tanker hits",
+      "cap": "Middle East ke tanker attacks se Brent crude $93 ke upar chala gaya. UAE ke paas tankers par hamle hue. Lekin kamaal ki baat yeh hai ki November mein Brent lagbhag 20% gira tha.",
+      "voice": "Middle East के tanker attacks से Brent crude $93 के ऊपर चला गया. UAE के पास tankers पर हमले हुए. लेकिन कमाल की बात यह है कि November में Brent लगभग 20% गिरा था.",
+      "beats": [
+        {"at": null, "head": ["BRENT", "ABOVE $93"], "kicker": "Oil moves up", "tone": "down",
+         "note": "Brent, the *global oil benchmark*, rose as *tanker attacks* in the Middle East worried traders.",
+         "scene": {"type": "bignum", "icon": "oil_drum", "value": "$93+", "tone": "down", "label": "BRENT PER BARREL"}},
+        {"at": "UAE ke paas", "head": ["SHIPS HIT", "NEAR UAE"], "kicker": "Why it matters", "tone": "down",
+         "note": "Tankers were struck near the UAE, so fears of a *supply shortage* grew.",
+         "scene": {"type": "icons", "items": [{"icon": "ship", "label": "TANKER ATTACKS"}, {"icon": "warning", "label": "SUPPLY WORRY"}, {"icon": "oil_drum", "label": "OIL UP"}], "arrows": true}},
+        {"at": "Lekin kamaal ki", "head": ["BUT NOVEMBER", "WAS DOWN 20%"], "kicker": "The twist", "tone": "neutral",
+         "note": "Despite today's jump, oil is coming off a *steep monthly slide* of *nearly 20%*.",
+         "scene": {"type": "compare", "icon": "oil_drum", "left": {"label": "NOVEMBER", "value": "-20%", "tone": "down"}, "right": {"label": "TODAY", "value": "$93+", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Moneycontrol", "title": "Oil rises almost 2% on supply concerns, tanker attacks", "link": "https://www.moneycontrol.com/news/business/markets/oil-rises-almost-2-on-supply-concerns-tanker-attacks-14097962.html"},
+        {"publisher": "The Hindu BusinessLine", "title": "Crude oil price today: Brent futures gain on fresh reports of attacks on vessels", "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-on-fresh-reports-of-attacks-on-vessels/article71785727.ece"},
+        {"publisher": "Mint", "title": "Oil Steady After Two-Day Drop as Middle East Hostilities Persist", "link": "https://www.livemint.com/market/oil-steady-after-two-day-drop-as-middle-east-hostilities-persist-11796599817453.html"},
+        {"publisher": "CNBCTV18", "title": "Brent Crude prices hold off around $91 after two-day fall; Supply fears persist", "link": "https://www.cnbctv18.com/market/commodities/crude-oil-prices-today-brent-wti-supply-persian-gulf-us-iran-saudi-houthi-hormuz-exports-levels-20049243.htm"}
+      ],
+      "summary": {"emoji": "🛢️", "line": "Brent crude rose above $93 as tanker attacks near the UAE raised supply worries, after a nearly 20% fall in November."}
+    },
+    {
+      "id": "gold",
+      "tag": "GOLD · MCX",
+      "headline": "Gold waits for the Fed",
+      "cap": "Global gold pichhle hafte lagbhag 4% badha, aur MCX par ₹1.30 lakh per 10 gram ke paas hai. Ab nazar 9 December ke Fed faisle par.",
+      "voice": "Global gold पिछले हफ़्ते लगभग 4% बढ़ा, और MCX पर ₹1.30 lakh per 10 gram के पास है. अब नज़र 9 December के Fed फ़ैसले पर.",
+      "beats": [
+        {"at": null, "head": ["GOLD NEAR", "₹1.30 LAKH"], "kicker": "MCX gold", "tone": "up",
+         "note": "Gold gained *nearly 4%* globally last week and trades near *₹1.30 lakh* per 10 grams on MCX.",
+         "scene": {"type": "bignum", "icon": "coin", "value": "₹1.30 LAKH", "tone": "up", "label": "MCX GOLD PER 10 G"}},
+        {"at": "Ab nazar", "head": ["FED DECISION", "9 DECEMBER"], "kicker": "What next", "tone": "neutral",
+         "note": "Traders are watching the *Fed meeting* on 9 December and its *rate signal*.",
+         "scene": {"type": "clip", "image": "fed_eccles", "label": "US FED · 9 DEC"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Gold, silver prices today, 7 December", "link": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-7-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11796614302868.html"},
+        {"publisher": "Moneycontrol", "title": "Gold, Silver Prices Today (December 7): Live Updates", "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14097360.html"},
+        {"publisher": "The Times of India", "title": "Gold, Silver Rate Today Live Updates: Gold slips from two-week high ahead of Fed rate decision", "link": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/136513461.cms"}
+      ],
+      "summary": {"emoji": "🪙", "line": "Gold trades near ₹1.30 lakh per 10 g on MCX after a nearly 4% weekly gain; the Fed decision on 9 December is the next trigger."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Brent $93 ke upar. Gold ₹1.30 lakh ke paas.",
+    "voice": "Quick recap. Brent $93 के ऊपर. Gold ₹1.30 lakh के पास.",
+    "items": [
+      {"icon": "oil_drum", "text": "Brent above $93 on tanker attacks"},
+      {"icon": "coin", "text": "MCX gold near ₹1.30 lakh before Fed"}
+    ]
+  },
+  "ask": {
+    "cap": "Crude oil ke daam badhne ka asar aap par padega? Comment mein batao!",
+    "voice": "Crude oil के दाम बढ़ने का असर आप पर पड़ेगा? Comment में बताओ!"
+  },
+  "ticker": ["Brent crude above $93 as tankers are hit near the UAE", "MCX gold near ₹1.30 lakh ahead of the Fed decision on 9 December"],
+  "titles": ["Crude Oil Price Today: Brent Above $93 on Tanker Attacks 🛢️", "Brent Crude News: Why Oil Rose Today 🚢", "Crude Oil Rate Today: Tanker Attacks Lift Brent 📈"],
+  "thumbnail_texts": ["BRENT $93+", "TANKER ATTACKS", "OIL JUMPS"],
+  "pinned_comment": "Will higher crude oil prices affect you? Tell us in the comments 🛢️",
+  "tags": "crude oil price today,brent crude,mcx crude oil,oil price news,tanker attacks,gold price today,mcx gold,fed meeting,commodity news,commodity market today,crude oil news,stickbiz brief",
+  "description_intro": "🛢️ Brent crude jumps above $93 on tanker attacks, and 🪙 gold waits for the Fed. Today's commodity brief!"
+}

@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "వెండి",
+  "sa vs ban",
+  "telangana nipah virus",
+  "हत्या",
+  "nancy grace roman space telescope",
+  "বিধায়ক",
+  "చిరుతపులి",
+  "quentin tarantino",
+  "സുപ്രീം കോടതി",
+  "m k stalin"
+ ],
+ "top_news": [
+  "Gold Rate Today December 7: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+  "Nifty Realty index crashes 2.5% after RBI's 50 bps rate hike; Lodha, Prestige lead losses",
+  "Passenger vehicle retail sales rise 11% in November, set monthly record: FADA",
+  "Adani Enterprises to raise up to Rs 1,000 crore through NCD issue; offers 9.25% yield",
+  "Taiwan Stocks Fall After Nvidia Says Re-Evaluating Shipments",
+  "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
+  "Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains",
+  "Stock Market Highlights, Dec 7: Sensex rises 681 pts to close at 84,478, Nifty 50 jumps to 25,921; Tech Mahindra, HCL Tech top gainers",
+  "How will Swara Baby list despite getting only 70% total subscription?",
+  "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse"
+ ],
+ "tags": [
+  "crude oil price today",
+  "tanker attacks",
+  "crude oil news",
+  "mcx crude oil",
+  "brent crude",
+  "gold price today",
+  "oil price news",
+  "mcx gold",
+  "commodity market today",
+  "fed meeting",
+  "commodity news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "crude oil price today": "lead story tag, hype 2.0",
+  "tanker attacks": "lead story tag, hype 1.0",
+  "crude oil news": "lead story tag, hype 0.5",
+  "mcx crude oil": "lead story tag, hype 0.3",
+  "brent crude": "lead story tag, hype 0.0",
+  "gold price today": "story tag, hype 5.0",
+  "oil price news": "story tag, hype 3.0",
+  "mcx gold": "story tag, hype 2.5",
+  "commodity market today": "story tag, hype 2.0",
+  "fed meeting": "story tag, hype 1.5",
+  "commodity news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#CrudeOilPriceToday",
+  "#TankerAttacks",
+  "#CrudeOilNews",
+  "#Commodities",
+  "#MCX",
+  "#GoldPrice",
+  "#CrudeOil",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
