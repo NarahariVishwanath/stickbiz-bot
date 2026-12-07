@@ -1,0 +1,74 @@
+{
+  "hook": {
+    "cap": "HCLTech 5% upar! Nifty mein aaj kya hua?",
+    "voice": "HCLTech 5% ऊपर! Nifty में आज क्या हुआ?",
+    "head": ["HCLTECH +5%", "TOP GAINER TODAY"],
+    "kicker": "Nifty 50 at the close",
+    "scene": {"type": "hook", "value": "+5%", "icon": "chart_increasing", "tone": "up", "label": "HCLTECH TOP GAINER", "tape": "MOVERS · NIFTY 50"}
+  },
+  "stories": [
+    {
+      "id": "nifty",
+      "tag": "NIFTY 50 TODAY",
+      "headline": "Sensex, Nifty close higher",
+      "cap": "Sensex aaj 681 points upar 84,478 par close hua. Nifty 222 points badhkar 25,921 par band hua. HCLTech aur Tech Mahindra 5% chadhe.",
+      "voice": "Sensex आज 681 points ऊपर 84,478 पर close हुआ. Nifty 222 points बढ़कर 25,921 पर बंद हुआ. HCLTech और Tech Mahindra 5% चढ़े.",
+      "beats": [
+        {"at": null, "head": ["SENSEX +681", "NIFTY 25,921"], "kicker": "Market close", "tone": "up",
+         "note": "Both indices ended *higher*, with *Sensex at 84,478* and Nifty up 222 points.",
+         "scene": {"type": "compare", "icon": "bar_chart", "left": {"label": "SENSEX", "value": "84,478", "tone": "up"}, "right": {"label": "NIFTY", "value": "25,921", "tone": "up"}}},
+        {"at": "HCLTech aur", "head": ["WHO LED", "THE CLOSE"], "kicker": "Nifty 50 board", "tone": "up",
+         "note": "*IT stocks* led the gainers, with *HCLTech and Tech Mahindra* up about 5%.",
+         "scene": {"type": "movers", "label": "NIFTY 50 TODAY",
+                   "gainers": [{"name": "HCLTech", "pct": "5"}, {"name": "Tech Mahindra", "pct": "5"}],
+                   "losers": []}}
+      ],
+      "sources": [
+        {"publisher": "Moneycontrol", "title": "Sensex Today | Stock Market Live", "link": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-07-12-2026-liveblog-alpha-liveblog-14097294.html"},
+        {"publisher": "The Hindu BusinessLine", "title": "Sensex today | Stock Market Live Updates", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece"}
+      ],
+      "summary": {"emoji": "📊", "line": "Sensex closed 681 points up at 84,478 and Nifty 222 points up at 25,921; HCLTech and Tech Mahindra gained about 5%."}
+    },
+    {
+      "id": "itrally",
+      "tag": "IT STOCKS RALLY",
+      "headline": "Why IT stocks jumped",
+      "cap": "IT stocks ne aaj market ko sabse zyada sahara diya. Wajah yeh hai ki global AI stocks ke valuation par chinta badhi hai. Isliye investors Indian IT mein value dhoondh rahe hain.",
+      "voice": "IT stocks ने आज market को सबसे ज़्यादा सहारा दिया. वजह यह है कि global AI stocks के valuation पर चिंता बढ़ी है. इसलिए investors Indian IT में value ढूँढ रहे हैं.",
+      "beats": [
+        {"at": null, "head": ["IT STOCKS", "LED THE RALLY"], "kicker": "Why it matters", "tone": "up",
+         "note": "The *IT sector* was the biggest contributor to the *market's gains* today.",
+         "scene": {"type": "icons", "items": [{"icon": "laptop", "label": "IT STOCKS"}, {"icon": "chart_increasing", "label": "MARKET GAINS"}], "arrows": true}},
+        {"at": "Wajah yeh", "head": ["AI VALUATION", "WORRIES"], "kicker": "Reason", "tone": "down",
+         "note": "Worries about *stretched AI valuations* and a *global tech selloff* hit the sentiment.",
+         "scene": {"type": "icons", "items": [{"icon": "warning", "label": "AI VALUE WORRY"}, {"icon": "chart_decreasing", "label": "GLOBAL TECH SELLOFF"}], "arrows": true}},
+        {"at": "Isliye investors", "head": ["VALUE BUYING", "IN INDIA IT"], "kicker": "So…", "tone": "up",
+         "note": "Investors look for *value* in *Indian IT companies* after their big corrections.",
+         "scene": {"type": "flow", "from": {"icon": "chart_decreasing", "label": "GLOBAL TECH"}, "to": {"icon": "laptop", "label": "INDIAN IT"}, "chip": "VALUE BUYING"}}
+      ],
+      "sources": [
+        {"publisher": "Business Today", "title": "IT shares: TCS, Infosys, HCL Tech, Tech Mahindra top gainers", "link": "https://www.businesstoday.in/markets/stocks/story/it-shares-tcs-infosys-hcl-tech-tech-mahindra-top-gainers-rise-up-to-5-heres-why-571571-2026-12-07"},
+        {"publisher": "Mint", "title": "Nifty IT index jumps today | LTM, Tech Mahindra, TCS among top gainers", "link": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html"}
+      ],
+      "summary": {"emoji": "💻", "line": "IT stocks led the market's gains as worries over global AI valuations pushed investors toward Indian IT companies."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Sensex 681 points upar. IT stocks se HCLTech 5% chadha.",
+    "voice": "Quick recap. Sensex 681 points ऊपर. IT stocks से HCLTech 5% चढ़ा.",
+    "items": [
+      {"icon": "bar_chart", "text": "Sensex +681 pts, Nifty at 25,921"},
+      {"icon": "laptop", "text": "IT stocks lead, HCLTech up 5%"}
+    ]
+  },
+  "ask": {
+    "cap": "Aaj IT stocks ki tezi ne aapko chaunkaya? Comment mein batao!",
+    "voice": "आज IT stocks की तेज़ी ने आपको चौंकाया? Comment में बताओ!"
+  },
+  "ticker": ["Sensex up 681 pts at 84,478; Nifty at 25,921", "HCLTech, Tech Mahindra gain about 5%", "IT stocks lead on global AI valuation worries"],
+  "titles": ["Top Gainers Today: HCLTech, Tech Mahindra Jump 5% 📊", "Nifty 50 Top Gainers Today: HCLTech, Tech Mahindra Jump 5% 📈", "Sensex Closing Today: Up 681 Pts, IT Stocks Lead 💻"],
+  "thumbnail_texts": ["HCLTECH +5%", "IT STOCKS LEAD", "TOP MOVERS TODAY"],
+  "pinned_comment": "Did today's IT stocks rally surprise you? Tell us in the comments 💻",
+  "tags": "top gainers today,top losers today,nifty 50 gainers,sensex today,nifty today,hcltech share,tech mahindra share,nifty it index,stock market closing,share market news,stickbiz brief",
+  "description_intro": "📊 Sensex and Nifty closed higher on 7 December as IT stocks led — here are the day's top Nifty 50 gainers!"
+}

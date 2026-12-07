@@ -1,0 +1,287 @@
+{
+ "title": "Top Gainers Today: HCLTech, Tech Mahindra Jump 5% 📊 | StickBiz Brief | 07 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "07 DEC 2026 · 4:30 PM",
+ "ticker": [
+  "Sensex up 681 pts at 84,478; Nifty at 25,921",
+  "HCLTech, Tech Mahindra gain about 5%",
+  "IT stocks lead on global AI valuation worries"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Character is destiny.",
+  "by": "Heraclitus",
+  "hi": "चरित्र ही भाग्य है।",
+  "by_hi": "हेराक्लिटस"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Sensex, Nifty close higher",
+   "broll": "hook",
+   "cap": "HCLTech 5% upar! Nifty mein aaj kya hua?",
+   "tts": "HCLTech पाँच percent ऊपर! Nifty में आज क्या हुआ?",
+   "beats": [
+    {
+     "head": [
+      "HCLTECH +5%",
+      "TOP GAINER TODAY"
+     ],
+     "kicker": "Nifty 50 at the close",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "+5%",
+      "icon": "chart_increasing",
+      "tone": "up",
+      "label": "HCLTECH TOP GAINER",
+      "tape": "MOVERS · NIFTY 50"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "nifty",
+   "tag": "NIFTY 50 TODAY",
+   "headline": "Sensex, Nifty close higher",
+   "broll": "stocks",
+   "cap": "Sensex aaj 681 points upar 84,478 par close hua. Nifty 222 points badhkar 25,921 par band hua. HCLTech aur Tech Mahindra 5% chadhe.",
+   "tts": "Sensex आज छह सौ इक्यासी points ऊपर चौरासी हज़ार चार सौ अठहत्तर पर close हुआ. Nifty दो सौ बाईस points बढ़कर पच्चीस हज़ार नौ सौ इक्कीस पर बंद हुआ. HCLTech और Tech Mahindra पाँच percent चढ़े.",
+   "beats": [
+    {
+     "head": [
+      "SENSEX +681",
+      "NIFTY 25,921"
+     ],
+     "kicker": "Market close",
+     "tone": "up",
+     "note": "Both indices ended *higher*, with *Sensex at 84,478* and Nifty up 222 points.",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "SENSEX",
+       "value": "84,478",
+       "tone": "up"
+      },
+      "right": {
+       "label": "NIFTY",
+       "value": "25,921",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "WHO LED",
+      "THE CLOSE"
+     ],
+     "kicker": "Nifty 50 board",
+     "tone": "up",
+     "note": "*IT stocks* led the gainers, with *HCLTech and Tech Mahindra* up about 5%.",
+     "scene": {
+      "type": "movers",
+      "label": "NIFTY 50 TODAY",
+      "gainers": [
+       {
+        "name": "HCLTech",
+        "pct": "5"
+       },
+       {
+        "name": "Tech Mahindra",
+        "pct": "5"
+       }
+      ],
+      "losers": []
+     },
+     "at": "HCLTech aur"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Sensex Today | Stock Market Live",
+     "link": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-07-12-2026-liveblog-alpha-liveblog-14097294.html"
+    },
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Sensex today | Stock Market Live Updates",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece"
+    }
+   ]
+  },
+  {
+   "id": "itrally",
+   "tag": "IT STOCKS RALLY",
+   "headline": "Why IT stocks jumped",
+   "broll": "stocks",
+   "cap": "IT stocks ne aaj market ko sabse zyada sahara diya. Wajah yeh hai ki global AI stocks ke valuation par chinta badhi hai. Isliye investors Indian IT mein value dhoondh rahe hain.",
+   "tts": "IT stocks ने आज market को सबसे ज़्यादा सहारा दिया. वजह यह है कि global AI stocks के valuation पर चिंता बढ़ी है. इसलिए investors Indian IT में value ढूँढ रहे हैं.",
+   "beats": [
+    {
+     "head": [
+      "IT STOCKS",
+      "LED THE RALLY"
+     ],
+     "kicker": "Why it matters",
+     "tone": "up",
+     "note": "The *IT sector* was the biggest contributor to the *market's gains* today.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "IT STOCKS"
+       },
+       {
+        "icon": "chart_increasing",
+        "label": "MARKET GAINS"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "AI VALUATION",
+      "WORRIES"
+     ],
+     "kicker": "Reason",
+     "tone": "down",
+     "note": "Worries about *stretched AI valuations* and a *global tech selloff* hit the sentiment.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "AI VALUE WORRY"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "GLOBAL TECH SELLOFF"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Wajah yeh"
+    },
+    {
+     "head": [
+      "VALUE BUYING",
+      "IN INDIA IT"
+     ],
+     "kicker": "So…",
+     "tone": "up",
+     "note": "Investors look for *value* in *Indian IT companies* after their big corrections.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "chart_decreasing",
+       "label": "GLOBAL TECH"
+      },
+      "to": {
+       "icon": "laptop",
+       "label": "INDIAN IT"
+      },
+      "chip": "VALUE BUYING"
+     },
+     "at": "Isliye investors"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Today",
+     "title": "IT shares: TCS, Infosys, HCL Tech, Tech Mahindra top gainers",
+     "link": "https://www.businesstoday.in/markets/stocks/story/it-shares-tcs-infosys-hcl-tech-tech-mahindra-top-gainers-rise-up-to-5-heres-why-571571-2026-12-07"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Nifty IT index jumps today | LTM, Tech Mahindra, TCS among top gainers",
+     "link": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. चरित्र ही भाग्य है। हेराक्लिटस.",
+   "tts": "आज का Thought of the Day. चरित्र ही भाग्य है। हेराक्लिटस.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Sensex 681 points upar. IT stocks se HCLTech 5% chadha. Yeh sirf information ke liye hai, investment advice nahi. Aaj IT stocks ki tezi ne aapko chaunkaya? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Sensex छह सौ इक्यासी points ऊपर. IT stocks से HCLTech पाँच percent चढ़ा. यह सिर्फ़ information के लिए है, investment advice नहीं। आज IT stocks की तेज़ी ने आपको चौंकाया? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "bar_chart",
+        "text": "Sensex +681 pts, Nifty at 25,921"
+       },
+       {
+        "icon": "laptop",
+        "text": "IT stocks lead, HCLTech up 5%"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "movers",
+ "ask_en": "Did today's IT stocks rally surprise you? Tell us in the comments 💻"
+}
