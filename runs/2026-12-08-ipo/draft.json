@@ -1,0 +1,78 @@
+{
+  "hook": {
+    "cap": "Itni bhari demand, phir bhi flat listing? Matangi Rubber mein kya hua?",
+    "voice": "इतनी भारी demand, फिर भी flat listing? Matangi Rubber में क्या हुआ?",
+    "head": ["HUGE DEMAND,", "FLAT LISTING?"],
+    "kicker": "Listing day today",
+    "scene": {"type": "hook", "value": "₹172", "icon": "magnifying_glass_tilted_left", "tone": "neutral",
+              "label": "MATANGI RUBBER IPO", "tape": "LISTING TODAY · MATANGI"}
+  },
+  "stories": [
+    {
+      "id": "matangi",
+      "tag": "MATANGI RUBBER",
+      "headline": "Matangi lists flat",
+      "planned": "ipo:matangi-rubber:listing",
+      "cap": "Matangi Rubber ka share NSE par ₹172 par list hua, issue price ke barabar. BSE par woh ₹173 par list hua. Lekin kamaal ki baat to yeh hai ki IPO 218.26 times subscribe hua tha.",
+      "voice": "Matangi Rubber का share NSE पर ₹172 पर list हुआ, issue price के बराबर। BSE पर वो ₹173 पर list हुआ। लेकिन कमाल की बात तो यह है कि IPO 218.26 times subscribe हुआ था।",
+      "beats": [
+        {"at": null, "head": ["LISTED AT", "ISSUE PRICE"], "kicker": "NSE listing", "tone": "neutral",
+         "note": "On the NSE the share opened at *₹172*, exactly the *issue price* of the ₹125.16 crore IPO.",
+         "scene": {"type": "clip", "image": "nse", "label": "NSE · ₹172"}},
+        {"at": "BSE par woh", "head": ["BSE: ₹173", "SLIGHTLY HIGHER"], "kicker": "BSE listing", "tone": "up",
+         "note": "On the BSE it listed *₹1 higher*, a *0.58% premium* over the ₹172 issue price.",
+         "scene": {"type": "compare", "icon": "bank", "left": {"label": "NSE", "value": "₹172", "tone": "neutral"}, "right": {"label": "BSE", "value": "₹173", "tone": "up"}}},
+        {"at": "Lekin kamaal ki", "head": ["218.26X", "SUBSCRIBED"], "kicker": "Before the listing", "tone": "up",
+         "note": "The IPO ran from 1 to 3 December, with the *NII portion* booked *527.15 times*.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "218.26X", "tone": "up", "label": "TOTAL SUBSCRIPTION"}}
+      ],
+      "sources": [
+        {"publisher": "Zee Business", "title": "Matangi Rubber shares make flat debut on NSE and BSE", "link": "https://www.zeebiz.com/markets/stocks/news-matangi-rubber-shares-make-flat-debut-on-nse-and-bse-406623"},
+        {"publisher": "ET Now", "title": "Matangi Rubber IPO makes flat debuts on D-Street, lists at Rs 172 on NSE", "link": "https://www.etnownews.com/markets/matangi-rubber-ipo-makes-flat-debuts-on-d-street-lists-at-rs-172-on-nse-article-156632757"},
+        {"publisher": "The Hindu BusinessLine", "title": "Matangi Rubber makes muted debut on bourses, lists at IPO price of ₹172 on NSE", "link": "https://www.thehindubusinessline.com/markets/matangi-rubber-makes-muted-debut-on-bourses-lists-at-ipo-price-of-172-on-nse/article71790012.ece"},
+        {"publisher": "Outlook Money", "title": "Matangi Rubber IPO Sees A Tyre-ing Debut On D-Street, Shares List Flat", "link": "https://www.outlookmoney.com/invest/matangi-rubber-ipo-listing-price-bse-nse-shares"}
+      ],
+      "summary": {"emoji": "📊", "line": "Matangi Rubber listed flat at ₹172 on NSE and ₹173 on BSE after a 218.26x subscribed IPO."}
+    },
+    {
+      "id": "encube",
+      "tag": "ENCUBE ETHICALS",
+      "headline": "Encube allotment today",
+      "planned": "ipo:encube-ethicals:allotment",
+      "cap": "Encube Ethicals ke ₹2,830.79 crore ke IPO ka allotment aaj final hona hai. Shares 10 December ko list honge.",
+      "voice": "Encube Ethicals के ₹2,830.79 crore के IPO का allotment आज final होना है। Shares 10 December को list होंगे।",
+      "beats": [
+        {"at": null, "head": ["ENCUBE IPO", "ALLOTMENT DAY"], "kicker": "Today, 8 December", "tone": "neutral",
+         "note": "The *₹2,830.79 crore* issue has a price band of *₹625–657* per share.",
+         "scene": {"type": "bignum", "icon": "calendar", "value": "₹2,830.79 CR", "tone": "neutral", "label": "ENCUBE IPO SIZE"}},
+        {"at": "Shares 10 December", "head": ["LISTING ON", "10 DECEMBER"], "kicker": "What comes next", "tone": "neutral",
+         "note": "Shares are scheduled to list on the *BSE and NSE* on *10 December.*",
+         "scene": {"type": "clip", "image": "bse", "label": "BSE · 10 DEC"}}
+      ],
+      "sources": [
+        {"publisher": "Moneycontrol", "title": "Encube Ethicals IPO allotment today; check status on BSE, NSE and registrar", "link": "https://www.moneycontrol.com/news/business/ipo/encube-ethicals-ipo-allotment-today-check-status-on-bse-nse-and-registrar-14098518.html"},
+        {"publisher": "Zee Business", "title": "Encube Ethicals IPO Last Day: Issue subscribed 6.12 times so far", "link": "https://www.zeebiz.com/markets/ipo/news-encube-ethicals-ipo-last-day-issue-subscribed-612-times-so-far-nii-portion-booked-2069-times-406565"},
+        {"publisher": "hdfcsky", "title": "Encube Ethicals IPO Share Allotment Today", "link": "https://hdfcsky.com/news/encube-ethicals-ipo-share-allotment-today"}
+      ],
+      "summary": {"emoji": "✅", "line": "Encube Ethicals' ₹2,830.79 crore IPO allotment is due 8 December; listing on 10 December."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Matangi ₹172 par flat list hua. Encube ka allotment aaj.",
+    "voice": "Quick recap. Matangi ₹172 पर flat list हुआ। Encube का allotment आज।",
+    "items": [
+      {"icon": "balance_scale", "text": "Matangi lists flat at ₹172 on NSE"},
+      {"icon": "calendar", "text": "Encube ₹2,830.79 cr IPO allotment today"}
+    ]
+  },
+  "ask": {
+    "cap": "Kya aapne Matangi Rubber IPO mein apply kiya tha? Comment mein batao!",
+    "voice": "क्या आपने Matangi Rubber IPO में apply किया था? Comment में बताओ!"
+  },
+  "ticker": ["Matangi Rubber lists flat at ₹172 on NSE, ₹173 on BSE", "Encube Ethicals ₹2,830.79 cr IPO allotment due today"],
+  "titles": ["Matangi Rubber IPO Listing Today: Flat at ₹172 📊", "Matangi Rubber Share Listing: Premium or Discount? 📈", "Matangi Rubber Listing: 218x Subscribed, Flat Debut 🔔"],
+  "thumbnail_texts": ["MATANGI FLAT LISTING", "218X BUT FLAT?", "LISTED AT ₹172"],
+  "pinned_comment": "Did you apply for the Matangi Rubber IPO? Tell us in the comments 👇",
+  "tags": "matangi rubber ipo,matangi rubber listing,matangi rubber share price,ipo listing today,ipo news,encube ethicals ipo allotment,encube ethicals ipo,nse listing,bse listing,ipo subscription,share market news,stock market india,stickbiz brief",
+  "description_intro": "📊 Matangi Rubber lists flat despite 218x subscription, and Encube Ethicals' allotment day is here! 🔔"
+}
