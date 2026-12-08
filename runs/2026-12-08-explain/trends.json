@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "अखिलेश यादव",
+  "anticipatory bail",
+  "oppo coloros 17 december rollout",
+  "ಷೇರು",
+  "निसान",
+  "અમિત શાહ",
+  "భారత మహిళల జాతీయ క్రికెట్ జట్టు",
+  "राजस्थान रॉयल्स",
+  "సుమలత",
+  "rasikh salam baroda"
+ ],
+ "top_news": [
+  "Indian shares pause as consolidation continues; oil slides, Fed in focus",
+  "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+  "Gold Rate Today December 8: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+  "Sensex today | Stock Market Live: Sensex trades higher, up over 70 pts, Nifty holds at 25,900",
+  "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+  "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+  "OYO IPO: Rs 8,476-crore debt, Zostel dispute among five key risks investors should watch out for",
+  "India-UK Trade Deal Row: Scotch Imports Get Relief, Here's What Changed",
+  "Top 10 EV Brands Nov 2026 - Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai",
+  "Nvidia, OpenAI, Microsoft unite to make AI agents more useful"
+ ],
+ "tags": [
+  "fed rate hike",
+  "us inflation",
+  "25 bps hike",
+  "finance shorts",
+  "market news india",
+  "gold and fed",
+  "us fed decision",
+  "fed rate hike explained",
+  "why fed raising rates",
+  "interest rates",
+  "inflation explained",
+  "fomc",
+  "stickbiz brief"
+ ],
+ "why": {
+  "fed rate hike": "lead story tag, hype 3.3",
+  "us inflation": "lead story tag, hype 1.0",
+  "25 bps hike": "lead story tag, hype 0.5",
+  "finance shorts": "story tag, hype 16.0",
+  "market news india": "story tag, hype 5.0",
+  "gold and fed": "story tag, hype 4.0",
+  "us fed decision": "story tag, hype 2.5",
+  "fed rate hike explained": "story tag, hype 2.5",
+  "why fed raising rates": "story tag, hype 1.7",
+  "interest rates": "story tag, hype 1.0",
+  "inflation explained": "story tag, hype 0.5",
+  "fomc": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#FedRateHike",
+  "#UsInflation",
+  "#25BpsHike",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

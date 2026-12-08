@@ -1,0 +1,65 @@
+{
+  "question": "Why is the US Fed hiking rates again?",
+  "hook": {
+    "cap": "US Fed phir rate kyun badha raha hai? Is baar 25 bps ka hike expected hai.",
+    "voice": "US Fed फिर rate क्यों बढ़ा रहा है? इस बार 25 bps का hike expected है.",
+    "head": ["WHY IS THE FED", "HIKING AGAIN?"],
+    "kicker": "Explained in 50 seconds",
+    "scene": {"type": "hook", "value": "25 BPS", "icon": "bank", "tone": "down", "label": "US FED RATE HIKE", "tape": "EXPLAINER · US FED"}
+  },
+  "stories": [
+    {
+      "id": "fedhike",
+      "tag": "WHY FED HIKES",
+      "headline": "Why the Fed hikes again",
+      "cap": "US Fed 10 December ko 12:30 am IST par rate hike ka faisla sunayega. Bazaar ko 25 bps ke hike ki ummeed hai. Pehli wajah inflation hai, kyunki Fed ka target 2% hai, lekin daam usse upar chal rahe hain. Doosri wajah, tariff, oil aur supply mein rukawat ne daam badhaye. Aur US mein demand bhi mazboot hai, isliye daam neeche nahi aa rahe. Lekin kamaal ki baat to yeh hai ki oil ke daam gir gaye, phir bhi Fed ruk nahi raha. Kyunki inflation sirf energy se nahi aa rahi. Iska matlab, hike se loan mehnge hote hain aur companies ka kharch badhta hai. India mein bhi investors Fed ke guidance par nazar rakhe hue hain.",
+      "voice": "US Fed 10 December को 12:30 am IST पर rate hike का फ़ैसला सुनाएगा. बाज़ार को 25 bps के hike की उम्मीद है. पहली वजह inflation है, क्योंकि Fed का target 2% है, लेकिन दाम उससे ऊपर चल रहे हैं. दूसरी वजह, tariff, oil और supply में रुकावट ने दाम बढ़ाए. और US में demand भी मज़बूत है, इसलिए दाम नीचे नहीं आ रहे. लेकिन कमाल की बात तो यह है कि oil के दाम गिर गए, फिर भी Fed रुक नहीं रहा. क्योंकि inflation सिर्फ़ energy से नहीं आ रही. इसका मतलब, hike से loan महंगे होते हैं और companies का ख़र्च बढ़ता है. India में भी investors Fed के guidance पर नज़र रखे हुए हैं.",
+      "beats": [
+        {"at": null, "head": ["25 BPS HIKE", "EXPECTED"], "kicker": "The Fed decision", "tone": "neutral",
+         "note": "Markets widely expect the US Fed to raise rates by *25 basis points* in its *10 December* decision.",
+         "scene": {"type": "bignum", "icon": "bank", "value": "25 BPS", "tone": "down", "label": "EXPECTED FED HIKE"}},
+        {"at": "Pehli wajah", "head": ["REASON 1:", "INFLATION"], "kicker": "Reason 1", "tone": "down",
+         "note": "The Fed wants inflation at *2%*, but prices are still *running above that target.*",
+         "scene": {"type": "chain", "items": [{"icon": "chart_increasing", "label": "PRICES ABOVE 2% TARGET"}]}},
+        {"at": "Doosri wajah", "head": ["REASON 2:", "COSTS ROSE"], "kicker": "Reason 2", "tone": "down",
+         "note": "*Tariffs, higher oil prices* and *supply disruptions* pushed prices up.",
+         "scene": {"type": "chain", "items": [{"icon": "chart_increasing", "label": "PRICES ABOVE 2% TARGET"}, {"icon": "oil_drum", "label": "TARIFFS, OIL, SUPPLY"}]}},
+        {"at": "Aur US", "head": ["SO DEMAND", "STAYS STRONG"], "kicker": "So…", "tone": "down",
+         "note": "Strong spending and business investment mean *demand is growing faster than supply.*",
+         "scene": {"type": "chain", "items": [{"icon": "chart_increasing", "label": "PRICES ABOVE 2% TARGET"}, {"icon": "oil_drum", "label": "TARIFFS, OIL, SUPPLY"}, {"icon": "money_with_wings", "label": "STRONG US DEMAND"}]}},
+        {"at": "Lekin kamaal ki", "head": ["OIL FELL,", "FED STILL HIKES"], "kicker": "The twist", "tone": "neutral",
+         "note": "Oil has eased, but inflation is *broader than just energy*, so the Fed stays *cautious.*",
+         "scene": {"type": "icons", "items": [{"icon": "oil_drum", "label": "OIL EASES"}, {"icon": "fire", "label": "INFLATION STAYS"}, {"icon": "bank", "label": "FED HIKES"}], "arrows": true}},
+        {"at": "Iska matlab", "head": ["WHAT IT MEANS", "FOR YOU"], "kicker": "Why it matters", "tone": "neutral",
+         "note": "Higher rates raise *borrowing costs*, and Indian investors watch the Fed's *guidance* closely.",
+         "scene": {"type": "icons", "items": [{"icon": "bank", "label": "FED HIKE"}, {"icon": "credit_card", "label": "COSTLIER LOANS"}, {"icon": "bar_chart", "label": "INDIA WATCHES"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Mint Markets", "title": "US Fed meeting: Bets are high for a 25-bps rate hike", "link": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-bets-are-high-for-a-25-bps-rate-hike-what-does-it-mean-for-the-us-stock-market-bonds-and-us-dollar-11796729401909.html"},
+        {"publisher": "Economic Times Markets", "title": "Fed set for another 25-bps rate hike?", "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms"},
+        {"publisher": "CNBC Top News", "title": "Fed survey: After a December hike, inflation worries point to another one", "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Nifty ends flat on expiry day as investors await Fed decision", "link": "https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece"}
+      ],
+      "summary": {"emoji": "🏦", "line": "Why the US Fed is expected to raise rates by 25 bps again: inflation above 2%, tariffs and oil, strong demand."}
+    }
+  ],
+  "recap": {
+    "cap": "Ek line mein: Inflation 2% target se upar hai, isliye Fed 25 bps ka hike de sakta hai.",
+    "voice": "एक line में: Inflation 2% target से ऊपर है, इसलिए Fed 25 bps का hike दे सकता है.",
+    "items": [
+      {"icon": "chart_increasing", "text": "Prices above the 2% target"},
+      {"icon": "money_with_wings", "text": "Strong demand keeps inflation up"},
+      {"icon": "bank", "text": "Fed expected to hike 25 bps"}
+    ]
+  },
+  "ask": {
+    "cap": "Fed ke rate hike ka asar aap par pada? Comment mein batao!",
+    "voice": "Fed के rate hike का असर आप पर पड़ा? Comment में बताओ!"
+  },
+  "ticker": ["Fed decision on 10 December: 25 bps hike widely expected"],
+  "titles": ["Why Is the US Fed Hiking Rates Again? Explained 🏦", "Fed Rate Hike Explained: Why 25 bps Again? 📊", "Why Fed Keeps Raising Rates Even As Oil Falls 🛢️"],
+  "thumbnail_texts": ["WHY FED HIKES?", "FED: 25 BPS", "FED HIKE EXPLAINED"],
+  "pinned_comment": "Has the Fed's rate hike affected you? Tell us in the comments! 🏦",
+  "tags": "fed rate hike,why fed raising rates,us fed decision,fed rate hike explained,inflation explained,25 bps hike,fomc,interest rates,us inflation,finance shorts,market news india,gold and fed,stickbiz brief",
+  "description_intro": "🏦 Why is the US Fed hiking rates again? One chain, 50 seconds: inflation, costs, demand — and what it means for India. 📊"
+}
