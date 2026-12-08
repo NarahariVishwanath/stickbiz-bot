@@ -1,0 +1,73 @@
+{
+ "hook": {
+  "cap": "Silver ne kal ki giravat ke baad wapas uchhaal maara! Kya hai wajah?",
+  "voice": "Silver ने कल की गिरावट के बाद वापस उछाल मारा! क्या है वजह?",
+  "head": ["SILVER BOUNCES", "BACK TODAY"],
+  "kicker": "Commodity big mover",
+  "scene": {"type": "hook", "value": "₹1.60 LAKH", "icon": "gem_stone", "tone": "up", "label": "MCX SILVER PER KG", "tape": "COMMODITY · SILVER"}
+ },
+ "stories": [
+  {
+   "id": "silver",
+   "tag": "MCX SILVER",
+   "headline": "Silver bounces back",
+   "cap": "MCX par silver aaj ₹1.60 lakh per kg par aa gaya. Kal ise 2.7% ki giravat mili thi. Wajah hai kamzor dollar aur girta US bond yield.",
+   "voice": "MCX पर silver आज ₹1.60 lakh per kg पर आ गया. कल इसमें 2.7% की गिरावट हुई थी. वजह है कमज़ोर dollar और गिरता US bond yield.",
+   "beats": [
+    {"at": null, "head": ["SILVER AT", "₹1.60 LAKH/KG"], "kicker": "MCX silver today", "tone": "up",
+     "note": "March silver futures on *MCX* are *higher today.*",
+     "scene": {"type": "bignum", "icon": "gem_stone", "value": "₹1.60 L", "tone": "up", "label": "MCX SILVER PER KG"}},
+    {"at": "Kal ise", "head": ["FALL, THEN", "BOUNCE"], "kicker": "Yesterday vs today", "tone": "up",
+     "note": "Silver fell *2.7%* on Monday, so today's rise is a *partial recovery.*",
+     "scene": {"type": "compare", "icon": "gem_stone", "left": {"label": "YESTERDAY", "value": "-2.7%", "tone": "down"}, "right": {"label": "TODAY", "value": "UP", "tone": "up"}}},
+    {"at": "Wajah hai", "head": ["WEAKER", "DOLLAR"], "kicker": "Why it rose", "tone": "up",
+     "note": "A *softer dollar* and *easing US bond yields* help metals that pay no interest.",
+     "scene": {"type": "icons", "items": [{"icon": "dollar_banknote", "label": "WEAKER DOLLAR"}, {"icon": "bank", "label": "LOWER US YIELDS"}, {"icon": "gem_stone", "label": "SILVER UP"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "CNBCTV18", "title": "MCX gold, silver prices rise today; outlook and key levels for investors", "link": "https://www.cnbctv18.com/personal-finance/mcx-gold-silver-prices-rise-outlook-key-levels-for-investors-20050482.htm"},
+    {"publisher": "Moneycontrol", "title": "Gold, Silver Prices Today (December 8): Live Updates", "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14098355.html"}
+   ],
+   "summary": {"emoji": "🥈", "line": "MCX silver rebounded to about ₹1.60 lakh per kg after Monday's 2.7% fall, helped by a softer dollar and easing US bond yields."}
+  },
+  {
+   "id": "gold",
+   "tag": "MCX GOLD",
+   "headline": "Gold edges up before Fed",
+   "cap": "MCX gold bhi 0.5% badhkar ₹1.30 lakh per 10 grams par hai. Lekin US Fed ka faisla aane wala hai, aur 25 bps hike ki ummeed hai.",
+   "voice": "MCX gold भी 0.5% बढ़कर ₹1.30 lakh per 10 grams पर है. लेकिन US Fed का फ़ैसला आने वाला है, और 25 bps hike की उम्मीद है.",
+   "beats": [
+    {"at": null, "head": ["GOLD AT", "₹1.30 LAKH"], "kicker": "MCX gold today", "tone": "up",
+     "note": "February gold futures are up *0.5%* at about *₹1.30 lakh* per 10 grams.",
+     "scene": {"type": "bignum", "icon": "coin", "value": "+0.5%", "tone": "up", "label": "MCX GOLD, PER 10 G ₹1.30 LAKH"}},
+    {"at": "Lekin US", "head": ["FED HIKE", "EXPECTED"], "kicker": "The big trigger", "tone": "neutral",
+     "note": "Markets expect a *25 bps hike,* and the Fed's *guidance* will set gold's next move.",
+     "scene": {"type": "clip", "image": "fed_eccles", "label": "US FED DECISION AHEAD"}}
+   ],
+   "sources": [
+    {"publisher": "CNBCTV18", "title": "MCX gold, silver prices rise today; outlook and key levels for investors", "link": "https://www.cnbctv18.com/personal-finance/mcx-gold-silver-prices-rise-outlook-key-levels-for-investors-20050482.htm"},
+    {"publisher": "Moneycontrol", "title": "Gold, Silver Prices Today (December 8): Live Updates", "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14098355.html"},
+    {"publisher": "Times Now", "title": "Gold Rate Today (December 8, 2026)", "link": "https://www.timesnownews.com/business-economy/personal-finance/gold-rate-today-december-8-2026-check-24k-22k-and-18k-rates-in-delhi-mumbai-kolkata-chennai-bengaluru-and-other-cities-article-156633873"}
+   ],
+   "summary": {"emoji": "🥇", "line": "MCX gold rose about 0.5% to ₹1.30 lakh per 10 grams as markets await the Fed decision."}
+  }
+ ],
+ "recap": {
+  "cap": "Quick recap. Silver ₹1.60 lakh per kg par. Gold 0.5% upar.",
+  "voice": "Quick recap. Silver ₹1.60 lakh per kg पर. Gold 0.5% ऊपर.",
+  "items": [
+   {"icon": "gem_stone", "text": "MCX silver rebounds to ₹1.60 lakh/kg"},
+   {"icon": "coin", "text": "MCX gold +0.5% at ₹1.30 lakh/10 g"}
+  ]
+ },
+ "ask": {
+  "cap": "Silver ke daam badhne ka aap par kya asar? Comment mein batao!",
+  "voice": "Silver के दाम बढ़ने का आप पर क्या असर? Comment में बताओ!"
+ },
+ "ticker": ["MCX silver rebounds to ₹1.60 lakh per kg", "MCX gold up 0.5% at ₹1.30 lakh per 10 grams"],
+ "titles": ["Silver Price Today: MCX Silver Rebounds to ₹1.60 Lakh 📈", "MCX Silver Rate Today: Why Is Silver Up? 🥈", "Silver Price Today: Weak Dollar Lifts MCX Silver 🥈"],
+ "thumbnail_texts": ["SILVER BOUNCES", "SILVER ₹1.60 LAKH", "WHY SILVER UP?"],
+ "pinned_comment": "How are rising silver prices affecting you? Tell us in the comments 👇🥈",
+ "tags": "silver price today,mcx silver,gold price today,mcx gold,gold rate today,silver rate today,commodity news,us fed,bullion,mcx,commodity market india,stickbiz brief",
+ "description_intro": "🥈 Silver bounces back on MCX today — here's why, in 45 seconds!"
+}

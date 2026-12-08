@@ -1,0 +1,388 @@
+{
+ "slot": "commodity",
+ "focus": "Commodities (5:30 PM IST): the day's biggest commodity moves in India (MCX: gold, silver, crude oil, natural gas, base metals; agri if big) - which moved most, by how much in ₹, WHY (dollar, Fed, OPEC, supply, demand, duties - as the articles say) and any other big commodity news. No stock-market stories.",
+ "generated_ist": "2026-12-08T16:50+05:30",
+ "recent": [
+  {
+   "title": "AMCA Fighter Jet: Bharat Forge Wins ₹15,000 Cr Bid ✈️ #Shorts",
+   "published": "2026-12-08T02:30"
+  },
+  {
+   "title": "Crude Oil Price Today: Brent Above $93 on Tanker Attacks 🛢️ #Shorts",
+   "published": "2026-12-07T12:14"
+  },
+  {
+   "title": "Top Gainers Today: HCLTech, Tech Mahindra Jump 5% 📊 #Shorts",
+   "published": "2026-12-07T11:14"
+  },
+  {
+   "title": "Swara Baby Products IPO Allotment Status: How to Check ✅ #Shorts",
+   "published": "2026-12-07T07:29"
+  },
+  {
+   "title": "US Jobs Data: 6,000 Jobs Cut, Fed Hike Still Coming? 📉 #Shorts",
+   "published": "2026-12-07T02:31"
+  },
+  {
+   "title": "Bitcoin Falls: AI Finds Crypto Weak Spots, OpenAI Anthropic Say 🔐 #Shorts",
+   "published": "2026-12-06T15:30"
+  },
+  {
+   "title": "SpiceJet Loss News: ₹1,843 Crore FY26 Loss, Flights Paused ✈️ #Shorts",
+   "published": "2026-12-06T10:30"
+  },
+  {
+   "title": "SEBI New F&O Rules From 7 Dec: Expiry Settlement Changes 📢 #Shorts",
+   "published": "2026-12-06T02:54"
+  },
+  {
+   "title": "Nvidia Share News: SEC Filing Delayed, Board Probe 📉 #Shorts",
+   "published": "2026-12-05T15:30"
+  }
+ ],
+ "planned": [],
+ "movers": [
+  {
+   "symbol": "GC=F",
+   "name": "Gold",
+   "unit": "$/oz",
+   "last": 3808.5,
+   "prev_close": 3784.8,
+   "pct": 0.63,
+   "as_of": "08 Dec 16:39 IST",
+   "query": "gold price today MCX",
+   "must": "\\bgold\\b",
+   "icon": "coin",
+   "news_pubs": 11,
+   "rank": 4.63
+  },
+  {
+   "symbol": "SI=F",
+   "name": "Silver",
+   "unit": "$/oz",
+   "last": 45.72,
+   "prev_close": 44.634,
+   "pct": 2.43,
+   "as_of": "08 Dec 16:39 IST",
+   "query": "silver price today MCX",
+   "must": "\\bsilver\\b",
+   "icon": "gem_stone",
+   "news_pubs": 6,
+   "rank": 5.43
+  },
+  {
+   "symbol": "CL=F",
+   "name": "Crude oil (WTI)",
+   "unit": "$/bbl",
+   "last": 82.46,
+   "prev_close": 81.59,
+   "pct": 1.07,
+   "as_of": "08 Dec 16:39 IST",
+   "query": "crude oil price today MCX",
+   "must": "\\bcrude\\b",
+   "icon": "oil_drum",
+   "items": [
+    {
+     "title": "Crude oil price today: Brent futures fall on signs of improving global supplies",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-on-signs-of-improving-global-supplies/article71789984.ece",
+     "publisher": "The Hindu BusinessLine",
+     "date": "2026-12-08T02:22:00+00:00"
+    },
+    {
+     "title": "Crude oil price decline: Asian Paints, IndiGo, Indian Oil, HPCL, BPCL, tyre stocks rally up to 3%",
+     "link": "https://www.moneycontrol.com/news/business/markets/crude-oil-price-decline-asian-paints-indigo-indian-oil-hpcl-bpcl-tyre-stocks-rally-up-to-3-14098640.html",
+     "publisher": "Moneycontrol",
+     "date": "2026-12-07T22:10:00+00:00"
+    },
+    {
+     "title": "Gold, silver prices today: Gold hits three-week high ahead of US Fed decision; silver jumps nearly 2%",
+     "link": "https://www.msn.com/en-in/money/economy/gold-silver-prices-today-gold-hits-three-week-high-ahead-of-us-fed-decision-silver-jumps-nearly-2/ar-AA2j4Fx1",
+     "publisher": "Business Today on MSN",
+     "date": "2026-12-07T21:06:14+00:00"
+    },
+    {
+     "title": "Crude oil may fall below $75 by mid-2027 if Iran, Ukraine conflicts ease: Matrix Global CEO",
+     "link": "https://www.cnbctv18.com/market/brent-crude-oil-prices-could-fall-below-75-by-mid-2027-if-geopolitical-tensions-ease-matrix-global-ceo-richard-redoglia-natural-gas-strait-of-hormuz-20050561.htm",
+     "publisher": "CNBCTV18",
+     "date": "2026-12-08T02:04:00+00:00"
+    },
+    {
+     "title": "Crude Oil Prices Fall Over 8% in a Month: Why are Brent & WTI under pressure despite Strait of Hormuz attacks?",
+     "link": "https://www.zeebiz.com/markets/commodities/news-crude-oil-prices-fall-over-8-in-a-month-why-are-brent-wti-under-pressure-despite-strait-of-hormuz-attacks-406618",
+     "publisher": "Zee Business",
+     "date": "2026-12-08T01:17:00+00:00"
+    },
+    {
+     "title": "Sensex gains 800 pts from day's low, Nifty reclaims 26,100: Decline in crude oil prices among key factors behind market rally",
+     "link": "https://www.moneycontrol.com/news/business/markets/sensex-up-300-pts-from-day-s-low-nifty-above-25-950-decline-in-crude-oil-prices-among-key-factors-behind-market-rise-14098459.html",
+     "publisher": "Moneycontrol",
+     "date": "2026-12-07T21:16:00+00:00"
+    },
+    {
+     "title": "Oil Prices Today, December 8, 2026: Brent Slips Below $90 as Supply Glut Looms",
+     "link": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-8-2026-brent-slips-below-90-as-supply-glut-looms",
+     "publisher": "hdfcsky",
+     "date": "2026-12-07T20:52:00+00:00"
+    }
+   ],
+   "news_pubs": 4,
+   "rank": 3.07
+  },
+  {
+   "symbol": "BZ=F",
+   "name": "Brent crude",
+   "unit": "$/bbl",
+   "last": 90.71,
+   "prev_close": 89.89,
+   "pct": 0.91,
+   "as_of": "08 Dec 16:39 IST",
+   "query": "Brent crude oil price today",
+   "must": "\\bbrent\\b",
+   "icon": "oil_drum",
+   "items": [
+    {
+     "title": "Crude oil price today: Brent futures fall on signs of improving global supplies",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-on-signs-of-improving-global-supplies/article71789984.ece",
+     "publisher": "The Hindu BusinessLine",
+     "date": "2026-12-08T02:22:00+00:00"
+    },
+    {
+     "title": "Crude oil may fall below $75 by mid-2027 if Iran, Ukraine conflicts ease: Matrix Global CEO",
+     "link": "https://www.cnbctv18.com/market/brent-crude-oil-prices-could-fall-below-75-by-mid-2027-if-geopolitical-tensions-ease-matrix-global-ceo-richard-redoglia-natural-gas-strait-of-hormuz-20050561.htm",
+     "publisher": "CNBCTV18",
+     "date": "2026-12-08T02:04:00+00:00"
+    },
+    {
+     "title": "Crude Oil Prices Fall Over 8% in a Month: Why are Brent & WTI under pressure despite Strait of Hormuz attacks?",
+     "link": "https://www.zeebiz.com/markets/commodities/news-crude-oil-prices-fall-over-8-in-a-month-why-are-brent-wti-under-pressure-despite-strait-of-hormuz-attacks-406618",
+     "publisher": "Zee Business",
+     "date": "2026-12-08T01:17:00+00:00"
+    },
+    {
+     "title": "India set to benefit as UAE boosts crude production, says Matrix Global CEO",
+     "link": "https://www.cnbctv18.com/videos/market/brent-crude-below-75-mid-2027-richard-redoglia-matrix-global-oil-outlook-20050554.htm",
+     "publisher": "CNBCTV18",
+     "date": "2026-12-08T00:24:00+00:00"
+    },
+    {
+     "title": "Crude oil price decline: Asian Paints, IndiGo, Indian Oil, HPCL, BPCL, tyre stocks rally up to 3%",
+     "link": "https://www.moneycontrol.com/news/business/markets/crude-oil-price-decline-asian-paints-indigo-indian-oil-hpcl-bpcl-tyre-stocks-rally-up-to-3-14098640.html",
+     "publisher": "Moneycontrol",
+     "date": "2026-12-07T22:10:00+00:00"
+    },
+    {
+     "title": "Markets Kick Off Trade In Red; Brent Crude Falls Below $90",
+     "link": "https://www.msn.com/en-in/news/other/markets-kick-off-trade-in-red-brent-crude-falls-below-90/ar-AA2j4A5B",
+     "publisher": "Times Now on MSN",
+     "date": "2026-12-07T21:03:00+00:00"
+    },
+    {
+     "title": "Oil Prices Today, December 8, 2026: Brent Slips Below $90 as Supply Glut Looms",
+     "link": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-8-2026-brent-slips-below-90-as-supply-glut-looms",
+     "publisher": "hdfcsky",
+     "date": "2026-12-07T20:52:00+00:00"
+    },
+    {
+     "title": "Oil Price Today (December 8): Brent crude dips below $90, down for 4th day as supply outweighs attacks; analyst decode trajectory",
+     "link": "https://www.msn.com/en-in/money/economy/oil-price-today-december-8-brent-crude-dips-below-90-down-for-4th-day-as-supply-outweighs-attacks-analyst-decode-trajectory/ar-AA2j4ueL",
+     "publisher": "The Economic Times on MSN",
+     "date": "2026-12-07T18:14:41+00:00"
+    },
+    {
+     "title": "IATA expects Brent crude to rise to $102 by 2027",
+     "link": "https://report.az/en/energy/iata-expects-brent-crude-to-rise-to-102-by-2027",
+     "publisher": "Report.az",
+     "date": "2026-12-07T16:15:00+00:00"
+    }
+   ],
+   "news_pubs": 6,
+   "rank": 3.91
+  },
+  {
+   "symbol": "NG=F",
+   "name": "Natural gas",
+   "unit": "$/mmBtu",
+   "last": 3.627,
+   "prev_close": 3.477,
+   "pct": 4.31,
+   "as_of": "08 Dec 16:39 IST",
+   "query": "natural gas price today MCX",
+   "must": "natural gas",
+   "icon": "fire",
+   "news_pubs": 0,
+   "rank": 4.31
+  },
+  {
+   "symbol": "HG=F",
+   "name": "Copper",
+   "unit": "$/lb",
+   "last": 5.617,
+   "prev_close": 5.469,
+   "pct": 2.72,
+   "as_of": "08 Dec 16:39 IST",
+   "query": "copper price today MCX",
+   "must": "\\bcopper\\b",
+   "icon": "brick",
+   "items": [
+    {
+     "title": "Copper Price Forecast: Can Prices Break Above $5.6438?",
+     "link": "https://goldsilverreports.com/copper-price-forecast-technical-analysis/",
+     "publisher": "Gold Silver Reports",
+     "date": "2026-12-07T12:25:00+00:00"
+    },
+    {
+     "title": "Polycab, KEI, RR Kabel shares rally up to 9%; Copper price rebound spurs wires and cable stocks",
+     "link": "https://www.cnbctv18.com/market/kei-industries-polycab-rr-kabel-share-price-copper-prices-rebound-key-input-material-importance-2026-returns-20050480.htm",
+     "publisher": "CNBCTV18",
+     "date": "2026-12-07T23:53:00+00:00"
+    }
+   ],
+   "news_pubs": 2,
+   "rank": 3.72
+  },
+  {
+   "symbol": "ALI=F",
+   "name": "Aluminium",
+   "unit": "$/t",
+   "last": 2800.5,
+   "prev_close": 2847.0,
+   "pct": -1.63,
+   "as_of": "08 Dec 16:38 IST",
+   "query": "aluminium price today MCX",
+   "must": "\\balumin(i)?um\\b",
+   "icon": "brick",
+   "items": [
+    {
+     "title": "Aluminium Futures Rise on Strong Spot Demand",
+     "link": "https://money.rediff.com/news/market/aluminium-futures-rise-on-strong-spot-demand/59572320261208",
+     "publisher": "Rediff Money",
+     "date": "2026-12-07T13:35:00+00:00"
+    }
+   ],
+   "news_pubs": 1,
+   "rank": 2.13
+  },
+  {
+   "symbol": "INR=X",
+   "name": "Rupee vs dollar",
+   "unit": "₹/$",
+   "last": 92.525,
+   "prev_close": 92.973,
+   "pct": -0.48,
+   "as_of": "08 Dec 15:31 IST",
+   "query": "",
+   "must": "",
+   "icon": ""
+  }
+ ],
+ "competitor_titles": [],
+ "stories": [
+  {
+   "n": "C1",
+   "segment": "commodity",
+   "score": 5.43,
+   "mark": "MOVER",
+   "headline": "Silver: global benchmark up 2.4% (08 Dec 16:39 IST), 6 Indian publishers covering it today",
+   "brief": "Trigger only: Silver 45.72 $/oz vs 44.634 previous close (+2.43%). Say the MCX price/move in ₹ and the REASON exactly as 2+ publishers report it. Icon: gem_stone.",
+   "publishers": [
+    "CNBCTV18",
+    "Goodreturns",
+    "Moneycontrol",
+    "theunitedindian"
+   ],
+   "articles": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Gold, Silver Prices Today (December 8): Live Updates — Gold inches marginally higher, silver gains 1.50% ahead of Fed meeting; key drivers",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14098355.html",
+     "text": "Gold, Silver Prices Today (December 8): Live Updates — Gold inches marginally higher, silver gains 1.50% ahead of Fed meeting; key drivers | Moneycontrol News\nInvest in Unlisted stocks Powered by Wealth Review Powered by Invest in U.S. Stocks & ETFs Powered by Start --> Start --> Start --> Start --> 15 Start --> Start --> Start --> Start --> Start --> Array ( [direction] => -1 [utm_campaign] => News [market_status] => red ) Start --> Start --> Start --> Start --> Home News business personal finance Live Gold, Silver Prices Today (December 8): Live Updates — Gold inches marginally higher, silver gains 1.50% ahead of Fed meeting; key drivers Moneycontrol News -330 December 08, 2026 · 15:42 Precious metals traded marginally higher in early trading on December 8, as investors await the Federal Reserve's decision on December 9. -330 December 08, 2026 · 15:42 Gold to trade between Rs 1.29 lakh and Rs 1.31 lakh, silver faces stiff resistance at $46.5 until the Fed decision: Augmont The Augmont report (December 8) noted that gold is consolidating around $3,800 and silver around $46 after a disappointing November payrolls report: the economy shed 6K jobs when forecasts called for a 90K gain. That said, gold rallied about 3.7 percent last week, so Monday's pullback was partly profit-taking. China has likely moved past France and Italy in the global gold-reserve rankings, leaving only the US, Germany and the IMF ahead. Beijing has now been buying for 25 straight months, putting it on track to become the third-largest official holder of gold reserves. Cyber risk, meanwhile, is feeding the \"hard asset\" narrative. \"Attention has shifted to the Fed's updated projections and what Chair Warsh says next. A 25-bps hike fully priced in November's job losses have already trimmed tightening bets: rate futures now price two more quarter-point hikes in 2027, down from three before the payrolls release. Thursday's inflation report should offer more clues,\" the report stated. It estimates that gold should trade between $3,750 (Rs 1,29,000) and $3,800 (Rs 1,31,000). Silver faces stiff resistance at $46.5 and is likely to stay between $44.5 and $46.5 until the Fed decision. -330 December 08, 2026 · 13:22 Gold and silver recover Monday's losses; key triggers to watch Gold and silver extended their recovery from early session on Tuesday. Spot gold was at $3,784 an ounce, up 0.1 percent, and spot silver at $45.85, up 1.3 percent. On MCX, February gold was at Rs 1,30,192 per 10 grams, up 0.5 percent, and March silver at Rs 1,60,713 per kg, up 1.7 percent. Gold and silver recovered part of Monday's losses of 0.5 percent and 2.7 percent, as markets awaited the Federal Reserve's decision, due early Thursday IST, where a 25 basis point hike is almost fully priced in,\" Ashish Rajodiya, Head of Commodities at PL Capital, said. He added that a softer dollar (index near 104.7) and the US 10-year yield easing to about 5 percent, helped metals that pay no interest. A tech sell-off, with Nvidia down about 7% on Monday, and the People's Bank of China adding gold for a 25th straight month in November also supported gold. \"The Fed's guidance on the path of hikes, followed by US inflation data on Thursday, will set the next move. A hawkish signal would cap the recovery, while any sign of a pause would extend it,\" Rajodiya said. -330 December 08, 2026 · 12:27 Gold consolidates after 3-session recovery: MOFSL Manav Modi Commodities Analyst Motilal Oswal Financial Services, noted that gold prices consolidated after a three-session recovery, as investors turned cautious ahead of Fed’s final policy meeting of the year. Softer US employment data had supported bullion last week, following an unexpected decline of 6,000 in November non-farm payrolls and downward revisions to previous months, raising questions over the extent of further monetary tightening. A 25 bps rate hike is almost fully priced in for this weeks’ meeting, shifting market attention towards the Fed’s updated economic projections and Chair Kevin Warsh’s guidance on the 2027 policy trajectory. Markets will particularly assess whether policymakers continue to signal additional increases or adopt a more measured approach given emerging labour-market weakness. Meanwhile, US dollar remains firm near multi-month highs, while Treasury yields around 5 percent continue to limit bullion’s upside. Modi believes that renewed weakness in technology stocks has also created mixed conditions for gold, as safe-haven demand competes with cross-asset liquidation and the need for liquidity. Investors are additionally awaiting Thursday’s November CPI report, which could influence expectations for the rate path into early 2027. Continued central-bank purchases, including China’s 25th consecutive month of gold accumulation in November, provide structural support. -330 December 08, 2026 · 10:32 Gold inches marginally higher, silver 1.50% up Precious metals traded marginally higher in early trading on December 8, as investors await the Federal Reserve's decision on December 9. MCX gold futures for February 5 delivery jumped 0.23 percent to Rs 1,29,835 per 10 grams, and silver inched 1.49 percent to Rs 1,60,379 per kilogram (10:28) on the Multi Commodity Exchange. MCX spot gold closed the Friday session (Dec. 7) at Rs 1,28,618 per 10 grams, and silver at Rs 1,57,628 per kilogram (17:32 IST). On the international front, gold spot (XAUUSD) traded steadily near $3,773.96 (04:58 GMT), while silver edged 0.70 percent down just above $45.64 per ounce from its previous close. Going ahead, market direction will remain closely linked to the upcoming December FOMC meeting, which could influence interest-rate expectations and dollar movement. -330 December 08, 2026 · 09:33 Silver prices stand at Rs 1.74 lakh per kg in Delhi and Mumbai Silver prices stand at Rs 1,74,900 lakh per kg across India. -330 December 08, 2026 · 09:11 Gold and silver outlook for investors According to Vikram Subburaj, CEO of Giottus, \"The bigger concern is the central bank's guidance for 2027. A hawkish outlook could strengthen the dollar and US Treasury yields, making non-yielding assets such as gold less attractive. At the same time, weaker US employment data and continued central-bank gold purchases are providing underlying support.\" ( Read more ) -330 December 08, 2026 · 09:09 Rupee opens at 92.59/$ vs Monday’s close of 92.73/$ -330 December 08, 2026 · 08:22 Oil falls for fourth straight session, gold steadies ahead of Fed policy meeting Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year. Bullion traded near $3,790 an ounce after slipping 0.4% in the previous session. ( Read more ) -330 December 08, 2026 · 08:21 Gold rates in Ahmedabad and Vadodara In Ahmedabad and Vadodara, 24-carat gold is priced at Rs 1,31,000 per 10 grams, while 22-carat gold is at Rs 1,19,990 and 18-carat gold at Rs 98,180. -330 December 08, 2026 · 08:21 Gold rates in Delhi Delhi records the highest rate among the major metros, with 24-carat gold at Rs 1,31,000 per 10 grams. 22-carat gold is at Rs 1,20,090 and 18-carat gold at Rs 98,180. -330 December 08, 2026 · 08:20 Gold rates in Chennai In Chennai, 24-carat gold is at Rs 1,30,850 per 10 grams, while 22-carat and 18-carat gold are priced at Rs 1,19,940 and Rs 98,140. -330 December 08, 2026 · 08:20 Gold rates in Mumbai, Kolkata, Bangalore and Hyderabad In Mumbai, Kolkata, Bengaluru, Hyderabad and Pune, 24-carat gold is priced at Rs 1,30,850 per 10 grams. 22-carat and 18-carat gold stand at Rs 1,19,940 and Rs 98,140, respectively. Home Markets Loans Credit Cards News Portfolio Start --> Start --> Start --> Start --> Start --> You got 30 Day’s Trial of Grab it Now Ad-Free Experience Top Articles from Financial Times Actionable Insights MC Research Economic Calendar & Many More Start --> You are already a Moneycontrol Pro user."
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "MCX gold, silver prices rise today; outlook and key levels for investors",
+     "link": "https://www.cnbctv18.com/personal-finance/mcx-gold-silver-prices-rise-outlook-key-levels-for-investors-20050482.htm",
+     "text": "MCX gold, silver prices rise today; outlook and key levels for investors - CNBC TV18\nPublished On Dec 8, 2026 | 12:54 IST Last Updated On Dec 8, 2026 | 12:54 IST Twitter Whatsapp Facebook LinkedIn Copy Link Summary Gold and silver prices rose in futures trade on the MCX on Tuesday, recovering from previous losses as investors awaited the US Federal Reserve's monetary policy decision. + Follow on Google Add as preferred source Gold and silver prices rose in futures trade on the Multi Commodity Exchange (MCX) on Tuesday, December 8, recovering from the previous session's losses as investors tracked global cues and awaited the US Federal Reserve's monetary policy decision. On the MCX, February 2027 gold futures were trading at ₹1.30 lakh per 10 grams, up ₹712 or 0.55%. March 2027 silver futures rose ₹2,737, or 1.73%, to ₹1.60 lakh per kg. The recovery comes after gold and silver witnessed selling pressure in the previous session. Gold had declined around 0.5%, while silver fell nearly 2.7%, according to market commentary from commodity analysts. Why are gold and silver prices rising? Precious metals are finding support from a softer US dollar and easing US bond yields, while investors remain cautious ahead of the Federal Reserve's policy decision this week. A weaker dollar generally supports gold and silver by making dollar-denominated commodities relatively cheaper for holders of other currencies. Since precious metals do not offer interest income, movements in US Treasury yields also influence their attractiveness. According to Ashish Rajodiya, Head of Commodities at PL Capital, the recovery in gold and silver has also been supported by continued buying interest in gold, including purchases by central banks. The People's Bank of China added gold to its reserves for the 25th consecutive month in November, providing an additional supportive factor for the yellow metal. However, the direction of the US dollar and bond yields following the Fed's announcement will remain important for the next move in bullion prices. US Fed decision: Key trigger for gold and silver The Federal Reserve's December policy decision is the key event markets are watching this week. While expectations of a 25-basis-point rate increase are largely priced in, investors will also assess the central bank's guidance on the future interest rate trajectory. A hawkish policy signal could strengthen the US dollar and push bond yields higher, potentially limiting gains in gold and silver. Conversely, indications of a pause in further rate increases could support precious metals. Gaurav Garg, Head of Research at Lemonn, said silver is outperforming gold, gaining over 1%, as buying interest returned following its recent correction. However, profit-booking and concerns around industrial demand could keep silver prices volatile. For gold, the broader outlook will also depend on geopolitical uncertainty, central-bank purchases and demand for the metal as a portfolio hedge. Gold price outlook: Can MCX gold cross ₹1.31 lakh? Gold is approaching an important resistance level around ₹1.31 lakh per 10 grams on the MCX. Ravi Singh, Chief Research Officer at Master Capital Services, said gold recovered from recent lows near ₹1.20 lakh per 10 grams and reclaimed its short-term 21-day exponential moving average (EMA), indicating improving momentum. A sustained move above ₹1.31 lakh per 10 grams could open the way for prices to test ₹1.34 lakh per 10 grams. However, failure to cross the resistance level could lead to profit-booking, with immediate support around ₹1.28 lakh per 10 grams. Ajay Parmar, Head – Alternate Assets at Jainam, said the Fed's guidance for 2027 would be important in determining the near-term direction of gold. According to Parmar, a hawkish signal could trigger volatility and profit-booking towards ₹1.26 lakh-₹1.27 lakh per 10 grams. He added that sustained central-bank buying, geopolitical uncertainty and diversification away from the US dollar remain supportive factors for gold over the medium to long term. Silver prices: Why could volatility remain higher? Silver has been witnessing sharper price movements than gold, reflecting its dual role as a precious metal and an industrial commodity. While renewed buying interest has supported its recovery, concerns around industrial demand and profit-booking could lead to wider price swings. Vikram Subburaj, CEO of Giottus.com, said silver could experience sharper fluctuations than gold, given its exposure to industrial demand. He also highlighted the importance of monitoring the US dollar and bond yields following the Fed's decision. What should investors watch? For Indian investors, international bullion prices are not the only factor determining domestic gold and silver rates. The rupee-dollar exchange rate also plays an important role, as India imports a significant portion of its gold and silver requirements. A weaker rupee can increase domestic bullion prices, even when international prices remain relatively stable. Conversely, rupee appreciation can moderate the impact of gains in global prices. With the US Fed decision approaching, analysts expect precious metals to remain sensitive to policy signals, currency movements and bond yields. Vikram Subburaj advised investors to avoid aggressive positions ahead of the announcement, adding that the Fed's policy statement and subsequent movements in the dollar and bond yields would provide clearer indications of the next trend. Disclaimer: This article is for informational purposes only and should not be construed as investment advice. Readers should consult certified experts before making any investment decisions. Add as preferred source Check out our in-depth Personal Finance Coverage along with Mutal Funds , Saving Investments, PPF, EPF and other Aadhar and PAN card news updates on CNBC-TV18. Explore more India & World news, Explainers and Interviews on CNBC TV18. Also, Watch our channels CNBC-TV18 , CNBC Awaaz and CNBC Bajar Live on-the-go! Home / Personal Finance News / MCX gold, silver prices rise today; outlook and key levels for investors More from Personal Finance SEBI, WhatsApp launch Scam Alert: How the new feature will warn users about potential frauds HDFC AMC's new AIF crosses ₹1,800 crore at first close, Temasek among investors Jet Airways starts sending ₹480 crore in pending PF, gratuity dues to former employees"
+    },
+    {
+     "publisher": "theunitedindian",
+     "title": "Gold Rate Today, December 8: Why Gold and Silver Prices Are Witnessing Sharp Swings - Check City-Wise Rates",
+     "link": "https://www.theunitedindian.com/news/gold-rate-today-silver-prices-december-8-2026",
+     "text": "Gold Rate Today Dec 8: Silver Prices & City-Wise Rates | Economy | The United Indian\nThe United Indian Gold above ₹1.30 lakh and silver crossing ₹1.61 lakh on the commodity exchange — India's bullion market is witnessing renewed buying interest ahead of one of the most anticipated global monetary policy decisions of the year. On Tuesday, December 8, 2026, the Gold Rate Today stood at ₹1,29,850 per 10 grams for 24K purity under one widely reported national reference rate, while silver prices were quoted at ₹1,58,000 per kilogram. However, domestic commodity futures registered stronger gains during morning trading, reflecting changing investor sentiment ahead of the US Federal Reserve's interest rate announcement. For jewellery buyers navigating the ongoing wedding season, differences between local retail quotations, bullion benchmarks and commodity futures make understanding the actual cost of precious metals particularly important. According to ET Now , Chennai recorded the highest gold quotation among the cities in its December 8 comparison, while Delhi reported the lowest. The 24 carat gold rate in Chennai stood at ₹1,29,850 per 10 grams, compared with ₹1,29,250 in the national capital. Similarly, the 22K gold price and the cost of 18 carat gold varied across metropolitan markets. Source: ET Now, December 8, 2026. Silver quotations per kilogram have been calculated from the published 100-gram rates. Prices are indicative and may vary by jeweller, applicable taxes and additional charges. Enjoying this story? Get TUI's free newsletter: the news that matters, straight to your inbox. No spam, unsubscribe anytime. Subscribe free → Within this dataset, Chennai's pure gold quotation was ₹600 higher per 10 grams than Delhi's. Silver in Chennai was also ₹730 more expensive per kilogram than in the national capital. Other publications reported slightly different quotations due to differences in data providers and reporting times. The India Bullion and Jewellers Association released its morning benchmark rates for different gold purities and silver on December 8. Its latest figures indicated a marginal recovery compared with Monday's closing quotations. Source: India Bullion and Jewellers Association's official opening and closing rate report. Benchmark figures exclude GST. The Gold Rate Today under the IBJA benchmark increased by approximately 0.08% compared with the previous evening's quotation. Unlike jewellery-store prices, these benchmark rates provide a standardised reference for physical bullion of specified purity without incorporating jewellery-making charges. Domestic commodity markets witnessed stronger buying activity on Tuesday morning. Gold futures for February 2027 delivery touched a reported intraday high of ₹1,30,432 per 10 grams. Meanwhile, March 2027 silver futures reached ₹1,61,295 per kilogram, gaining approximately ₹3,277 from the previous close. Sources: NDTV Profit, Business Today, Moneycontrol and Upstox. Intraday highs for the two contracts may have occurred at different times. The stronger recovery in silver prices reflects renewed buying interest following Monday's decline, although fluctuations in international markets continue to influence domestic commodity trading. The upcoming US Federal Reserve announcement remains one of the biggest factors influencing global bullion markets. According to Reuters, financial markets are assigning approximately a 95% probability to a 25-basis-point interest rate increase, with a smaller possibility of a larger hike. Higher interest rates generally increase the opportunity cost of holding non-interest-bearing assets such as gold. However, weaker US employment figures and continued central bank gold purchases have provided support to bullion. Silver is particularly sensitive to changes in economic expectations because it serves both as an investment asset and an industrial commodity. Demand from solar energy, electronics and manufacturing industries can significantly influence its valuation. Currency movements, wedding-season demand and profit-booking are also contributing to fluctuations in India's bullion markets. For consumers searching for “Gold price India today”, understanding purity and pricing methodology is essential. The 24 carat gold rate generally reflects nearly pure gold, primarily used for investment-grade bars and coins. The 22K gold price is commonly used as a reference for traditional Indian jewellery, while 18 carat gold contains 75% pure gold and is frequently used in contemporary and gemstone-studded designs. Local demand, dealer premiums, applicable GST and making charges can further influence the final amount paid at a jewellery showroom. Commodity futures, on the other hand, represent contracts for delivery at a future date and should not be confused with physical market quotations. The Federal Reserve's policy announcement is expected at approximately 12:30 AM IST on December 10, followed by the release of US inflation data later that day. These developments could significantly influence the US dollar, government bond yields and global demand for precious metals. Until then, the Gold Rate Today and silver prices may continue to fluctuate as investors adjust their expectations surrounding global monetary policy. Jewellery buyers should confirm prevailing local quotations and the complete invoice amount, particularly during periods of heightened market volatility. Follow The United Indian for daily gold and silver rate updates, commodity market news, financial developments and important economic insights. Everything you need to know The reported national reference rate for 24K gold stands at ₹1,29,850 per 10 grams, while the IBJA morning benchmark for 999-purity gold is ₹1,29,053. According to ET Now, Delhi's 24K gold rate stands at ₹1,29,250 per 10 grams, while 22K gold costs ₹1,18,479 and 18K gold costs ₹96,937. The reported national reference rate is ₹1,58,000 per kilogram, while MCX March silver futures reached an intraday high of ₹1,61,295. Renewed buying interest, weaker US employment data, continued central bank gold purchases and expectations surrounding the Federal Reserve's monetary policy are influencing commodity markets. Among the five cities with complete gold quotations in ET Now's December 8 dataset, Delhi reported the lowest 24K rate at ₹1,29,250 per 10 grams. Our editorial team covers India’s most important developments across environment, technology, governance, economy and society. Every story is independently researched, fact-checked, and written without advertiser influence. 5 stories, every morning. Join curious Indians who start their day with The United Indian. Select your rating: Be the first to comment! Dec 08, 2026 TUI Staff Dec 07, 2026 TUI Staff Dec 07, 2026 TUI Staff Dec 04, 2026 TUI Staff Dec 07, 2026 TUI Staff Dec 07, 2026 TUI Staff Dec 05, 2026 TUI Staff Dec 05, 2026 TUI Staff Stay informed with independent, fact-checked journalism on technology, environment, government, economy and more. Independent and editorially reviewed since 2021. Home About Us Topics Contact Us Work with TUI Download Media Kit Write For Us Environment Social Cause Government Sector Technology Economy Recent Events Sports Entertainment Guest Posting Privacy Policy Terms & Conditions RSS Feed © The United Indian 2026 Powered by Online World Solutions"
+    },
+    {
+     "publisher": "Goodreturns",
+     "title": "Gold, Silver Rates Today 8-12-2026 LIVE Updates: MCX Bullion Erases Some Gains, Gold Is Below Rs 1.30 Lakh",
+     "link": "https://www.goodreturns.in/news/gold-silver-rates-today-8-12-2026-live-updates-spot-gold-steady-silver-jumps-1-as-fed-meet-begin-1552137.html",
+     "text": "Gold, Silver Rates Today 8-12-2026 LIVE Updates: MCX Bullion Erases Some Gains, Gold Is Below Rs 1.30 Lakh Mark, Silver Still Outperforms; Latest 24K, 22K, 18K Gold Prices - Goodreturns\nGet Updates Get notified about market trends, financial advice, and investment tips! Manage your notification subscription by clicking on the icon. To start receiving timely alerts, as shown below click on the Green “lock” icon next to the address bar Click it and Unblock the Notifications Close X Close X To Start receiving timely alerts please follow the below steps: Click on the Menu icon of the browser, it opens up a list of options. Click on the “Options ”, it opens up the settings page, Here click on the “Privacy & Security” options listed on the left hand side of the page. Scroll down the page to the “Permission” section . Here click on the “Settings” tab of the Notification option. A pop up will open with all listed sites, select the option “ALLOW“, for the respective site under the status head to allow the notification. Once the changes is done, click on the “Save Changes” option to save the changes. Notifications Clear All No Notifications Share --> English हिन्दी ಕನ್ನಡ മലയാളം தமிழ் తెలుగు Sensex 84,406.94 ▼ -0.08% Nifty 25,935.35 ▲ +0.05% 22k Gold ₹ 12,010/gm Silver ₹ 1,75,000/kg Petrol ₹ 111.21 Diesel ₹ 97.83 LPG ₹ 941.50 Crude Oil $ 90.12 USD ₹ 92.53 Sensex 84,406.94 ▼ -0.08% Nifty 25,935.35 ▲ +0.05% 22k Gold ₹ 12,010/gm Silver ₹ 1,75,000/kg Petrol ₹ 111.21 Diesel ₹ 97.83 LPG ₹ 941.50 Crude Oil $ 90.12 USD ₹ 92.53 Home News Live --> Live Gold, Silver Rates Today 8-12-2026 LIVE Updates: MCX Bullion Erases Some Gains, Gold Is Below Rs 1.30 Lakh The US Federal Reserve's 2-day policy meeting will commence from December 8th onward, and the market is pricing at least a 25 bps rate hike from Kevin Warsh. News oi-Pooja Jaiswar By Pooja Jaiswar Updated: Tuesday, December 8, 2026, 12:05 [IST] Add as a preferred source on Google Gold rates and silver rates in India traded higher on Tuesday, December 8, 2026, as the global bullion market performed steadily. The US Federal Reserve's 2-day policy meeting will commence from December 8th onward, and the market is pricing at least a 25 bps rate hike from Kevin Warsh. Both MCX gold and silver prices have pulled back from their day's high. MCX gold traded higher but below the Rs 1.30 lakh mark, while MCX silver continued to outperform with 1.5% gains to trade around Rs 160,400. In the opening bell, silver had climbed above 2% to trade above Rs 1.61 lakh mark. Precious metals are still top gainers on MCX, while MCX crude oil futures sank by 1.40% to become top losers. Spot gold traded steadily and near $3,780, while spot silver outperformed gold with over 1% gain to trade around $46 per ounce. On the contrary, crude oil prices reversed their uptrend to trade lower by 0.5% each with US WTI near $81 per barrel and Brent crude below $90 per barrel. Market participants will closely monitor policymakers' guidance for indications of how aggressively borrowing costs could rise next year, while Thursday's US consumer inflation report is expected to offer further insight into recent price pressures. Meanwhile, data released Friday revealed that the US economy unexpectedly lost jobs in November, leading traders to scale back expectations for additional monetary tightening in 2027. Elsewhere, China continued to increase its gold reserves, with the People's Bank of China extending its purchasing streak to a 25th consecutive month in November. The sustained accumulation is believed to have pushed China ahead of France and Italy in global gold reserve rankings, leaving only the US, Germany, and the IMF with larger holdings, as per Trading Economics. LIVE Feed Dec 08, 2026, 12:05 pm IST--> Dec 08, 2026, 12:05 pm IST Live Gold Rate: 750 Purity Gold Price In India Today, 1 Gram At Rs 9,827 18K Gold Price: - 1 gram gold at Rs 9,827 - 8 grams gold at Rs 78,616 - 10 grams gold at Rs 98,270 - 100 grams gold at Rs 9,82,700 22K Gold Price: - 1 gram gold is at Rs 12,010 - 8 grams gold at Rs 96,080 - 10 grams gold at Rs 1,20,100 - 100 grams gold at Rs 12,01,000 24K Gold Price: - 1 gram at Rs 13,102 - 8 grams gold at Rs 1,04,816 - 10 grams at Rs 1,31,020 - 100 grams at Rs 13,10,200 Both MCX gold and silver prices have pulled back from their day's high. MCX gold traded higher but below Rs 1.30 lakh mark, while MCX silver continued to outperform with 1.5% gains to trade around Rs 1,60,400. In the opening bell, silver had climbed above 2% to trade above Rs 1.61 lakh mark. Precious metals are still top gainers on MCX, while MCX crude oil futures sank by 1.40% to become top loser. Gold rates in India rebounded on Tuesday after falling by up to Rs 11,400 yesterday. The reason behind the surge is the renewed buying trend in the global bullion market. On December 8, 2026, spot gold neared 3 weeks high and held near $3,780 per ounce, while MCX gold rose to trade above the Rs 1.30 lakh per 10 Kg mark. Investors eye the US Federal Reserve's meeting outcomes on December 9th, where market is pricing 25 bps rate hike probability due to inflationary pressures. Gold also found support from the decline in oil prices, with Brent crude trading below $90 per barrel. Also, US dollar traded below the $105 mark. Check Latest Rates Here! MCX silver futures scheduled for March 2027 expiry, outperformed gold to trade around Rs 1,61,196 per 1 Kg, which is higher by Rs 3,178 or 2.01% from the previous day. Silver is close to its intraday high of Rs 1,61,295 per 1 Kg. MCX gold futures climbed sharply by Rs 952 or 0.73% to trade above Rs 1,30,494 per 10 grams. This is the new intraday high since opening. MCX bullion surged tracking the uptrend in spot gold which hovered near its three-week highs. Gold and silver futures in India are showing weakness ahead of the US Federal Reserve's December policy decision. On the MCX, February 2027 gold was last quoted at Rs.1,29,644 per 10 grams, down Rs.598, or 0.46%, against its previous close of Rs.1,30,242. March 2027 silver was trading at Rs.1,58,051 per kg, lower by Rs.4,328, or 2.67%, from its previous close of Rs.1,62,379. Silver is facing relatively stronger selling pressure: Vikram Subburaj, CEO, Giottus.com. Spot silver surged by nearly 1.5% to trade near $45.97 per ounce. The white metal is now approaching three-week highs. As per Trading Economics, silver has rebounded from 15-month lows over the past two weeks, but remained on track for its sharpest annual decline since 2013. Spot gold traded marginally up on Tuesday to around $3,785 per ounce as investors prepare for US Fed policy outcomes. Overnight, this bullion reached $3,800 mark which was closer to its 2-weeks high. Markets expect a 25-basis-point hike, but the updated Fed dot plot and Chair Kevin Warsh’s press conference will matter more, potentially shedding some light on how far into 2027 the tightening cycle will extend. The timing may seem awkward. November US CPI data arrives on Thursday, a day after the Fed has made its call, potentially challenging its inflation narrative almost immediately. However, rumour has it that the Fed gets sneak previews on the most important gauges: Christian Gattiker, Head of Research, Julius Baer. The US Federal Reserve led by chair, Kevin Warsh, will begin their monetary policy meeting on December 8th. The FOMC meeting will continue for 2-days span. The outcomes will be announced by Warsh on December 9th, followed by a press conference."
+    }
+   ]
+  },
+  {
+   "n": "C2",
+   "segment": "commodity",
+   "score": 4.63,
+   "mark": "MOVER",
+   "headline": "Gold: global benchmark up 0.6% (08 Dec 16:39 IST), 11 Indian publishers covering it today",
+   "brief": "Trigger only: Gold 3808.5 $/oz vs 3784.8 previous close (+0.63%). Say the MCX price/move in ₹ and the REASON exactly as 2+ publishers report it. Icon: coin.",
+   "publishers": [
+    "CNBCTV18",
+    "Hindu BusinessLine",
+    "Moneycontrol",
+    "Times Now",
+    "theunitedindian"
+   ],
+   "articles": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Gold, Silver Prices Today (December 8): Live Updates — Gold inches marginally higher, silver gains 1.50% ahead of Fed meeting; key drivers",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14098355.html",
+     "text": "Gold, Silver Prices Today (December 8): Live Updates — Gold inches marginally higher, silver gains 1.50% ahead of Fed meeting; key drivers | Moneycontrol News\nInvest in Unlisted stocks Powered by Wealth Review Powered by Invest in U.S. Stocks & ETFs Powered by Start --> Start --> Start --> Start --> 15 Start --> Start --> Start --> Start --> Start --> Array ( [direction] => -1 [utm_campaign] => News [market_status] => red ) Start --> Start --> Start --> Start --> Home News business personal finance Live Gold, Silver Prices Today (December 8): Live Updates — Gold inches marginally higher, silver gains 1.50% ahead of Fed meeting; key drivers Moneycontrol News -330 December 08, 2026 · 15:42 Precious metals traded marginally higher in early trading on December 8, as investors await the Federal Reserve's decision on December 9. -330 December 08, 2026 · 15:42 Gold to trade between Rs 1.29 lakh and Rs 1.31 lakh, silver faces stiff resistance at $46.5 until the Fed decision: Augmont The Augmont report (December 8) noted that gold is consolidating around $3,800 and silver around $46 after a disappointing November payrolls report: the economy shed 6K jobs when forecasts called for a 90K gain. That said, gold rallied about 3.7 percent last week, so Monday's pullback was partly profit-taking. China has likely moved past France and Italy in the global gold-reserve rankings, leaving only the US, Germany and the IMF ahead. Beijing has now been buying for 25 straight months, putting it on track to become the third-largest official holder of gold reserves. Cyber risk, meanwhile, is feeding the \"hard asset\" narrative. \"Attention has shifted to the Fed's updated projections and what Chair Warsh says next. A 25-bps hike fully priced in November's job losses have already trimmed tightening bets: rate futures now price two more quarter-point hikes in 2027, down from three before the payrolls release. Thursday's inflation report should offer more clues,\" the report stated. It estimates that gold should trade between $3,750 (Rs 1,29,000) and $3,800 (Rs 1,31,000). Silver faces stiff resistance at $46.5 and is likely to stay between $44.5 and $46.5 until the Fed decision. -330 December 08, 2026 · 13:22 Gold and silver recover Monday's losses; key triggers to watch Gold and silver extended their recovery from early session on Tuesday. Spot gold was at $3,784 an ounce, up 0.1 percent, and spot silver at $45.85, up 1.3 percent. On MCX, February gold was at Rs 1,30,192 per 10 grams, up 0.5 percent, and March silver at Rs 1,60,713 per kg, up 1.7 percent. Gold and silver recovered part of Monday's losses of 0.5 percent and 2.7 percent, as markets awaited the Federal Reserve's decision, due early Thursday IST, where a 25 basis point hike is almost fully priced in,\" Ashish Rajodiya, Head of Commodities at PL Capital, said. He added that a softer dollar (index near 104.7) and the US 10-year yield easing to about 5 percent, helped metals that pay no interest. A tech sell-off, with Nvidia down about 7% on Monday, and the People's Bank of China adding gold for a 25th straight month in November also supported gold. \"The Fed's guidance on the path of hikes, followed by US inflation data on Thursday, will set the next move. A hawkish signal would cap the recovery, while any sign of a pause would extend it,\" Rajodiya said. -330 December 08, 2026 · 12:27 Gold consolidates after 3-session recovery: MOFSL Manav Modi Commodities Analyst Motilal Oswal Financial Services, noted that gold prices consolidated after a three-session recovery, as investors turned cautious ahead of Fed’s final policy meeting of the year. Softer US employment data had supported bullion last week, following an unexpected decline of 6,000 in November non-farm payrolls and downward revisions to previous months, raising questions over the extent of further monetary tightening. A 25 bps rate hike is almost fully priced in for this weeks’ meeting, shifting market attention towards the Fed’s updated economic projections and Chair Kevin Warsh’s guidance on the 2027 policy trajectory. Markets will particularly assess whether policymakers continue to signal additional increases or adopt a more measured approach given emerging labour-market weakness. Meanwhile, US dollar remains firm near multi-month highs, while Treasury yields around 5 percent continue to limit bullion’s upside. Modi believes that renewed weakness in technology stocks has also created mixed conditions for gold, as safe-haven demand competes with cross-asset liquidation and the need for liquidity. Investors are additionally awaiting Thursday’s November CPI report, which could influence expectations for the rate path into early 2027. Continued central-bank purchases, including China’s 25th consecutive month of gold accumulation in November, provide structural support. -330 December 08, 2026 · 10:32 Gold inches marginally higher, silver 1.50% up Precious metals traded marginally higher in early trading on December 8, as investors await the Federal Reserve's decision on December 9. MCX gold futures for February 5 delivery jumped 0.23 percent to Rs 1,29,835 per 10 grams, and silver inched 1.49 percent to Rs 1,60,379 per kilogram (10:28) on the Multi Commodity Exchange. MCX spot gold closed the Friday session (Dec. 7) at Rs 1,28,618 per 10 grams, and silver at Rs 1,57,628 per kilogram (17:32 IST). On the international front, gold spot (XAUUSD) traded steadily near $3,773.96 (04:58 GMT), while silver edged 0.70 percent down just above $45.64 per ounce from its previous close. Going ahead, market direction will remain closely linked to the upcoming December FOMC meeting, which could influence interest-rate expectations and dollar movement. -330 December 08, 2026 · 09:33 Silver prices stand at Rs 1.74 lakh per kg in Delhi and Mumbai Silver prices stand at Rs 1,74,900 lakh per kg across India. -330 December 08, 2026 · 09:11 Gold and silver outlook for investors According to Vikram Subburaj, CEO of Giottus, \"The bigger concern is the central bank's guidance for 2027. A hawkish outlook could strengthen the dollar and US Treasury yields, making non-yielding assets such as gold less attractive. At the same time, weaker US employment data and continued central-bank gold purchases are providing underlying support.\" ( Read more ) -330 December 08, 2026 · 09:09 Rupee opens at 92.59/$ vs Monday’s close of 92.73/$ -330 December 08, 2026 · 08:22 Oil falls for fourth straight session, gold steadies ahead of Fed policy meeting Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year. Bullion traded near $3,790 an ounce after slipping 0.4% in the previous session. ( Read more ) -330 December 08, 2026 · 08:21 Gold rates in Ahmedabad and Vadodara In Ahmedabad and Vadodara, 24-carat gold is priced at Rs 1,31,000 per 10 grams, while 22-carat gold is at Rs 1,19,990 and 18-carat gold at Rs 98,180. -330 December 08, 2026 · 08:21 Gold rates in Delhi Delhi records the highest rate among the major metros, with 24-carat gold at Rs 1,31,000 per 10 grams. 22-carat gold is at Rs 1,20,090 and 18-carat gold at Rs 98,180. -330 December 08, 2026 · 08:20 Gold rates in Chennai In Chennai, 24-carat gold is at Rs 1,30,850 per 10 grams, while 22-carat and 18-carat gold are priced at Rs 1,19,940 and Rs 98,140. -330 December 08, 2026 · 08:20 Gold rates in Mumbai, Kolkata, Bangalore and Hyderabad In Mumbai, Kolkata, Bengaluru, Hyderabad and Pune, 24-carat gold is priced at Rs 1,30,850 per 10 grams. 22-carat and 18-carat gold stand at Rs 1,19,940 and Rs 98,140, respectively. Home Markets Loans Credit Cards News Portfolio Start --> Start --> Start --> Start --> Start --> You got 30 Day’s Trial of Grab it Now Ad-Free Experience Top Articles from Financial Times Actionable Insights MC Research Economic Calendar & Many More Start --> You are already a Moneycontrol Pro user."
+    },
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Today’s Gold Rate in India December 8: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+     "link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-8-2026/article71790567.ece",
+     "text": "Gold Rate Today December 8: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - The HinduBusinessLine\n+ 400.47 + 116.55 -52.00 + 567.00 + 2,382.00 + 400.47 + 116.55 + 116.55 -52.00 -52.00 + 567.00 Important Stories India’s EV sales cross 10% of overall vehicle retail for first time in November Dividend from CPSEs below 50% of Budget estimates in current FY27 till date GAIL inks agreement to transfer of six CGD areas to Gail Gas CBIC asks officials to release seized scotch cargo provisionally imported from UK based on bond Adani Green’s Khavda project hits 10 GWh battery storage capacity Follow Us FOLLOW US ON WHATSAPP Home GO BACK TO HOME THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS. THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS. Today’s Gold Rate in India December 8: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru 22, 24 carat Gold prices up across metro cities on December 8 By R Dinakaran Updated - December 08, 2026 at 01:41 PM. × Share WhatsApp X Facebook LinkedIn Messenger Reddit Mail https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-8-2026/article71790567.ece Copy Gold prices in India today were ₹12,090 for 1 gram of 22-carat gold (up by ₹15) and ₹96,720 for 8 grams of 22-carat gold (up by ₹120). | Photo Credit: REUTERS/FRANCIS MASCARENHAS Gold prices rose across most metro cities today compared to yesterday. Below is a detailed breakdown of gold prices in these cities. Gold rates in India: Gold prices in India today were ₹12,090 for 1 gram of 22-carat gold (up by ₹15) and ₹96,720 for 8 grams of 22-carat gold (up by ₹120). 22 Carat: The gold prices in Delhi today were ₹12,110 for 1 gram of 22-carat gold (up by ₹15) and ₹96,880 for 8 grams of 22-carat gold (up by ₹120). 24 Carat: The gold prices in Delhi today were ₹12,716 for 1 gram of 24-carat gold (up by ₹16) and ₹1,01,728 for 8 grams of 24-carat gold (up by ₹128). 22 Carat: The gold prices in Mumbai today were ₹12,060 for 1 gram of 22-carat gold (up by ₹15) and ₹96,480 for 8 grams of 22-carat gold (up by ₹120). 24 Carat: The gold prices in Mumbai today were ₹12,663 for 1 gram of 24-carat gold (up by ₹16) and ₹1,01,304 for 8 grams of 24-carat gold (up by ₹128). 22 Carat: The gold prices in Kolkata today were ₹12,160 for 1 gram of 22-carat gold (up by ₹15) and ₹97,280 for 8 grams of 22-carat gold (up by ₹120). 24 Carat: The gold prices in Kolkata today were ₹12,768 for 1 gram of 24-carat gold (up by ₹16) and ₹1,02,144 for 8 grams of 24-carat gold (up by ₹128). 22 Carat: The gold prices in Chennai today were ₹12,010 for 1 gram of 22-carat gold (up by ₹15) and ₹96,080 for 8 grams of 22-carat gold (up by ₹120). 24 Carat: The gold prices in Chennai today were ₹12,611 for 1 gram of 24-carat gold (up by ₹16) and ₹1,00,888 for 8 grams of 24-carat gold (up by ₹128). 22 Carat: The gold prices in Bengaluru today were ₹12,120 for 1 gram of 22-carat gold (up by ₹15) and ₹96,960 for 8 grams of 22-carat gold (up by ₹120). 24 Carat: The gold prices in Bengaluru today were ₹12,726 for 1 gram of 24-carat gold (up by ₹16) and ₹1,01,808 for 8 grams of 24-carat gold (up by ₹128). 22 Carat: The gold prices in Hyderabad today were ₹12,010 for 1 gram of 22-carat gold (up by ₹15) and ₹96,080 for 8 grams of 22-carat gold (up by ₹120). 24 Carat: The gold prices in Hyderabad today were ₹12,611 for 1 gram of 24-carat gold (up by ₹16) and ₹1,00,888 for 8 grams of 24-carat gold (up by ₹128). 22 Carat: The gold prices in Pune today were ₹12,060 for 1 gram of 22-carat gold (up by ₹15) and ₹96,480 for 8 grams of 22-carat gold (up by ₹120). 24 Carat: The gold prices in Pune today were ₹12,663 for 1 gram of 24-carat gold (up by ₹16) and ₹1,01,304 for 8 grams of 24-carat gold (up by ₹128). 22 Carat: The gold prices in Ahmedabad today were ₹12,114 for 1 gram of 22-carat gold (up by ₹15) and ₹96,912 for 8 grams of 22-carat gold (up by ₹120). 24 Carat: The gold prices in Ahmedabad today were ₹12,720 for 1 gram of 24-carat gold (up by ₹16) and ₹1,01,760 for 8 grams of 24-carat gold (up by ₹128). Gold Rates Courtesy: bankbazaar.com Published on December 8, 2026 Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already a registered user of TheHindu Businessline and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle. Terms & conditions | Institutional Subscriber"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "MCX gold, silver prices rise today; outlook and key levels for investors",
+     "link": "https://www.cnbctv18.com/personal-finance/mcx-gold-silver-prices-rise-outlook-key-levels-for-investors-20050482.htm",
+     "text": "MCX gold, silver prices rise today; outlook and key levels for investors - CNBC TV18\nPublished On Dec 8, 2026 | 12:54 IST Last Updated On Dec 8, 2026 | 12:54 IST Twitter Whatsapp Facebook LinkedIn Copy Link Summary Gold and silver prices rose in futures trade on the MCX on Tuesday, recovering from previous losses as investors awaited the US Federal Reserve's monetary policy decision. + Follow on Google Add as preferred source Gold and silver prices rose in futures trade on the Multi Commodity Exchange (MCX) on Tuesday, December 8, recovering from the previous session's losses as investors tracked global cues and awaited the US Federal Reserve's monetary policy decision. On the MCX, February 2027 gold futures were trading at ₹1.30 lakh per 10 grams, up ₹712 or 0.55%. March 2027 silver futures rose ₹2,737, or 1.73%, to ₹1.60 lakh per kg. The recovery comes after gold and silver witnessed selling pressure in the previous session. Gold had declined around 0.5%, while silver fell nearly 2.7%, according to market commentary from commodity analysts. Why are gold and silver prices rising? Precious metals are finding support from a softer US dollar and easing US bond yields, while investors remain cautious ahead of the Federal Reserve's policy decision this week. A weaker dollar generally supports gold and silver by making dollar-denominated commodities relatively cheaper for holders of other currencies. Since precious metals do not offer interest income, movements in US Treasury yields also influence their attractiveness. According to Ashish Rajodiya, Head of Commodities at PL Capital, the recovery in gold and silver has also been supported by continued buying interest in gold, including purchases by central banks. The People's Bank of China added gold to its reserves for the 25th consecutive month in November, providing an additional supportive factor for the yellow metal. However, the direction of the US dollar and bond yields following the Fed's announcement will remain important for the next move in bullion prices. US Fed decision: Key trigger for gold and silver The Federal Reserve's December policy decision is the key event markets are watching this week. While expectations of a 25-basis-point rate increase are largely priced in, investors will also assess the central bank's guidance on the future interest rate trajectory. A hawkish policy signal could strengthen the US dollar and push bond yields higher, potentially limiting gains in gold and silver. Conversely, indications of a pause in further rate increases could support precious metals. Gaurav Garg, Head of Research at Lemonn, said silver is outperforming gold, gaining over 1%, as buying interest returned following its recent correction. However, profit-booking and concerns around industrial demand could keep silver prices volatile. For gold, the broader outlook will also depend on geopolitical uncertainty, central-bank purchases and demand for the metal as a portfolio hedge. Gold price outlook: Can MCX gold cross ₹1.31 lakh? Gold is approaching an important resistance level around ₹1.31 lakh per 10 grams on the MCX. Ravi Singh, Chief Research Officer at Master Capital Services, said gold recovered from recent lows near ₹1.20 lakh per 10 grams and reclaimed its short-term 21-day exponential moving average (EMA), indicating improving momentum. A sustained move above ₹1.31 lakh per 10 grams could open the way for prices to test ₹1.34 lakh per 10 grams. However, failure to cross the resistance level could lead to profit-booking, with immediate support around ₹1.28 lakh per 10 grams. Ajay Parmar, Head – Alternate Assets at Jainam, said the Fed's guidance for 2027 would be important in determining the near-term direction of gold. According to Parmar, a hawkish signal could trigger volatility and profit-booking towards ₹1.26 lakh-₹1.27 lakh per 10 grams. He added that sustained central-bank buying, geopolitical uncertainty and diversification away from the US dollar remain supportive factors for gold over the medium to long term. Silver prices: Why could volatility remain higher? Silver has been witnessing sharper price movements than gold, reflecting its dual role as a precious metal and an industrial commodity. While renewed buying interest has supported its recovery, concerns around industrial demand and profit-booking could lead to wider price swings. Vikram Subburaj, CEO of Giottus.com, said silver could experience sharper fluctuations than gold, given its exposure to industrial demand. He also highlighted the importance of monitoring the US dollar and bond yields following the Fed's decision. What should investors watch? For Indian investors, international bullion prices are not the only factor determining domestic gold and silver rates. The rupee-dollar exchange rate also plays an important role, as India imports a significant portion of its gold and silver requirements. A weaker rupee can increase domestic bullion prices, even when international prices remain relatively stable. Conversely, rupee appreciation can moderate the impact of gains in global prices. With the US Fed decision approaching, analysts expect precious metals to remain sensitive to policy signals, currency movements and bond yields. Vikram Subburaj advised investors to avoid aggressive positions ahead of the announcement, adding that the Fed's policy statement and subsequent movements in the dollar and bond yields would provide clearer indications of the next trend. Disclaimer: This article is for informational purposes only and should not be construed as investment advice. Readers should consult certified experts before making any investment decisions. Add as preferred source Check out our in-depth Personal Finance Coverage along with Mutal Funds , Saving Investments, PPF, EPF and other Aadhar and PAN card news updates on CNBC-TV18. Explore more India & World news, Explainers and Interviews on CNBC TV18. Also, Watch our channels CNBC-TV18 , CNBC Awaaz and CNBC Bajar Live on-the-go! Home / Personal Finance News / MCX gold, silver prices rise today; outlook and key levels for investors More from Personal Finance SEBI, WhatsApp launch Scam Alert: How the new feature will warn users about potential frauds HDFC AMC's new AIF crosses ₹1,800 crore at first close, Temasek among investors Jet Airways starts sending ₹480 crore in pending PF, gratuity dues to former employees"
+    },
+    {
+     "publisher": "theunitedindian",
+     "title": "Gold Rate Today, December 8: Why Gold and Silver Prices Are Witnessing Sharp Swings - Check City-Wise Rates",
+     "link": "https://www.theunitedindian.com/news/gold-rate-today-silver-prices-december-8-2026",
+     "text": "Gold Rate Today Dec 8: Silver Prices & City-Wise Rates | Economy | The United Indian\nThe United Indian Gold above ₹1.30 lakh and silver crossing ₹1.61 lakh on the commodity exchange — India's bullion market is witnessing renewed buying interest ahead of one of the most anticipated global monetary policy decisions of the year. On Tuesday, December 8, 2026, the Gold Rate Today stood at ₹1,29,850 per 10 grams for 24K purity under one widely reported national reference rate, while silver prices were quoted at ₹1,58,000 per kilogram. However, domestic commodity futures registered stronger gains during morning trading, reflecting changing investor sentiment ahead of the US Federal Reserve's interest rate announcement. For jewellery buyers navigating the ongoing wedding season, differences between local retail quotations, bullion benchmarks and commodity futures make understanding the actual cost of precious metals particularly important. According to ET Now , Chennai recorded the highest gold quotation among the cities in its December 8 comparison, while Delhi reported the lowest. The 24 carat gold rate in Chennai stood at ₹1,29,850 per 10 grams, compared with ₹1,29,250 in the national capital. Similarly, the 22K gold price and the cost of 18 carat gold varied across metropolitan markets. Source: ET Now, December 8, 2026. Silver quotations per kilogram have been calculated from the published 100-gram rates. Prices are indicative and may vary by jeweller, applicable taxes and additional charges. Enjoying this story? Get TUI's free newsletter: the news that matters, straight to your inbox. No spam, unsubscribe anytime. Subscribe free → Within this dataset, Chennai's pure gold quotation was ₹600 higher per 10 grams than Delhi's. Silver in Chennai was also ₹730 more expensive per kilogram than in the national capital. Other publications reported slightly different quotations due to differences in data providers and reporting times. The India Bullion and Jewellers Association released its morning benchmark rates for different gold purities and silver on December 8. Its latest figures indicated a marginal recovery compared with Monday's closing quotations. Source: India Bullion and Jewellers Association's official opening and closing rate report. Benchmark figures exclude GST. The Gold Rate Today under the IBJA benchmark increased by approximately 0.08% compared with the previous evening's quotation. Unlike jewellery-store prices, these benchmark rates provide a standardised reference for physical bullion of specified purity without incorporating jewellery-making charges. Domestic commodity markets witnessed stronger buying activity on Tuesday morning. Gold futures for February 2027 delivery touched a reported intraday high of ₹1,30,432 per 10 grams. Meanwhile, March 2027 silver futures reached ₹1,61,295 per kilogram, gaining approximately ₹3,277 from the previous close. Sources: NDTV Profit, Business Today, Moneycontrol and Upstox. Intraday highs for the two contracts may have occurred at different times. The stronger recovery in silver prices reflects renewed buying interest following Monday's decline, although fluctuations in international markets continue to influence domestic commodity trading. The upcoming US Federal Reserve announcement remains one of the biggest factors influencing global bullion markets. According to Reuters, financial markets are assigning approximately a 95% probability to a 25-basis-point interest rate increase, with a smaller possibility of a larger hike. Higher interest rates generally increase the opportunity cost of holding non-interest-bearing assets such as gold. However, weaker US employment figures and continued central bank gold purchases have provided support to bullion. Silver is particularly sensitive to changes in economic expectations because it serves both as an investment asset and an industrial commodity. Demand from solar energy, electronics and manufacturing industries can significantly influence its valuation. Currency movements, wedding-season demand and profit-booking are also contributing to fluctuations in India's bullion markets. For consumers searching for “Gold price India today”, understanding purity and pricing methodology is essential. The 24 carat gold rate generally reflects nearly pure gold, primarily used for investment-grade bars and coins. The 22K gold price is commonly used as a reference for traditional Indian jewellery, while 18 carat gold contains 75% pure gold and is frequently used in contemporary and gemstone-studded designs. Local demand, dealer premiums, applicable GST and making charges can further influence the final amount paid at a jewellery showroom. Commodity futures, on the other hand, represent contracts for delivery at a future date and should not be confused with physical market quotations. The Federal Reserve's policy announcement is expected at approximately 12:30 AM IST on December 10, followed by the release of US inflation data later that day. These developments could significantly influence the US dollar, government bond yields and global demand for precious metals. Until then, the Gold Rate Today and silver prices may continue to fluctuate as investors adjust their expectations surrounding global monetary policy. Jewellery buyers should confirm prevailing local quotations and the complete invoice amount, particularly during periods of heightened market volatility. Follow The United Indian for daily gold and silver rate updates, commodity market news, financial developments and important economic insights. Everything you need to know The reported national reference rate for 24K gold stands at ₹1,29,850 per 10 grams, while the IBJA morning benchmark for 999-purity gold is ₹1,29,053. According to ET Now, Delhi's 24K gold rate stands at ₹1,29,250 per 10 grams, while 22K gold costs ₹1,18,479 and 18K gold costs ₹96,937. The reported national reference rate is ₹1,58,000 per kilogram, while MCX March silver futures reached an intraday high of ₹1,61,295. Renewed buying interest, weaker US employment data, continued central bank gold purchases and expectations surrounding the Federal Reserve's monetary policy are influencing commodity markets. Among the five cities with complete gold quotations in ET Now's December 8 dataset, Delhi reported the lowest 24K rate at ₹1,29,250 per 10 grams. Our editorial team covers India’s most important developments across environment, technology, governance, economy and society. Every story is independently researched, fact-checked, and written without advertiser influence. 5 stories, every morning. Join curious Indians who start their day with The United Indian. Select your rating: Be the first to comment! Dec 08, 2026 TUI Staff Dec 07, 2026 TUI Staff Dec 07, 2026 TUI Staff Dec 04, 2026 TUI Staff Dec 07, 2026 TUI Staff Dec 07, 2026 TUI Staff Dec 05, 2026 TUI Staff Dec 05, 2026 TUI Staff Stay informed with independent, fact-checked journalism on technology, environment, government, economy and more. Independent and editorially reviewed since 2021. Home About Us Topics Contact Us Work with TUI Download Media Kit Write For Us Environment Social Cause Government Sector Technology Economy Recent Events Sports Entertainment Guest Posting Privacy Policy Terms & Conditions RSS Feed © The United Indian 2026 Powered by Online World Solutions"
+    },
+    {
+     "publisher": "Times Now",
+     "title": "Gold Rate Today (December 8, 2026): Check 24K, 22K And 18K Rates In Delhi, Mumbai, Kolkata, Chennai, Bengaluru And Other Cities",
+     "link": "https://www.timesnownews.com/business-economy/personal-finance/gold-rate-today-december-8-2026-check-24k-22k-and-18k-rates-in-delhi-mumbai-kolkata-chennai-bengaluru-and-other-cities-article-156633873",
+     "text": "Gold Rate Today (December 8, 2026): Check 24K, 22K And 18K Rates In Delhi, Mumbai, Kolkata, Chennai, Bengaluru And Other Cities | Times Now\nGold Rate Today (December 8, 2026): Gold is considered as one of the safest investment options in India. (File Photo) Gold Rate Today (December 8, 2026): Gold prices moved higher on Tuesday, December 8, as the precious metal saw fresh buying interest in the domestic market. The upward movement was also reflected in futures trading, with prices of 24-carat gold on the Multi Commodity Exchange (MCX) climbing during the session. By noon, MCX gold futures had gained Rs 628, or 0.48 per cent, to trade at Rs 1,30,170 per 10 grams. The contract had settled at Rs 1,29,542 per 10 grams in the previous trading session. According to Bullions.co.in, 24-carat gold was trading at Rs 1,30,170 per 10 grams. On the international exchange Comex, gold prices touched $3,808.30 per ounce. The latest rates released by the India Bullion and Jewellers Association (IBJA) show that 24-carat gold is priced at Rs 1,29,053 per 10 grams. The price of 22-carat gold stands at Rs 1,18,213 per 10 grams, while 18-carat gold is available at Rs 96,790 per 10 grams. The rate of 14-carat gold is Rs 75,496 per 10 grams. Meanwhile, GoodReturns reported a higher set of retail gold prices. According to its data, 24-carat gold costs Rs 1,31,170 per 10 grams, while 22-carat gold is priced at Rs 1,20,250 per 10 grams. The rate for 18-carat gold stands at Rs 98,420 per 10 grams. Gold prices can differ across reporting platforms because of variations in the rates being tracked, local taxes and other pricing components. What Happened To Gold Prices In The Previous Session? Gold prices had recorded gains in the Delhi bullion market on Monday, supported by stronger domestic buying during the ongoing wedding season. According to the All India Sarafa Association, gold of 99.9 per cent purity became costlier by Rs 3,300 to reach Rs 1,34,300 per 10 grams, inclusive of taxes. The rise followed another increase on Saturday, when prices advanced by Rs 5,500 to Rs 1,31,000 per 10 grams. Before these consecutive gains, the metal was quoted at Rs 1,25,500 per 10 grams. However, international spot prices moved in the opposite direction. Spot gold declined by $26.80, or approximately one per cent, to $3,768.35 per ounce. In futures trading, MCX gold contracts for February delivery slipped by Rs 382, or 0.29 per cent, to Rs 1,29,860 per 10 grams on Monday. Gold futures in New York also weakened by 0.77 per cent to $3,765.66 per ounce. Market experts linked the decline in futures to subdued spot demand. Gold Price Outlook: What Are Experts Saying? Saumil Gandhi, Senior Analyst (Commodities) at HDFC Securities, attributed the domestic market's strength on Monday to increased jewellery demand during the wedding season. He also pointed to softer-than-expected US employment figures and a weakening dollar as factors that supported gold prices. Market expectations regarding future interest rate increases have also shifted. Traders are now pricing in two additional quarter-percentage-point hikes, compared with the earlier expectation of three. However, a 0.25 percentage point increase on December 9 remains widely anticipated. She is working as a Chief Copy Editor at Times Now’s Business Desk, where she covers key developments in the stock market, Indian corporates across se... View More"
+    }
+   ]
+  },
+  {
+   "n": "C3",
+   "segment": "commodity",
+   "score": 4.31,
+   "mark": "MOVER",
+   "headline": "Natural gas: global benchmark up 4.3% (08 Dec 16:39 IST), 0 Indian publishers covering it today",
+   "brief": "Trigger only: Natural gas 3.627 $/mmBtu vs 3.477 previous close (+4.31%). Say the MCX price/move in ₹ and the REASON exactly as 2+ publishers report it. Icon: fire.",
+   "publishers": [],
+   "articles": []
+  },
+  {
+   "n": "C4",
+   "segment": "commodity news",
+   "score": null,
+   "mark": "NEWS",
+   "headline": "Other commodity news today (pick one with 2+ publishers if it is bigger than a mover)",
+   "brief": "OPEC, government duties, MCX/NCDEX rules, agri prices, metals - only what 2+ publishers report.",
+   "publishers": [],
+   "articles": []
+  }
+ ]
+}
