@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "sensex index",
+  "ന്യൂനമര്ദ്ദം",
+  "gukesh dommaraju",
+  "सूर्यकांत",
+  "अक्षरा सिंह",
+  "found",
+  "बंगाल की खाड़ी",
+  "encube ethicals allotment",
+  "കേരള ബ്ലാസ്റ്റേഴ്സ് എഫ്സി",
+  "noida high rise risky parachute landing"
+ ],
+ "top_news": [
+  "Stock Market Today Live, December 8: Sensex at day's low, up 300 pts, Nifty holds 26,000 as Fed decision awaited; Data Patterns stock up 11%",
+  "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+  "Gold rate today in Bengaluru: Check 24K, 22K and 18K gold prices on 8 December",
+  "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+  "India-UK Trade Deal Row: Scotch Imports Get Relief, Here's What Changed",
+  "Silver (XAG/USD) Price Forecast: Breakout Could Ignite Next Advance",
+  "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+  "Top 10 EV Brands Nov 2026 - Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai",
+  "Bharat Forge-led consortium wins Rs 15,000 crore project to develop India's fifth-generation fighter jets",
+  "Nvidia, OpenAI, Microsoft unite to make AI agents more useful"
+ ],
+ "tags": [
+  "tesla spacex merger",
+  "spacex",
+  "finance shorts",
+  "us stock market",
+  "stock market news today",
+  "brent crude price",
+  "share market news",
+  "crude oil today",
+  "oil prices",
+  "tesla stock fall",
+  "tesla share news",
+  "elon musk",
+  "stickbiz brief"
+ ],
+ "why": {
+  "tesla spacex merger": "lead story tag, hype 1.0",
+  "spacex": "lead story tag, hype 1.0",
+  "finance shorts": "story tag, hype 16.0",
+  "us stock market": "story tag, hype 8.0",
+  "stock market news today": "story tag, hype 8.0",
+  "brent crude price": "story tag, hype 6.7",
+  "share market news": "story tag, hype 4.5",
+  "crude oil today": "story tag, hype 3.5",
+  "oil prices": "story tag, hype 3.5",
+  "tesla stock fall": "story tag, hype 3.3",
+  "tesla share news": "story tag, hype 1.5",
+  "elon musk": "story tag, hype 0.5",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#TeslaSpacexMerger",
+  "#Spacex",
+  "#FinanceShorts",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

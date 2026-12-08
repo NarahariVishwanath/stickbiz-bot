@@ -1,0 +1,305 @@
+{
+ "title": "Tesla Share News: SpaceX Merger Off, $168 Billion Gone 📉 | StickBiz Brief | 08 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "08 DEC 2026 · 4 PM",
+ "ticker": [
+  "Tesla drops 10% as SpaceX merger talks end",
+  "Brent crude slips below $90 again"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "The unexamined life is not worth living.",
+  "by": "Socrates",
+  "hi": "जिस जीवन को परखा न जाए, वह जीने लायक नहीं।",
+  "by_hi": "सुकरात"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tesla-SpaceX talks collapse",
+   "broll": "hook",
+   "cap": "Tesla ke $168 billion Monday ko saaf! Musk ki mega deal kyun tooti?",
+   "tts": "Tesla के एक सौ अड़सठ अरब डॉलर Monday को साफ़! Musk की mega deal क्यों टूटी?",
+   "beats": [
+    {
+     "head": [
+      "$168 BILLION",
+      "GONE IN A DAY?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "$168 BN",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "TESLA × SPACEX",
+      "tape": "BIG STORY · TESLA"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "tesla",
+   "tag": "TESLA × SPACEX",
+   "headline": "Tesla-SpaceX talks collapse",
+   "broll": "stocks",
+   "cap": "Tesla ke shares Monday ko 10% gir gaye, aur $168 billion ki market value saaf ho gayi. Wajah yeh ki SpaceX merger par valuation nahi bani, aur talks khatam. Yeh Tesla ka sabse bada dollar loss hai.",
+   "tts": "Tesla के shares Monday को दस percent गिर गए, और एक सौ अड़सठ अरब डॉलर की market value साफ़ हो गई. वजह यह कि SpaceX merger पर valuation नहीं बनी, और talks ख़त्म. यह Tesla का सबसे बड़ा dollar loss है.",
+   "beats": [
+    {
+     "head": [
+      "TESLA FALLS",
+      "10% IN A DAY"
+     ],
+     "kicker": "Monday's close",
+     "tone": "down",
+     "note": "The shares dropped *about 10%* after the merger talks were called off.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "10%",
+      "tone": "down",
+      "label": "TESLA SHARE FALL"
+     }
+    },
+    {
+     "head": [
+      "NO DEAL ON",
+      "VALUATION"
+     ],
+     "kicker": "Why talks ended",
+     "tone": "neutral",
+     "note": "The two companies' committees could not agree on *terms*, mainly *valuation.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "automobile",
+       "label": "TESLA"
+      },
+      "to": {
+       "icon": "rocket",
+       "label": "SPACEX"
+      },
+      "chip": "TALKS OFF"
+     },
+     "at": "Wajah yeh ki"
+    },
+    {
+     "head": [
+      "BIGGEST EVER",
+      "DOLLAR LOSS"
+     ],
+     "kicker": "Market value wiped",
+     "tone": "down",
+     "note": "About *$168 billion* of market value vanished, Tesla's *biggest loss* in dollars.",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_with_wings",
+      "value": "$168 BN",
+      "tone": "down",
+      "label": "MARKET VALUE LOST"
+     },
+     "at": "Yeh Tesla ka"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Tesla-SpaceX merger talks collapse: $168 billion wiped out",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-merger-talks-collapse-168-billion-wiped-out-in-record-stock-rout-whats-next-for-elon-musk/slideshow/136548842.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "$168 billion market wealth eroded in a single session",
+     "link": "https://www.livemint.com/companies/news/168-billion-market-value-wiped-out-in-a-day-what-is-next-for-tesla-as-spacex-merger-talks-end-over-valuation-deadlock-11796701110870.html"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+     "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "oil",
+   "tag": "BRENT CRUDE",
+   "headline": "Brent slips below $90",
+   "broll": "stocks",
+   "cap": "Brent crude $90 per barrel se neeche aa gaya, aur phir gira. Wajah yeh ki supply badhne ke signs hain. Lekin Hormuz mein shipping par hamlon ka risk abhi bhi hai.",
+   "tts": "Brent crude नब्बे डॉलर per barrel से नीचे आ गया, और फिर गिरा. वजह यह कि supply बढ़ने के signs हैं. लेकिन Hormuz में shipping पर हमलों का risk अभी भी है.",
+   "beats": [
+    {
+     "head": [
+      "BRENT BELOW",
+      "$90 A BARREL"
+     ],
+     "kicker": "Falling again",
+     "tone": "down",
+     "note": "Brent has *fallen again* and now trades *under $90.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "<$90",
+      "tone": "down",
+      "label": "BRENT PER BARREL"
+     }
+    },
+    {
+     "head": [
+      "MORE SUPPLY",
+      "THAN DEMAND?"
+     ],
+     "kicker": "Why it fell",
+     "tone": "neutral",
+     "note": "Signs of *improving supply* are outweighing worries about *shipping disruptions.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "MORE SUPPLY"
+       },
+       {
+        "icon": "down_arrow",
+        "label": "PRICES SLIP"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Wajah yeh ki"
+    },
+    {
+     "head": [
+      "HORMUZ RISK",
+      "STILL THERE"
+     ],
+     "kicker": "The catch",
+     "tone": "down",
+     "note": "Attacks on *ships* in the Strait of Hormuz remain a *risk to supply.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "ship",
+        "label": "SHIPPING"
+       },
+       {
+        "icon": "warning",
+        "label": "ATTACK RISK"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Lekin Hormuz"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Yahoo Finance",
+     "title": "Stock market today: futures creep higher as chip stocks recover, Fed meeting looms",
+     "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Indian shares seen higher as oil slides; Fed in focus",
+     "link": "https://www.livemint.com/market/stock-market-news/indian-shares-seen-higher-as-oil-slides-fed-in-focus-11796697090196.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. जिस जीवन को परखा न जाए, वह जीने लायक नहीं। सुकरात.",
+   "tts": "आज का Thought of the Day. जिस जीवन को परखा न जाए, वह जीने लायक नहीं। सुकरात.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Tesla 10% gira, SpaceX deal khatam. Brent $90 se neeche. Yeh sirf information ke liye hai, investment advice nahi. Tesla aur SpaceX ki deal tootna kya sahi faisla tha? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Tesla दस percent गिरा, SpaceX deal ख़त्म. Brent नब्बे डॉलर से नीचे. यह सिर्फ़ information के लिए है, investment advice नहीं। Tesla और SpaceX की deal टूटना क्या सही फ़ैसला था? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "text": "Tesla falls 10%, SpaceX merger off"
+       },
+       {
+        "icon": "oil_drum",
+        "text": "Brent below $90, oil keeps falling"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Was it right for Tesla and SpaceX to call off their merger? Tell us in the comments! 💬"
+}
