@@ -1,0 +1,73 @@
+{
+  "hook": {
+    "cap": "₹15,000 crore ka fighter jet deal, kisne jeeta?",
+    "voice": "₹15,000 crore का fighter jet deal, किसने जीता?",
+    "head": ["₹15,000 CR JET", "WHO WON IT?"],
+    "kicker": "Big story this morning",
+    "scene": {"type": "hook", "value": "₹15,000 CR", "icon": "airplane", "tone": "up", "label": "AMCA FIGHTER JET DEAL", "tape": "BIG STORY · AMCA JET"}
+  },
+  "stories": [
+    {
+      "id": "amca",
+      "tag": "BHARAT FORGE × AMCA",
+      "headline": "Bharat Forge wins AMCA",
+      "cap": "Bharat Forge ke consortium ne ₹15,000 crore ka AMCA fighter jet project jeet liya. Ab DRDO ke saath 5 prototype banenge.",
+      "voice": "Bharat Forge के consortium ने ₹15,000 crore का AMCA fighter jet project जीत लिया. अब DRDO के साथ 5 prototype बनेंगे.",
+      "beats": [
+        {"at": null, "head": ["₹15,000 CR", "JET PROJECT"], "kicker": "AMCA fighter jet", "tone": "up",
+         "note": "A group led by *Bharat Forge* won the bid for India's *fifth-generation fighter jet* programme.",
+         "scene": {"type": "bignum", "icon": "airplane", "value": "₹15,000 CR", "tone": "up", "label": "AMCA PROJECT"}},
+        {"at": "Ab DRDO", "head": ["5 PROTOTYPES", "WITH DRDO"], "kicker": "What happens next", "tone": "neutral",
+         "note": "The winners will build *five prototypes* together with DRDO's ADA.",
+         "scene": {"type": "bignum", "icon": "rocket", "value": "5", "tone": "neutral", "label": "PROTOTYPES"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Bharat Forge-led consortium wins bid to develop fifth-gen fighter jets", "link": "https://www.livemint.com/companies/news/bharat-forge-led-consortium-wins-bid-to-develop-fifth-gen-fighter-jets-to-boost-iaf-s-amca-programme-details-11796692678291.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Bharat Forge consortium bags ₹15,000-cr AMCA fighter jet deal", "link": "https://www.thehindubusinessline.com/news/national/bharat-forge-consortium-outbids-tata-by-10-bags-15000-cr-amca-fighter-jet-deal/article71788244.ece"}
+      ],
+      "summary": {"emoji": "✈️", "line": "A Bharat Forge-led group won the ₹15,000 crore AMCA fighter jet bid; 5 prototypes are planned with DRDO."}
+    },
+    {
+      "id": "tatasons",
+      "tag": "TATA SONS IPO",
+      "headline": "Tata Sons IPO stake sales",
+      "cap": "Tata Sons ke IPO mein group companies apna stake bech sakti hain. Lekin abhi koi final faisla nahi hua hai.",
+      "voice": "Tata Sons के IPO में group companies अपना stake बेच सकती हैं. लेकिन अभी कोई final फ़ैसला नहीं हुआ है.",
+      "beats": [
+        {"at": null, "head": ["GROUP FIRMS", "MAY SELL"], "kicker": "Tata Sons IPO", "tone": "neutral",
+         "note": "Group firms like *Tata Steel, Tata Power* and *Indian Hotels* were approached about a *stake sale.*",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "TATA GROUP FIRMS"}, "to": {"icon": "office_building", "label": "TATA SONS IPO"}, "chip": "STAKE SALE"}},
+        {"at": "Lekin abhi", "head": ["NOTHING", "FINAL YET"], "kicker": "Why it matters", "tone": "down",
+         "note": "The plan is still being *explored,* so the structure may *change.*",
+         "scene": {"type": "icons", "items": [{"icon": "hourglass_done", "label": "NO FINAL DECISION"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Tata Sons IPO: group firms that could cash in on listing", "link": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html"},
+        {"publisher": "Economic Times Markets", "title": "Tata Sons said to seek stake sale by group firms in IPO plan", "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"}
+      ],
+      "summary": {"emoji": "🏛️", "line": "Tata Sons is exploring an IPO with stake sales by group firms such as Tata Steel, Tata Power and Indian Hotels; nothing is final."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. AMCA project Bharat Forge ko mila. Tata Sons IPO par faisla baaki.",
+    "voice": "Quick recap. AMCA project Bharat Forge को मिला. Tata Sons IPO पर फ़ैसला बाकी.",
+    "items": [
+      {"icon": "airplane", "text": "Bharat Forge wins ₹15,000 cr AMCA jet bid"},
+      {"icon": "office_building", "text": "Tata Sons IPO may include group stake sales"}
+    ]
+  },
+  "ask": {
+    "cap": "AMCA project Bharat Forge ko mila, aapko kaisa laga? Comment mein batao!",
+    "voice": "AMCA project Bharat Forge को मिला, आपको कैसा लगा? Comment में बताओ!"
+  },
+  "ticker": ["Bharat Forge-led group wins ₹15,000 cr AMCA fighter jet bid", "Tata Sons IPO may include stake sales by group firms"],
+  "titles": [
+    "AMCA Fighter Jet: Bharat Forge Wins ₹15,000 Cr Bid ✈️",
+    "Bharat Forge Share News: AMCA Jet Project Won 🚀",
+    "Who Won India's AMCA Fighter Jet Deal? 🇮🇳"
+  ],
+  "thumbnail_texts": ["₹15,000 CR JET", "BHARAT FORGE WINS", "AMCA DEAL WON"],
+  "pinned_comment": "The AMCA fighter jet project went to the Bharat Forge-led group. What do you think? 🇮🇳✈️",
+  "tags": "amca fighter jet,bharat forge,beml,data patterns,drdo,tata sons ipo,tata steel,indian hotels,tata power,stock market news,india business news,defence stocks news,sensex nifty,stickbiz brief",
+  "description_intro": "✈️ A ₹15,000 crore fighter jet deal is won, and Tata Sons' IPO plan gets new details! 🏛️"
+}

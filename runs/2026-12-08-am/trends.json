@@ -1,0 +1,78 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "बांग्लादेश क्रिकेट टीम",
+  "పులి",
+  "seahawks vs cowboys",
+  "pelicans vs warriors",
+  "வண்டலூர்",
+  "పాకిస్తాన్",
+  "josh hazlewood",
+  "ಬರ",
+  "brent crude oil price",
+  "valentino rossi"
+ ],
+ "top_news": [
+  "At least 12 banks hike lending rates, home loan EMIs may rise",
+  "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
+  "Stock Market Highlights, Dec 7: Sensex rises 681 pts to close at 84,478, Nifty 50 jumps to 25,921; Tech Mahindra, HCL Tech top gainers",
+  "Bharat Forge-led consortium wins project to develop India's fifth-gen fighter jet",
+  "India's Adani Group to invest $10.75 billion in data centres in southern state of Telangana",
+  "Gold Price Forecast: Gold Faces Downside Risk Ahead of Fed Decision",
+  "Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains",
+  "Accenture’s Americas CEO loses job over secret relationship with employee",
+  "Nvidia CEO Huang Says Trump First Sought 50% Fee on Chip Sales to China",
+  "US State Department Payment Tool 'SHIFTS' Shuts Down After Hack: Report"
+ ],
+ "tags": [
+  "bharat forge",
+  "amca fighter jet",
+  "drdo",
+  "tata sons ipo",
+  "stock market news",
+  "india business news",
+  "sensex nifty",
+  "indian hotels",
+  "tata power",
+  "data patterns",
+  "tata steel",
+  "beml",
+  "defence stocks news",
+  "new ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "bharat forge": "lead story tag, hype 1.5",
+  "amca fighter jet": "lead story tag, hype 1.0",
+  "drdo": "lead story tag, hype 0.0",
+  "tata sons ipo": "story tag, hype 42.7",
+  "stock market news": "story tag, hype 5.5",
+  "india business news": "story tag, hype 5.0",
+  "sensex nifty": "story tag, hype 3.0",
+  "indian hotels": "story tag, hype 1.0",
+  "tata power": "story tag, hype 1.0",
+  "data patterns": "story tag, hype 0.5",
+  "tata steel": "story tag, hype 0.5",
+  "beml": "story tag, hype 0.0",
+  "defence stocks news": "story tag, hype 0.0",
+  "new ipo": "tag on competitors' top Shorts this week (3,620 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#BharatForge",
+  "#AmcaFighterJet",
+  "#Drdo",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

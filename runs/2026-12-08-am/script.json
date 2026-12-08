@@ -1,0 +1,255 @@
+{
+ "title": "AMCA Fighter Jet: Bharat Forge Wins ₹15,000 Cr Bid ✈️ | StickBiz Brief | 08 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "08 DEC 2026 · 8 AM",
+ "ticker": [
+  "Bharat Forge-led group wins ₹15,000 cr AMCA fighter jet bid",
+  "Tata Sons IPO may include stake sales by group firms"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "The roots of education are bitter, but the fruit is sweet.",
+  "by": "Aristotle",
+  "hi": "शिक्षा की जड़ें कड़वी होती हैं, पर उसका फल मीठा होता है।",
+  "by_hi": "अरस्तू"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Bharat Forge wins AMCA",
+   "broll": "hook",
+   "cap": "₹15,000 crore ka fighter jet deal, kisne jeeta?",
+   "tts": "पंद्रह हज़ार करोड़ रुपये का fighter jet deal, किसने जीता?",
+   "beats": [
+    {
+     "head": [
+      "₹15,000 CR JET",
+      "WHO WON IT?"
+     ],
+     "kicker": "Big story this morning",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "₹15,000 CR",
+      "icon": "airplane",
+      "tone": "up",
+      "label": "AMCA FIGHTER JET DEAL",
+      "tape": "BIG STORY · AMCA JET"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "amca",
+   "tag": "BHARAT FORGE × AMCA",
+   "headline": "Bharat Forge wins AMCA",
+   "broll": "stocks",
+   "cap": "Bharat Forge ke consortium ne ₹15,000 crore ka AMCA fighter jet project jeet liya. Ab DRDO ke saath 5 prototype banenge.",
+   "tts": "Bharat Forge के consortium ने पंद्रह हज़ार करोड़ रुपये का AMCA fighter jet project जीत लिया. अब DRDO के साथ पाँच prototype बनेंगे.",
+   "beats": [
+    {
+     "head": [
+      "₹15,000 CR",
+      "JET PROJECT"
+     ],
+     "kicker": "AMCA fighter jet",
+     "tone": "up",
+     "note": "A group led by *Bharat Forge* won the bid for India's *fifth-generation fighter jet* programme.",
+     "scene": {
+      "type": "bignum",
+      "icon": "airplane",
+      "value": "₹15,000 CR",
+      "tone": "up",
+      "label": "AMCA PROJECT"
+     }
+    },
+    {
+     "head": [
+      "5 PROTOTYPES",
+      "WITH DRDO"
+     ],
+     "kicker": "What happens next",
+     "tone": "neutral",
+     "note": "The winners will build *five prototypes* together with DRDO's ADA.",
+     "scene": {
+      "type": "bignum",
+      "icon": "rocket",
+      "value": "5",
+      "tone": "neutral",
+      "label": "PROTOTYPES"
+     },
+     "at": "Ab DRDO"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Bharat Forge-led consortium wins bid to develop fifth-gen fighter jets",
+     "link": "https://www.livemint.com/companies/news/bharat-forge-led-consortium-wins-bid-to-develop-fifth-gen-fighter-jets-to-boost-iaf-s-amca-programme-details-11796692678291.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Bharat Forge consortium bags ₹15,000-cr AMCA fighter jet deal",
+     "link": "https://www.thehindubusinessline.com/news/national/bharat-forge-consortium-outbids-tata-by-10-bags-15000-cr-amca-fighter-jet-deal/article71788244.ece"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "tatasons",
+   "tag": "TATA SONS IPO",
+   "headline": "Tata Sons IPO stake sales",
+   "broll": "stocks",
+   "cap": "Tata Sons ke IPO mein group companies apna stake bech sakti hain. Lekin abhi koi final faisla nahi hua hai.",
+   "tts": "Tata Sons के IPO में group companies अपना stake बेच सकती हैं. लेकिन अभी कोई final फ़ैसला नहीं हुआ है.",
+   "beats": [
+    {
+     "head": [
+      "GROUP FIRMS",
+      "MAY SELL"
+     ],
+     "kicker": "Tata Sons IPO",
+     "tone": "neutral",
+     "note": "Group firms like *Tata Steel, Tata Power* and *Indian Hotels* were approached about a *stake sale.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "TATA GROUP FIRMS"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "TATA SONS IPO"
+      },
+      "chip": "STAKE SALE"
+     }
+    },
+    {
+     "head": [
+      "NOTHING",
+      "FINAL YET"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "The plan is still being *explored,* so the structure may *change.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "hourglass_done",
+        "label": "NO FINAL DECISION"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Lekin abhi"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Tata Sons IPO: group firms that could cash in on listing",
+     "link": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Tata Sons said to seek stake sale by group firms in IPO plan",
+     "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. शिक्षा की जड़ें कड़वी होती हैं, पर उसका फल मीठा होता है। अरस्तू.",
+   "tts": "आज का Thought of the Day. शिक्षा की जड़ें कड़वी होती हैं, पर उसका फल मीठा होता है। अरस्तू.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. AMCA project Bharat Forge ko mila. Tata Sons IPO par faisla baaki. Yeh sirf information ke liye hai, investment advice nahi. AMCA project Bharat Forge ko mila, aapko kaisa laga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. AMCA project Bharat Forge को मिला. Tata Sons IPO पर फ़ैसला बाकी. यह सिर्फ़ information के लिए है, investment advice नहीं। AMCA project Bharat Forge को मिला, आपको कैसा लगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "airplane",
+        "text": "Bharat Forge wins ₹15,000 cr AMCA jet bid"
+       },
+       {
+        "icon": "office_building",
+        "text": "Tata Sons IPO may include group stake sales"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "The AMCA fighter jet project went to the Bharat Forge-led group. What do you think? 🇮🇳✈️"
+}
