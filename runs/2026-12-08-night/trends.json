@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "bank",
+  "virtual court",
+  "टाटा मोटर्स",
+  "rasikh salam dar baroda",
+  "బంగ్లాదేశ్",
+  "અમદાવાદ",
+  "స్కాచ్ విస్కీ",
+  "कर्क राशि",
+  "आईसीसी क्रिकेट विश्व कप",
+  "স্বপন দাশগুপ্ত"
+ ],
+ "top_news": [
+  "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+  "Indian shares pause ahead of Fed decision as IT, auto counter financials drop",
+  "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+  "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+  "Gold Rate Today December 8: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+  "Sensex today | Stock Market Live: Sensex trades higher, up over 70 pts, Nifty holds at 25,900",
+  "India relaxes financial terms for releasing bulk Scotch imports in UK trade dispute",
+  "Indian consumer appliances maker Atomberg seeks up to $751.6 million valuation in IPO",
+  "Wall Street futures rebound as bargain hunters lift battered AI stocks",
+  "Tata Steel's Rs 16,756 crore open offer for APL Apollo to open on January 15: Key dates, price, other..."
+ ],
+ "tags": [
+  "nvidia news today",
+  "nvidia china deal",
+  "business news india",
+  "stock market news",
+  "share market news today",
+  "market wrap",
+  "adani power share news",
+  "nvidia mellanox",
+  "nvidia congress",
+  "jensen huang",
+  "adani power block deal",
+  "stickbiz brief"
+ ],
+ "why": {
+  "nvidia news today": "lead story tag, hype 4.0",
+  "nvidia china deal": "lead story tag, hype 2.3",
+  "business news india": "story tag, hype 9.0",
+  "stock market news": "story tag, hype 5.5",
+  "share market news today": "story tag, hype 4.5",
+  "market wrap": "story tag, hype 2.5",
+  "adani power share news": "story tag, hype 2.3",
+  "nvidia mellanox": "story tag, hype 2.0",
+  "nvidia congress": "story tag, hype 2.0",
+  "jensen huang": "story tag, hype 2.0",
+  "adani power block deal": "story tag, hype 1.8",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#NvidiaNewsToday",
+  "#NvidiaChinaDeal",
+  "#BusinessNewsIndia",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "title": "Nvidia China Deal: Non-Public Conditions Revealed 🔍 | StickBiz Brief | 08 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "08 DEC 2026 · 9 PM",
+ "ticker": [
+  "Nvidia accepted non-public China conditions for Mellanox deal",
+  "Adani Power ₹13,650 cr block deal; stock falls"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Character is destiny.",
+  "by": "Heraclitus",
+  "hi": "चरित्र ही भाग्य है।",
+  "by_hi": "हेराक्लिटस"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Nvidia's non-public deal",
+   "broll": "hook",
+   "cap": "Nvidia ka China ke saath non-public deal? Mellanox ke liye kaunsi shart maani?",
+   "tts": "Nvidia का China के साथ non-public deal? Mellanox के लिए कौन सी शर्त मानी?",
+   "beats": [
+    {
+     "head": [
+      "NON-PUBLIC",
+      "CHINA DEAL?"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "2020",
+      "icon": "magnifying_glass_tilted_left",
+      "tone": "down",
+      "label": "NVIDIA × CHINA",
+      "tape": "BIG STORY · NVIDIA"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "nvidia_hq",
+    "credit": "Photo: Coolcaesar · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "nvidia",
+   "tag": "NVIDIA × CHINA",
+   "headline": "Nvidia's non-public deal",
+   "broll": "stocks",
+   "cap": "Nvidia ne China ki approval ke liye non-public conditions maani thi, lawyer ne Congress ko bataya. 2020 ki Mellanox deal mein shart thi ki technology US nahi jayegi, aur conditions ab bhi binding hain.",
+   "tts": "Nvidia ने China की approval के लिए non-public conditions मानी थीं, lawyer ने Congress को बताया. दो हज़ार बीस की Mellanox deal में शर्त थी कि technology US नहीं जाएगी, और conditions अब भी binding हैं.",
+   "beats": [
+    {
+     "head": [
+      "CHINA'S OK",
+      "HAD A PRICE"
+     ],
+     "kicker": "Nvidia's top lawyer",
+     "tone": "down",
+     "note": "Nvidia's lawyer told Congress the company accepted *non-public conditions* to win *China's approval.*",
+     "scene": {
+      "type": "clip",
+      "image": "nvidia_hq",
+      "label": "NVIDIA",
+      "credit": "Photo: Coolcaesar · CC BY-SA 4.0"
+     }
+    },
+    {
+     "head": [
+      "STAY IN",
+      "ISRAEL"
+     ],
+     "kicker": "Mellanox deal, 2020",
+     "tone": "neutral",
+     "note": "Mellanox *technology was not to move to the US*, and the limits stay *binding until China lifts them.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "CHINA REGULATOR"
+       },
+       {
+        "icon": "locked",
+        "label": "TECH STAYS PUT"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "2020 ki Mellanox"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "BBC Technology",
+     "title": "Nvidia lawyer's testimony on non-public agreement with China",
+     "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "publisher": "Mint Companies",
+     "title": "Nvidia's non-public conditions for the Mellanox acquisition",
+     "link": "https://www.livemint.com/companies/news/nvidia-agreed-to-secret-deal-with-china-for-6-9-billion-acquisition-of-israeli-firm-mellanox-in-2020-11796692627239.html"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "adani",
+   "tag": "ADANI POWER",
+   "headline": "Adani Power block deal",
+   "broll": "stocks",
+   "cap": "Adani Power mein ₹13,650 crore ka block deal hua, aur stock gir gaya. Bernstein ke mutabik isse selling pressure kam ho sakta hai.",
+   "tts": "Adani Power में तेरह हज़ार छह सौ पचास करोड़ रुपये का block deal हुआ, और stock गिर गया. Bernstein के मुताबिक इससे selling pressure कम हो सकता है.",
+   "beats": [
+    {
+     "head": [
+      "₹13,650 CR",
+      "CHANGES HANDS"
+     ],
+     "kicker": "Adani Power block deal",
+     "tone": "down",
+     "note": "A *large block deal* in Adani Power pushed the stock *lower* on the day.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "briefcase",
+       "label": "SELLER"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "NEW BUYERS"
+      },
+      "chip": "₹13,650 CR"
+     }
+    },
+    {
+     "head": [
+      "LESS",
+      "OVERHANG?"
+     ],
+     "kicker": "Why it matters",
+     "tone": "neutral",
+     "note": "Bernstein says it may *ease a big selling overhang*, though *some stake could still remain.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "down_arrow",
+        "label": "SELLING PRESSURE"
+       },
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "STAKE LEFT?"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Bernstein ke mutabik"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Broker's Call: Adani Power",
+     "link": "https://www.thehindubusinessline.com/markets/brokers-call-adani-power-outperform/article71790829.ece"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "Adani Power shares: Bernstein report",
+     "link": "https://www.livemint.com/market/stock-market-news/adani-power-shares-up-26-in-2026-bernstein-remains-bullish-with-outperform-rating-heres-what-it-said-11796735705904.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Adani Power stake sale and share fall",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms"
+    }
+   ],
+   "bg": {
+    "image": "transmission",
+    "credit": "Photo: Vis M · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. चरित्र ही भाग्य है। हेराक्लिटस.",
+   "tts": "आज का Thought of the Day. चरित्र ही भाग्य है। हेराक्लिटस.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Nvidia ki China ke saath non-public conditions. Adani Power mein ₹13,650 crore ka block deal. Yeh sirf information ke liye hai, investment advice nahi. Nvidia aur China ke is deal par aapki kya raay hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Nvidia की China के साथ non-public conditions. Adani Power में तेरह हज़ार छह सौ पचास करोड़ रुपये का block deal. यह सिर्फ़ information के लिए है, investment advice नहीं। Nvidia और China की इस deal पर आपकी क्या राय है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "text": "Nvidia accepted non-public China conditions"
+       },
+       {
+        "icon": "money_bag",
+        "text": "Adani Power ₹13,650 cr block deal"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "night",
+ "ask_en": "What do you think of Nvidia's non-public deal with China? Tell us below 👇"
+}
