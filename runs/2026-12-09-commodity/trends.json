@@ -1,0 +1,73 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "clat 2027 provisional key release",
+  "odisha vs goa",
+  "cbi arrests guwahati bank manager",
+  "katrina kaif",
+  "russia",
+  "contact",
+  "houthi attack saudi arabia",
+  "ನೀರು",
+  "hal bel mazagon dock picks",
+  "ఇరాన్"
+ ],
+ "top_news": [
+  "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision",
+  "Gold Rate Today December 9: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+  "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally",
+  "Spotify cuts 5% of jobs as it reshapes operations for AI era",
+  "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
+  "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+  "Asian Stocks Fall as Markets Await Fed Rate Decision",
+  "Exclusive | US-based Cow Group eyes SpiceJet stake with €3 billion turnaround plan",
+  "Audi proposes 12,500 job cuts, apprentice hiring freeze and wage reductions - People Matters",
+  "SAT grants partial relief to Jane Street in SEBI case, directs regulator to share select documents"
+ ],
+ "tags": [
+  "mcx gold",
+  "mcx silver",
+  "mcx",
+  "us fed rate decision",
+  "fed rate hike",
+  "gold rate today",
+  "gold price today",
+  "silver price today",
+  "crude oil price today",
+  "india commodity market",
+  "brent crude",
+  "commodity news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "mcx gold": "lead story tag, hype 1.5",
+  "mcx silver": "lead story tag, hype 0.5",
+  "mcx": "lead story tag, hype 0.0",
+  "us fed rate decision": "story tag, hype 6.0",
+  "fed rate hike": "story tag, hype 5.3",
+  "gold rate today": "story tag, hype 4.5",
+  "gold price today": "story tag, hype 4.0",
+  "silver price today": "story tag, hype 3.0",
+  "crude oil price today": "story tag, hype 3.0",
+  "india commodity market": "story tag, hype 1.5",
+  "brent crude": "story tag, hype 0.5",
+  "commodity news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#McxGold",
+  "#McxSilver",
+  "#Mcx",
+  "#Commodities",
+  "#GoldPrice",
+  "#CrudeOil",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

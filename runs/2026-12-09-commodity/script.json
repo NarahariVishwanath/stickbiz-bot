@@ -1,0 +1,275 @@
+{
+ "title": "Gold Price Today: MCX Gold Slips Before Fed Decision 📉 | StickBiz Brief | 09 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "09 DEC 2026 · 5:30 PM",
+ "ticker": [
+  "Gold, silver slip on MCX ahead of US Fed decision",
+  "Gold on track for worst year since 2013",
+  "Brent holds near $90-91 on tanker attacks",
+  "US crude stocks rise, weighing on oil prices"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Waste no more time arguing what a good man should be. Be one.",
+  "by": "Marcus Aurelius",
+  "hi": "अच्छा इंसान कैसा हो, इस पर बहस में समय मत गँवाओ। बस अच्छे इंसान बनो।",
+  "by_hi": "मार्कस ऑरेलियस"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Gold waits for the Fed",
+   "broll": "hook",
+   "cap": "Gold ka 2013 ke baad sabse bura saal! Ab Fed ka faisla kya karega?",
+   "tts": "Gold का दो हज़ार तेरह के बाद सबसे बुरा साल! अब Fed का फ़ैसला क्या करेगा?",
+   "beats": [
+    {
+     "head": [
+      "GOLD'S WORST YEAR",
+      "SINCE 2013?"
+     ],
+     "kicker": "Today's big commodity story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "SINCE 2013",
+      "icon": "coin",
+      "tone": "down",
+      "label": "GOLD × US FED DECISION",
+      "tape": "BIG STORY · GOLD × FED"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "gold",
+   "tag": "GOLD & SILVER × FED",
+   "headline": "Gold waits for the Fed",
+   "broll": "stocks",
+   "cap": "Gold aur silver aaj MCX par neeche rahe, kyunki sabki nazar Fed ke faisle par hai. Gold 2013 ke baad ke sabse bure saal ki taraf hai.",
+   "tts": "Gold और silver आज MCX पर नीचे रहे, क्योंकि सबकी नज़र Fed के फ़ैसले पर है. Gold दो हज़ार तेरह के बाद के सबसे बुरे साल की तरफ़ है.",
+   "beats": [
+    {
+     "head": [
+      "GOLD, SILVER",
+      "SLIP ON MCX"
+     ],
+     "kicker": "Waiting for the Fed",
+     "tone": "down",
+     "note": "Traders are *holding back* because the US Fed's rate decision is due *tonight.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "coin",
+        "label": "GOLD"
+       },
+       {
+        "icon": "gem_stone",
+        "label": "SILVER"
+       },
+       {
+        "icon": "down_arrow",
+        "label": "LOWER"
+       }
+      ],
+      "arrows": false
+     }
+    },
+    {
+     "head": [
+      "WORST YEAR",
+      "SINCE 2013"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "Gold is heading for its *worst year since 2013* as markets wait for the *Fed decision.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "2013",
+      "tone": "down",
+      "label": "GOLD'S WORST YEAR SINCE"
+     },
+     "at": "Gold 2013 ke"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBCTV18",
+     "title": "Gold and Silver prices have their most important session of December today; Details here",
+     "link": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-today-fed-rate-decision-important-trigger-implications-us-dollar-dot-plot-outlook-levels-20051001.htm"
+    },
+    {
+     "publisher": "Goodreturns",
+     "title": "Gold, Silver Rates Today LIVE, December 9: MCX Gold Falls 0.5%, Silver Price Below Rs 1.58 Lakh Mark",
+     "link": "https://www.goodreturns.in/news/gold-silver-rates-today-live-december-9-city-wise-24k-22k-gold-rates-bangalore-chennai-mumbai-delhi-1552407.html"
+    },
+    {
+     "publisher": "The Economic Times",
+     "title": "MCX Gold prices fall Rs 1,000/10 gram; silver dips Rs 900/kg as traders eye US Fed decision today",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/mcx-gold-prices-fall-rs-1000/10-gram-silver-dips-rs-900/kg-as-traders-eye-us-fed-decision-today-key-levels-to-track/articleshow/136579634.cms"
+    },
+    {
+     "publisher": "The Times of India",
+     "title": "Gold Silver Rate Today Live: Gold steady ahead of Fed decision as investors await rate outlook, US inflation data",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/136579012.cms"
+    },
+    {
+     "publisher": "Moneycontrol",
+     "title": "Gold, Silver Prices Today (December 8): Live Updates",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14098355.html"
+    }
+   ]
+  },
+  {
+   "id": "crude",
+   "tag": "BRENT CRUDE",
+   "headline": "Crude held by attacks",
+   "broll": "stocks",
+   "cap": "Crude oil mein Brent lagbhag $90-91 par tika hai, kyunki tankers par hamlon se supply ka darr hai. Lekin US crude stock badhe hain, jisse daam par dabav hai.",
+   "tts": "Crude oil में Brent लगभग नब्बे से इक्यानवे डॉलर पर टिका है, क्योंकि tankers पर हमलों से supply का डर है. लेकिन US crude stock बढ़े हैं, जिससे दाम पर दबाव है.",
+   "beats": [
+    {
+     "head": [
+      "BRENT STAYS",
+      "NEAR $90"
+     ],
+     "kicker": "Crude oil today",
+     "tone": "neutral",
+     "note": "Global oil is *holding around $90-91* a barrel as attacks on *tankers* keep *supply risks* alive.",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "$90-91",
+      "tone": "neutral",
+      "label": "BRENT PER BARREL"
+     }
+    },
+    {
+     "head": [
+      "US STOCKS",
+      "ARE UP"
+     ],
+     "kicker": "The pressure",
+     "tone": "down",
+     "note": "*US crude stocks rose* more than expected, which *weighs on prices.*",
+     "scene": {
+      "type": "compare",
+      "icon": "oil_drum",
+      "left": {
+       "label": "ATTACK RISK",
+       "value": "UP",
+       "tone": "up"
+      },
+      "right": {
+       "label": "US STOCKS",
+       "value": "UP",
+       "tone": "down"
+      }
+     },
+     "at": "Lekin US crude"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Economic Times",
+     "title": "Oil Price Today (December 9): Brent crude rises to $91, up for second session as attacks outweigh fuel inventory",
+     "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-8-brent-crude-rises-to-91-up-for-second-session-as-attacks-outweigh-fuel-inventory-what-are-experts-saying/articleshow/136577763.cms"
+    },
+    {
+     "publisher": "The Times of India",
+     "title": "Crude prices cool as US oil stocks climb, but Strait of Hormuz risks keep traders cautious",
+     "link": "https://timesofindia.indiatimes.com/business/international-business/crude-prices-cool-as-us-oil-stocks-climb-but-strait-of-hormuz-risks-keep-traders-cautious/articleshow/136577394.cms"
+    },
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Crude oil prices edge higher on reports of continued attacks on vessels, energy infrastructure",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-edge-higher-on-reports-of-continued-attacks-on-vessels-energy-infra/article71794145.ece"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. अच्छा इंसान कैसा हो, इस पर बहस में समय मत गँवाओ। बस अच्छे इंसान बनो। मार्कस ऑरेलियस.",
+   "tts": "आज का Thought of the Day. अच्छा इंसान कैसा हो, इस पर बहस में समय मत गँवाओ। बस अच्छे इंसान बनो। मार्कस ऑरेलियस.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Gold aur silver Fed ke intezaar mein. Brent $90-91 par tika. Yeh sirf information ke liye hai, investment advice nahi. Fed ke faisle se pehle gold ka neeche jana aapne notice kiya? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Gold और silver Fed के इंतज़ार में. Brent नब्बे से इक्यानवे डॉलर पर टिका. यह सिर्फ़ information के लिए है, investment advice नहीं। Fed के फ़ैसले से पहले gold का नीचे जाना आपने notice किया? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "coin",
+        "text": "Gold, silver wait for Fed's call"
+       },
+       {
+        "icon": "oil_drum",
+        "text": "Brent holds near $90-91 on attacks"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "commodity",
+ "ask_en": "Did you notice gold slipping ahead of the Fed decision? Tell us in the comments 👇🪙"
+}
