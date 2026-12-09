@@ -134,6 +134,8 @@ def icon(name, size):
     p = MEDIA / "icons" / f"{name}.png"
     if not p.exists():
         p = MEDIA / "icons" / "red_question_mark.png"
+    # an icon popping in starts at ~0 px: int(84 * 0.01) = 0 crashed the 8 Dec 7 PM render ("height and width must be > 0")
+    size = max(1, int(size))
     return Image.open(p).convert("RGBA").resize((size, size), Image.LANCZOS)
 
 
