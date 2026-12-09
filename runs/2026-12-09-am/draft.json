@@ -1,0 +1,82 @@
+{
+  "hook": {
+    "cap": "Tesla-SpaceX merger toot gayi! 1 din mein $168 billion gayab.",
+    "voice": "Tesla-SpaceX merger टूट गई! 1 दिन में $168 billion गायब.",
+    "head": ["$168 BILLION", "GONE IN A DAY"],
+    "kicker": "Big story this morning",
+    "scene": {"type": "hook", "value": "$168 BN", "icon": "chart_decreasing", "tone": "down", "label": "TESLA × SPACEX", "tape": "BIG STORY · TESLA × SPACEX"}
+  },
+  "stories": [
+    {
+      "id": "tesla",
+      "tag": "TESLA × SPACEX",
+      "headline": "Tesla-SpaceX deal is off",
+      "cap": "Valuation par baat nahi bani, aur Tesla-SpaceX merger talks khatam ho gaye. Tesla ka share 10% gira, aur $168 billion ki market value saaf ho gayi. Yeh Tesla ka sabse bada one-day loss hai.",
+      "voice": "Valuation पर बात नहीं बनी, और Tesla-SpaceX merger talks ख़त्म हो गए. Tesla का share 10% गिरा, और $168 billion की market value साफ़ हो गई. यह Tesla का सबसे बड़ा one-day loss है.",
+      "beats": [
+        {"at": null, "head": ["TALKS", "CALLED OFF"], "kicker": "Merger collapses", "tone": "down",
+         "note": "The two companies could not agree on *terms*, including the *valuation*, so the talks ended.",
+         "scene": {"type": "icons", "items": [{"icon": "automobile", "label": "TESLA"}, {"icon": "cross_mark", "label": "NO DEAL"}, {"icon": "rocket", "label": "SPACEX"}], "arrows": false}},
+        {"at": "Tesla ka share", "head": ["TESLA SHARE", "DOWN 10%"], "kicker": "Monday's close", "tone": "down",
+         "note": "The fall wiped out about *$168 billion* of Tesla's *market value* in one session.",
+         "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "$168 BN", "tone": "down", "label": "MARKET VALUE ERASED"}},
+        {"at": "Yeh Tesla ka", "head": ["BIGGEST EVER", "ONE-DAY LOSS"], "kicker": "Why it matters", "tone": "down",
+         "note": "It is the *largest one-day dollar loss* in Tesla's history, and the two firms will now go *separate ways.*",
+         "scene": {"type": "clip", "image": "nasdaq", "label": "WALL STREET REACTS"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "$168 billion market wealth eroded in just single trading session", "link": "https://www.livemint.com/companies/news/168-billion-market-value-wiped-out-in-a-day-what-is-next-for-tesla-as-spacex-merger-talks-end-over-valuation-deadlock-11796701110870.html"},
+        {"publisher": "Economic Times Markets", "title": "Tesla-SpaceX merger talks collapse: $168 billion wiped out", "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-merger-talks-collapse-168-billion-wiped-out-in-record-stock-rout-whats-next-for-elon-musk/slideshow/136548842.cms"},
+        {"publisher": "CNBC Technology", "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall", "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html"},
+        {"publisher": "BBC Business", "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger", "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"}
+      ],
+      "summary": {"emoji": "📉", "line": "Tesla and SpaceX ended merger talks over valuation; Tesla fell about 10%, losing roughly $168 billion in market value."}
+    },
+    {
+      "id": "tataapl",
+      "tag": "TATA STEEL × APL",
+      "headline": "Tata Steel open offer dates",
+      "cap": "Tata Steel ka APL Apollo open offer 15 January ko khulega. Price ₹2,301.40 per share hai, 26% stake ke liye.",
+      "voice": "Tata Steel का APL Apollo open offer 15 January को खुलेगा. Price ₹2,301.40 per share है, 26% stake के लिए.",
+      "beats": [
+        {"at": null, "head": ["OPEN OFFER", "FROM 15 JAN"], "kicker": "Tata Steel × APL Apollo", "tone": "neutral",
+         "note": "The offer opens on *15 January* and closes on *29 January 2027.*",
+         "scene": {"type": "clip", "image": "tata_steel", "label": "TATA STEEL"}},
+        {"at": "Price ₹2,301.40 per", "head": ["₹2,301.40", "PER SHARE"], "kicker": "For a 26% stake", "tone": "neutral",
+         "note": "Tata Steel is offering *₹2,301.40 per share* to buy a *26% stake* in APL Apollo Tubes.",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "TATA STEEL"}, "to": {"icon": "office_building", "label": "APL APOLLO"}, "chip": "26% STAKE"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Tata Steel's open offer for APL Apollo starts on January 15", "link": "https://www.thehindubusinessline.com/companies/tata-steels-open-offer-for-apl-apollo-starts-on-january-15/article71791783.ece"},
+        {"publisher": "Mint Markets", "title": "Tata Steel's ₹16,756 crore open offer for APL Apollo: dates, price and key details", "link": "https://www.livemint.com/market/stock-market-news/tata-steels-16-756-crore-open-offer-for-apl-apollo-check-dates-price-and-other-key-details-should-you-participate-11796725657691.html"}
+      ],
+      "summary": {"emoji": "🏭", "line": "Tata Steel's open offer for 26% of APL Apollo Tubes runs 15–29 January at ₹2,301.40 per share."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Tesla-SpaceX talks khatam, $168 billion saaf. Tata ka APL offer 15 January ko.",
+    "voice": "Quick recap. Tesla-SpaceX talks ख़त्म, $168 billion साफ़. Tata का APL offer 15 January को.",
+    "items": [
+      {"icon": "chart_decreasing", "text": "Tesla-SpaceX talks end, $168 bn lost"},
+      {"icon": "handshake", "text": "Tata–APL offer opens 15 Jan, ₹2,301.40"}
+    ]
+  },
+  "ask": {
+    "cap": "Tesla-SpaceX merger ka toot na sahi tha ya galat? Comment mein batao!",
+    "voice": "Tesla-SpaceX merger का टूटना सही था या ग़लत? Comment में बताओ!"
+  },
+  "ticker": [
+    "Tesla and SpaceX end merger talks over valuation",
+    "Tesla loses about $168 billion in market value in a day",
+    "Tata Steel's APL Apollo open offer opens 15 January"
+  ],
+  "titles": [
+    "Tesla SpaceX Merger Called Off: $168 Billion Wiped Out 📉",
+    "Tesla Share News: Biggest One-Day Loss After SpaceX Talks End 🚀",
+    "Tesla SpaceX Merger Talks End Over Valuation ⚡"
+  ],
+  "thumbnail_texts": ["$168 BN GONE", "TESLA-SPACEX OFF", "MERGER COLLAPSES"],
+  "pinned_comment": "Was it right or wrong for the Tesla-SpaceX merger to fall through? Tell us in the comments! 💬",
+  "tags": "tesla spacex merger,tesla share news,tesla news today,spacex news,elon musk,stock market news,share market news,tata steel apl apollo,open offer,tesla market value,us stocks news,finance shorts,stickbiz brief",
+  "description_intro": "🚨 Tesla-SpaceX merger talks are OFF and $168 billion vanished in one day! Plus the Tata Steel open offer. 📊"
+}

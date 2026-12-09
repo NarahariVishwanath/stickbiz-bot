@@ -1,0 +1,8 @@
+{
+ "blocking": [
+  "[hook/recap] number 1 is not in any story — use the same figures as the stories."
+ ],
+ "warnings": [
+  "A bit long: about 55 s - aim for ~45 s."
+ ]
+}
