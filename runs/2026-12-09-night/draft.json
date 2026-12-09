@@ -1,0 +1,77 @@
+{
+  "hook": {
+    "cap": "Fed ka 25 bps rate hike ho sakta hai! Duniya ke markets ki nazar isi par.",
+    "voice": "Fed का 25 bps rate hike हो सकता है! दुनिया के markets की नज़र इसी पर.",
+    "head": ["FED RATE HIKE", "TONIGHT?"],
+    "kicker": "Tonight's big story",
+    "scene": {"type": "hook", "value": "25 BPS", "icon": "bank", "tone": "neutral", "label": "US FED DECISION", "tape": "BIG STORY · US FED"}
+  },
+  "stories": [
+    {
+      "id": "fed",
+      "tag": "US FED",
+      "headline": "Fed hike decision nears",
+      "cap": "US Fed aaj 25 bps rate hike kar sakta hai. Ab sawaal yeh hai ki Fed aage aur hike ke sanket dega ya nahi.",
+      "voice": "US Fed आज 25 bps rate hike कर सकता है. अब सवाल यह है कि Fed आगे और hike के संकेत देगा या नहीं.",
+      "beats": [
+        {"at": null, "head": ["FED HIKE", "ON THE CARDS"], "kicker": "US Fed decision", "tone": "neutral",
+         "note": "Markets widely expect the US central bank to raise rates by *25 basis points.*",
+         "scene": {"type": "clip", "image": "fed_eccles", "label": "US FEDERAL RESERVE"}},
+        {"at": "Ab sawaal yeh", "head": ["MORE HIKES", "AHEAD?"], "kicker": "What to watch", "tone": "neutral",
+         "note": "Investors will watch the Fed's *guidance* for signs of *more hikes* next year.",
+         "scene": {"type": "bignum", "icon": "red_question_mark", "value": "25 BPS", "tone": "neutral", "label": "EXPECTED HIKE"}}
+      ],
+      "sources": [
+        {"publisher": "Economic Times Markets", "title": "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead", "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms"},
+        {"publisher": "Mint Markets", "title": "US Fed Meeting Today Live Update", "link": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-live-updates-fomc-interest-rate-decision-today-fed-chair-kevin-warsh-dow-jones-stock-markets-latestupdate-11796791962600.html"},
+        {"publisher": "CNBC Top News", "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision", "link": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html"}
+      ],
+      "summary": {"emoji": "🏦", "line": "Markets expect the US Fed to raise interest rates by 25 bps, with all eyes on its guidance for what comes next."}
+    },
+    {
+      "id": "market",
+      "tag": "SENSEX NIFTY",
+      "headline": "Flat close before the Fed",
+      "cap": "Sensex aaj 105 points upar close hua, Nifty 25,950 ke upar raha. Lekin Fed ke intezaar mein market mein utar-chadhav raha.",
+      "voice": "Sensex आज 105 points ऊपर close हुआ, Nifty 25,950 के ऊपर रहा. लेकिन Fed के इंतज़ार में market में उतार-चढ़ाव रहा.",
+      "beats": [
+        {"at": null, "head": ["SENSEX +105", "NIFTY 25,950+"], "kicker": "Market close", "tone": "up",
+         "note": "Both indices ended *slightly higher* after a *volatile* session.",
+         "scene": {"type": "compare", "icon": "bar_chart", "left": {"label": "SENSEX", "value": "+105 PTS", "tone": "up"}, "right": {"label": "NIFTY", "value": "25,950+", "tone": "up"}}},
+        {"at": "Lekin Fed ke", "head": ["WAITING FOR", "THE FED"], "kicker": "Why it was flat", "tone": "neutral",
+         "note": "Investors were *cautious* and waiting for the *US Fed's decision.*",
+         "scene": {"type": "clip", "image": "dalal", "label": "DALAL STREET"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-9-december-2026/article71791091.ece"},
+        {"publisher": "Economic Times Markets", "title": "Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms"}
+      ],
+      "summary": {"emoji": "📊", "line": "Sensex closed 105 points higher and Nifty stayed above 25,950 in a volatile session ahead of the Fed decision."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Fed se 25 bps hike ki ummeed. Sensex 105 points upar close hua.",
+    "voice": "Quick recap. Fed से 25 bps hike की उम्मीद. Sensex 105 points ऊपर close हुआ.",
+    "items": [
+      {"icon": "bank", "text": "Fed expected to hike 25 bps"},
+      {"icon": "bar_chart", "text": "Sensex +105 pts, Nifty above 25,950"}
+    ]
+  },
+  "ask": {
+    "cap": "Fed ke faisle ka asar aap par kya padega? Comment mein batao!",
+    "voice": "Fed के फ़ैसले का असर आप पर क्या पड़ेगा? Comment में बताओ!"
+  },
+  "ticker": [
+    "US Fed expected to raise rates by 25 bps",
+    "Sensex up 105 points, Nifty above 25,950"
+  ],
+  "titles": [
+    "US Fed Rate Decision Today: 25 bps Hike Expected 🏦",
+    "Fed Meeting Today: Rate Hike Expected, What Next? 📊",
+    "FOMC Meeting Today: 25 bps Hike in Focus 🇺🇸"
+  ],
+  "thumbnail_texts": ["FED HIKE TONIGHT?", "25 BPS HIKE?", "FED DECISION"],
+  "pinned_comment": "How do you think the Fed's decision will affect you? Tell us below! 👇🏦",
+  "tags": "fed meeting today,fomc meeting today,fed rate hike,us fed decision,fed interest rate,sensex today,nifty today,stock market today,share market news,finance shorts,stickbiz brief",
+  "description_intro": "🏦 The US Fed's rate decision is in focus, and Sensex and Nifty end higher! 📊"
+}

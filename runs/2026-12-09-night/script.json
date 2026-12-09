@@ -1,0 +1,257 @@
+{
+ "title": "US Fed Rate Decision Today: 25 bps Hike Expected 🏦 | StickBiz Brief | 09 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "09 DEC 2026 · 9 PM",
+ "ticker": [
+  "US Fed expected to raise rates by 25 bps",
+  "Sensex up 105 points, Nifty above 25,950"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "First say to yourself what you would be; and then do what you have to do.",
+  "by": "Epictetus",
+  "hi": "पहले खुद से कहो कि तुम क्या बनना चाहते हो, फिर वह करो जो करना ज़रूरी है।",
+  "by_hi": "एपिक्टेटस"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Fed hike decision nears",
+   "broll": "hook",
+   "cap": "Fed ka 25 bps rate hike ho sakta hai! Duniya ke markets ki nazar isi par.",
+   "tts": "Fed का पच्चीस bps rate hike हो सकता है! दुनिया के markets की नज़र इसी पर.",
+   "beats": [
+    {
+     "head": [
+      "FED RATE HIKE",
+      "TONIGHT?"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "25 BPS",
+      "icon": "bank",
+      "tone": "neutral",
+      "label": "US FED DECISION",
+      "tape": "BIG STORY · US FED"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "fed",
+   "tag": "US FED",
+   "headline": "Fed hike decision nears",
+   "broll": "stocks",
+   "cap": "US Fed aaj 25 bps rate hike kar sakta hai. Ab sawaal yeh hai ki Fed aage aur hike ke sanket dega ya nahi.",
+   "tts": "US Fed आज पच्चीस bps rate hike कर सकता है. अब सवाल यह है कि Fed आगे और hike के संकेत देगा या नहीं.",
+   "beats": [
+    {
+     "head": [
+      "FED HIKE",
+      "ON THE CARDS"
+     ],
+     "kicker": "US Fed decision",
+     "tone": "neutral",
+     "note": "Markets widely expect the US central bank to raise rates by *25 basis points.*",
+     "scene": {
+      "type": "clip",
+      "image": "fed_eccles",
+      "label": "US FEDERAL RESERVE",
+      "credit": "Photo: Public domain"
+     }
+    },
+    {
+     "head": [
+      "MORE HIKES",
+      "AHEAD?"
+     ],
+     "kicker": "What to watch",
+     "tone": "neutral",
+     "note": "Investors will watch the Fed's *guidance* for signs of *more hikes* next year.",
+     "scene": {
+      "type": "bignum",
+      "icon": "red_question_mark",
+      "value": "25 BPS",
+      "tone": "neutral",
+      "label": "EXPECTED HIKE"
+     },
+     "at": "Ab sawaal yeh"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "US Fed Meeting Today Live Update",
+     "link": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-live-updates-fomc-interest-rate-decision-today-fed-chair-kevin-warsh-dow-jones-stock-markets-latestupdate-11796791962600.html"
+    },
+    {
+     "publisher": "CNBC Top News",
+     "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+     "link": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html"
+    }
+   ],
+   "bg": {
+    "image": "fed_eccles",
+    "credit": "Photo: Public domain"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "SENSEX NIFTY",
+   "headline": "Flat close before the Fed",
+   "broll": "stocks",
+   "cap": "Sensex aaj 105 points upar close hua, Nifty 25,950 ke upar raha. Lekin Fed ke intezaar mein market mein utar-chadhav raha.",
+   "tts": "Sensex आज एक सौ पाँच points ऊपर close हुआ, Nifty पच्चीस हज़ार नौ सौ पचास के ऊपर रहा. लेकिन Fed के इंतज़ार में market में उतार-चढ़ाव रहा.",
+   "beats": [
+    {
+     "head": [
+      "SENSEX +105",
+      "NIFTY 25,950+"
+     ],
+     "kicker": "Market close",
+     "tone": "up",
+     "note": "Both indices ended *slightly higher* after a *volatile* session.",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "SENSEX",
+       "value": "+105 PTS",
+       "tone": "up"
+      },
+      "right": {
+       "label": "NIFTY",
+       "value": "25,950+",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "WAITING FOR",
+      "THE FED"
+     ],
+     "kicker": "Why it was flat",
+     "tone": "neutral",
+     "note": "Investors were *cautious* and waiting for the *US Fed's decision.*",
+     "scene": {
+      "type": "clip",
+      "image": "dalal",
+      "label": "DALAL STREET",
+      "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+     },
+     "at": "Lekin Fed ke"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-9-december-2026/article71791091.ece"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. पहले खुद से कहो कि तुम क्या बनना चाहते हो, फिर वह करो जो करना ज़रूरी है। एपिक्टेटस.",
+   "tts": "आज का Thought of the Day. पहले खुद से कहो कि तुम क्या बनना चाहते हो, फिर वह करो जो करना ज़रूरी है। एपिक्टेटस.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Fed se 25 bps hike ki ummeed. Sensex 105 points upar close hua. Yeh sirf information ke liye hai, investment advice nahi. Fed ke faisle ka asar aap par kya padega? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Fed से पच्चीस bps hike की उम्मीद. Sensex एक सौ पाँच points ऊपर close हुआ. यह सिर्फ़ information के लिए है, investment advice नहीं। Fed के फ़ैसले का असर आप पर क्या पड़ेगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "bank",
+        "text": "Fed expected to hike 25 bps"
+       },
+       {
+        "icon": "bar_chart",
+        "text": "Sensex +105 pts, Nifty above 25,950"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "night",
+ "ask_en": "How do you think the Fed's decision will affect you? Tell us below! 👇🏦"
+}

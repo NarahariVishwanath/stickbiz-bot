@@ -1,0 +1,70 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "nepal vs india t20 match today",
+  "sw vs adkr",
+  "बिहार क्रिकेट टीम",
+  "ibrahim ali khan",
+  "रुपाली गांगुली",
+  "సమీక్ష",
+  "sara ali khan",
+  "বিচারক",
+  "कैटरीना कैफ़",
+  "കര്ണാടക"
+ ],
+ "top_news": [
+  "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision",
+  "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+  "Tata Sons to tell RBI it will list within six months of shareholder approval: Report",
+  "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally",
+  "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says",
+  "Spotify cuts 5% of jobs as it reshapes operations for AI era",
+  "Fresh boost to India's growth outlook: ADB raises FY27 GDP forecast to 7.1%; here's why",
+  "With 2-3 aircraft deliveries a week, India's aviation sector poised for decade of strong growth:...",
+  "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike",
+  "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll"
+ ],
+ "tags": [
+  "fed rate hike",
+  "us fed decision",
+  "fed interest rate",
+  "finance shorts",
+  "stock market today",
+  "share market news",
+  "sensex today",
+  "fed meeting today",
+  "nifty today",
+  "fomc meeting today",
+  "stickbiz brief"
+ ],
+ "why": {
+  "fed rate hike": "lead story tag, hype 4.7",
+  "us fed decision": "lead story tag, hype 4.5",
+  "fed interest rate": "lead story tag, hype 4.0",
+  "finance shorts": "story tag, hype 15.0",
+  "stock market today": "story tag, hype 6.5",
+  "share market news": "story tag, hype 5.5",
+  "sensex today": "story tag, hype 5.0",
+  "fed meeting today": "story tag, hype 3.0",
+  "nifty today": "story tag, hype 3.0",
+  "fomc meeting today": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#FedRateHike",
+  "#UsFedDecision",
+  "#FedInterestRate",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
