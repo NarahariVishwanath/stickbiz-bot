@@ -1,0 +1,268 @@
+{
+ "title": "Jane Street Case: Tribunal Orders SEBI to Share Documents ⚖️ | StickBiz Brief | 09 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "09 DEC 2026 · 4 PM",
+ "ticker": [
+  "Tribunal tells SEBI to share more documents with Jane Street",
+  "Sensex ends slightly up, Nifty slightly down; Eternal jumps about 7%"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Wealth consists not in having great possessions, but in having few wants.",
+  "by": "Epictetus",
+  "hi": "असली दौलत ज़्यादा चीज़ें होने में नहीं, कम चाहतें होने में है।",
+  "by_hi": "एपिक्टेटस"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tribunal backs Jane Street",
+   "broll": "hook",
+   "cap": "Jane Street ko SEBI ke khilaf relief mila! Lekin kya jeet poori hai?",
+   "tts": "Jane Street को SEBI के ख़िलाफ़ relief मिला! लेकिन क्या जीत पूरी है?",
+   "beats": [
+    {
+     "head": [
+      "JANE STREET",
+      "WINS ROUND?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "SAT ORDER",
+      "icon": "balance_scale",
+      "tone": "neutral",
+      "label": "JANE STREET × SEBI",
+      "tape": "BIG STORY · JANE ST × SEBI"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "janestreet",
+   "tag": "JANE STREET × SEBI",
+   "headline": "Tribunal backs Jane Street",
+   "broll": "stocks",
+   "cap": "Tribunal ne SEBI ko Jane Street ke saath aur documents share karne ka order diya. Lekin yeh sirf documents ka order hai, aarop par faisla nahi.",
+   "tts": "Tribunal ने SEBI को Jane Street के साथ और documents share करने का order दिया। लेकिन यह सिर्फ़ documents का order है, आरोप पर फ़ैसला नहीं।",
+   "beats": [
+    {
+     "head": [
+      "SEBI MUST",
+      "SHARE MORE"
+     ],
+     "kicker": "Tribunal order",
+     "tone": "up",
+     "note": "The tribunal told the regulator to hand over *more documents* the firm needs for its *defence.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "classical_building",
+       "label": "SEBI"
+      },
+      "to": {
+       "icon": "briefcase",
+       "label": "JANE STREET"
+      },
+      "chip": "MORE DOCUMENTS"
+     }
+    },
+    {
+     "head": [
+      "ONLY DOCS,",
+      "NOT VERDICT"
+     ],
+     "kicker": "Why it matters",
+     "tone": "neutral",
+     "note": "The order is about *access to documents*; it does *not decide* the case itself.",
+     "scene": {
+      "type": "clip",
+      "image": "sebi_bhavan",
+      "label": "SEBI BHAVAN",
+      "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+     },
+     "at": "Lekin yeh sirf"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Markets",
+     "title": "SAT orders Sebi to share additional documents with Jane Street",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SAT directs SEBI to share select documents with Jane Street",
+     "link": "https://www.thehindubusinessline.com/markets/sat-directs-sebi-to-share-select-documents-with-jane-street/article71794757.ece"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "SENSEX · NIFTY",
+   "headline": "Flat market, Eternal jumps",
+   "broll": "stocks",
+   "cap": "Sensex aaj thoda upar close hua, lekin Nifty halka neeche raha. Eternal 7% uchhal gaya, aur sabki nazar Fed par hai.",
+   "tts": "Sensex आज थोड़ा ऊपर close हुआ, लेकिन Nifty हल्का नीचे रहा। Eternal सात percent उछल गया, और सबकी नज़र Fed पर है।",
+   "beats": [
+    {
+     "head": [
+      "SENSEX UP,",
+      "NIFTY DOWN"
+     ],
+     "kicker": "Market close",
+     "tone": "neutral",
+     "note": "A *choppy day*: the two indices ended in *different directions.*",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "SENSEX",
+       "value": "UP",
+       "tone": "up"
+      },
+      "right": {
+       "label": "NIFTY",
+       "value": "DOWN",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "ETERNAL",
+      "JUMPS 7%"
+     ],
+     "kicker": "Top Nifty gainer",
+     "tone": "up",
+     "note": "Eternal, the parent of *Zomato and Blinkit*, led the *Nifty 50 gainers* while the Fed meeting loomed.",
+     "scene": {
+      "type": "bignum",
+      "icon": "up_arrow",
+      "value": "~7%",
+      "tone": "up",
+      "label": "ETERNAL SHARE"
+     },
+     "at": "Eternal 7%"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Eternal jumps 6.7% as Sensex, Nifty hold small gains before Fed decision",
+     "link": "https://www.thehindubusinessline.com/markets/eternal-jumps-67-as-sensex-nifty-hold-small-gains-before-fed-decision/article71794516.ece"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Stock Market Live Updates: Closing Bell",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Eternal Shares Hits All-Time High, Market Cap Crosses $42 Bn",
+     "link": "https://inc42.com/buzz/eternal-shares-hits-all-time-high-market-cap-crosses-42-bn/"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "Stock market outlook today, 9 Dec",
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-9-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796776443017.html"
+    }
+   ],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. असली दौलत ज़्यादा चीज़ें होने में नहीं, कम चाहतें होने में है। एपिक्टेटस.",
+   "tts": "आज का Thought of the Day. असली दौलत ज़्यादा चीज़ें होने में नहीं, कम चाहतें होने में है। एपिक्टेटस.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Jane Street ko relief. Eternal 7% upar. Yeh sirf information ke liye hai, investment advice nahi. Kya aapne Jane Street case follow kiya? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Jane Street को relief। Eternal सात percent ऊपर। यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आपने Jane Street case follow किया? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "balance_scale",
+        "text": "Tribunal: SEBI to share more with Jane Street"
+       },
+       {
+        "icon": "up_arrow",
+        "text": "Eternal jumps about 7% on the day"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Did you follow the Jane Street case? Tell us what you think of the tribunal's order! 💬"
+}

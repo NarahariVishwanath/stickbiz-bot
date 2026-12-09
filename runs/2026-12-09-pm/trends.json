@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "മുഖ്യമന്ത്രി",
+  "bwf world tour finals 2026",
+  "airbus a350",
+  "delhi high court",
+  "గౌతమ్ గంభీర్",
+  "सलमान खान",
+  "सौरव जोशी",
+  "ದರ",
+  "आजचा सोन्याचा भाव",
+  "ashok khemka"
+ ],
+ "top_news": [
+  "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally",
+  "Fresh boost to India's growth outlook: ADB raises FY27 GDP forecast to 7.1%; here's why",
+  "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
+  "SAT grants partial relief to Jane Street in SEBI case, directs regulator to share select documents",
+  "Music streaming giant Spotify cuts 5% of jobs as industry shifts",
+  "Stock market outlook today, 9 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+  "PhonePe turns profitable for the first time, posts Rs 201 crore net profit in H1 FY27, revenue grows 25%",
+  "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+  "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank",
+  "Asian shares dip on tech losses as Nvidia, Fed jitters weigh"
+ ],
+ "tags": [
+  "jane street",
+  "jane street sebi",
+  "sebi news",
+  "stock market news",
+  "market news today",
+  "sensex today",
+  "nifty today",
+  "eternal share news",
+  "sat order",
+  "securities appellate tribunal",
+  "hinglish news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "jane street": "lead story tag, hype 1.5",
+  "jane street sebi": "lead story tag, hype 1.3",
+  "sebi news": "lead story tag, hype 1.0",
+  "stock market news": "story tag, hype 7.0",
+  "market news today": "story tag, hype 7.0",
+  "sensex today": "story tag, hype 5.0",
+  "nifty today": "story tag, hype 5.0",
+  "eternal share news": "story tag, hype 1.5",
+  "sat order": "story tag, hype 1.0",
+  "securities appellate tribunal": "story tag, hype 0.0",
+  "hinglish news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#JaneStreet",
+  "#JaneStreetSebi",
+  "#SebiNews",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
