@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 50,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "गोचर",
+  "रोहित शर्मा",
+  "బ్యాంకు",
+  "पगार",
+  "stalin mk",
+  "बालेन्द्र शाह",
+  "western disturbance",
+  "శుభ్మన్ గిల్",
+  "മേഘ്ന വിന്സന്റ്",
+  "விருதுநகர்"
+ ],
+ "top_news": [
+  "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
+  "Investors pile into Adani’s latest retail bond sale on first day",
+  "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
+  "Oyo’s five-year IPO journey: From Rs 8,430 crore issue in 2021 to Rs 3,350 crore",
+  "What's driving Microsoft's latest stock market rally?",
+  "Can Synopsys sustain its rally after strong FY27 guidance?",
+  "These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
+  "Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
+  "SAT orders Sebi to share additional documents with Jane Street",
+  "Opinion | Why China's stock market can't keep up with India's"
+ ],
+ "tags": [
+  "jane street",
+  "sebi jane street",
+  "jane street sebi case",
+  "sebi news",
+  "stock market news india",
+  "finance explained",
+  "india market news",
+  "market regulator",
+  "sat order",
+  "bank nifty",
+  "securities appellate tribunal",
+  "stickbiz brief"
+ ],
+ "why": {
+  "jane street": "lead story tag, hype 2.5",
+  "sebi jane street": "lead story tag, hype 2.0",
+  "jane street sebi case": "lead story tag, hype 1.8",
+  "sebi news": "lead story tag, hype 1.0",
+  "stock market news india": "story tag, hype 16.5",
+  "finance explained": "story tag, hype 9.0",
+  "india market news": "story tag, hype 7.0",
+  "market regulator": "story tag, hype 3.5",
+  "sat order": "story tag, hype 1.5",
+  "bank nifty": "story tag, hype 1.5",
+  "securities appellate tribunal": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#JaneStreet",
+  "#SebiJaneStreet",
+  "#JaneStreetSebiCase",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

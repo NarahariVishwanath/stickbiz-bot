@@ -1,0 +1,259 @@
+{
+ "title": "Jane Street Case: SAT Orders SEBI to Share Documents ⚖️ | StickBiz Brief | 09 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "09 DEC 2026 · 7 PM",
+ "ticker": [
+  "SAT directs SEBI to share select documents with Jane Street"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Why SAT backed Jane Street",
+   "broll": "hook",
+   "cap": "SAT ne SEBI ko aisa kya kaha Jane Street par?",
+   "tts": "SAT ने SEBI को ऐसा क्या कहा Jane Street पर?",
+   "beats": [
+    {
+     "head": [
+      "WHY SHARE FILES",
+      "WITH JANE STREET?"
+     ],
+     "kicker": "Today's money question",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "DEC 2024",
+      "icon": "scroll",
+      "tone": "neutral",
+      "label": "SEBI × JANE STREET",
+      "tape": "BIG STORY · JANE STREET"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "janestreet",
+   "tag": "SEBI × JANE STREET",
+   "headline": "Why SAT backed Jane Street",
+   "broll": "stocks",
+   "cap": "Sab December 2024 ki ek report se shuru hota hai. SEBI ki surveillance team ko us report mein aage investigation ka koi ground nahi mila. Phir July 2025 mein SEBI ne Jane Street par Bank Nifty manipulate karne ka aarop lagaya. Jane Street ne aarop se inkaar kiya aur SAT se SEBI ke internal documents maange. Aaj SAT ne kaha ki SEBI kuch documents share kare, lekin timeline nahi di. Lekin kamaal ki baat to yeh hai ki yeh order sirf documents ke baare mein hai. Iska matlab, aarop sahi hain ya nahi, yeh abhi tay nahi hua.",
+   "tts": "सब December दो हज़ार चौबीस की एक report से शुरू होता है. SEBI की surveillance team को उस report में आगे investigation का कोई ground नहीं मिला. फिर July दो हज़ार पच्चीस में SEBI ने Jane Street पर Bank Nifty manipulate करने का आरोप लगाया. Jane Street ने आरोप से इनकार किया और SAT से SEBI के internal documents माँगे. आज SAT ने कहा कि SEBI कुछ documents share करे, लेकिन timeline नहीं दी. लेकिन कमाल की बात तो यह है कि यह order सिर्फ़ documents के बारे में है. इसका मतलब, आरोप सही हैं या नहीं, यह अभी तय नहीं हुआ.",
+   "beats": [
+    {
+     "head": [
+      "DEC 2024",
+      "THE REPORT"
+     ],
+     "kicker": "Where it started",
+     "tone": "neutral",
+     "note": "SEBI's own *surveillance report* found *no grounds* for further investigation, the firm says.",
+     "scene": {
+      "type": "bignum",
+      "icon": "scroll",
+      "value": "DEC 2024",
+      "tone": "neutral",
+      "label": "SEBI SURVEILLANCE REPORT"
+     }
+    },
+    {
+     "head": [
+      "THEN CAME",
+      "THE ALLEGATION"
+     ],
+     "kicker": "Reason 1",
+     "tone": "down",
+     "note": "In July 2025 SEBI alleged *coordinated trades* in stocks and derivatives moved *Bank Nifty.*",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "SEBI ALLEGES MANIPULATION"
+       }
+      ]
+     },
+     "at": "Phir July 2025"
+    },
+    {
+     "head": [
+      "JANE STREET",
+      "SAYS NO"
+     ],
+     "kicker": "Reason 2",
+     "tone": "neutral",
+     "note": "The firm *denies* it and says it needs *SEBI's internal papers* to prepare its defence.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "SEBI ALLEGES MANIPULATION"
+       },
+       {
+        "icon": "clipboard",
+        "label": "JANE STREET WANTS DOCUMENTS"
+       }
+      ]
+     },
+     "at": "Jane Street ne"
+    },
+    {
+     "head": [
+      "SAT STEPS IN",
+      "PARTIAL RELIEF"
+     ],
+     "kicker": "So…",
+     "tone": "up",
+     "note": "The tribunal said SEBI must share *select documents*, but gave *no timeline* yet.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "SEBI ALLEGES MANIPULATION"
+       },
+       {
+        "icon": "clipboard",
+        "label": "JANE STREET WANTS DOCUMENTS"
+       },
+       {
+        "icon": "balance_scale",
+        "label": "SAT ORDERS SOME SHARED"
+       }
+      ]
+     },
+     "at": "Aaj SAT ne"
+    },
+    {
+     "head": [
+      "ONLY ABOUT",
+      "DOCUMENTS"
+     ],
+     "kicker": "The twist",
+     "tone": "neutral",
+     "note": "The order is about *access to material.* It does *not decide* the case itself.",
+     "scene": {
+      "type": "clip",
+      "image": "sebi_bhavan",
+      "label": "SEBI BHAVAN",
+      "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "CASE STILL",
+      "OPEN"
+     ],
+     "kicker": "What it means",
+     "tone": "neutral",
+     "note": "Whether the *allegations are right* is still *undecided*; the written order is awaited.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "balance_scale",
+        "label": "NOT DECIDED YET"
+       },
+       {
+        "icon": "hourglass_done",
+        "label": "WRITTEN ORDER AWAITED"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Iska matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "SAT orders Sebi to share additional documents with Jane Street",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SAT directs SEBI to share select documents with Jane Street",
+     "link": "https://www.thehindubusinessline.com/markets/sat-directs-sebi-to-share-select-documents-with-jane-street/article71794757.ece"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Ek line mein: SAT ne SEBI ko Jane Street ke kuch documents dene ko kaha, aur case abhi khula hai. Yeh sirf information ke liye hai, investment advice nahi. Jane Street case mein SAT ka order aapko kaisa laga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "एक line में: SAT ने SEBI को Jane Street के कुछ documents देने को कहा, और case अभी खुला है. यह सिर्फ़ information के लिए है, investment advice नहीं। Jane Street case में SAT का order आपको कैसा लगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "classical_building",
+        "text": "SEBI alleges Bank Nifty manipulation"
+       },
+       {
+        "icon": "clipboard",
+        "text": "Jane Street seeks SEBI documents"
+       },
+       {
+        "icon": "balance_scale",
+        "text": "SAT orders select papers shared"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "What did you think of the SAT order in the Jane Street case? Tell us below 👇"
+}
