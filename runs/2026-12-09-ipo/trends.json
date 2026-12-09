@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "कर्मचारी भविष्य निधि संगठन",
+  "ईरान",
+  "ರಾಶಿ",
+  "ethereum price binance",
+  "cbi",
+  "devendra fadnavis",
+  "ప్రేమ",
+  "ഗീതി സംഗീത",
+  "ઈરાન",
+  "அரிசி"
+ ],
+ "top_news": [
+  "'US should pay lowest interest rate in the world': Trump's direct appeal to Fed ahead of expected rate hike",
+  "Gold Rate Today December 8: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+  "PhonePe turns profitable for the first time, posts Rs 201 crore net profit in H1 FY27, revenue grows 25%",
+  "Sensex today | Stock Market Live: Sensex trades higher, up over 70 pts, Nifty holds at 25,900",
+  "Stock market outlook today, 9 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+  "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "Aaiye na hamra Bihar me: Minister woos Nikhil Kamath as he junks Goa dream; Andhra, TN join in",
+  "AI Agents Are Talking In A Language Humans Can't Understand, Says Microsoft President",
+  "India has given SpiceJet time to reorganise operations, minister says",
+  "Rupee closes at one-week high on foreign inflows, exporter hedging"
+ ],
+ "tags": [
+  "bse nse listing",
+  "monomark engineering listing",
+  "ipo news",
+  "ipo listing today",
+  "ipo subscription",
+  "monomark engineering ipo",
+  "swara baby products ipo",
+  "finance shorts",
+  "monomark share price",
+  "indian stock market",
+  "share market news",
+  "swara baby listing",
+  "stickbiz brief"
+ ],
+ "why": {
+  "bse nse listing": "lead story tag, hype 2.7",
+  "monomark engineering listing": "lead story tag, hype 2.0",
+  "ipo news": "story tag, hype 133.0",
+  "ipo listing today": "story tag, hype 67.5",
+  "ipo subscription": "story tag, hype 66.5",
+  "monomark engineering ipo": "story tag, hype 45.7",
+  "swara baby products ipo": "story tag, hype 34.5",
+  "finance shorts": "story tag, hype 17.0",
+  "monomark share price": "story tag, hype 6.7",
+  "indian stock market": "story tag, hype 5.5",
+  "share market news": "story tag, hype 4.5",
+  "swara baby listing": "story tag, hype 2.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#BseNseListing",
+  "#IpoNews",
+  "#IpoListingToday",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

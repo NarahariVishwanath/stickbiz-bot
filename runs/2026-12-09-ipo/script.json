@@ -1,0 +1,310 @@
+{
+ "title": "Monomark Engineering IPO Listing: 24% Premium on BSE 📈 | StickBiz Brief | 09 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "09 DEC 2026 · 12:30 PM",
+ "ticker": [
+  "Monomark Engineering lists at 24% premium on BSE",
+  "Swara Baby Products lists flat after IPO size cut"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+  "by": "Seneca",
+  "hi": "हमारे पास समय कम नहीं है, हम बस उसका बहुत सारा हिस्सा बर्बाद कर देते हैं।",
+  "by_hi": "सेनेका"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Monomark lists at a premium",
+   "broll": "hook",
+   "cap": "Is IPO ko 139.82 times bids mile! Listing par kya hua?",
+   "tts": "इस IPO को one hundred thirty-nine point eight two times bids मिले! Listing पर क्या हुआ?",
+   "beats": [
+    {
+     "head": [
+      "139.82X BIDS",
+      "LISTING PREMIUM?"
+     ],
+     "kicker": "Today's listing",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "139.82X",
+      "icon": "chart_increasing",
+      "tone": "up",
+      "label": "MONOMARK ENGINEERING IPO",
+      "tape": "LISTING DAY · MONOMARK"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "monomark",
+   "tag": "MONOMARK LISTING",
+   "headline": "Monomark lists at a premium",
+   "broll": "stocks",
+   "cap": "Monomark Engineering BSE par ₹80.60 par list hua, ₹65 ke issue price se 24% premium. NSE par yeh ₹77 par khula. Kamaal ki baat yeh hai ki IPO 139.82 times subscribe hua tha.",
+   "tts": "Monomark Engineering BSE पर eighty point six zero rupees पर list हुआ, पैंसठ रुपये के issue price से चौबीस percent premium. NSE पर यह सतहत्तर रुपये पर खुला. कमाल की बात यह है कि IPO one hundred thirty-nine point eight two times subscribe हुआ था.",
+   "beats": [
+    {
+     "head": [
+      "BSE DEBUT",
+      "24% PREMIUM"
+     ],
+     "kicker": "Listing day",
+     "tone": "up",
+     "note": "Shares listed at *₹80.60* on BSE against the *₹65 issue price*, a 24% premium.",
+     "scene": {
+      "type": "compare",
+      "icon": "bank",
+      "left": {
+       "label": "ISSUE PRICE",
+       "value": "₹65",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "BSE LISTING",
+       "value": "₹80.60",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "NSE OPENS",
+      "AT ₹77"
+     ],
+     "kicker": "Second exchange",
+     "tone": "up",
+     "note": "On NSE the stock opened at *₹77*, an *18.46% premium* over the issue price.",
+     "scene": {
+      "type": "bignum",
+      "icon": "bar_chart",
+      "value": "18.46%",
+      "tone": "up",
+      "label": "NSE PREMIUM"
+     },
+     "at": "NSE par yeh"
+    },
+    {
+     "head": [
+      "139.82 TIMES",
+      "SUBSCRIBED"
+     ],
+     "kicker": "Before listing",
+     "tone": "neutral",
+     "note": "The ₹175.50 crore IPO drew *139.82 times* bids, with *non-institutional investors* leading the demand.",
+     "scene": {
+      "type": "bignum",
+      "icon": "check_mark_button",
+      "value": "139.82X",
+      "tone": "up",
+      "label": "OVERALL SUBSCRIPTION"
+     },
+     "at": "Kamaal ki baat"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBCTV18",
+     "title": "Monomark Engineering makes strong debut, lists at up to 24% premium",
+     "link": "https://www.cnbctv18.com/market/monomark-engineering-share-price-ipo-listing-makes-strong-debut-premium-nse-bse-20051173.htm"
+    },
+    {
+     "publisher": "Zee Business",
+     "title": "Monomark Engineering makes strong debut, lists at 24% premium on BSE and 18% on NSE",
+     "link": "https://www.zeebiz.com/market-news/news-monomark-engineering-makes-strong-debut-lists-at-24-premium-on-bse-and-18-on-nse-406700"
+    },
+    {
+     "publisher": "BW Businessworld",
+     "title": "Monomark Engineering Shares List At Upto 24% Premium After IPO Gets 140 Times Subscription",
+     "link": "https://www.businessworld.in/article/monomark-engineering-shares-list-at-upto-24-premium-after-ipo-gets-140-times-subscription-637376"
+    },
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Monomark Engineering shares make strong debut, trade 30% higher on BSE",
+     "link": "https://www.thehindubusinessline.com/markets/monomark-engineering-shares-make-strong-debut-trade-30-higher-on-bse/article71794220.ece"
+    }
+   ]
+  },
+  {
+   "id": "swara",
+   "tag": "SWARA BABY LISTING",
+   "headline": "Swara Baby lists flat",
+   "broll": "stocks",
+   "cap": "Swara Baby Products ka debut feeka raha. Share NSE par ₹112.10 aur BSE par ₹111 par list hua. Wajah yeh ki IPO sirf 66% subscribe hua.",
+   "tts": "Swara Baby Products का debut फीका रहा. Share NSE पर one hundred twelve point one zero rupees और BSE पर एक सौ ग्यारह रुपये पर list हुआ. वजह यह कि IPO सिर्फ़ छियासठ percent subscribe हुआ.",
+   "beats": [
+    {
+     "head": [
+      "MUTED",
+      "DEBUT"
+     ],
+     "kicker": "Listing day",
+     "tone": "neutral",
+     "note": "The stock listed *almost flat* against the *₹111 issue price*.",
+     "scene": {
+      "type": "compare",
+      "icon": "bank",
+      "left": {
+       "label": "NSE LISTING",
+       "value": "₹112.10",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "BSE LISTING",
+       "value": "₹111",
+       "tone": "neutral"
+      }
+     }
+    },
+    {
+     "head": [
+      "ISSUE PRICE",
+      "₹111"
+     ],
+     "kicker": "Near par",
+     "tone": "neutral",
+     "note": "NSE listing was about *1% above* the issue price; BSE was *at par*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "coin",
+      "value": "₹111",
+      "tone": "neutral",
+      "label": "ISSUE PRICE"
+     },
+     "at": "Share NSE par"
+    },
+    {
+     "head": [
+      "ONLY 66%",
+      "SUBSCRIBED"
+     ],
+     "kicker": "Weak demand",
+     "tone": "down",
+     "note": "Weak demand made the company *cut the IPO size* from *₹800 crore* to *₹631.69 crore.*",
+     "scene": {
+      "type": "compare",
+      "icon": "receipt",
+      "left": {
+       "label": "PLANNED",
+       "value": "₹800 CR",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "REVISED",
+       "value": "₹631.69 CR",
+       "tone": "down"
+      }
+     },
+     "at": "Wajah yeh ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Economic Times",
+     "title": "Swara Baby Products listing today: Shares to debut post IPO size cut amid weak demand",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/swara-baby-products-listing-today-shares-to-debut-post-ipo-size-cut-amid-weak-demand-what-brokerages-said-about-the-offer/articleshow/136578498.cms"
+    },
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "FirstCry parent Brainbees' arm Swara Baby Products lists largely flat on NSE, BSE",
+     "link": "https://www.thehindubusinessline.com/markets/firstcry-parent-brainbees-arm-swara-baby-products-lists-largely-flat-on-nse-bse/article71794175.ece"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "Swara Baby Products makes muted stock market debut after IPO gets 70% subscription",
+     "link": "https://www.cnbctv18.com/market/swara-baby-products-ipo-listing-share-price-makes-muted-stock-market-debut-issue-subscription-20051144.htm"
+    },
+    {
+     "publisher": "Zee Business",
+     "title": "Swara Baby Products shares debut flat after 0.66 times subscription",
+     "link": "https://www.zeebiz.com/markets/stocks/news-swara-baby-products-shares-debut-flat-after-066-times-subscription-what-anil-singhvi-says-406698"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. हमारे पास समय कम नहीं है, हम बस उसका बहुत सारा हिस्सा बर्बाद कर देते हैं। सेनेका.",
+   "tts": "आज का Thought of the Day. हमारे पास समय कम नहीं है, हम बस उसका बहुत सारा हिस्सा बर्बाद कर देते हैं। सेनेका.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Monomark 24% premium par list hua. Swara Baby flat list hua. Yeh sirf information ke liye hai, investment advice nahi. Kya aapne Monomark IPO mein apply kiya tha? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Monomark चौबीस percent premium पर list हुआ. Swara Baby flat list हुआ. यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आपने Monomark IPO में apply किया था? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_increasing",
+        "text": "Monomark lists at 24% premium on BSE"
+       },
+       {
+        "icon": "bar_chart",
+        "text": "Swara Baby lists flat near ₹111"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "ipo",
+ "ask_en": "Did you apply for the Monomark Engineering IPO? Tell us in the comments 👇"
+}
