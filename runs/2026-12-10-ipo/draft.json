@@ -1,0 +1,83 @@
+{
+  "hook": {
+    "cap": "Encube Ethicals ₹657 se seedha ₹950 par list! Premium 44.6% ka!",
+    "voice": "Encube Ethicals ₹657 से सीधा ₹950 पर list! Premium 44.6% का!",
+    "head": ["₹657 SE ₹950", "KAISE?"],
+    "kicker": "Listing day shocker",
+    "scene": {"type": "hook", "value": "+44.6%", "icon": "chart_increasing", "tone": "up",
+              "label": "ENCUBE ETHICALS LISTING", "tape": "BIG STORY · ENCUBE LISTING"}
+  },
+  "stories": [
+    {
+      "id": "encube",
+      "planned": "ipo:encube-ethicals:listing",
+      "tag": "ENCUBE ETHICALS",
+      "headline": "Encube lists at 44.6% premium",
+      "cap": "Encube Ethicals ₹950 par list hua, yaani IPO price ₹657 se 44.6% upar. Lekin kamaal ki baat to yeh hai ki IPO 81.84 times subscribe hua tha.",
+      "voice": "Encube Ethicals ₹950 पर list हुआ, यानी IPO price ₹657 से 44.6% ऊपर। लेकिन कमाल की बात तो यह है कि IPO 81.84 times subscribe हुआ था।",
+      "beats": [
+        {"at": null, "head": ["LISTED AT", "₹950 ON BSE"], "kicker": "Listing day", "tone": "up",
+         "note": "The issue price was ₹657; on the NSE the shares opened at *₹945*, a *43.84% premium.*",
+         "scene": {"type": "compare", "icon": "chart_increasing",
+                   "left": {"label": "IPO PRICE", "value": "₹657", "tone": "neutral"},
+                   "right": {"label": "BSE LISTING", "value": "₹950", "tone": "up"}}},
+        {"at": "Lekin kamaal ki", "head": ["81.84 TIMES", "SUBSCRIBED"], "kicker": "Before the listing", "tone": "up",
+         "note": "Demand was *very strong* in the issue that closed on 7 December, led by *big institutions.*",
+         "scene": {"type": "bignum", "icon": "bar_chart", "value": "81.84X", "tone": "up", "label": "IPO SUBSCRIPTION"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Encube Ethicals shares make stellar debut, list 45% above IPO price", "link": "https://www.business-standard.com/markets/news/encube-ethicals-shares-make-stellar-debut-list-45-above-ipo-price-126121000205_1.html"},
+        {"publisher": "CNBCTV18", "title": "Encube Ethicals shares make blockbuster debut, list at up to 44% premium", "link": "https://www.cnbctv18.com/market/encube-ethicals-ipo-listing-share-price-makes-blockbuster-debut-premium-nse-bse-20051919.htm"},
+        {"publisher": "Mint", "title": "Encube Ethicals share price gains 48% over IPO price", "link": "https://www.livemint.com/market/stock-market-news/encube-ethicals-share-price-gains-48-over-ipo-price-buy-hold-or-book-profits-after-blockbuster-listing-11796881604063.html"}
+      ],
+      "summary": {"emoji": "📈", "line": "Encube Ethicals listed at ₹950 on BSE, 44.6% above the ₹657 issue price, after the IPO was subscribed 81.84 times."}
+    },
+    {
+      "id": "fno",
+      "planned": "fno:2026-12-10",
+      "tag": "NSE F&O LIST",
+      "headline": "7 new stocks join F&O",
+      "cap": "NSE ne 7 stocks ko F&O mein jod diya, jinmein Groww aur Lenskart hain. Inmein trading 30 December se shuru hogi.",
+      "voice": "NSE ने 7 stocks को F&O में जोड़ दिया, जिनमें Groww और Lenskart हैं। इनमें trading 30 December से शुरू होगी।",
+      "beats": [
+        {"at": null, "head": ["7 STOCKS", "JOIN F&O"], "kicker": "NSE circular", "tone": "neutral",
+         "note": "F&O means *futures and options*: contracts to trade a stock at a *price fixed* for a future date.",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "NSE"}, {"icon": "clipboard", "label": "7 NEW STOCKS"}], "arrows": true}},
+        {"at": "Inmein trading", "head": ["TRADING FROM", "30 DECEMBER"], "kicker": "Start date", "tone": "up",
+         "note": "Lot sizes and strikes will be announced on *29 December*, a day *before trading begins.*",
+         "scene": {"type": "bignum", "icon": "calendar", "value": "30 DEC", "tone": "up", "label": "F&O TRADING STARTS"}}
+      ],
+      "sources": [
+        {"publisher": "The Economic Times", "title": "NSE adds Groww, Lenskart and five others to F&O segment", "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-adds-groww-lenskart-and-five-others-to-fo-segment/articleshow/136608886.cms"},
+        {"publisher": "CNBCTV18", "title": "NSE to add seven stocks to F&O segment from December 30", "link": "https://www.cnbctv18.com/market/nse-to-add-seven-stocks-to-f-cupid-groww-lenskart-in-list-20051624.htm"},
+        {"publisher": "Zee Business", "title": "Lenskart, Groww, 5 other stocks to enter F&O soon! See list", "link": "https://www.zeebiz.com/markets/stocks/news-lenskart-groww-5-other-stocks-to-enter-fo-soon-see-list-406759"}
+      ],
+      "summary": {"emoji": "📋", "line": "NSE will start F&O contracts on 7 more stocks, including Groww and Lenskart, from 30 December."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Encube 44.6% premium par list hua. 7 stocks F&O mein aaye.",
+    "voice": "Quick recap. Encube 44.6% premium पर list हुआ. 7 stocks F&O में आए.",
+    "items": [
+      {"icon": "chart_increasing", "text": "Encube lists at ₹950, 44.6% premium"},
+      {"icon": "clipboard", "text": "7 stocks join F&O from 30 December"}
+    ]
+  },
+  "ask": {
+    "cap": "Kya aapne Encube IPO mein apply kiya tha? Comment mein batao!",
+    "voice": "क्या आपने Encube IPO में apply किया था? Comment में बताओ!"
+  },
+  "ticker": [
+    "Encube Ethicals lists at ₹950 on BSE, 44.6% above issue price",
+    "NSE adds 7 stocks incl. Groww, Lenskart to F&O from 30 Dec"
+  ],
+  "titles": [
+    "Encube Ethicals IPO Listing Today: 44.6% Premium 📈",
+    "Encube Ethicals Share Listing: ₹950 on BSE vs ₹657 IPO 🚀",
+    "Encube Ethicals Listing Day: 81.84x Subscribed IPO Debuts ✅"
+  ],
+  "thumbnail_texts": ["ENCUBE +44.6%", "LISTED AT ₹950", "BLOCKBUSTER DEBUT"],
+  "pinned_comment": "Did you apply for the Encube Ethicals IPO? Tell us in the comments! 💬",
+  "tags": "encube ethicals ipo,encube ethicals listing,encube ethicals share price,ipo listing today,ipo review shorts,finance shorts,nse f&o list,groww f&o,lenskart f&o,ipo news,stock market news,share market india,stickbiz brief",
+  "description_intro": "📈 Encube Ethicals lists at a 44.6% premium, plus 7 new stocks join NSE's F&O list! 🇮🇳"
+}

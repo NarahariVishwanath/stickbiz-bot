@@ -1,0 +1,259 @@
+{
+ "title": "Encube Ethicals IPO Listing Today: 44.6% Premium 📈 | StickBiz Brief | 10 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "10 DEC 2026 · 12:30 PM",
+ "ticker": [
+  "Encube Ethicals lists at ₹950 on BSE, 44.6% above issue price",
+  "NSE adds 7 stocks incl. Groww, Lenskart to F&O from 30 Dec"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "He who has a why to live can bear almost any how.",
+  "by": "Friedrich Nietzsche",
+  "hi": "जिसके पास जीने की वजह है, वह लगभग हर मुश्किल सह सकता है।",
+  "by_hi": "फ्रेडरिक नीत्शे"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Encube lists at 44.6% premium",
+   "broll": "hook",
+   "cap": "Encube Ethicals ₹657 se seedha ₹950 par list! Premium 44.6% ka!",
+   "tts": "Encube Ethicals छह सौ सत्तावन रुपये से सीधा नौ सौ पचास रुपये पर list! Premium forty-four point six percent का!",
+   "beats": [
+    {
+     "head": [
+      "₹657 SE ₹950",
+      "KAISE?"
+     ],
+     "kicker": "Listing day shocker",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "+44.6%",
+      "icon": "chart_increasing",
+      "tone": "up",
+      "label": "ENCUBE ETHICALS LISTING",
+      "tape": "BIG STORY · ENCUBE LISTING"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "encube",
+   "tag": "ENCUBE ETHICALS",
+   "headline": "Encube lists at 44.6% premium",
+   "broll": "stocks",
+   "cap": "Encube Ethicals ₹950 par list hua, yaani IPO price ₹657 se 44.6% upar. Lekin kamaal ki baat to yeh hai ki IPO 81.84 times subscribe hua tha.",
+   "tts": "Encube Ethicals नौ सौ पचास रुपये पर list हुआ, यानी IPO price छह सौ सत्तावन रुपये से forty-four point six percent ऊपर। लेकिन कमाल की बात तो यह है कि IPO eighty-one point eight four times subscribe हुआ था।",
+   "beats": [
+    {
+     "head": [
+      "LISTED AT",
+      "₹950 ON BSE"
+     ],
+     "kicker": "Listing day",
+     "tone": "up",
+     "note": "The issue price was ₹657; on the NSE the shares opened at *₹945*, a *43.84% premium.*",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_increasing",
+      "left": {
+       "label": "IPO PRICE",
+       "value": "₹657",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "BSE LISTING",
+       "value": "₹950",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "81.84 TIMES",
+      "SUBSCRIBED"
+     ],
+     "kicker": "Before the listing",
+     "tone": "up",
+     "note": "Demand was *very strong* in the issue that closed on 7 December, led by *big institutions.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "bar_chart",
+      "value": "81.84X",
+      "tone": "up",
+      "label": "IPO SUBSCRIPTION"
+     },
+     "at": "Lekin kamaal ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Encube Ethicals shares make stellar debut, list 45% above IPO price",
+     "link": "https://www.business-standard.com/markets/news/encube-ethicals-shares-make-stellar-debut-list-45-above-ipo-price-126121000205_1.html"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "Encube Ethicals shares make blockbuster debut, list at up to 44% premium",
+     "link": "https://www.cnbctv18.com/market/encube-ethicals-ipo-listing-share-price-makes-blockbuster-debut-premium-nse-bse-20051919.htm"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Encube Ethicals share price gains 48% over IPO price",
+     "link": "https://www.livemint.com/market/stock-market-news/encube-ethicals-share-price-gains-48-over-ipo-price-buy-hold-or-book-profits-after-blockbuster-listing-11796881604063.html"
+    }
+   ]
+  },
+  {
+   "id": "fno",
+   "tag": "NSE F&O LIST",
+   "headline": "7 new stocks join F&O",
+   "broll": "stocks",
+   "cap": "NSE ne 7 stocks ko F&O mein jod diya, jinmein Groww aur Lenskart hain. Inmein trading 30 December se shuru hogi.",
+   "tts": "NSE ने सात stocks को F&O में जोड़ दिया, जिनमें Groww और Lenskart हैं। इनमें trading तीस December से शुरू होगी।",
+   "beats": [
+    {
+     "head": [
+      "7 STOCKS",
+      "JOIN F&O"
+     ],
+     "kicker": "NSE circular",
+     "tone": "neutral",
+     "note": "F&O means *futures and options*: contracts to trade a stock at a *price fixed* for a future date.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "NSE"
+       },
+       {
+        "icon": "clipboard",
+        "label": "7 NEW STOCKS"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "TRADING FROM",
+      "30 DECEMBER"
+     ],
+     "kicker": "Start date",
+     "tone": "up",
+     "note": "Lot sizes and strikes will be announced on *29 December*, a day *before trading begins.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "30 DEC",
+      "tone": "up",
+      "label": "F&O TRADING STARTS"
+     },
+     "at": "Inmein trading"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Economic Times",
+     "title": "NSE adds Groww, Lenskart and five others to F&O segment",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-adds-groww-lenskart-and-five-others-to-fo-segment/articleshow/136608886.cms"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "NSE to add seven stocks to F&O segment from December 30",
+     "link": "https://www.cnbctv18.com/market/nse-to-add-seven-stocks-to-f-cupid-groww-lenskart-in-list-20051624.htm"
+    },
+    {
+     "publisher": "Zee Business",
+     "title": "Lenskart, Groww, 5 other stocks to enter F&O soon! See list",
+     "link": "https://www.zeebiz.com/markets/stocks/news-lenskart-groww-5-other-stocks-to-enter-fo-soon-see-list-406759"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. जिसके पास जीने की वजह है, वह लगभग हर मुश्किल सह सकता है। फ्रेडरिक नीत्शे.",
+   "tts": "आज का Thought of the Day. जिसके पास जीने की वजह है, वह लगभग हर मुश्किल सह सकता है। फ्रेडरिक नीत्शे.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Encube 44.6% premium par list hua. 7 stocks F&O mein aaye. Yeh sirf information ke liye hai, investment advice nahi. Kya aapne Encube IPO mein apply kiya tha? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Encube forty-four point six percent premium पर list हुआ. सात stocks F&O में आए. यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आपने Encube IPO में apply किया था? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_increasing",
+        "text": "Encube lists at ₹950, 44.6% premium"
+       },
+       {
+        "icon": "clipboard",
+        "text": "7 stocks join F&O from 30 December"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "ipo",
+ "ask_en": "Did you apply for the Encube Ethicals IPO? Tell us in the comments! 💬"
+}
