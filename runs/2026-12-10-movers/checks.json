@@ -1,0 +1,10 @@
+{
+ "blocking": [
+  "Movers Short: story 1 needs the gainers/losers board (a beat with scene type 'movers').",
+  "[it] number “1%” is in 1 publisher(s) (Goodreturns) — needs 2+, or remove it.",
+  "Too long: about 72 s (1034 spoken characters). Aim for ~45 s - 2 stories, 2-3 short sentences each (all story voice texts together 280-420 characters)."
+ ],
+ "warnings": [
+  "[fed] name “Sensex-Nifty” found in 0 publisher(s) — check spelling."
+ ]
+}

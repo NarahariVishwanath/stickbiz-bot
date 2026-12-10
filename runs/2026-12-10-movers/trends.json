@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "australia national cricket team vs new zealand national cricket team",
+  "sensex index",
+  "बीबीसी",
+  "మాల్దీవులు",
+  "आज का राशिफल",
+  "मोहम्मद शमी",
+  "gurnoor brar ipl",
+  "kelsey grammer",
+  "তাপস রায়",
+  "fabrizio romano"
+ ],
+ "top_news": [
+  "SpiceJet stock suspended from trading on BSE; co appeals order before SAT",
+  "Today’s Gold Rate in India December 10: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+  "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
+  "US stocks and yields fall; Fed hikes, signals more rate increases",
+  "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
+  "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+  "Stock Market Today Live, December 10: Sensex down 500 pts, Nifty near 25,750; Reliance down 3%",
+  "Banks, financial institutions must get quantum-ready by 2029: RBI panel",
+  "Strong Surface Pro competitor with a matte OLED screen: HP ElitePad G2i 13 preview",
+  "Swiggy Instamart To Cut 340 Jobs, Exit 10 Cities: What We Know"
+ ],
+ "tags": [
+  "fed rate hike",
+  "sensex today",
+  "market close",
+  "nifty today",
+  "nifty it",
+  "stock market today",
+  "indian stock market",
+  "share market news",
+  "top gainers losers",
+  "hcl tech",
+  "maruti suzuki",
+  "dalal street",
+  "sensex index",
+  "stickbiz brief"
+ ],
+ "why": {
+  "fed rate hike": "lead story tag, hype 7.0",
+  "sensex today": "lead story tag, hype 5.0",
+  "market close": "lead story tag, hype 4.0",
+  "nifty today": "lead story tag, hype 3.0",
+  "nifty it": "lead story tag, hype 3.0",
+  "stock market today": "story tag, hype 7.5",
+  "indian stock market": "story tag, hype 7.5",
+  "share market news": "story tag, hype 5.0",
+  "top gainers losers": "story tag, hype 0.7",
+  "hcl tech": "story tag, hype 0.5",
+  "maruti suzuki": "story tag, hype 0.5",
+  "dalal street": "story tag, hype 0.0",
+  "sensex index": "Google Trends India (10,000+ searches)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#FedRateHike",
+  "#SensexToday",
+  "#MarketClose",
+  "#TopGainers",
+  "#TopLosers",
+  "#Nifty50",
+  "#StockMarket",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

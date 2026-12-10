@@ -1,0 +1,102 @@
+{
+  "hook": {
+    "cap": "Fed ne 25 bps badhaye, Sensex-Nifty gir gaye! 2027 ka signal kya hai?",
+    "voice": "Fed ने 25 bps बढ़ाए, Sensex-Nifty गिर गए! 2027 का signal क्या है?",
+    "head": ["FED HIKES 25 BPS", "MARKET FALLS"],
+    "kicker": "Today's big move",
+    "scene": {"type": "hook", "value": "25 BPS", "icon": "down_arrow", "tone": "down", "label": "FED HIKE × DALAL STREET", "tape": "BIG STORY · FED HIKE"}
+  },
+  "stories": [
+    {
+      "id": "fed",
+      "tag": "FED HIKE × MARKET",
+      "headline": "Fed hike hits Sensex, Nifty",
+      "cap": "Fed ne rate 25 bps badha diya, aur Sensex-Nifty dono neeche aaye. Lekin asli jhatka 2027 ke signal ka hai. Fed ke dot plot mein agle saal aur rate hikes ke sanket hain. Iska matlab investors ab cautious hain.",
+      "voice": "Fed ने rate 25 bps बढ़ा दिया, और Sensex-Nifty दोनों नीचे आए. लेकिन असली झटका 2027 के signal का है. Fed के dot plot में अगले साल और rate hikes के संकेत हैं. इसका मतलब investors अब cautious हैं.",
+      "beats": [
+        {"at": null, "head": ["FED HIKES", "25 BPS"], "kicker": "US rate decision", "tone": "down",
+         "note": "The US Fed raised rates by *25 basis points*, and *Sensex and Nifty both fell* on Thursday.",
+         "scene": {"type": "clip", "image": "fed_eccles", "label": "US FEDERAL RESERVE"}},
+        {"at": "Lekin asli jhatka", "head": ["THE REAL", "SHOCK?"], "kicker": "Why it matters", "tone": "down",
+         "note": "The hike was expected; the *2027 outlook* in the Fed's dot plot *signals more hikes.*",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "FED"}, {"icon": "chart_increasing", "label": "MORE HIKES IN 2027"}], "arrows": true}},
+        {"at": "Iska matlab investors", "head": ["INVESTORS", "TURN CAUTIOUS"], "kicker": "What it means", "tone": "down",
+         "note": "Higher US rates can affect *global liquidity* and *foreign investor flows*, so markets stay careful.",
+         "scene": {"type": "clip", "image": "bse", "label": "DALAL STREET"}}
+      ],
+      "sources": [
+        {"publisher": "Goodreturns", "title": "Sensex, Nifty Fall After Fed's 25 Bps Rate Hike: What 2027 Dot Plot Signals For Indian Markets? Explained", "link": "https://www.goodreturns.in/news/sensex-nifty-fall-after-fed-s-25-bps-rate-hike-2027-dot-plot-impact-indian-market-explained-1552829.html"},
+        {"publisher": "Mint", "title": "Stocks to buy: Kotak Neo picks JSW Steel, Indian Hotels and Maruti Suzuki as US Fed hikes rates", "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-kotak-neo-picks-jsw-steel-indian-hotels-and-maruti-suzuki-as-us-fed-hikes-rates-check-target-stop-loss-11796888893425.html"},
+        {"publisher": "Zee Business", "title": "Sensex falls 400 points, Nifty below 25,800: What is weighing on Dalal Street?", "link": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-nifty-recover-from-days-highs-but-remain-in-red-it-metal-stocks-drag-406811"}
+      ],
+      "summary": {"emoji": "🏦", "line": "The Fed raised rates by 25 bps and signalled more hikes in 2027, pulling Sensex and Nifty lower."}
+    },
+    {
+      "id": "it",
+      "tag": "IT STOCKS UNDER PRESSURE",
+      "headline": "IT stocks lead the fall",
+      "cap": "Nifty IT index 1% se zyada gira, aur HCL Tech lagbhag 2% neeche gaya. Reliance Industries bhi kamzor raha. Kyunki Fed ke hike ke baad US rates ki chinta badhi hai.",
+      "voice": "Nifty IT index 1% से ज़्यादा गिरा, और HCL Tech लगभग 2% नीचे गया. Reliance Industries भी कमज़ोर रहा. क्योंकि Fed के hike के बाद US rates की चिंता बढ़ी है.",
+      "beats": [
+        {"at": null, "head": ["IT INDEX", "FALLS 1%+"], "kicker": "Sector hit", "tone": "down",
+         "note": "*Nifty IT* was the weakest sectoral index, and *HCL Tech fell about 2%.*",
+         "scene": {"type": "bignum", "icon": "laptop", "value": "-2%", "tone": "down", "label": "HCL TECH"}},
+        {"at": "Reliance Industries bhi", "head": ["RELIANCE", "ALSO WEAK"], "kicker": "Heavyweight drag", "tone": "down",
+         "note": "*Reliance Industries* traded lower too, adding to the pressure on the *Sensex.*",
+         "scene": {"type": "icons", "items": [{"icon": "oil_drum", "label": "RELIANCE"}, {"icon": "down_arrow", "label": "LOWER"}], "arrows": true}},
+        {"at": "Kyunki Fed ke", "head": ["US RATE", "WORRY"], "kicker": "The reason", "tone": "down",
+         "note": "Concerns about *higher US interest rates* and *foreign portfolio flows* kept investors cautious.",
+         "scene": {"type": "flow", "from": {"icon": "dollar_banknote", "label": "US RATES UP"}, "to": {"icon": "laptop", "label": "IT STOCKS"}, "chip": "FED HIKE"}}
+      ],
+      "sources": [
+        {"publisher": "Zee Business", "title": "Sensex falls 400 points, Nifty below 25,800: What is weighing on Dalal Street?", "link": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-nifty-recover-from-days-highs-but-remain-in-red-it-metal-stocks-drag-406811"},
+        {"publisher": "Goodreturns", "title": "Sensex, Nifty Fall After Fed's 25 Bps Rate Hike: What 2027 Dot Plot Signals For Indian Markets? Explained", "link": "https://www.goodreturns.in/news/sensex-nifty-fall-after-fed-s-25-bps-rate-hike-2027-dot-plot-impact-indian-market-explained-1552829.html"},
+        {"publisher": "Mint", "title": "Stocks to buy: Kotak Neo picks JSW Steel, Indian Hotels and Maruti Suzuki as US Fed hikes rates", "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-kotak-neo-picks-jsw-steel-indian-hotels-and-maruti-suzuki-as-us-fed-hikes-rates-check-target-stop-loss-11796888893425.html"}
+      ],
+      "summary": {"emoji": "💻", "line": "Nifty IT fell over 1% and HCL Tech slipped about 2% as US rate worries weighed on tech."}
+    },
+    {
+      "id": "maruti",
+      "tag": "MARUTI SUZUKI",
+      "headline": "Maruti rises on brokerage note",
+      "cap": "Dusri taraf Maruti Suzuki mein tezi dikhi. Motilal Oswal ne Buy rating dobara di. Brokerage ke mutabik GST ke baad Maruti ka market share wapas badh raha hai.",
+      "voice": "दूसरी तरफ़ Maruti Suzuki में तेज़ी दिखी. Motilal Oswal ने Buy rating दोबारा दी. Brokerage के मुताबिक़ GST के बाद Maruti का market share वापस बढ़ रहा है.",
+      "beats": [
+        {"at": null, "head": ["MARUTI", "GAINS"], "kicker": "Gainer today", "tone": "up",
+         "note": "*Maruti Suzuki* was among the Nifty 50 gainers on a day when most of the market fell.",
+         "scene": {"type": "clip", "image": "maruti", "label": "MARUTI SUZUKI"}},
+        {"at": "Motilal Oswal ne", "head": ["BROKERAGE", "NOTE"], "kicker": "The reason", "tone": "up",
+         "note": "*Motilal Oswal* reiterated its *Buy rating* in a report dated 9 December.",
+         "scene": {"type": "icons", "items": [{"icon": "clipboard", "label": "MOTILAL OSWAL"}, {"icon": "automobile", "label": "MARUTI"}], "arrows": true}},
+        {"at": "Brokerage ke mutabik", "head": ["SHARE", "RECOVERING"], "kicker": "Why it matters", "tone": "up",
+         "note": "The brokerage says Maruti is *regaining market share* after *GST rationalisation* improved affordability.",
+         "scene": {"type": "icons", "items": [{"icon": "receipt", "label": "GST CUT"}, {"icon": "automobile", "label": "MORE CAR DEMAND"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "CNBCTV18", "title": "Motilal Oswal sees 20% upside in this automaker on market share gains, margin recovery", "link": "https://www.cnbctv18.com/market/maruti-suzuki-india-share-price-motilal-oswal-20-percent-upside-buy-sell-triggers-new-launches-cagr-20051996.htm"},
+        {"publisher": "Moneycontrol", "title": "Buy Maruti Suzuki; target of Rs 16,200: Motilal Oswal", "link": "https://www.moneycontrol.com/news/business/stocks/buy-maruti-suzuki-target-of-rs-16-200-motilal-oswal-14100720.html"},
+        {"publisher": "Zee Business", "title": "Sensex falls 400 points, Nifty below 25,800: What is weighing on Dalal Street?", "link": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-nifty-recover-from-days-highs-but-remain-in-red-it-metal-stocks-drag-406811"}
+      ],
+      "summary": {"emoji": "🚗", "line": "Maruti Suzuki gained as Motilal Oswal reiterated its Buy rating, citing a market share recovery after GST changes."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Fed ke 25 bps hike se market neeche. IT stocks mein 1% se zyada giravat. Maruti mein brokerage note se tezi.",
+    "voice": "Quick recap. Fed के 25 bps hike से market नीचे. IT stocks में 1% से ज़्यादा गिरावट. Maruti में brokerage note से तेज़ी.",
+    "items": [
+      {"icon": "down_arrow", "text": "Fed hikes 25 bps, markets fall"},
+      {"icon": "laptop", "text": "Nifty IT down over 1%"},
+      {"icon": "automobile", "text": "Maruti up on brokerage note"}
+    ]
+  },
+  "ask": {
+    "cap": "Aapke portfolio mein IT stocks hain? Fed hike ka asar dikha? Comment mein batao!",
+    "voice": "आपके portfolio में IT stocks हैं? Fed hike का असर दिखा? Comment में बताओ!"
+  },
+  "ticker": ["Fed hikes rates 25 bps; Sensex, Nifty slip", "Nifty IT falls over 1%, HCL Tech down about 2%", "Maruti Suzuki gains after Motilal Oswal note"],
+  "titles": ["Sensex Nifty Fall Today: Fed Hikes 25 bps 📉", "Stock Market Today: Why Sensex, Nifty Fell After Fed 🏦", "Nifty IT Falls After Fed Hike: HCL Tech Down 2% 💻"],
+  "thumbnail_texts": ["FED HIKE 25 BPS", "SENSEX FALLS", "IT STOCKS DROP"],
+  "pinned_comment": "Do you hold IT stocks in your portfolio? Did you feel the Fed hike impact today? 📉 Tell us below!",
+  "tags": "sensex today,nifty today,stock market today,fed rate hike,nifty it,hcl tech,maruti suzuki,top gainers losers,share market news,indian stock market,dalal street,market close,stickbiz brief",
+  "description_intro": "📉 Fed hikes 25 bps and Sensex, Nifty slip — IT stocks lead the fall while Maruti gains! Here's today's market in under a minute."
+}
