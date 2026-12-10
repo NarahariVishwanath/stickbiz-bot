@@ -1,0 +1,70 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "kerala blasters",
+  "state bank of india",
+  "నేరం",
+  "నెట్ఫ్లిక్స్",
+  "data breach",
+  "abha vs al-riyadh",
+  "neha bora",
+  "ಅಮಿತಾಭ್ ಬಚ್ಚನ್",
+  "8th pay commission",
+  "ind vs sa w"
+ ],
+ "top_news": [
+  "SpiceJet stock suspended from trading on BSE; co appeals order before SAT",
+  "Gold Rate Today December 10: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+  "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+  "Swiggy shares extend rally, gain 11% in two days as quick-commerce arm exits 10 smaller cities",
+  "China dominates global trade, but India crushed it in one big wealth creation race",
+  "Why a Scotch tariff dispute will dominate the UK finance minister's India visit",
+  "Banks, financial institutions must get quantum-ready by 2029: RBI panel",
+  "US stocks and yields fall; Fed hikes, signals more rate increases",
+  "Strong Surface Pro competitor with a matte OLED screen: HP ElitePad G2i 13 preview"
+ ],
+ "tags": [
+  "equity mutual fund",
+  "mutual fund inflows",
+  "november inflows",
+  "mutual fund news",
+  "finance shorts",
+  "profit booking",
+  "amfi data",
+  "mid cap funds",
+  "small cap funds",
+  "large cap funds",
+  "stickbiz brief"
+ ],
+ "why": {
+  "equity mutual fund": "lead story tag, hype 0.3",
+  "mutual fund inflows": "lead story tag, hype 0.0",
+  "november inflows": "lead story tag, hype 0.0",
+  "mutual fund news": "lead story tag, hype 0.0",
+  "finance shorts": "story tag, hype 17.0",
+  "profit booking": "story tag, hype 3.0",
+  "amfi data": "story tag, hype 1.0",
+  "mid cap funds": "story tag, hype 1.0",
+  "small cap funds": "story tag, hype 0.7",
+  "large cap funds": "story tag, hype 0.3",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#EquityMutualFund",
+  "#MutualFundInflows",
+  "#NovemberInflows",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

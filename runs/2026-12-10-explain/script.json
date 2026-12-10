@@ -1,0 +1,247 @@
+{
+ "title": "Why Did Mutual Fund Inflows Crash 79%? Explained 📉 | StickBiz Brief | 10 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "10 DEC 2026 · 7 PM",
+ "ticker": [
+  "Equity mutual fund inflows fall 79% to ₹6,929 crore in November"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Why MF inflows crashed",
+   "broll": "hook",
+   "cap": "Mutual funds mein paisa achanak 79% kam kyun aaya?",
+   "tts": "Mutual funds में पैसा अचानक उन्यासी percent कम क्यों आया?",
+   "beats": [
+    {
+     "head": [
+      "WHY MF INFLOWS",
+      "FELL 79%?"
+     ],
+     "kicker": "Today's money question",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "-79%",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "EQUITY MUTUAL FUND INFLOWS",
+      "tape": "BIG QUESTION · MF INFLOWS"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "mfinflow",
+   "tag": "MUTUAL FUND INFLOWS",
+   "headline": "Why MF inflows crashed",
+   "broll": "stocks",
+   "cap": "November mein equity mutual funds mein sirf ₹6,929 crore aaye, jabki October mein ₹32,994 crore aaye the. Pehli wajah, investors ne profit booking ki, yaani profit cash kar liya. Iska matlab, large-cap funds se ₹3,521 crore bahar nikle. Lekin kamaal ki baat to yeh hai ki mid-cap mein ₹3,801 crore aur small-cap mein ₹5,258 crore aaye. Yeh May 2023 ke baad sabse kam inflow hai, lekin equity mein lagatar 69th mahine paisa aaya.",
+   "tts": "November में equity mutual funds में सिर्फ़ छह हज़ार नौ सौ उनतीस करोड़ रुपये आए, जबकि October में बत्तीस हज़ार नौ सौ चौरानवे करोड़ रुपये आए थे। पहली वजह, investors ने profit booking की, यानी profit cash कर लिया। इसका मतलब, large-cap funds से तीन हज़ार पाँच सौ इक्कीस करोड़ रुपये बाहर निकले। लेकिन कमाल की बात तो यह है कि mid-cap में तीन हज़ार आठ सौ एक करोड़ रुपये और small-cap में पाँच हज़ार दो सौ अट्ठावन करोड़ रुपये आए। यह May दो हज़ार तेईस के बाद सबसे कम inflow है, लेकिन equity में लगातार 69th महीने पैसा आया।",
+   "beats": [
+    {
+     "head": [
+      "INFLOWS",
+      "DOWN 79%"
+     ],
+     "kicker": "The big drop",
+     "tone": "down",
+     "note": "Fresh money into *equity mutual funds* fell *sharply* in just one month.",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "OCTOBER",
+       "value": "₹32,994 CR",
+       "tone": "up"
+      },
+      "right": {
+       "label": "NOVEMBER",
+       "value": "₹6,929 CR",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "INVESTORS",
+      "CASH OUT"
+     ],
+     "kicker": "Reason 1",
+     "tone": "down",
+     "note": "*Profit booking* means selling after a rise to *lock in gains*, and AMFI names it as the reason.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "money_bag",
+        "label": "INVESTORS SELL AFTER RISE"
+       }
+      ]
+     },
+     "at": "Pehli wajah"
+    },
+    {
+     "head": [
+      "LARGE-CAPS",
+      "SEE EXITS"
+     ],
+     "kicker": "So…",
+     "tone": "down",
+     "note": "Large-cap funds saw *more money leave* than come in during November.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "money_bag",
+        "label": "INVESTORS SELL AFTER RISE"
+       },
+       {
+        "icon": "down_arrow",
+        "label": "LARGE-CAPS LOSE ₹3,521 CR"
+       }
+      ]
+     },
+     "at": "Iska matlab"
+    },
+    {
+     "head": [
+      "MID & SMALL",
+      "STILL GAIN"
+     ],
+     "kicker": "The twist",
+     "tone": "up",
+     "note": "Not every category fell: *mid-cap* and *small-cap* funds still *attracted inflows.*",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_increasing",
+      "left": {
+       "label": "MID-CAP",
+       "value": "₹3,801 CR",
+       "tone": "up"
+      },
+      "right": {
+       "label": "SMALL-CAP",
+       "value": "₹5,258 CR",
+       "tone": "up"
+      }
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "LOWEST SINCE",
+      "MAY 2023"
+     ],
+     "kicker": "What it means",
+     "tone": "neutral",
+     "note": "Inflows are the *weakest in years*, but equity funds still saw money come in for the *69th month in a row.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "MAY 2023"
+       },
+       {
+        "icon": "check_mark_button",
+        "label": "69TH MONTH OF INFLOW"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Yeh May 2023"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Equity mutual fund inflows plunge 79% in November",
+     "link": "https://www.thehindubusinessline.com/markets/equity-mutual-fund-inflows-plunge-79-to-6929-cr-in-nov-profit-booking-weighs/article71798655.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Equity mutual fund inflows plunge 79% in November",
+     "link": "https://www.business-standard.com/markets/mutual-fund/equity-mutual-fund-inflows-plunge-79-to-6-929-crore-in-november-126121000347_1.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Ek line mein: profit booking se equity inflow 79% gira, lekin mid-cap aur small-cap mein paisa aaya. Yeh sirf information ke liye hai, investment advice nahi. November mein aapne mutual fund mein paisa daala? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "एक line में: profit booking से equity inflow उन्यासी percent गिरा, लेकिन mid-cap और small-cap में पैसा आया। यह सिर्फ़ information के लिए है, investment advice नहीं। November में आपने mutual fund में पैसा डाला? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "money_bag",
+        "text": "Profit booking → inflows down 79%"
+       },
+       {
+        "icon": "down_arrow",
+        "text": "Large-caps see ₹3,521 cr exits"
+       },
+       {
+        "icon": "chart_increasing",
+        "text": "Mid-cap ₹3,801 cr, small-cap ₹5,258 cr in"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "Did you put money into mutual funds in November? Tell us in the comments 👇📊"
+}
