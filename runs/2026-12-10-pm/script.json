@@ -1,0 +1,268 @@
+{
+ "title": "Sensex Today: Sensex Falls 694 Points, Nifty Below 25,750 📉 | StickBiz Brief | 10 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "10 DEC 2026 · 4 PM",
+ "ticker": [
+  "Sensex ends 694 points lower, Nifty below 25,750",
+  "Govt offers up to 7% of SAIL at ₹148 floor price"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Waste no more time arguing what a good man should be. Be one.",
+  "by": "Marcus Aurelius",
+  "hi": "अच्छा इंसान कैसा हो, इस पर बहस में समय मत गँवाओ। बस अच्छे इंसान बनो।",
+  "by_hi": "मार्कस ऑरेलियस"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Sensex ends 694 pts lower",
+   "broll": "hook",
+   "cap": "Sensex 694 points gir gaya! Aakhir aaj market mein kya hua?",
+   "tts": "Sensex छह सौ चौरानवे points गिर गया! आख़िर आज market में क्या हुआ?",
+   "beats": [
+    {
+     "head": [
+      "SENSEX DOWN",
+      "694 POINTS!"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "-694 PTS",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "SENSEX TODAY",
+      "tape": "BIG STORY · SENSEX FALLS"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "SENSEX CLOSE",
+   "headline": "Sensex ends 694 pts lower",
+   "broll": "stocks",
+   "cap": "Sensex 694 points neeche close hua, aur Nifty 25,750 ke neeche gaya. IT aur metal shares par US Fed ke 25 bps hike ke baad sabse zyada dabaav raha.",
+   "tts": "Sensex छह सौ चौरानवे points नीचे close हुआ, और Nifty पच्चीस हज़ार सात सौ पचास के नीचे गया. IT और metal shares पर US Fed के पच्चीस bps hike के बाद सबसे ज़्यादा दबाव रहा.",
+   "beats": [
+    {
+     "head": [
+      "SENSEX SLIPS",
+      "694 POINTS"
+     ],
+     "kicker": "Market close",
+     "tone": "down",
+     "note": "Both indices *ended lower*, with Nifty *below 25,750*.",
+     "scene": {
+      "type": "clip",
+      "image": "bse",
+      "label": "SENSEX CLOSE",
+      "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+     }
+    },
+    {
+     "head": [
+      "IT & METAL",
+      "LED THE FALL"
+     ],
+     "kicker": "After the Fed hike",
+     "tone": "down",
+     "note": "The US Fed raised rates by *25 bps*, and *IT and metal* stocks felt the most pressure.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "FED +25 BPS"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "IT & METAL FALL"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "IT aur metal"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Stock Market Close: Sensex down 694 points, Nifty at 25,722",
+     "link": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Closing Bell: Sensex tumbles 694 pts, Nifty ends below 25,750",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-coal-india-sail-share-price-10-december-2026/liveblog/136608534.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex today: Stock Market Live",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-10-december-2026/article71795276.ece"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sail",
+   "tag": "SAIL OFS",
+   "headline": "Govt sells SAIL stake",
+   "broll": "stocks",
+   "cap": "Sarkar SAIL ka 7% hissa offer for sale se bech rahi hai, floor price ₹148. Isse ₹4,279 crore tak mil sakte hain.",
+   "tts": "सरकार SAIL का सात percent हिस्सा offer for sale से बेच रही है, floor price एक सौ अड़तालीस रुपये. इससे चार हज़ार दो सौ उन्यासी करोड़ रुपये तक मिल सकते हैं.",
+   "beats": [
+    {
+     "head": [
+      "GOVT SELLS",
+      "UP TO 7%"
+     ],
+     "kicker": "SAIL offer for sale",
+     "tone": "neutral",
+     "note": "An *offer for sale* means the government sells its own shares, at a *floor price of ₹148.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "classical_building",
+       "label": "GOVERNMENT"
+      },
+      "to": {
+       "icon": "factory",
+       "label": "SAIL SHARES"
+      },
+      "chip": "UP TO 7%"
+     }
+    },
+    {
+     "head": [
+      "UP TO",
+      "₹4,279 CR"
+     ],
+     "kicker": "If fully sold",
+     "tone": "neutral",
+     "note": "If the whole offer is sold, the government can raise *up to ₹4,279 crore.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "₹4,279 CR",
+      "tone": "neutral",
+      "label": "UP TO, IF FULLY SOLD"
+     },
+     "at": "Isse ₹4,279 crore"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint Companies",
+     "title": "Govt to sell up to 7% stake in SAIL through offer for sale",
+     "link": "https://www.livemint.com/companies/news/govt-to-sell-up-to-7-stake-in-sail-through-ofs-steelmaker-11796831260822.html"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "SAIL shares fall as govt's ₹4,279-crore OFS kicks off",
+     "link": "https://www.business-standard.com/markets/news/sail-shares-tank-5-as-govt-s-4-279-crore-ofs-kicks-off-should-you-apply-126121000274_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Govt to sell SAIL stake worth up to $462 million via OFS",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. अच्छा इंसान कैसा हो, इस पर बहस में समय मत गँवाओ। बस अच्छे इंसान बनो। मार्कस ऑरेलियस.",
+   "tts": "आज का Thought of the Day. अच्छा इंसान कैसा हो, इस पर बहस में समय मत गँवाओ। बस अच्छे इंसान बनो। मार्कस ऑरेलियस.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Sensex 694 points neeche. SAIL OFS mein floor price ₹148. Yeh sirf information ke liye hai, investment advice nahi. Aaj market girne ka asar aap par pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Sensex छह सौ चौरानवे points नीचे. SAIL OFS में floor price एक सौ अड़तालीस रुपये. यह सिर्फ़ information के लिए है, investment advice नहीं। आज market गिरने का असर आप पर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "text": "Sensex closes 694 points lower"
+       },
+       {
+        "icon": "factory",
+        "text": "SAIL OFS floor price ₹148"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Did today's market fall affect your portfolio? Tell us in the comments 👇📉"
+}

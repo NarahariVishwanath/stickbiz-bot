@@ -1,0 +1,78 @@
+{
+  "hook": {
+    "cap": "Sensex 694 points gir gaya! Aakhir aaj market mein kya hua?",
+    "voice": "Sensex 694 points गिर गया! आख़िर आज market में क्या हुआ?",
+    "head": ["SENSEX DOWN", "694 POINTS!"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "-694 PTS", "icon": "chart_decreasing", "tone": "down", "label": "SENSEX TODAY", "tape": "BIG STORY · SENSEX FALLS"}
+  },
+  "stories": [
+    {
+      "id": "market",
+      "tag": "SENSEX CLOSE",
+      "headline": "Sensex ends 694 pts lower",
+      "cap": "Sensex 694 points neeche close hua, aur Nifty 25,750 ke neeche gaya. IT aur metal shares par US Fed ke 25 bps hike ke baad sabse zyada dabaav raha.",
+      "voice": "Sensex 694 points नीचे close हुआ, और Nifty 25,750 के नीचे गया. IT और metal shares पर US Fed के 25 bps hike के बाद सबसे ज़्यादा दबाव रहा.",
+      "beats": [
+        {"at": null, "head": ["SENSEX SLIPS", "694 POINTS"], "kicker": "Market close", "tone": "down",
+         "note": "Both indices *ended lower*, with Nifty *below 25,750*.",
+         "scene": {"type": "clip", "image": "bse", "label": "SENSEX CLOSE"}},
+        {"at": "IT aur metal", "head": ["IT & METAL", "LED THE FALL"], "kicker": "After the Fed hike", "tone": "down",
+         "note": "The US Fed raised rates by *25 bps*, and *IT and metal* stocks felt the most pressure.",
+         "scene": {"type": "icons", "items": [{"icon": "bank", "label": "FED +25 BPS"}, {"icon": "chart_decreasing", "label": "IT & METAL FALL"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Stock Market Close: Sensex down 694 points, Nifty at 25,722", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"},
+        {"publisher": "Economic Times Markets", "title": "Closing Bell: Sensex tumbles 694 pts, Nifty ends below 25,750", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-coal-india-sail-share-price-10-december-2026/liveblog/136608534.cms"},
+        {"publisher": "Hindu BusinessLine", "title": "Sensex today: Stock Market Live", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-10-december-2026/article71795276.ece"}
+      ],
+      "summary": {"emoji": "📉", "line": "Sensex closed 694 points lower and Nifty slipped below 25,750, with IT and metal stocks under the most pressure after the US Fed's 25 bps hike."}
+    },
+    {
+      "id": "sail",
+      "tag": "SAIL OFS",
+      "headline": "Govt sells SAIL stake",
+      "cap": "Sarkar SAIL ka 7% hissa offer for sale se bech rahi hai, floor price ₹148. Isse ₹4,279 crore tak mil sakte hain.",
+      "voice": "सरकार SAIL का 7% हिस्सा offer for sale से बेच रही है, floor price ₹148. इससे ₹4,279 crore तक मिल सकते हैं.",
+      "beats": [
+        {"at": null, "head": ["GOVT SELLS", "UP TO 7%"], "kicker": "SAIL offer for sale", "tone": "neutral",
+         "note": "An *offer for sale* means the government sells its own shares, at a *floor price of ₹148.*",
+         "scene": {"type": "flow", "from": {"icon": "classical_building", "label": "GOVERNMENT"}, "to": {"icon": "factory", "label": "SAIL SHARES"}, "chip": "UP TO 7%"}},
+        {"at": "Isse ₹4,279 crore", "head": ["UP TO", "₹4,279 CR"], "kicker": "If fully sold", "tone": "neutral",
+         "note": "If the whole offer is sold, the government can raise *up to ₹4,279 crore.*",
+         "scene": {"type": "bignum", "icon": "money_bag", "value": "₹4,279 CR", "tone": "neutral", "label": "UP TO, IF FULLY SOLD"}}
+      ],
+      "sources": [
+        {"publisher": "Mint Companies", "title": "Govt to sell up to 7% stake in SAIL through offer for sale", "link": "https://www.livemint.com/companies/news/govt-to-sell-up-to-7-stake-in-sail-through-ofs-steelmaker-11796831260822.html"},
+        {"publisher": "Business Standard", "title": "SAIL shares fall as govt's ₹4,279-crore OFS kicks off", "link": "https://www.business-standard.com/markets/news/sail-shares-tank-5-as-govt-s-4-279-crore-ofs-kicks-off-should-you-apply-126121000274_1.html"},
+        {"publisher": "Economic Times Markets", "title": "Govt to sell SAIL stake worth up to $462 million via OFS", "link": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms"}
+      ],
+      "summary": {"emoji": "🏭", "line": "The government is selling up to 7% of SAIL via an offer for sale at a ₹148 floor price, worth up to ₹4,279 crore."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Sensex 694 points neeche. SAIL OFS mein floor price ₹148.",
+    "voice": "Quick recap. Sensex 694 points नीचे. SAIL OFS में floor price ₹148.",
+    "items": [
+      {"icon": "chart_decreasing", "text": "Sensex closes 694 points lower"},
+      {"icon": "factory", "text": "SAIL OFS floor price ₹148"}
+    ]
+  },
+  "ask": {
+    "cap": "Aaj market girne ka asar aap par pada? Comment mein batao!",
+    "voice": "आज market गिरने का असर आप पर पड़ा? Comment में बताओ!"
+  },
+  "ticker": [
+    "Sensex ends 694 points lower, Nifty below 25,750",
+    "Govt offers up to 7% of SAIL at ₹148 floor price"
+  ],
+  "titles": [
+    "Sensex Today: Sensex Falls 694 Points, Nifty Below 25,750 📉",
+    "Stock Market Closing: Why Sensex Fell 694 Points Today 📊",
+    "Share Market Today: IT & Metal Drag Sensex After Fed Hike 🏦"
+  ],
+  "thumbnail_texts": ["SENSEX -694 PTS", "MARKET FALLS", "WHY SENSEX FELL?"],
+  "pinned_comment": "Did today's market fall affect your portfolio? Tell us in the comments 👇📉",
+  "tags": "sensex today,nifty today,stock market closing,sensex fall today,share market news,fed rate hike,sail ofs,it stocks,metal stocks,indian stock market,market close today,stickbiz brief",
+  "description_intro": "📉 Sensex slid 694 points today, plus the government's SAIL stake sale, all in under a minute!"
+}
