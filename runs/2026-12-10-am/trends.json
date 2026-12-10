@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "मौसम",
+  "today gold rate",
+  "प्राजक्ता माळी",
+  "2026",
+  "వర్షం",
+  "today's weather",
+  "నరేంద్ర మోదీ",
+  "तोला",
+  "delhi weather",
+  "accuweather"
+ ],
+ "top_news": [
+  "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+  "'Economy really strong, let’s kill it': Trump rages as US Fed hikes interest rates",
+  "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
+  "13,000 Airbus jets at risk of engine shutdown due to faulty switches, regulator warns",
+  "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike",
+  "Goldman Sachs Sees Gulf Oil Exports Recovering Despite Tanker Attacks",
+  "Gold vs Bitcoin: Gold Leads as Fed and CPI Test BTC’s Rebound",
+  "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank",
+  "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision",
+  "US Chinese car ban could also hit Mercedes-Benz, Volvo and other western brands"
+ ],
+ "tags": [
+  "tata sons ipo",
+  "tata sons listing",
+  "tata trusts",
+  "finance shorts",
+  "business news india",
+  "stock market today",
+  "share market news",
+  "rbi",
+  "sail ofs",
+  "sail stake sale",
+  "upper layer nbfc",
+  "offer for sale",
+  "disinvestment",
+  "stickbiz brief"
+ ],
+ "why": {
+  "tata sons ipo": "lead story tag, hype 39.3",
+  "tata sons listing": "lead story tag, hype 1.0",
+  "tata trusts": "lead story tag, hype 0.5",
+  "finance shorts": "story tag, hype 16.0",
+  "business news india": "story tag, hype 11.0",
+  "stock market today": "story tag, hype 5.5",
+  "share market news": "story tag, hype 4.5",
+  "rbi": "story tag, hype 1.0",
+  "sail ofs": "story tag, hype 1.0",
+  "sail stake sale": "story tag, hype 1.0",
+  "upper layer nbfc": "story tag, hype 0.3",
+  "offer for sale": "story tag, hype 0.0",
+  "disinvestment": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#TataSonsIpo",
+  "#TataSonsListing",
+  "#TataTrusts",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

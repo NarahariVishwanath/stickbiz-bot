@@ -1,0 +1,77 @@
+{
+  "hook": {
+    "cap": "Tata Sons RBI ko batayega apna IPO plan! Tata Trusts ab bhi khilaaf hai.",
+    "voice": "Tata Sons RBI को बताएगा अपना IPO plan! Tata Trusts अब भी ख़िलाफ़ है.",
+    "head": ["TATA SONS IPO", "IN 6 MONTHS?"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "6 MONTHS", "icon": "classical_building", "tone": "neutral",
+              "label": "TATA SONS × RBI", "tape": "BIG STORY · TATA SONS IPO"}
+  },
+  "stories": [
+    {
+      "id": "tata",
+      "tag": "TATA SONS IPO",
+      "headline": "Tata Sons listing plan",
+      "cap": "Tata Sons RBI ko batayega ki woh shareholder approval ke 6 mahine mein list karega. Lekin 66% stake wala Tata Trusts listing ke khilaaf hai. Iska matlab, listing ab approval aur court case par tiki hai.",
+      "voice": "Tata Sons RBI को बताएगा कि वो shareholder approval के 6 महीने में list करेगा. लेकिन 66% stake वाला Tata Trusts listing के ख़िलाफ़ है. इसका मतलब, listing अब approval और court case पर टिकी है.",
+      "beats": [
+        {"at": null, "head": ["LIST IN", "6 MONTHS?"], "kicker": "Tata Sons tells RBI", "tone": "neutral",
+         "note": "Tata Sons plans to list *within six months* of getting *shareholder approval.*",
+         "scene": {"type": "flow", "from": {"icon": "office_building", "label": "TATA SONS"}, "to": {"icon": "bank", "label": "RBI"}, "chip": "6 MONTHS"}},
+        {"at": "Lekin 66%", "head": ["TRUSTS SAY", "NO LISTING"], "kicker": "The roadblock", "tone": "down",
+         "note": "Tata Trusts holds *66%* and *opposes* the listing, and is also *in court.*",
+         "scene": {"type": "bignum", "icon": "balance_scale", "value": "66%", "tone": "down", "label": "TATA TRUSTS STAKE"}},
+        {"at": "Iska matlab", "head": ["TIMING", "STILL UNSURE"], "kicker": "What it means", "tone": "neutral",
+         "note": "The *shareholder approval* and the *legal dispute* decide when any listing can happen.",
+         "scene": {"type": "icons", "items": [{"icon": "scroll", "label": "APPROVAL"}, {"icon": "balance_scale", "label": "COURT CASE"}, {"icon": "calendar", "label": "LISTING"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Tata Sons to tell RBI it will list within six months of shareholder approval, sources say", "link": "https://www.thehindubusinessline.com/companies/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/article71796602.ece"},
+        {"publisher": "Mint", "title": "Tata Sons to tell RBI it plans IPO within 6 months of shareholder approval after failed bid to avoid listing: Report", "link": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html"},
+        {"publisher": "Economic Times", "title": "Tata Sons eyes 6-month listing after shareholder nod", "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/articleshow/136593188.cms"}
+      ],
+      "summary": {"emoji": "🏛️", "line": "Tata Sons is set to tell RBI it will list within 6 months of shareholder approval, while Tata Trusts, with 66%, still opposes it."}
+    },
+    {
+      "id": "sail",
+      "tag": "SAIL STAKE SALE",
+      "headline": "Govt sells SAIL stake",
+      "cap": "Sarkar SAIL mein offer for sale se stake bechegi. Floor price ₹148 per share hai. Poori sale hui to sarkar ko ₹4,279 crore mil sakte hain.",
+      "voice": "सरकार SAIL में offer for sale से stake बेचेगी. Floor price ₹148 per share है. पूरी sale हुई तो सरकार को ₹4,279 crore मिल सकते हैं.",
+      "beats": [
+        {"at": null, "head": ["GOVT SELLS", "SAIL STAKE"], "kicker": "SAIL offer for sale", "tone": "neutral",
+         "note": "The government is selling part of its *stake* in the steelmaker through an *offer for sale.*",
+         "scene": {"type": "flow", "from": {"icon": "classical_building", "label": "GOVERNMENT"}, "to": {"icon": "factory", "label": "SAIL STAKE"}, "chip": "OFS"}},
+        {"at": "Floor price", "head": ["FLOOR PRICE", "₹148"], "kicker": "The price", "tone": "neutral",
+         "note": "The *floor price* is the *lowest price* at which shares can be bid in the sale.",
+         "scene": {"type": "bignum", "icon": "coin", "value": "₹148", "tone": "neutral", "label": "FLOOR PRICE PER SHARE"}},
+        {"at": "Poori sale", "head": ["UP TO", "₹4,279 CR"], "kicker": "What govt could raise", "tone": "up",
+         "note": "If the *full sale* goes through at the floor price, the government could *raise ₹4,279 crore.*",
+         "scene": {"type": "bignum", "icon": "money_bag", "value": "₹4,279 CR", "tone": "up", "label": "MAX POSSIBLE RAISE"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Govt to sell up to 7% stake in SAIL through offer for sale at ₹148 per share", "link": "https://www.livemint.com/companies/news/govt-to-sell-up-to-7-stake-in-sail-through-ofs-steelmaker-11796831260822.html"},
+        {"publisher": "Economic Times", "title": "Govt to sell SAIL stake worth up to $462 million via OFS: Report", "link": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms"}
+      ],
+      "summary": {"emoji": "🏭", "line": "The government plans an offer for sale in SAIL at a ₹148 floor price, which could raise up to ₹4,279 crore."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Tata Sons ka 6 mahine mein listing plan. SAIL stake sale, floor price ₹148.",
+    "voice": "Quick recap. Tata Sons का 6 महीने में listing plan. SAIL stake sale, floor price ₹148.",
+    "items": [
+      {"icon": "classical_building", "text": "Tata Sons plans listing within 6 months"},
+      {"icon": "money_bag", "text": "Govt SAIL stake sale at ₹148 floor"}
+    ]
+  },
+  "ask": {
+    "cap": "Tata Sons ki listing par aapki kya raay hai? Comment mein batao!",
+    "voice": "Tata Sons की listing पर आपकी क्या राय है? Comment में बताओ!"
+  },
+  "ticker": ["Tata Sons to tell RBI it will list within 6 months of approval", "Govt plans SAIL offer for sale at ₹148 floor price"],
+  "titles": ["Tata Sons IPO News: Listing Plan Within 6 Months 🏛️", "Tata Sons IPO: RBI Gets Listing Timeline, Trusts Oppose 📰", "Tata Sons Listing Update: 66% Holder Tata Trusts Opposes ⚖️"],
+  "thumbnail_texts": ["TATA SONS IPO", "LIST IN 6 MONTHS?", "TRUSTS SAY NO?"],
+  "pinned_comment": "What is your view on the Tata Sons listing plan? Tell us in the comments! 💬",
+  "tags": "tata sons ipo,tata sons listing,tata trusts,rbi,upper layer nbfc,sail ofs,sail stake sale,offer for sale,disinvestment,share market news,stock market today,business news india,finance shorts,stickbiz brief",
+  "description_intro": "🏛️ Tata Sons eyes a listing within 6 months of approval, and the govt plans a SAIL stake sale. Today's market news in under a minute! 📈"
+}

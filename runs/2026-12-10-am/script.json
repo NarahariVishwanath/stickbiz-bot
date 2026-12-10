@@ -1,0 +1,307 @@
+{
+ "title": "Tata Sons IPO News: Listing Plan Within 6 Months 🏛️ | StickBiz Brief | 10 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "10 DEC 2026 · 8 AM",
+ "ticker": [
+  "Tata Sons to tell RBI it will list within 6 months of approval",
+  "Govt plans SAIL offer for sale at ₹148 floor price"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+  "by": "Seneca",
+  "hi": "हमारे पास समय कम नहीं है, हम बस उसका बहुत सारा हिस्सा बर्बाद कर देते हैं।",
+  "by_hi": "सेनेका"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tata Sons listing plan",
+   "broll": "hook",
+   "cap": "Tata Sons RBI ko batayega apna IPO plan! Tata Trusts ab bhi khilaaf hai.",
+   "tts": "Tata Sons RBI को बताएगा अपना IPO plan! Tata Trusts अब भी ख़िलाफ़ है.",
+   "beats": [
+    {
+     "head": [
+      "TATA SONS IPO",
+      "IN 6 MONTHS?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "6 MONTHS",
+      "icon": "classical_building",
+      "tone": "neutral",
+      "label": "TATA SONS × RBI",
+      "tape": "BIG STORY · TATA SONS IPO"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "tata",
+   "tag": "TATA SONS IPO",
+   "headline": "Tata Sons listing plan",
+   "broll": "stocks",
+   "cap": "Tata Sons RBI ko batayega ki woh shareholder approval ke 6 mahine mein list karega. Lekin 66% stake wala Tata Trusts listing ke khilaaf hai. Iska matlab, listing ab approval aur court case par tiki hai.",
+   "tts": "Tata Sons RBI को बताएगा कि वो shareholder approval के छह महीने में list करेगा. लेकिन छियासठ percent stake वाला Tata Trusts listing के ख़िलाफ़ है. इसका मतलब, listing अब approval और court case पर टिकी है.",
+   "beats": [
+    {
+     "head": [
+      "LIST IN",
+      "6 MONTHS?"
+     ],
+     "kicker": "Tata Sons tells RBI",
+     "tone": "neutral",
+     "note": "Tata Sons plans to list *within six months* of getting *shareholder approval.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "TATA SONS"
+      },
+      "to": {
+       "icon": "bank",
+       "label": "RBI"
+      },
+      "chip": "6 MONTHS"
+     }
+    },
+    {
+     "head": [
+      "TRUSTS SAY",
+      "NO LISTING"
+     ],
+     "kicker": "The roadblock",
+     "tone": "down",
+     "note": "Tata Trusts holds *66%* and *opposes* the listing, and is also *in court.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "balance_scale",
+      "value": "66%",
+      "tone": "down",
+      "label": "TATA TRUSTS STAKE"
+     },
+     "at": "Lekin 66%"
+    },
+    {
+     "head": [
+      "TIMING",
+      "STILL UNSURE"
+     ],
+     "kicker": "What it means",
+     "tone": "neutral",
+     "note": "The *shareholder approval* and the *legal dispute* decide when any listing can happen.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "APPROVAL"
+       },
+       {
+        "icon": "balance_scale",
+        "label": "COURT CASE"
+       },
+       {
+        "icon": "calendar",
+        "label": "LISTING"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Iska matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Tata Sons to tell RBI it will list within six months of shareholder approval, sources say",
+     "link": "https://www.thehindubusinessline.com/companies/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/article71796602.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Tata Sons to tell RBI it plans IPO within 6 months of shareholder approval after failed bid to avoid listing: Report",
+     "link": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Tata Sons eyes 6-month listing after shareholder nod",
+     "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/articleshow/136593188.cms"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "sail",
+   "tag": "SAIL STAKE SALE",
+   "headline": "Govt sells SAIL stake",
+   "broll": "stocks",
+   "cap": "Sarkar SAIL mein offer for sale se stake bechegi. Floor price ₹148 per share hai. Poori sale hui to sarkar ko ₹4,279 crore mil sakte hain.",
+   "tts": "सरकार SAIL में offer for sale से stake बेचेगी. Floor price एक सौ अड़तालीस रुपये per share है. पूरी sale हुई तो सरकार को चार हज़ार दो सौ उन्यासी करोड़ रुपये मिल सकते हैं.",
+   "beats": [
+    {
+     "head": [
+      "GOVT SELLS",
+      "SAIL STAKE"
+     ],
+     "kicker": "SAIL offer for sale",
+     "tone": "neutral",
+     "note": "The government is selling part of its *stake* in the steelmaker through an *offer for sale.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "classical_building",
+       "label": "GOVERNMENT"
+      },
+      "to": {
+       "icon": "factory",
+       "label": "SAIL STAKE"
+      },
+      "chip": "OFS"
+     }
+    },
+    {
+     "head": [
+      "FLOOR PRICE",
+      "₹148"
+     ],
+     "kicker": "The price",
+     "tone": "neutral",
+     "note": "The *floor price* is the *lowest price* at which shares can be bid in the sale.",
+     "scene": {
+      "type": "bignum",
+      "icon": "coin",
+      "value": "₹148",
+      "tone": "neutral",
+      "label": "FLOOR PRICE PER SHARE"
+     },
+     "at": "Floor price"
+    },
+    {
+     "head": [
+      "UP TO",
+      "₹4,279 CR"
+     ],
+     "kicker": "What govt could raise",
+     "tone": "up",
+     "note": "If the *full sale* goes through at the floor price, the government could *raise ₹4,279 crore.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "₹4,279 CR",
+      "tone": "up",
+      "label": "MAX POSSIBLE RAISE"
+     },
+     "at": "Poori sale"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Govt to sell up to 7% stake in SAIL through offer for sale at ₹148 per share",
+     "link": "https://www.livemint.com/companies/news/govt-to-sell-up-to-7-stake-in-sail-through-ofs-steelmaker-11796831260822.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. हमारे पास समय कम नहीं है, हम बस उसका बहुत सारा हिस्सा बर्बाद कर देते हैं। सेनेका.",
+   "tts": "आज का Thought of the Day. हमारे पास समय कम नहीं है, हम बस उसका बहुत सारा हिस्सा बर्बाद कर देते हैं। सेनेका.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Tata Sons ka 6 mahine mein listing plan. SAIL stake sale, floor price ₹148. Yeh sirf information ke liye hai, investment advice nahi. Tata Sons ki listing par aapki kya raay hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Tata Sons का छह महीने में listing plan. SAIL stake sale, floor price एक सौ अड़तालीस रुपये. यह सिर्फ़ information के लिए है, investment advice नहीं। Tata Sons की listing पर आपकी क्या राय है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "classical_building",
+        "text": "Tata Sons plans listing within 6 months"
+       },
+       {
+        "icon": "money_bag",
+        "text": "Govt SAIL stake sale at ₹148 floor"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "What is your view on the Tata Sons listing plan? Tell us in the comments! 💬"
+}
