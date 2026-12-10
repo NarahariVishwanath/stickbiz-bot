@@ -1,0 +1,307 @@
+{
+ "title": "Silver Price Today: MCX Silver Falls ₹1,200/kg After Fed 📉 | StickBiz Brief | 10 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "10 DEC 2026 · 5:30 PM",
+ "ticker": [
+  "MCX silver falls ₹1,200/kg after US Fed hike",
+  "Gold holds near ₹1.29 lakh per 10 g as dollar softens",
+  "Brent near $90 as US crude stocks rise for 5th week"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+  "by": "Albert Einstein",
+  "hi": "ज़िंदगी साइकिल चलाने जैसी है, बैलेंस बनाए रखना है तो चलते रहना होगा।",
+  "by_hi": "अल्बर्ट आइंस्टीन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Fed hike hits bullion",
+   "broll": "hook",
+   "cap": "Fed ne rate badhaya, aur silver ₹1,200 gir gaya! Gold ka kya hua?",
+   "tts": "Fed ने rate बढ़ाया, और silver एक हज़ार दो सौ रुपये गिर गया! Gold का क्या हुआ?",
+   "beats": [
+    {
+     "head": [
+      "SILVER DROPS",
+      "₹1,200/KG"
+     ],
+     "kicker": "Today's big commodity move",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "₹1,200/KG",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "MCX SILVER AFTER FED HIKE",
+      "tape": "COMMODITY · SILVER SLIPS"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "bullion",
+   "tag": "GOLD & SILVER",
+   "headline": "Fed hike hits bullion",
+   "broll": "stocks",
+   "cap": "Fed ne rate 25 bps badhaya, aur 2027 mein do hike ke signal diye. Isliye MCX par silver ₹1,200 per kg gira, aur gold ₹1.29 lakh per 10 grams par thoda neeche raha. Ab nazar US inflation data par hai.",
+   "tts": "Fed ने rate पच्चीस bps बढ़ाया, और दो हज़ार सत्ताईस में दो hike के signal दिए. इसलिए MCX पर silver एक हज़ार दो सौ रुपये per kg गिरा, और gold one point two nine lakh rupees per दस grams पर थोड़ा नीचे रहा. अब नज़र US inflation data पर है.",
+   "beats": [
+    {
+     "head": [
+      "FED HIKES",
+      "25 BPS"
+     ],
+     "kicker": "Why metals moved",
+     "tone": "down",
+     "note": "The US Fed lifted rates to *4.00-4.25%* and signalled *two more hikes* in 2027.",
+     "scene": {
+      "type": "clip",
+      "image": "fed_eccles",
+      "label": "US FEDERAL RESERVE",
+      "credit": "Photo: Public domain"
+     }
+    },
+    {
+     "head": [
+      "SILVER SLIPS",
+      "₹1,200/KG"
+     ],
+     "kicker": "MCX reaction",
+     "tone": "down",
+     "note": "Gold held near *₹1.29 lakh*, as a *softer dollar* and easing US yields *limited the losses.*",
+     "scene": {
+      "type": "compare",
+      "icon": "coin",
+      "left": {
+       "label": "SILVER / KG",
+       "value": "−₹1,200",
+       "tone": "down"
+      },
+      "right": {
+       "label": "GOLD / 10 G",
+       "value": "₹1.29 L",
+       "tone": "neutral"
+      }
+     },
+     "at": "Isliye MCX par"
+    },
+    {
+     "head": [
+      "NEXT TEST:",
+      "US INFLATION"
+     ],
+     "kicker": "What comes next",
+     "tone": "neutral",
+     "note": "November *US inflation data* is the next trigger for *gold and silver.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "US INFLATION DATA"
+       },
+       {
+        "icon": "coin",
+        "label": "GOLD, SILVER"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Ab nazar US"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Economic Times",
+     "title": "Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Gold, silver prices today, 10 Dec 2026: MCX gold, silver rates in India dips after US Fed meet",
+     "link": "https://www.livemint.com/market/commodities/gold-silver-prices-today-10-dec-2026-mcx-gold-silver-rates-in-india-dips-after-us-fed-meet-hawkish-2027-dot-print-11796872873441.html"
+    },
+    {
+     "publisher": "Moneycontrol",
+     "title": "Gold, Silver Prices Today (December 10) - Live Updates",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14100303.html"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "Gold and silver prices fall after Fed decision: Can bullion recover in the near term",
+     "link": "https://www.cnbctv18.com/market/commodities/gold-and-silver-prices-fall-fed-decision-can-bullion-recover-in-near-term-20052208.htm"
+    }
+   ]
+  },
+  {
+   "id": "crude",
+   "tag": "CRUDE OIL",
+   "headline": "Crude stays under pressure",
+   "broll": "stocks",
+   "cap": "Crude oil par bhi pressure hai, Brent $90 ke aas-paas aur WTI $82 ke paas. US crude stock lagatar 5th hafte badha, aur aage supply surplus ki ummeed hai. Tanker attacks ke bawajood Gulf se exports chal rahe hain.",
+   "tts": "Crude oil पर भी pressure है, Brent नब्बे डॉलर के आस-पास और WTI बयासी डॉलर के पास. US crude stock लगातार 5th हफ़्ते बढ़ा, और आगे supply surplus की उम्मीद है. Tanker attacks के बावजूद Gulf से exports चल रहे हैं.",
+   "beats": [
+    {
+     "head": [
+      "BRENT NEAR",
+      "$90"
+     ],
+     "kicker": "Crude oil today",
+     "tone": "down",
+     "note": "Oil is *steady but soft*, with Brent near *$90* and WTI near *$82* a barrel.",
+     "scene": {
+      "type": "compare",
+      "icon": "oil_drum",
+      "left": {
+       "label": "BRENT",
+       "value": "$90",
+       "tone": "down"
+      },
+      "right": {
+       "label": "WTI",
+       "value": "$82",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "US STOCKS UP",
+      "5 WEEKS ROW"
+     ],
+     "kicker": "Supply worries",
+     "tone": "down",
+     "note": "*Rising US inventories* and hopes of a *supply surplus* next year keep prices under pressure.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "5th WEEK",
+      "tone": "down",
+      "label": "US CRUDE STOCKS ROSE"
+     },
+     "at": "US crude stock"
+    },
+    {
+     "head": [
+      "ATTACKS, BUT",
+      "EXPORTS FLOW"
+     ],
+     "kicker": "Gulf risk",
+     "tone": "neutral",
+     "note": "Tankers near *Fujairah* were attacked, yet *Gulf exports* have continued.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "TANKER ATTACKS"
+       },
+       {
+        "icon": "ship",
+        "label": "EXPORTS CONTINUE"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Tanker attacks ke"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBCTV18",
+     "title": "Brent crude steadies around $90 as gulf oil exports continue despite Hormuz hostilities",
+     "link": "https://www.cnbctv18.com/market/commodities/brent-crude-steadies-around-90-as-gulf-oil-exports-continue-despite-hormuz-hostilities-20051816.htm"
+    },
+    {
+     "publisher": "Zee Business",
+     "title": "Oil prices tumble over 6% in a week: 5 factors driving the decline in Brent and WTI",
+     "link": "https://www.zeebiz.com/markets/commodities/news-oil-prices-tumble-over-6-in-a-week-5-factors-driving-the-decline-in-brent-and-wti-406776"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. ज़िंदगी साइकिल चलाने जैसी है, बैलेंस बनाए रखना है तो चलते रहना होगा। अल्बर्ट आइंस्टीन.",
+   "tts": "आज का Thought of the Day. ज़िंदगी साइकिल चलाने जैसी है, बैलेंस बनाए रखना है तो चलते रहना होगा। अल्बर्ट आइंस्टीन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Fed hike ke baad silver ₹1,200 gira. Brent $90 ke paas, supply ka pressure. Yeh sirf information ke liye hai, investment advice nahi. Gold ke daam ka aap par kya asar? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Fed hike के बाद silver एक हज़ार दो सौ रुपये गिरा. Brent नब्बे डॉलर के पास, supply का pressure. यह सिर्फ़ information के लिए है, investment advice नहीं। Gold के दाम का आप पर क्या असर? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "coin",
+        "text": "MCX silver −₹1,200/kg after Fed hike"
+       },
+       {
+        "icon": "oil_drum",
+        "text": "Brent near $90, US stocks up 5 weeks"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "commodity",
+ "ask_en": "How will gold prices affect you? Tell us in the comments! 🪙"
+}

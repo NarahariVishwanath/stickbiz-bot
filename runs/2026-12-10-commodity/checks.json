@@ -1,0 +1,9 @@
+{
+ "blocking": [
+  "[bullion] number “₹1.29” is in 0 publisher(s) (none) — needs 2+, or remove it.",
+  "Too long: about 63 s (896 spoken characters). Aim for ~45 s - 2 stories, 2-3 short sentences each (all story voice texts together 280-420 characters)."
+ ],
+ "warnings": [
+  "[crude] name “WTI” found in 1 publisher(s) — check spelling."
+ ]
+}

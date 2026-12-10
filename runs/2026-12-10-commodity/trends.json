@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "sim binding",
+  "வசந்தம் கார்த்திகேயன்",
+  "protest against sir and delimitation",
+  "జనవరి",
+  "ऐश्वर्या राय बच्चन",
+  "all india judicial service",
+  "अधिग्रहण",
+  "അഖിലേഷ് യാദവ്",
+  "stream",
+  "आदिती तटकरे"
+ ],
+ "top_news": [
+  "SpiceJet stock suspended from trading on BSE; co appeals order before SAT",
+  "Gold Rate Today December 10: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+  "US stocks and yields fall; Fed hikes, signals more rate increases",
+  "Strong Surface Pro competitor with a matte OLED screen: HP ElitePad G2i 13 preview",
+  "Banks, financial institutions must get quantum-ready by 2029: RBI panel",
+  "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+  "Swiggy Instamart To Cut 340 Jobs, Exit 10 Cities: What We Know",
+  "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs",
+  "Equity mutual fund inflows nosedive 79% MoM to Rs 6,929 crore in November: AMFI data"
+ ],
+ "tags": [
+  "fed rate hike",
+  "gold rate today",
+  "gold price today",
+  "silver rate today",
+  "mcx gold",
+  "silver price today",
+  "crude oil price today",
+  "mcx silver",
+  "brent crude",
+  "commodity news",
+  "mcx",
+  "hinglish news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "fed rate hike": "lead story tag, hype 5.3",
+  "gold rate today": "story tag, hype 7.0",
+  "gold price today": "story tag, hype 5.0",
+  "silver rate today": "story tag, hype 4.5",
+  "mcx gold": "story tag, hype 3.5",
+  "silver price today": "story tag, hype 2.5",
+  "crude oil price today": "story tag, hype 1.3",
+  "mcx silver": "story tag, hype 1.0",
+  "brent crude": "story tag, hype 0.0",
+  "commodity news": "story tag, hype 0.0",
+  "mcx": "story tag, hype 0.0",
+  "hinglish news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#FedRateHike",
+  "#GoldRateToday",
+  "#GoldPriceToday",
+  "#Commodities",
+  "#MCX",
+  "#GoldPrice",
+  "#CrudeOil",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
