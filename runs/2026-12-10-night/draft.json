@@ -1,0 +1,77 @@
+{
+  "hook": {
+    "cap": "Nvidia ke CEO ki salary ab sirf $1 reh gayi! Aakhir hua kya?",
+    "voice": "Nvidia के CEO की salary अब सिर्फ़ $1 रह गई! आख़िर हुआ क्या?",
+    "head": ["CEO PAY CUT", "TO JUST $1?"],
+    "kicker": "Tonight's big story",
+    "scene": {"type": "hook", "value": "$1", "icon": "dollar_banknote", "tone": "down", "label": "NVIDIA CEO JENSEN HUANG", "tape": "BIG STORY · NVIDIA PAY CUT"}
+  },
+  "stories": [
+    {
+      "id": "nvidia",
+      "tag": "NVIDIA CEO PAY",
+      "headline": "Nvidia CEO's pay cut to $1",
+      "cap": "Nvidia ne CEO Jensen Huang ki salary sirf $1 kar di. Lekin kamaal ki baat yeh hai ki company ne export fines ki warning bhi di hai. Ab Huang ki closed-door hearing hai.",
+      "voice": "Nvidia ने CEO Jensen Huang की salary सिर्फ़ $1 कर दी। लेकिन कमाल की बात यह है कि company ने export fines की warning भी दी है। अब Huang की closed-door hearing है।",
+      "beats": [
+        {"at": null, "head": ["SALARY CUT", "TO $1"], "kicker": "Nvidia CEO pay", "tone": "down",
+         "note": "After his return, Huang's pay is *just $1* a year, with *no cash bonus* until 2028.",
+         "scene": {"type": "bignum", "icon": "dollar_banknote", "value": "$1", "tone": "down", "label": "CEO SALARY"}},
+        {"at": "Lekin kamaal ki", "head": ["EXPORT FINES", "A RISK"], "kicker": "Company warning", "tone": "down",
+         "note": "Nvidia is *reviewing chip sales to Taiwan* and warned that *fines* for export-rule breaches are possible.",
+         "scene": {"type": "icons", "items": [{"icon": "package", "label": "CHIP SALES"}, {"icon": "warning", "label": "FINE RISK"}], "arrows": true}},
+        {"at": "Ab Huang", "head": ["HEARING", "TODAY"], "kicker": "What's next", "tone": "neutral",
+         "note": "Huang appears before a *closed-door US House intelligence committee* hearing, his *fourth in a week.*",
+         "scene": {"type": "clip", "image": "nvidia_hq", "label": "NVIDIA HQ"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Nvidia cuts CEO Jensen Huang's salary to $1 amid governance crisis, export probe risks", "link": "https://www.livemint.com/companies/news/nvidia-cuts-ceo-jensen-huang-s-salary-to-1-amid-governance-crisis-export-probe-risks-11796900728471.html"},
+        {"publisher": "BBC", "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal", "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"},
+        {"publisher": "The Guardian", "title": "Jensen Huang to testify before the House intelligence committee", "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"}
+      ],
+      "summary": {"emoji": "💼", "line": "Nvidia cut CEO Jensen Huang's salary to $1 and warned of possible export fines."}
+    },
+    {
+      "id": "sail",
+      "tag": "SAIL OFS",
+      "headline": "Govt sells SAIL stake",
+      "cap": "SAIL mein sarkar ₹4,279 crore tak ka 7% stake bech rahi hai. Floor price ₹148 hai, jo pichhle close se lagbhag 9% kam hai. Isliye share 5% gira.",
+      "voice": "SAIL में सरकार ₹4,279 crore तक का 7% stake बेच रही है। Floor price ₹148 है, जो पिछले close से लगभग 9% कम है। इसलिए share 5% गिरा।",
+      "beats": [
+        {"at": null, "head": ["GOVT SELLS", "7% OF SAIL"], "kicker": "Offer for sale", "tone": "neutral",
+         "note": "The government could raise *up to ₹4,279 crore* through an *offer for sale (OFS)*, a stake sale on the exchange.",
+         "scene": {"type": "flow", "from": {"icon": "classical_building", "label": "GOVERNMENT"}, "to": {"icon": "factory", "label": "SAIL STAKE"}, "chip": "₹4,279 CR"}},
+        {"at": "Floor price", "head": ["PRICE ₹148", "9% BELOW"], "kicker": "Discount to close", "tone": "down",
+         "note": "The *floor price is ₹148*, nearly *9% lower* than the last close, so selling pressure hit the stock.",
+         "scene": {"type": "bignum", "icon": "down_arrow", "value": "₹148", "tone": "down", "label": "FLOOR PRICE"}},
+        {"at": "Isliye share", "head": ["SHARE FALLS", "5%"], "kicker": "Market reaction", "tone": "down",
+         "note": "SAIL shares *fell about 5%* in trade as the OFS opened for *institutional investors.*",
+         "scene": {"type": "clip", "image": "dalal", "label": "DALAL STREET"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "SAIL shares tank 5% as govt's ₹4,279-crore OFS kicks off", "link": "https://www.business-standard.com/markets/news/sail-shares-tank-5-as-govt-s-4-279-crore-ofs-kicks-off-should-you-apply-126121000274_1.html"},
+        {"publisher": "Mint", "title": "Why is SAIL share price falling after OFS announcement", "link": "https://www.livemint.com/market/stock-market-news/why-is-sail-share-price-falling-after-ofs-announcement-and-what-it-means-for-retail-investors-experts-decode-11796877424178.html"},
+        {"publisher": "Economic Times", "title": "SAIL OFS fully subscribed on Day 1 as institutional investors lap up govt stake sale", "link": "https://economictimes.indiatimes.com/markets/stocks/news/sail-ofs-fully-subscribed-on-day-1-as-institutional-investors-lap-up-govt-stake-sale/articleshow/136616271.cms"}
+      ],
+      "summary": {"emoji": "🏭", "line": "The government is selling up to 7% of SAIL via OFS at a ₹148 floor price, about 9% below the last close."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Nvidia CEO ki salary ab $1. SAIL mein sarkar ka 7% stake sale.",
+    "voice": "Quick recap. Nvidia CEO की salary अब $1। SAIL में सरकार का 7% stake sale।",
+    "items": [
+      {"icon": "dollar_banknote", "text": "Nvidia CEO's pay cut to $1"},
+      {"icon": "factory", "text": "Govt sells up to 7% of SAIL at ₹148"}
+    ]
+  },
+  "ask": {
+    "cap": "Nvidia CEO ke $1 salary wale faisle par aapki kya raay hai? Comment mein batao!",
+    "voice": "Nvidia CEO के $1 salary वाले फ़ैसले पर आपकी क्या राय है? Comment में बताओ!"
+  },
+  "ticker": ["Nvidia cuts CEO Jensen Huang's salary to $1", "Govt starts OFS to sell up to 7% of SAIL at ₹148 floor price"],
+  "titles": ["Nvidia CEO Salary Cut to $1: Jensen Huang News 💼", "Jensen Huang Salary $1: Nvidia Fine Warning 📉", "Nvidia News Today: Huang Pay Cut, Fine Warning ⚠️"],
+  "thumbnail_texts": ["HUANG PAY: $1", "FINE WARNING", "NVIDIA SHOCK"],
+  "pinned_comment": "What do you think about Nvidia cutting its CEO's salary to $1? 💬",
+  "tags": "nvidia news today,jensen huang salary,nvidia ceo,nvidia export fines,sail ofs,sail share news,ofs news today,stock market news india,share market news,finance shorts,business news hindi,hinglish news,stickbiz brief",
+  "description_intro": "💼 Nvidia CEO Jensen Huang's pay is now just $1, plus the SAIL OFS opens at ₹148 — tonight's market brief! 📊"
+}

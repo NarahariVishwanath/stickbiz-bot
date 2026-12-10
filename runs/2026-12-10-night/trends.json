@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "स्मृति मंधाना",
+  "food & drug administration",
+  "virat kohli",
+  "ആശുപത്രി",
+  "कंपनी",
+  "జాతకం",
+  "dubai capitals vs gulf giants",
+  "medha roopam",
+  "బోర్డు పరీక్ష",
+  "స్టాక్ మార్కెట్"
+ ],
+ "top_news": [
+  "SpiceJet stock suspended from trading on BSE; co appeals order before SAT",
+  "Gold Rate Today December 10: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs",
+  "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+  "Swiggy shares extend rally, gain 11% in two days as quick-commerce arm to exit 10 smaller cities",
+  "Whisky on the rocks in landmark free-trade agreement between India and United Kingdom",
+  "China dominates global trade, but India crushed it in one big wealth creation race",
+  "Banks, financial institutions must get quantum-ready by 2029: RBI panel",
+  "IT, Reliance lead decline as Indian shares fall after US rate hike",
+  "Gold Price Forecast: Fed Hike Risks Slow Recovery Ahead of CPI"
+ ],
+ "tags": [
+  "nvidia news today",
+  "nvidia ceo",
+  "nvidia export fines",
+  "finance shorts",
+  "business news hindi",
+  "stock market news india",
+  "share market news",
+  "sail share news",
+  "jensen huang salary",
+  "sail ofs",
+  "ofs news today",
+  "hinglish news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "nvidia news today": "lead story tag, hype 3.0",
+  "nvidia ceo": "lead story tag, hype 2.0",
+  "nvidia export fines": "lead story tag, hype 1.3",
+  "finance shorts": "story tag, hype 16.0",
+  "business news hindi": "story tag, hype 10.5",
+  "stock market news india": "story tag, hype 5.5",
+  "share market news": "story tag, hype 5.0",
+  "sail share news": "story tag, hype 3.0",
+  "jensen huang salary": "story tag, hype 1.3",
+  "sail ofs": "story tag, hype 1.0",
+  "ofs news today": "story tag, hype 1.0",
+  "hinglish news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#NvidiaNewsToday",
+  "#NvidiaCeo",
+  "#NvidiaExportFines",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
