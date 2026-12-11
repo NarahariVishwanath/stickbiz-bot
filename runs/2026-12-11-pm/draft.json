@@ -1,0 +1,103 @@
+{
+  "hook": {
+    "cap": "Reliance ne sarkar ko ₹16,371 crore dene ka kya deal kiya?",
+    "voice": "Reliance ने सरकार को ₹16,371 crore देने का क्या deal किया?",
+    "head": ["₹16,371 CR", "WHAT'S THE DEAL?"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "₹16,371 CR", "icon": "handshake", "tone": "neutral",
+              "label": "RELIANCE × GOVT", "tape": "BIG STORY · KG-D6 GAS"}
+  },
+  "stories": [
+    {
+      "id": "reliance",
+      "tag": "RELIANCE KG-D6",
+      "headline": "Reliance settles gas case",
+      "cap": "Reliance sarkar ko ₹16,371 crore dega, aur KG basin gas dispute khatam ho gaya. Payment do instalments mein hogi, December 2026 aur April 2027 mein.",
+      "voice": "Reliance सरकार को ₹16,371 crore देगा, और KG basin gas dispute ख़त्म हो गया। Payment दो instalments में होगी, December 2026 और April 2027 में।",
+      "beats": [
+        {"at": null, "head": ["₹16,371 CR", "SETTLEMENT"], "kicker": "Reliance and the Centre", "tone": "neutral",
+         "note": "A long gas dispute over the KG basin was *settled through mediation*, with Reliance paying the *government.*",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "RELIANCE"}, "to": {"icon": "classical_building", "label": "GOVERNMENT"}, "chip": "₹16,371 CR"}},
+        {"at": "Payment do instalments", "head": ["TWO EQUAL", "INSTALMENTS"], "kicker": "How it is paid", "tone": "neutral",
+         "note": "The money is paid in *December 2026* and *April 2027*, and Reliance is then *fully discharged* of these claims.",
+         "scene": {"type": "icons", "items": [{"icon": "calendar", "label": "DEC 2026"}, {"icon": "calendar", "label": "APR 2027"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Reliance, Centre end KG-D6 gas dispute with ₹16,371 crore settlement", "link": "https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html"},
+        {"publisher": "Economic Times", "title": "Reliance, Centre settle long-running KG basin dispute", "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-centre-settle-long-running-kg-basin-gas-dispute-through-mediation-sc-informed/articleshow/136644531.cms"},
+        {"publisher": "Business Standard", "title": "Reliance, Centre reach settlement in KG Basin gas migration dispute", "link": "https://www.business-standard.com/companies/news/reliance-industries-centre-settlement-krishna-godavari-basin-gas-dispute-126121100312_1.html"}
+      ],
+      "summary": {"emoji": "🤝", "line": "Reliance will pay the government ₹16,371 crore in two instalments (Dec 2026, Apr 2027) to settle the KG-D6 gas migration dispute."}
+    },
+    {
+      "id": "market",
+      "tag": "SENSEX NIFTY CLOSE",
+      "headline": "Sensex jumps 812 points",
+      "cap": "Sensex aaj 812 points upar close hua, aur Nifty 25,900 ke upar. Wall Street ke 2.9% girne ke baad bhi bazaar mein tezi rahi.",
+      "voice": "Sensex आज 812 points ऊपर close हुआ, और Nifty 25,900 के ऊपर। Wall Street के 2.9% गिरने के बाद भी बाज़ार में तेज़ी रही।",
+      "beats": [
+        {"at": null, "head": ["SENSEX UP", "812 POINTS"], "kicker": "Today's close", "tone": "up",
+         "note": "Indian markets ended the day *higher*, with the Nifty finishing *above 25,900.*",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "+812", "tone": "up", "label": "SENSEX POINTS"}},
+        {"at": "Wall Street ke", "head": ["US FELL 2.9%", "INDIA ROSE"], "kicker": "Against global cues", "tone": "neutral",
+         "note": "The S&P 500 *dropped 2.9%* overnight on Fed rate-hike fears, yet India *shrugged it off.*",
+         "scene": {"type": "compare", "icon": "bar_chart", "left": {"label": "S&P 500", "value": "-2.9%", "tone": "down"}, "right": {"label": "SENSEX", "value": "+812 PTS", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Stock Market LIVE: Sensex rises 812 pts, Nifty at 25,942 in closing auction session", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"},
+        {"publisher": "Economic Times", "title": "Stock Market Live Updates | Closing Bell: Sensex rallies 812 pts, Nifty ends above 25,900", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms"},
+        {"publisher": "Business Standard", "title": "Asian stocks tumble as US inflation data, AI concerns trigger selloff", "link": "https://www.business-standard.com/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"},
+        {"publisher": "Yahoo Finance", "title": "Asian chip stocks tumble as fresh AI fears deepen technology selloff", "link": "https://finance.yahoo.com/technology/ai/articles/asian-chip-stocks-tumble-fresh-055042532.html"}
+      ],
+      "summary": {"emoji": "📈", "line": "Sensex closed 812 points higher and Nifty ended above 25,900, even after the S&P 500 fell 2.9% overnight."}
+    },
+    {
+      "id": "navi",
+      "tag": "NAVI IPO FILING",
+      "headline": "Navi files ₹3,000 cr IPO",
+      "cap": "Sachin Bansal ki fintech Navi ne ₹3,000 crore ke IPO ke liye SEBI mein papers file kiye. Yeh poora fresh issue hai, aur ₹1,200 crore lending arm mein jayenge.",
+      "voice": "Sachin Bansal की fintech Navi ने ₹3,000 crore के IPO के लिए SEBI में papers file किए। यह पूरा fresh issue है, और ₹1,200 crore lending arm में जाएंगे।",
+      "beats": [
+        {"at": null, "head": ["NAVI FILES", "₹3,000 CR IPO"], "kicker": "Draft papers with SEBI", "tone": "neutral",
+         "note": "The fintech founded by *Sachin Bansal* has filed its *draft papers* for a public issue.",
+         "scene": {"type": "flow", "from": {"icon": "mobile_phone", "label": "NAVI"}, "to": {"icon": "classical_building", "label": "SEBI"}, "chip": "₹3,000 CR"}},
+        {"at": "Yeh poora fresh", "head": ["ALL FRESH", "NO SELLING"], "kicker": "Where money goes", "tone": "neutral",
+         "note": "It is *entirely a fresh issue*, and *₹1,200 crore* goes into its lending subsidiary, Navi Finserv.",
+         "scene": {"type": "bignum", "icon": "bank", "value": "₹1,200 CR", "tone": "neutral", "label": "INTO LENDING ARM"}}
+      ],
+      "sources": [
+        {"publisher": "Economic Times", "title": "Sachin Bansal's fintech Navi Limited files DRHP with Sebi for Rs 3,000 crore IPO", "link": "https://economictimes.indiatimes.com/markets/stocks/news/sachin-bansals-fintech-navi-limited-files-drhp-with-sebi-for-rs-3000-crore-ipo/articleshow/136644917.cms"},
+        {"publisher": "Hindu BusinessLine", "title": "Sachin Bansal-led Navi files draft papers with SEBI to raise ₹3,000 crore via IPO", "link": "https://www.thehindubusinessline.com/markets/sachin-bansal-led-navi-files-draft-papers-with-sebi-to-raise-3000-crore-via-ipo/article71803011.ece"},
+        {"publisher": "Business Standard", "title": "Sachin Bansal-led Navi files draft papers with Sebi for ₹ 3,000 cr IPO", "link": "https://www.business-standard.com/markets/ipo/sachin-bansal-led-navi-files-draft-papers-with-sebi-for-3-000-cr-ipo-126121100380_1.html"}
+      ],
+      "summary": {"emoji": "📝", "line": "Navi has filed draft papers with SEBI for a ₹3,000 crore all-fresh-issue IPO, with ₹1,200 crore for its lending arm."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Reliance ka ₹16,371 crore settlement. Sensex 812 points upar. Navi ka ₹3,000 crore IPO filing.",
+    "voice": "Quick recap. Reliance का ₹16,371 crore settlement. Sensex 812 points ऊपर. Navi का ₹3,000 crore IPO filing.",
+    "items": [
+      {"icon": "handshake", "text": "Reliance settles KG-D6: ₹16,371 cr"},
+      {"icon": "chart_increasing", "text": "Sensex +812 pts, Nifty above 25,900"},
+      {"icon": "mobile_phone", "text": "Navi files ₹3,000 cr IPO papers"}
+    ]
+  },
+  "ask": {
+    "cap": "Reliance ke is settlement par aapka kya khayal hai? Comment mein batao!",
+    "voice": "Reliance के इस settlement पर आपका क्या ख़याल है? Comment में बताओ!"
+  },
+  "ticker": [
+    "Reliance to pay ₹16,371 crore to settle KG-D6 gas dispute",
+    "Sensex closes 812 points higher, Nifty above 25,900",
+    "Navi files draft papers for ₹3,000 crore IPO"
+  ],
+  "titles": [
+    "Reliance KG-D6 Settlement: Pays ₹16,371 Crore to Govt 🤝",
+    "Reliance Gas Dispute Settled: ₹16,371 Crore in 2 Parts 🏛️",
+    "Reliance Share News: KG Basin Case Ends, ₹16,371 Cr 📰"
+  ],
+  "thumbnail_texts": ["RELIANCE ₹16,371 CR", "KG-D6 SETTLED", "RELIANCE PAYS GOVT"],
+  "pinned_comment": "What do you think about Reliance's ₹16,371 crore settlement with the government? 🤝 Tell us below!",
+  "tags": "reliance,reliance news,kg d6 settlement,reliance gas dispute,supreme court mediation,sensex today,nifty today,stock market today,navi ipo,sachin bansal,indian stock market,business news india,market news,stickbiz brief",
+  "description_intro": "🔥 Reliance settles a 13-year gas dispute for ₹16,371 crore, Sensex jumps 812 points and Navi files for a ₹3,000 crore IPO! 📈"
+}

@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "pakistan women's national cricket team vs west indies women",
+  "india women's national cricket team",
+  "glenn phillips",
+  "बैंक के नोट",
+  "punch monkey",
+  "world gold council price warning",
+  "12 राशियों का राशिफल आज का",
+  "google engineer quits over ai",
+  "bigg boss episode 96",
+  "law and order"
+ ],
+ "top_news": [
+  "Stock Market Today: Sensex Jumps Over 400 Points, Nifty Above 25,800; Tata Motors PV, NTPC, BSE Lead Gains",
+  "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+  "Reliance Agrees To Pay Centre In Settlement Of KG Basin Claims, Supreme Court Lauds Mediation",
+  "SpiceJet shares suspended from BSE trading: What it means for shareholders",
+  "Tata Motors to hike commercial vehicle prices by up to 2% from January 1",
+  "Asia stocks tumble as AI funding fears hammer chipmakers",
+  "Forced listing of Tata Sons is coerced transfer of control: Rahul Gandhi",
+  "IT, Reliance lead decline as Indian shares fall after US rate hike",
+  "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+  "US government bans one of America's oldest retail chains from Green Card programme; Read Department of La"
+ ],
+ "tags": [
+  "reliance",
+  "reliance news",
+  "kg d6 settlement",
+  "reliance gas dispute",
+  "stock market today",
+  "indian stock market",
+  "market news",
+  "supreme court mediation",
+  "sensex today",
+  "nifty today",
+  "navi ipo",
+  "business news india",
+  "sachin bansal",
+  "stickbiz brief"
+ ],
+ "why": {
+  "reliance": "lead story tag, hype 3.0",
+  "reliance news": "lead story tag, hype 3.0",
+  "kg d6 settlement": "lead story tag, hype 1.0",
+  "reliance gas dispute": "lead story tag, hype 1.0",
+  "stock market today": "story tag, hype 5.5",
+  "indian stock market": "story tag, hype 5.5",
+  "market news": "story tag, hype 5.0",
+  "supreme court mediation": "story tag, hype 1.3",
+  "sensex today": "story tag, hype 1.0",
+  "nifty today": "story tag, hype 1.0",
+  "navi ipo": "story tag, hype 1.0",
+  "business news india": "story tag, hype 1.0",
+  "sachin bansal": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#Reliance",
+  "#RelianceNews",
+  "#KgD6Settlement",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
