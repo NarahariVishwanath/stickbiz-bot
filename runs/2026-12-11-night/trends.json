@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "al kholood vs al-hilal",
+  "mie vs sw",
+  "சென்னை உயர் நீதிமன்றம்",
+  "கிறிஸ்துமஸ் மரம்",
+  "राजस्थान",
+  "indian whisky uk tariff dispute",
+  "ওয়েস্ট বেঙ্গল",
+  "hollow knight silksong dlc",
+  "realme 17 series price leak",
+  "bad day 2026"
+ ],
+ "top_news": [
+  "SpiceJet seeks relief from SAT, says trading suspension may hurt fundraise",
+  "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute",
+  "Gold Rate Today: 24K Gold Falls ₹3,980 to ₹1,27,200",
+  "'Retaining Only Essential Employees': Boeing Lays Off 500 Workers",
+  "Tata Motors to hike commercial vehicle prices by up to 2% from January 1",
+  "Citigroup injects $2.4 billion to expand India operations: Report",
+  "Ananya Birla's Svatantra Microfin sets Rs 104-110 price band for Rs 2,115 crore IPO, eyes Rs 10,200...",
+  "From Nagarjuna to Ram Charan: Why Telugu film stars are buying shares of Rs 2,200-crore Kapston Services",
+  "Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922; auto, bank shares shine",
+  "S&P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI"
+ ],
+ "tags": [
+  "ipo news",
+  "navi ipo",
+  "navi ipo news",
+  "finance shorts",
+  "stock market today",
+  "indian stock market",
+  "nifty today",
+  "sensex today",
+  "navi drhp",
+  "sachin bansal",
+  "navi finserv",
+  "brent crude",
+  "rupee today",
+  "stickbiz brief"
+ ],
+ "why": {
+  "ipo news": "lead story tag, hype 109.0",
+  "navi ipo": "lead story tag, hype 54.5",
+  "navi ipo news": "lead story tag, hype 54.5",
+  "finance shorts": "story tag, hype 17.0",
+  "stock market today": "story tag, hype 7.5",
+  "indian stock market": "story tag, hype 7.5",
+  "nifty today": "story tag, hype 3.0",
+  "sensex today": "story tag, hype 2.0",
+  "navi drhp": "story tag, hype 0.0",
+  "sachin bansal": "story tag, hype 0.0",
+  "navi finserv": "story tag, hype 0.0",
+  "brent crude": "story tag, hype 0.0",
+  "rupee today": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#IpoNews",
+  "#NaviIpo",
+  "#NaviIpoNews",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

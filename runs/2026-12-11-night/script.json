@@ -1,0 +1,279 @@
+{
+ "title": "Navi IPO News: ₹3,000 Crore DRHP Filed With SEBI 📄 | StickBiz Brief | 11 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "11 DEC 2026 · 9 PM",
+ "ticker": [
+  "Navi files draft papers for a ₹3,000 crore IPO",
+  "Sensex ends 765 points higher as Brent crude falls 5%"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Imagination is more important than knowledge.",
+  "by": "Albert Einstein",
+  "hi": "कल्पना, ज्ञान से भी ज़्यादा ज़रूरी है।",
+  "by_hi": "अल्बर्ट आइंस्टीन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Navi files IPO papers",
+   "broll": "hook",
+   "cap": "Navi ka ₹3,000 crore ka IPO! Loss se profit kaise?",
+   "tts": "Navi का तीन हज़ार करोड़ रुपये का IPO! Loss से profit कैसे?",
+   "beats": [
+    {
+     "head": [
+      "₹3,000 CR IPO",
+      "LOSS TO PROFIT?"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "₹3,000 CR",
+      "icon": "money_bag",
+      "tone": "neutral",
+      "label": "NAVI IPO PAPERS",
+      "tape": "BIG STORY · NAVI IPO"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "navi",
+   "tag": "NAVI IPO",
+   "headline": "Navi files IPO papers",
+   "broll": "stocks",
+   "cap": "Navi ne ₹3,000 crore ke IPO ke draft papers diye. 6 mahine mein ₹131 crore profit hua, lekin RBI pehle lending arm par restrictions laga chuka hai.",
+   "tts": "Navi ने तीन हज़ार करोड़ रुपये के IPO के draft papers दिए. छह महीने में एक सौ इकतीस करोड़ रुपये profit हुआ, लेकिन RBI पहले lending arm पर restrictions लगा चुका है.",
+   "beats": [
+    {
+     "head": [
+      "NAVI FILES",
+      "₹3,000 CR IPO"
+     ],
+     "kicker": "Draft papers filed",
+     "tone": "neutral",
+     "note": "Navi filed draft papers with SEBI for an IPO made up *only of fresh shares*, with *no offer for sale.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "NAVI"
+      },
+      "to": {
+       "icon": "classical_building",
+       "label": "SEBI"
+      },
+      "chip": "₹3,000 CR"
+     }
+    },
+    {
+     "head": [
+      "LOSS TURNS",
+      "TO PROFIT"
+     ],
+     "kicker": "First six months",
+     "tone": "up",
+     "note": "Navi made a *₹131 crore profit* against a *₹269 crore loss* a year earlier; *earlier RBI curbs* are a flagged risk.",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_increasing",
+      "left": {
+       "label": "YEAR EARLIER",
+       "value": "-₹269 CR",
+       "tone": "down"
+      },
+      "right": {
+       "label": "6 MONTHS NOW",
+       "value": "+₹131 CR",
+       "tone": "up"
+      }
+     },
+     "at": "6 mahine mein"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Navi IPO: ED cases against Sachin Bansal, past RBI action among key risks",
+     "link": "https://www.business-standard.com/markets/ipo/navi-ipo-ed-cases-against-sachin-bansal-past-rbi-action-among-key-risks-126121100883_1.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Sachin Bansal's fintech Navi Limited files DRHP with Sebi for Rs 3,000 crore IPO",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sachin-bansals-fintech-navi-limited-files-drhp-with-sebi-for-rs-3000-crore-ipo/articleshow/136644917.cms"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Sachin Bansal’s Navi Files DRHP For ₹3,000 Cr IPO",
+     "link": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/"
+    },
+    {
+     "publisher": "Economic Times Tech",
+     "title": "Sachin Bansal’s Navi files draft papers for Rs 3,000 crore IPO",
+     "link": "https://economictimes.indiatimes.com/tech/startups/prosus-backed-fintech-navi-plans-to-raise-up-to-323-7-million-in-ipo/articleshow/136642429.cms"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "SENSEX CLOSE",
+   "headline": "Sensex jumps on cheaper oil",
+   "broll": "stocks",
+   "cap": "Sensex aaj 765 points upar close hua. Wajah Brent crude hai, jo 5% girkar $85.86 par aa gaya.",
+   "tts": "Sensex आज सात सौ पैंसठ points ऊपर close हुआ. वजह Brent crude है, जो पाँच percent गिरकर eighty-five point eight six dollars पर आ गया.",
+   "beats": [
+    {
+     "head": [
+      "SENSEX UP",
+      "765 POINTS"
+     ],
+     "kicker": "Market close",
+     "tone": "up",
+     "note": "Sensex and Nifty *recovered from an early dip* and ended the day *strongly higher.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "+765 PTS",
+      "tone": "up",
+      "label": "SENSEX TODAY"
+     }
+    },
+    {
+     "head": [
+      "OIL FALLS",
+      "NEARLY 5%"
+     ],
+     "kicker": "Why it rose",
+     "tone": "up",
+     "note": "Brent crude fell to its *lowest since August*, which *eased pressure* on Indian markets.",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "$85.86",
+      "tone": "down",
+      "label": "BRENT CRUDE"
+     },
+     "at": "Wajah Brent crude"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex today | Stock Market Highlights: Sensex up 765 pts, Nifty up 202 pts on easing oil",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-11-december-2026/article71799429.ece"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Stock Market Live Highlights: Sensex rallies 765 pts, Nifty ends above 25,900",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Rupee gains on week as oil prices drop, AI worries draw foreign flows",
+     "link": "https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Rupee gains on week as oil prices drop, AI worries draw foreign flows",
+     "link": "https://economictimes.indiatimes.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/articleshow/136651307.cms"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. कल्पना, ज्ञान से भी ज़्यादा ज़रूरी है। अल्बर्ट आइंस्टीन.",
+   "tts": "आज का Thought of the Day. कल्पना, ज्ञान से भी ज़्यादा ज़रूरी है। अल्बर्ट आइंस्टीन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Navi ka IPO plan. Sensex 765 points upar. Yeh sirf information ke liye hai, investment advice nahi. Navi ke IPO plan par aapki raay? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Navi का IPO plan. Sensex सात सौ पैंसठ points ऊपर. यह सिर्फ़ information के लिए है, investment advice नहीं। Navi के IPO plan पर आपकी राय? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "scroll",
+        "text": "Navi files ₹3,000 cr IPO papers"
+       },
+       {
+        "icon": "chart_increasing",
+        "text": "Sensex +765 pts as oil falls 5%"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "night",
+ "ask_en": "What is your view on Navi's IPO plan? Tell us in the comments! 💬"
+}

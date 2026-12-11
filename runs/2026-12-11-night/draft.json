@@ -1,0 +1,73 @@
+{
+  "hook": {
+    "cap": "Navi ka ₹3,000 crore ka IPO! Loss se profit kaise?",
+    "voice": "Navi का ₹3,000 crore का IPO! Loss से profit कैसे?",
+    "head": ["₹3,000 CR IPO", "LOSS TO PROFIT?"],
+    "kicker": "Tonight's big story",
+    "scene": {"type": "hook", "value": "₹3,000 CR", "icon": "money_bag", "tone": "neutral", "label": "NAVI IPO PAPERS", "tape": "BIG STORY · NAVI IPO"}
+  },
+  "stories": [
+    {
+      "id": "navi",
+      "tag": "NAVI IPO",
+      "headline": "Navi files IPO papers",
+      "cap": "Navi ne ₹3,000 crore ke IPO ke draft papers diye. 6 mahine mein ₹131 crore profit hua, lekin RBI pehle lending arm par restrictions laga chuka hai.",
+      "voice": "Navi ने ₹3,000 crore के IPO के draft papers दिए. 6 महीने में ₹131 crore profit हुआ, लेकिन RBI पहले lending arm पर restrictions लगा चुका है.",
+      "beats": [
+        {"at": null, "head": ["NAVI FILES", "₹3,000 CR IPO"], "kicker": "Draft papers filed", "tone": "neutral",
+         "note": "Navi filed draft papers with SEBI for an IPO made up *only of fresh shares*, with *no offer for sale.*",
+         "scene": {"type": "flow", "from": {"icon": "office_building", "label": "NAVI"}, "to": {"icon": "classical_building", "label": "SEBI"}, "chip": "₹3,000 CR"}},
+        {"at": "6 mahine mein", "head": ["LOSS TURNS", "TO PROFIT"], "kicker": "First six months", "tone": "up",
+         "note": "Navi made a *₹131 crore profit* against a *₹269 crore loss* a year earlier; *earlier RBI curbs* are a flagged risk.",
+         "scene": {"type": "compare", "icon": "chart_increasing", "left": {"label": "YEAR EARLIER", "value": "-₹269 CR", "tone": "down"}, "right": {"label": "6 MONTHS NOW", "value": "+₹131 CR", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Navi IPO: ED cases against Sachin Bansal, past RBI action among key risks", "link": "https://www.business-standard.com/markets/ipo/navi-ipo-ed-cases-against-sachin-bansal-past-rbi-action-among-key-risks-126121100883_1.html"},
+        {"publisher": "Economic Times", "title": "Sachin Bansal's fintech Navi Limited files DRHP with Sebi for Rs 3,000 crore IPO", "link": "https://economictimes.indiatimes.com/markets/stocks/news/sachin-bansals-fintech-navi-limited-files-drhp-with-sebi-for-rs-3000-crore-ipo/articleshow/136644917.cms"},
+        {"publisher": "Inc42", "title": "Sachin Bansal’s Navi Files DRHP For ₹3,000 Cr IPO", "link": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/"},
+        {"publisher": "Economic Times Tech", "title": "Sachin Bansal’s Navi files draft papers for Rs 3,000 crore IPO", "link": "https://economictimes.indiatimes.com/tech/startups/prosus-backed-fintech-navi-plans-to-raise-up-to-323-7-million-in-ipo/articleshow/136642429.cms"}
+      ],
+      "summary": {"emoji": "📄", "line": "Navi filed draft papers for a ₹3,000 crore IPO; it made a ₹131 crore profit in six months, but earlier RBI curbs are a flagged risk."}
+    },
+    {
+      "id": "market",
+      "tag": "SENSEX CLOSE",
+      "headline": "Sensex jumps on cheaper oil",
+      "cap": "Sensex aaj 765 points upar close hua. Wajah Brent crude hai, jo 5% girkar $85.86 par aa gaya.",
+      "voice": "Sensex आज 765 points ऊपर close हुआ. वजह Brent crude है, जो 5% गिरकर $85.86 पर आ गया.",
+      "beats": [
+        {"at": null, "head": ["SENSEX UP", "765 POINTS"], "kicker": "Market close", "tone": "up",
+         "note": "Sensex and Nifty *recovered from an early dip* and ended the day *strongly higher.*",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "+765 PTS", "tone": "up", "label": "SENSEX TODAY"}},
+        {"at": "Wajah Brent crude", "head": ["OIL FALLS", "NEARLY 5%"], "kicker": "Why it rose", "tone": "up",
+         "note": "Brent crude fell to its *lowest since August*, which *eased pressure* on Indian markets.",
+         "scene": {"type": "bignum", "icon": "oil_drum", "value": "$85.86", "tone": "down", "label": "BRENT CRUDE"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Sensex today | Stock Market Highlights: Sensex up 765 pts, Nifty up 202 pts on easing oil", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-11-december-2026/article71799429.ece"},
+        {"publisher": "Economic Times Markets", "title": "Stock Market Live Highlights: Sensex rallies 765 pts, Nifty ends above 25,900", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms"},
+        {"publisher": "Hindu BusinessLine", "title": "Rupee gains on week as oil prices drop, AI worries draw foreign flows", "link": "https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece"},
+        {"publisher": "Economic Times Markets", "title": "Rupee gains on week as oil prices drop, AI worries draw foreign flows", "link": "https://economictimes.indiatimes.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/articleshow/136651307.cms"}
+      ],
+      "summary": {"emoji": "📈", "line": "Sensex closed 765 points higher as Brent crude fell 5% to $85.86."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Navi ka IPO plan. Sensex 765 points upar.",
+    "voice": "Quick recap. Navi का IPO plan. Sensex 765 points ऊपर.",
+    "items": [
+      {"icon": "scroll", "text": "Navi files ₹3,000 cr IPO papers"},
+      {"icon": "chart_increasing", "text": "Sensex +765 pts as oil falls 5%"}
+    ]
+  },
+  "ask": {
+    "cap": "Navi ke IPO plan par aapki raay? Comment mein batao!",
+    "voice": "Navi के IPO plan पर आपकी राय? Comment में बताओ!"
+  },
+  "ticker": ["Navi files draft papers for a ₹3,000 crore IPO", "Sensex ends 765 points higher as Brent crude falls 5%"],
+  "titles": ["Navi IPO News: ₹3,000 Crore DRHP Filed With SEBI 📄", "Navi IPO: Profit ₹131 Crore After Loss, Papers Filed 💼", "Sachin Bansal's Navi IPO Papers: What's Inside? 🔍"],
+  "thumbnail_texts": ["NAVI IPO ₹3,000 CR", "LOSS TO PROFIT?", "NAVI FILES DRHP"],
+  "pinned_comment": "What is your view on Navi's IPO plan? Tell us in the comments! 💬",
+  "tags": "navi ipo,navi ipo news,navi drhp,sachin bansal,navi finserv,ipo news,sensex today,nifty today,stock market today,brent crude,rupee today,finance shorts,indian stock market,stickbiz brief",
+  "description_intro": "📄 Navi files for a ₹3,000 crore IPO, and Sensex jumps 765 points as oil slides! 📈"
+}
