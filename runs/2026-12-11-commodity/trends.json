@@ -1,0 +1,78 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 50,
+  "youtube": 0,
+  "competitors": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "epfo",
+  "bse sensex",
+  "ind vs sa w",
+  "ದರ",
+  "നിമിഷ പ്രിയ",
+  "ഇന്ത്യന് റെയില്വേ",
+  "ஏவுகணை",
+  "bodoland lottery result",
+  "perth glory vs melbourne city fc",
+  "సాయి ధరమ్ తేజ్"
+ ],
+ "top_news": [
+  "DeepSeek IPO: AI pioneer eyes $250 billion valuation, likely to file papers by Feb 2027",
+  "Rupee gains on week as oil prices drop, AI worries draw foreign flows",
+  "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
+  "Real estate emerges as a relatively stable investment in volatile 2026; premium housing, offices and warehousing drive growth: ANAROCK",
+  "Stocks to buy: Jefferies lists 3 alcohol stocks which may be biggest beneficiaries of Delhi’s new excise policy",
+  "Looking to add stocks to your portfolio? Motilal Oswal bets on these 6 stocks for up to 37% upside",
+  "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
+  "Why is SanDisk stock falling? 5 key factors explained",
+  "Indian rupee, stocks brave rough day for Asia on AI financing worries",
+  "India bonds ride Treasury rally before new 10-year sale"
+ ],
+ "tags": [
+  "gold falls",
+  "stock market news india",
+  "gold price today",
+  "silver price today",
+  "gold rate today",
+  "silver rate today",
+  "mcx gold",
+  "crude oil price today",
+  "fed rate hike",
+  "mcx silver",
+  "mcx crude oil",
+  "dollar index",
+  "commodity news",
+  "bullion",
+  "stickbiz brief"
+ ],
+ "why": {
+  "gold falls": "lead story tag, hype 4.0",
+  "stock market news india": "story tag, hype 15.0",
+  "gold price today": "story tag, hype 8.5",
+  "silver price today": "story tag, hype 7.0",
+  "gold rate today": "story tag, hype 7.0",
+  "silver rate today": "story tag, hype 5.5",
+  "mcx gold": "story tag, hype 4.0",
+  "crude oil price today": "story tag, hype 4.0",
+  "fed rate hike": "story tag, hype 3.0",
+  "mcx silver": "story tag, hype 2.5",
+  "mcx crude oil": "story tag, hype 1.0",
+  "dollar index": "story tag, hype 1.0",
+  "commodity news": "story tag, hype 0.0",
+  "bullion": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#GoldFalls",
+  "#StockMarketNewsIndia",
+  "#GoldPriceToday",
+  "#Commodities",
+  "#MCX",
+  "#GoldPrice",
+  "#CrudeOil",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

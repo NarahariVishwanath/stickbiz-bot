@@ -1,0 +1,411 @@
+{
+ "slot": "commodity",
+ "focus": "Commodities (5:30 PM IST): the day's biggest commodity moves in India (MCX: gold, silver, crude oil, natural gas, base metals; agri if big) - which moved most, by how much in ₹, WHY (dollar, Fed, OPEC, supply, demand, duties - as the articles say) and any other big commodity news. No stock-market stories.",
+ "generated_ist": "2026-12-11T16:50+05:30",
+ "recent": [
+  {
+   "title": "Reliance KG-D6 Settlement: Pays ₹16,371 Crore to Govt 🤝 #Shorts",
+   "published": "2026-12-11T11:16"
+  },
+  {
+   "title": "TMC Transformers IPO Listing Today: 9.03% Premium on NSE 📈 #Shorts",
+   "published": "2026-12-11T11:16"
+  },
+  {
+   "title": "Parag Parikh Flexi Cap November 2026: kya khareeda, kya becha? 🔍 #shorts",
+   "published": "2026-12-11T07:57"
+  },
+  {
+   "title": "Parag Parikh Flexi Cap ne November mein kya khareeda? 📈 Coal India, DLF, Netflix #paragparikh",
+   "published": "2026-12-11T07:26"
+  },
+  {
+   "title": "Tata Sons IPO News: 180-Day Listing Plan Sent to RBI 🏛️ #Shorts",
+   "published": "2026-12-11T02:30"
+  },
+  {
+   "title": "Nippon SmallCap Fund Rebalance, what changed from Oct to Nov holding",
+   "published": "2026-12-10T15:53"
+  },
+  {
+   "title": "Nvidia CEO Salary Cut to $1: Jensen Huang News 💼 #Shorts",
+   "published": "2026-12-10T15:30"
+  },
+  {
+   "title": "Why Did Mutual Fund Inflows Crash 79%? Explained 📉 #Shorts",
+   "published": "2026-12-10T13:30"
+  },
+  {
+   "title": "Silver Price Today: MCX Silver Falls ₹1,200/kg After Fed 📉 #Shorts",
+   "published": "2026-12-10T12:00"
+  }
+ ],
+ "planned": [],
+ "movers": [
+  {
+   "symbol": "GC=F",
+   "name": "Gold",
+   "unit": "$/oz",
+   "last": 3756.0,
+   "prev_close": 3745.8,
+   "pct": 0.27,
+   "as_of": "11 Dec 16:39 IST",
+   "query": "gold price today MCX",
+   "must": "\\bgold\\b",
+   "icon": "coin",
+   "items": [
+    {
+     "title": "Gold Rate Today (December 11, 2026): Gold Prices Slump Over 2%; Check 24K, 22K And 18K Rates In Delhi, Mumbai, Kolkata, Chennai And Other Cities",
+     "link": "https://www.timesnownews.com/business-economy/personal-finance/gold-rate-today-december-11-2026-gold-prices-slump-over-2-check-24k-22k-and-18k-rates-in-delhi-mumbai-kolkata-chennai-and-other-cities-article-156652328",
+     "publisher": "Times Now",
+     "date": "2026-12-11T00:43:00+00:00"
+    },
+    {
+     "title": "MCX gold, silver prices decline for another session; what explains the fall",
+     "link": "https://www.cnbctv18.com/market/commodities/mcx-gold-silver-prices-decline-for-another-session-what-explains-fall-20052831.htm",
+     "publisher": "CNBCTV18",
+     "date": "2026-12-10T23:11:00+00:00"
+    },
+    {
+     "title": "Gold, silver prices today, 11 Dec 2026: MCX Gold rate down to ₹1.25 lakh, silver falls 3.5%: Should you buy the dip?",
+     "link": "https://www.msn.com/en-in/news/other/gold-silver-prices-today-11-dec-2026-mcx-gold-rate-down-to-125-lakh-silver-falls-35-should-you-buy-the-dip/ar-AA2jjEbv",
+     "publisher": "Live Mint on MSN",
+     "date": "2026-12-10T21:43:55+00:00"
+    },
+    {
+     "title": "Gold, silver price today: Gold falls below ₹1.26 lakh, silver crashes 3%; Amit Gupta shares key levels",
+     "link": "https://www.businesstoday.in/markets/stocks/story/gold-silver-price-today-gold-falls-below-rs1-26-lakh-silver-crashes-3-amit-gupta-shares-key-levels-572541-2026-12-11",
+     "publisher": "Business Today",
+     "date": "2026-12-10T21:35:00+00:00"
+    },
+    {
+     "title": "Gold rate in India today: Price crashes 2% on MCX - What's driving the selloff? Experts highlight key levels to watch",
+     "link": "https://www.msn.com/en-in/money/investment/gold-rate-in-india-today-price-crashes-2-on-mcx-what-s-driving-the-selloff-experts-highlight-key-levels-to-watch/ar-AA2jjVGy",
+     "publisher": "ET Now on MSN",
+     "date": "2026-12-10T20:56:11+00:00"
+    },
+    {
+     "title": "Gold, Silver Rate Today Live Updates: Gold, silver, platinum, palladium all head for weekly declines",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/136641463.cms",
+     "publisher": "The Times of India",
+     "date": "2026-12-10T19:22:00+00:00"
+    },
+    {
+     "title": "Gold, Silver Prices Today (December 10) - Highlights: Gold at Rs 1.28 lakh, silver at Rs 1.56 lakh; US inflation data to set bullion's direction",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14100303.html",
+     "publisher": "Moneycontrol",
+     "date": "2026-12-10T10:31:00+00:00"
+    }
+   ],
+   "news_pubs": 7,
+   "rank": 3.77
+  },
+  {
+   "symbol": "SI=F",
+   "name": "Silver",
+   "unit": "$/oz",
+   "last": 44.215,
+   "prev_close": 43.903,
+   "pct": 0.71,
+   "as_of": "11 Dec 16:39 IST",
+   "query": "silver price today MCX",
+   "must": "\\bsilver\\b",
+   "icon": "gem_stone",
+   "news_pubs": 8,
+   "rank": 4.71
+  },
+  {
+   "symbol": "CL=F",
+   "name": "Crude oil (WTI)",
+   "unit": "$/bbl",
+   "last": 77.22,
+   "prev_close": 81.91,
+   "pct": -5.73,
+   "as_of": "11 Dec 16:39 IST",
+   "query": "crude oil price today MCX",
+   "must": "\\bcrude\\b",
+   "icon": "oil_drum",
+   "items": [
+    {
+     "title": "Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu’s departure",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-amid-iran-war-developments-netanyahus-departure/article71802712.ece",
+     "publisher": "The Hindu BusinessLine",
+     "date": "2026-12-11T01:58:00+00:00"
+    },
+    {
+     "title": "Crude Oil Prices Fall Over 2% As US House Votes To End Iran War, Gadi Eisenkot Replaces Netanyahu",
+     "link": "https://www.freepressjournal.in/business/crude-oil-prices-fall-over-2-as-us-house-votes-to-end-iran-war-gadi-eisenkot-replaces-netanyahu",
+     "publisher": "Free Press Journal",
+     "date": "2026-12-10T21:02:00+00:00"
+    },
+    {
+     "title": "Bank, Auto stocks rally as Dalal Street bounces back on cooling crude, FII buying",
+     "link": "https://www.theweek.in/news/biz-tech/2026/12/11/bank-auto-stocks-rally-as-dalal-street-bounces-back-on-cooling-crude-fii-buying.html",
+     "publisher": "The Week",
+     "date": "2026-12-11T03:08:00+00:00"
+    },
+    {
+     "title": "Crude oil slips towards $80/barrel: Can falling prices narrow India's trade deficit?",
+     "link": "https://www.zeebiz.com/markets/commodities/news-crude-oil-slips-towards-80-barrel-can-falling-prices-narrow-indias-trade-deficit-406863",
+     "publisher": "Zee Business",
+     "date": "2026-12-11T03:03:00+00:00"
+    },
+    {
+     "title": "Markets rebound sharply on falling crude, Sensex jumps 752 points, Nifty gains 202 points by closing",
+     "link": "https://www.tribuneindia.com/news/business/markets-rebound-sharply-on-falling-crude-sensex-jumps-752-points-nifty-gains-202-points-by-closing/",
+     "publisher": "The Tribune",
+     "date": "2026-12-11T02:33:00+00:00"
+    },
+    {
+     "title": "India To Diversify Crude Oil Sources In 2027 As Hormuz Risks Persist: S&P Global",
+     "link": "https://www.businessworld.in/article/india-to-diversify-crude-oil-sources-in-2027-as-hormuz-risks-persist-s-p-global-637816",
+     "publisher": "BW Businessworld",
+     "date": "2026-12-11T01:58:00+00:00"
+    },
+    {
+     "title": "Brent crude hovers at $89: US lawmakers' Iran war move, Israel’s change of guard behind fall in oil price?",
+     "link": "https://www.msn.com/en-in/news/other/brent-crude-hovers-at-89-us-lawmakers-iran-war-move-israel-s-change-of-guard-behind-fall-in-oil-price/ar-AA2jjnOn",
+     "publisher": "ET Now on MSN",
+     "date": "2026-12-10T23:09:00+00:00"
+    },
+    {
+     "title": "Crude oil slides as US House moves to curb Iran war, Netanyahu loses power in Israel",
+     "link": "https://www.msn.com/en-in/money/economy/crude-oil-slides-as-us-house-moves-to-curb-iran-war-netanyahu-loses-power-in-israel/ar-AA2jjIiE",
+     "publisher": "The Times of India on MSN",
+     "date": "2026-12-10T18:54:00+00:00"
+    },
+    {
+     "title": "SunSirs: Commodities Roundup: Oil Prices Fluctuate, Copper Falls, Gold Plummets",
+     "link": "https://www.sunsirs.com/commodity-news/petail-38378.html",
+     "publisher": "sunsirs",
+     "date": "2026-12-10T16:00:00+00:00"
+    },
+    {
+     "title": "SunSirs: Crude Oil Market Experiences Volatility; Domestic Fuel Price Adjustment Likely to Be Shelved",
+     "link": "https://www.sunsirs.com/commodity-news/petail-38372.html",
+     "publisher": "sunsirs",
+     "date": "2026-12-10T16:00:00+00:00"
+    }
+   ],
+   "news_pubs": 9,
+   "rank": 9.73
+  },
+  {
+   "symbol": "BZ=F",
+   "name": "Brent crude",
+   "unit": "$/bbl",
+   "last": 83.32,
+   "prev_close": 90.18,
+   "pct": -7.61,
+   "as_of": "11 Dec 16:39 IST",
+   "query": "Brent crude oil price today",
+   "must": "\\bbrent\\b",
+   "icon": "oil_drum",
+   "news_pubs": 6,
+   "rank": 10.61
+  },
+  {
+   "symbol": "NG=F",
+   "name": "Natural gas",
+   "unit": "$/mmBtu",
+   "last": 4.048,
+   "prev_close": 3.974,
+   "pct": 1.86,
+   "as_of": "11 Dec 16:39 IST",
+   "query": "natural gas price today MCX",
+   "must": "natural gas",
+   "icon": "fire",
+   "items": [],
+   "news_pubs": 0,
+   "rank": 1.86
+  },
+  {
+   "symbol": "HG=F",
+   "name": "Copper",
+   "unit": "$/lb",
+   "last": 5.534,
+   "prev_close": 5.475,
+   "pct": 1.08,
+   "as_of": "11 Dec 16:39 IST",
+   "query": "copper price today MCX",
+   "must": "\\bcopper\\b",
+   "icon": "brick",
+   "items": [
+    {
+     "title": "SunSirs: Commodities Roundup: Oil Prices Fluctuate, Copper Falls, Gold Plummets",
+     "link": "https://www.sunsirs.com/commodity-news/petail-38378.html",
+     "publisher": "sunsirs",
+     "date": "2026-12-10T16:00:00+00:00"
+    }
+   ],
+   "news_pubs": 1,
+   "rank": 1.58
+  },
+  {
+   "symbol": "ALI=F",
+   "name": "Aluminium",
+   "unit": "$/t",
+   "last": 2778.25,
+   "prev_close": 2875.75,
+   "pct": -3.39,
+   "as_of": "11 Dec 15:58 IST",
+   "query": "aluminium price today MCX",
+   "must": "\\balumin(i)?um\\b",
+   "icon": "brick",
+   "news_pubs": 1,
+   "rank": 3.89
+  },
+  {
+   "symbol": "INR=X",
+   "name": "Rupee vs dollar",
+   "unit": "₹/$",
+   "last": 92.42,
+   "prev_close": 92.498,
+   "pct": -0.08,
+   "as_of": "11 Dec 16:01 IST",
+   "query": "",
+   "must": "",
+   "icon": ""
+  }
+ ],
+ "competitor_titles": [],
+ "stories": [
+  {
+   "n": "C1",
+   "segment": "commodity",
+   "score": 10.61,
+   "mark": "MOVER",
+   "headline": "Brent crude: global benchmark down 7.6% (11 Dec 16:39 IST), 6 Indian publishers covering it today",
+   "brief": "Trigger only: Brent crude 83.32 $/bbl vs 90.18 previous close (-7.61%). Say the MCX price/move in ₹ and the REASON exactly as 2+ publishers report it. Icon: oil_drum.",
+   "publishers": [
+    "Free Press Journal",
+    "Hindu BusinessLine",
+    "Pajhwok Afghan",
+    "Zee"
+   ],
+   "articles": [
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu’s departure",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-amid-iran-war-developments-netanyahus-departure/article71802712.ece",
+     "text": "Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu’s departure - The HinduBusinessLine\n+ 765.42 + 202.35 -384.00 -290.00 -1,287.00 + 765.42 + 202.35 + 202.35 -384.00 -384.00 -290.00 Important Stories Reliance to pay govt ₹16,371 crore for settling KGD6 gas migration dispute SpiceJet tells SAT share trading suspension could drive away potential investors IMD update: Severe cyclone Kaani crosses Maldives coast; heavy rain, winds to persist J&K’s ₹100-crore e-commerce export target puts focus on taking Kashmir’s artisans to global markets Hormuz disruption threatens to raise India’s food import costs as freight, fuel prices climb Follow Us FOLLOW US ON WHATSAPP Home GO BACK TO HOME THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS. THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS. Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu’s departure Brent crude slips to $88.13 a barrel and WTI falls to $79.85, while MCX crude oil futures decline over 2% amid shifting geopolitical developments in West Asia. By BL Mangaluru Bureau Updated - December 11, 2026 at 10:12 AM. | Mangaluru, December 11 × Share WhatsApp X Facebook LinkedIn Messenger Reddit Mail https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-amid-iran-war-developments-netanyahus-departure/article71802712.ece Copy Crude oil futures traded lower on Friday morning due to developments such as a US House vote to end the war with Iran and Benjamin Netanyahu’s departure as Israel’s Prime Minister. At 10.02 am on Friday, February Brent oil futures were at $88.13, down by 2.27 per cent, and January crude oil futures on WTI (West Texas Intermediate) were at $79.85, down by 2.51 per cent. December crude oil futures were trading at ₹7408 on Multi Commodity Exchange (MCX) during the initial hour of trading on Friday against the previous close of ₹7613, down by 2.69 per cent, and January futures were trading at ₹7394 against the previous close of ₹7583, down by 2.49 per cent. On Thursday, the US House of Representatives approved a resolution to stop the war with Iran unless such moves are authorised by Congress. This resolution comes weeks after the Republican defeats in US midterm elections. US war with Iran was a major factor for Republicans’ defeat in the midterms. In another development, former chief of Israeli army Gadi Eisenkot became the Prime Minister of Israel. He replaces Benjamin Netanyahu. Market players opine that this change could make an impact on the tensions between US-Israel with Iran in West Asia region. Meanwhile, a statement by US Central Command said that approximately 4,500 commercial vessels have transited the Strait of Hormuz under US military protection in recent months. This included tankers carrying more than 2 billion barrels of crude oil from Gulf partners to international markets. December natural gas futures were trading at ₹375.10 on MCX during the initial hour of trading on Friday against the previous close of ₹369.30, up by 1.57 per cent. On the National Commodities and Derivatives Exchange (NCDEX), December dhaniya contracts were trading at ₹15118 in the initial hour of trading on Friday against the previous close of ₹14538, up by 3.99 per cent. December turmeric (farmer polished) futures were trading at ₹20248 on NCDEX in the initial hour of trading on Friday against the previous close of ₹19868, up by 1.91 per cent. Published on December 11, 2026 Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already a registered user of TheHindu Businessline and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle. Terms & conditions | Institutional Subscriber"
+    },
+    {
+     "publisher": "Zee Business",
+     "title": "Crude oil slips towards $80/barrel: Can falling prices narrow India's trade deficit?",
+     "link": "https://www.zeebiz.com/markets/commodities/news-crude-oil-slips-towards-80-barrel-can-falling-prices-narrow-indias-trade-deficit-406863",
+     "text": "Crude oil slips towards $80/barrel: Can falling prices narrow India's trade deficit?\nLogin v logout Login v logout Get app for better experience Install Now Latest News Markets Your Money Economy Companies India World Videos Trending Terms and Conditions Disclaimer Privacy Policy Complaint Follow us on Latest News Markets Stocks IPOs Commodities Your Money Mutual Funds Income Tax Economy Infra Real Estate Auto Tech Companies India World Videos Trending LIVE TV Home / Markets / Commodities / Crude oil slips towards $80/barrel: Can falling prices narrow India's trade deficit? Crude oil slips towards $80/barrel: Can falling prices narrow India's trade deficit? Written By Anubhav Maurya Published: 9:04 AM, Dec 11, 2026 | Updated: 9:04 AM, Dec 11, 2026 Crude oil prices fell towards USD 80 per barrel on Friday and were headed for a weekly decline. US crude oil was trading at USD 80.05 per barrel, down USD 1.86 or 2.27 per cent on the day. It has declined USD 3.66 or 4.38 per cent over the past week. Brent crude futures were trading at USD 88.31 per barrel, down USD 1.85 or 2.06 per cent during the day. The benchmark has fallen USD 3.85 or 4.18 per cent over the week. Crude oil prices fell towards USD 80 per barrel on Friday and were headed for a weekly decline. Image Credit: Magnific Crude oil prices fell towards USD 80 per barrel on Friday and were headed for a weekly decline, as expectations of higher global supplies eased concerns over possible disruptions to oil shipments in the Middle East. US crude oil was trading at USD 80.05 per barrel, down USD 1.86 or 2.27 per cent on the day. It has declined USD 3.66 or 4.38 per cent over the past week. Brent crude futures were trading at USD 88.31 per barrel, down USD 1.85 or 2.06 per cent during the day. The benchmark has fallen USD 3.85 or 4.18 per cent over the week. The decline comes amid expectations of a potential global supply surplus next year. Strong crude export volumes from the Gulf region have added to the downward pressure on prices since early November. Major Wall Street banks, including Goldman Sachs and JPMorgan, have projected a possible supply surplus in the coming year. The International Energy Agency (IEA) also expects the global oil market to move into surplus this quarter. Investors are awaiting the IEA's monthly oil market report for further indications of global crude supply and demand trends. Meanwhile, concerns over disruptions to oil shipments in the Middle East remain. Several oil tankers preparing to load crude near the Strait of Hormuz have avoided the area following a series of attacks that raised concerns among shipowners. India's merchandise trade deficit is likely to have narrowed to USD 33.6 billion in November from USD 35.9 billion in October, supported by lower crude oil prices and a decline in gold imports after festive purchases were concentrated in the previous month, according to a report by Union Bank of India (UBI). The report said both imports and exports declined month-on-month in November. \"India's merchandise trade deficit likely narrowed to $33.6 bn in Nov'26, from $35.90 bn in Oct'26, as both imports and exports narrowed in Nov'26 m/m,\" the bank said. Lower crude oil prices contributed to the expected improvement in the trade balance. The average crude oil price declined 12.5 per cent month-on-month to USD 94.5 per barrel in November from USD 108 per barrel in October. However, crude oil import volumes remained broadly stable at around 5.1 million barrels per day, according to the report. Gold imports are estimated to have fallen to around 35 metric tonnes in November from 66.9 metric tonnes in October, as a large part of festive purchases was completed around Diwali. The bank said gold demand could remain active in December due to the ongoing wedding season. The decline in gold imports is another factor expected to have supported the narrowing of India's merchandise trade deficit in November. Meanwhile, the deficit in non-oil, non-gold (NONG) trade is likely to have remained broadly unchanged during the month. Lower global metal prices offset relatively balanced import volumes, the report said. Despite the expected narrowing of the merchandise trade deficit in November, UBI cautioned that India's current account deficit (CAD) could widen to 1.2 per cent of GDP in FY27 from 0.6 per cent in FY26. This projection assumes an average crude oil price of USD 95 per barrel during the financial year. The bank noted that average crude oil prices had remained above USD 102 per barrel during April-October, highlighting the pressure from elevated oil prices on India's external balance. India is a major importer of crude oil, making its import bill and current account position sensitive to movements in international oil prices. UBI estimated that a USD 10 per barrel change in crude oil prices could affect India's annual current account balance by nearly USD 15 billion. The bank said the current account and overall balance of payments outlook for FY27 would depend on crude oil prices, services export trends and seasonal demand for gold. UBI said the rebalancing of gold imports from December could widen India's overall trade deficit over the next two to three months. The expected increase in gold imports during the wedding season could add to the country's import bill, partly offsetting the benefit of lower crude oil prices. The bank also highlighted the role of trade agreements and strategic partnerships in supporting India's exports over the medium term. These arrangements could particularly benefit labour-intensive goods, the report said. For India, the direction of crude oil prices will remain an important factor in determining the import bill and external account position."
+    },
+    {
+     "publisher": "Pajhwok Afghan News",
+     "title": "Oil prices fall in global markets, Brent crude drops to $89 a barrel",
+     "link": "https://pajhwok.com/2026/12/11/oil-prices-fall-in-global-markets-brent-crude-drops-to-89-a-barrel/",
+     "text": "Oil prices fall in global markets, Brent crude drops to $89 a barrel – Pajhwok Afghan News\n4° Clear · ↑ 7 ° ↓ -4 ° Air quality: good Fajr 5:20 AM Maghrib 4:46 PM Prayer times · Kabul Today 20 Qaws 1405 02 Rajab 1448 Friday 11 Dec 2026 AFN / USD 67.09 Da Afghanistan Bank · 10 Dec AFN / EUR 72.72 ▲0.03% Da Afghanistan Bank · 10 Dec AFN / 1,000 PKR 239 ▲0.08% Da Afghanistan Bank · 10 Dec AFN / AED 18.22 ▼0.21% Da Afghanistan Bank · 10 Dec AFN / SAR 17.72 ▲0.08% Da Afghanistan Bank · 10 Dec Your brand here Sponsored utility tile Oil prices fall in global markets, Brent crude drops to $89 a barrel Sher Ahmad Usmani 11 Dec 2026 · 1 min read · 0 views 🎧 Listen · 1 min Aa Text size Save Share Listen to this article 0:00 / 1:00 English پښتو Reading speed 1× KABUL (Pajhwok): Global oil prices have fallen, with Brent crude dropping to around $89 a barrel, according to reports. Reuters reported that Brent crude fell by 1.29 per cent on Friday morning compared with the previous day’s closing price, reaching $89.02 a barrel. During the same period, US West Texas Intermediate (WTI) crude declined by 1.44 per cent to $80.73 a barrel. The report attributed the decline partly to a US House of Representatives resolution seeking to limit military operations against Iran and a change of government in Israel. These developments have somewhat eased investors’ concerns about regional tensions and potential disruptions to oil supplies. According to the report, both international oil benchmarks are heading for weekly losses of nearly three per cent. However, market analysts have cautioned that the decline in prices does not mean the war has ended or that oil shipments through the Strait of Hormuz have returned to normal. Brent crude and US West Texas Intermediate are two of the main benchmarks for global oil prices. sa 1 civilian killed, 19 others injured in Yemen attacks Hamas urges pressure on Israel’s new government to honour Gaza ceasefire deal Canada sanctions 5 Iranian nationals, 2 mentities Regional foreign ministers to visit Tehran, then US for talks: Iraqi FM Zelensky fears winter war pressure could undermine Ukraine’s unity US Senate rejects resolution seeking to block Saudi nuclear deal Zelenskyy visits UK for talks on Crimea Iran’s foreign minister to visit Iraq tomorrow × Facebook X LinkedIn WhatsApp Telegram Email Copy link Your privacy We use cookies and similar technologies to run this site and show ads. You decide whether ads may be personalised for you. Privacy policy"
+    },
+    {
+     "publisher": "Free Press Journal",
+     "title": "Crude Oil Prices Fall Over 2% As US House Votes To End Iran War, Gadi Eisenkot Replaces Netanyahu",
+     "link": "https://www.freepressjournal.in/business/crude-oil-prices-fall-over-2-as-us-house-votes-to-end-iran-war-gadi-eisenkot-replaces-netanyahu",
+     "text": "Crude Oil Prices Fall Over 2% As US House Votes To End Iran War, Gadi Eisenkot Replaces Netanyahu\nGlobal crude oil prices declined on Friday morning as political developments in the US and Israel fuelled expectations of a possible easing of geopolitical tensions involving Iran. At 10.25 am, Brent crude fell 2.41% to $88.01, while West Texas Intermediate (WTI) crude declined 2.62% to $79.76. Domestic crude oil contracts also came under selling pressure. On the Multi Commodity Exchange (MCX), December crude futures declined 2.69% to ₹7,408 during early trading, compared with their previous close of ₹7,613. January contracts slipped 2.49% to ₹7,394 from ₹7,583 in the preceding session. US House Resolution, Israeli Leadership Change Weigh On Oil Prices The US House of Representatives on Thursday approved a resolution seeking to halt military action against Iran unless Congress authorises such operations. The development follows Republican setbacks in the US midterm elections, in which the conflict with Iran reportedly emerged as a significant electoral issue. Meanwhile, former Israeli military chief Gadi Eisenkot succeeded Benjamin Netanyahu as Israel's Prime Minister. Market participants believe the leadership transition could influence the course of tensions involving Israel, the US and Iran in West Asia. Separately, the US Central Command said approximately 4,500 commercial vessels had passed through the Strait of Hormuz under US military protection in recent months. These included oil tankers transporting more than two billion barrels of crude from Gulf partners to international markets. Despite weakness in crude oil prices, domestic natural gas futures traded higher during Friday's opening session. December natural gas contracts on MCX advanced 1.57% to ₹375.10, compared with their previous settlement of ₹369.30. Agricultural commodity futures also witnessed buying interest on the National Commodity and Derivatives Exchange (NCDEX). December coriander (dhaniya) contracts surged 3.99% to ₹15,118 from their previous close of ₹14,538. December farmer-polished turmeric futures advanced 1.91% to ₹20,248, compared with ₹19,868 in the preceding trading session. ADVERTISEMENT --> --> --> RECENT STORIES"
+    }
+   ]
+  },
+  {
+   "n": "C2",
+   "segment": "commodity",
+   "score": 4.71,
+   "mark": "MOVER",
+   "headline": "Silver: global benchmark up 0.7% (11 Dec 16:39 IST), 8 Indian publishers covering it today",
+   "brief": "Trigger only: Silver 44.215 $/oz vs 43.903 previous close (+0.71%). Say the MCX price/move in ₹ and the REASON exactly as 2+ publishers report it. Icon: gem_stone.",
+   "publishers": [
+    "Analytics Insight",
+    "Business Today",
+    "CNBCTV18",
+    "Moneycontrol",
+    "Times of"
+   ],
+   "articles": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Gold, Silver Prices Today (December 10) - Highlights: Gold at Rs 1.28 lakh, silver at Rs 1.56 lakh; US inflation data to set bullion's direction",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14100303.html",
+     "text": "Gold, Silver Prices Today (December 10) - Highlights:  Gold at Rs 1.28 lakh, silver at Rs 1.56 lakh; US inflation data to set bullion's direction  | Moneycontrol News\nInvest in Unlisted stocks Powered by Wealth Review Powered by Invest in U.S. Stocks & ETFs Powered by Start --> Start --> Start --> Start --> 15 Start --> Start --> Start --> Start --> Start --> Array ( [direction] => 1 [utm_campaign] => News [market_status] => green ) Start --> Start --> Start --> Start --> Home News business personal finance Live Gold, Silver Prices Today (December 10) - Highlights: Gold at Rs 1.28 lakh, silver at Rs 1.56 lakh; US inflation data to set bullion's direction Moneycontrol News -330 December 10, 2026 · 18:31 Gold and silver traded marginally higher in early trade on December 10 as markets assessed the US Federal Reserve’s 25-basis-point rate hike and its signal of at least two further increases in 2027, while awaiting the US inflation data due later tonight. -330 December 10, 2026 · 18:30 Gold at Rs 1.28 lakh, silver at Rs 1.56 lakh; US inflation data to set bullion's direction Gold and silver traded marginally higher in early trade on December 10 as markets assessed the US Federal Reserve's 25-basis-point rate hike and its signal of at least two further increases in 2027, while awaiting the US inflation data due later tonight. February gold futures traded steady around Rs 1,30,000 per 10 grams as of 18:19 IST, and declined marginally to Rs 1,60,010 per kilogram. The domestic spot gold was pegged at Rs 1,28,268 per 10 grams, and silver at Rs 1,56,307 per kilogram (17:34 IST) on the Multi Commodity Exchange. The impact was much higher on the international front, with spot gold (XAUUSD) 1.41 percent down to $3,777.08 per ounce (12:54 GMT), and silver fell 1.62 percent down to $45.14 per ounce. Meanwhile, the dollar index jumped marginally higher in the afternoon session, hovering near 104.86, and a 10-year yield of about 4.94 percent. A softer dollar index in the early session limited the damage by easing the cost of holding non-interest-bearing metals. Brent crude stayed below $90 per barrel. The market's next direction for bullion will depend on today's (Dec. 10) US inflation data expected to be released at around 08:30 ET. If inflation moderates and bond yields retreat, gold could regain buying interest despite the Fed's current stance. -330 December 10, 2026 · 17:39 Gold, silver outlook cautious to bearish after Fed's hawkish signal; expert advises staggered buying The Federal Reserve's decision to raise interest rates by 25 basis points and signal further increases in 2027 is a negative development for gold and silver in the near term. Higher interest rates tend to strengthen the US dollar and increase the opportunity cost of holding non-yielding assets such as precious metals. According to Nirpendra Yadav, Sr. Research Analyst at Bonanza Portfolio, the could limit any meaningful recovery in gold and silver prices. \"However, investors should not interpret the Fed's hawkish stance as the beginning of a sustained bearish trend in precious metals. The market's next direction will depend on US inflation data, Treasury yields, dollar movements and global geopolitical developments. If inflation moderates and bond yields retreat, gold could regain buying interest despite the Fed's current stance.\" He suggests investors avoid aggressive lump-sum purchases at this stage and adopt a staggered buying strategy. Existing long-term investors can continue their SIPs, while fresh investors should wait for price stabilization and confirmation of a reversal before increasing exposure. Short-term traders should remain cautious because volatility is likely to remain elevated. He estimates that the immediate bias for gold and silver is cautious to bearish, but the next US inflation reading could significantly change market expectations. For Indian investors, MCX prices will also depend on USD/INR movements, so international price declines may not translate proportionately into domestic prices. -330 December 10, 2026 · 16:34 Softer dollar, US yields limit losses in gold and silver According to Ashish Rajodiya, Head of Commodities at PL Capital, a softer dollar, with the index near 104.3, and a 10-year yield of about 4.94 percent limited the damage by easing the cost of holding metals that pay no interest. Gold and silver slipped on early Thursday after a volatile overnight session around the Federal Reserve's decision. The Fed raised rates by 25 basis points to 4.00-4.25 percent, and its projections point to two more hikes in 2027, which pulled gold lower at first. \"Prices then rallied by close to 2 percent as the Fed Chair sounded balanced, saying the Fed is not behind on inflation, before profit-taking set in. US inflation data for November, due this evening, is the next test. A monthly rise near the expected 0.1% would support the balanced tone and the recovery, while a hotter print would revive the case for a faster hike path and weigh on prices,\" Rajodiya said. -330 December 10, 2026 · 16:25 Domestic gold at Rs 1.28 lakh, silver at Rs 1.55 lakh; US prices see sharper losses Domestic gold and silver traded marginally higher from the early session on December 10, as markets absorbed the US Federal Reserve's 25-basis-point interest rate hike and the Fed's signal of at least two further hikes in 2027. February gold futures traded 0.26 percent down to Rs 1,29,750 per 10 grams, while silver fell 0.75 percent to Rs 1,59,534 per kilogram (16:14 IST). The domestic spot gold was pegged at Rs 1,28,183 per 10 grams, and silver at Rs 1,55,489 per kilogram (15:08 IST) on the Multi Commodity Exchange. The impact was much higher on the international front, with spot gold (XAUUSD) 1.56 percent down to $3,773.11 per ounce (10:48 GMT), and silver fell 1.62 percent down to $45.14 per ounce. Meanwhile, the rupee rose 12 paise to 92.46 against the dollar in early trade on Thursday before slipping back to around 93 later in the session. Brent crude stayed below $90 per barrel. The market's next direction for bullion will depend on upcoming US inflation data. If inflation moderates and bond yields retreat, gold could regain buying interest despite the Fed's current stance. -330 December 10, 2026 · 15:59 Gold ETFs attract more money than equity mutual funds for the second time in 16 months Gold exchange-traded funds (ETFs) attracted net investments of Rs 9,077 crore in November, while silver ETFs received Rs 9,278 crore. In comparison, equity mutual fund inflows stood at just Rs 6,929 crore, according to data released by the Association of Mutual Funds in India (AMFI) on December 10... ( Read more ) -330 December 10, 2026 · 13:35 AMFI November 2026: Gold ETF inflows surge 161% Gold exchange-traded funds (ETFs) witnessed a sharp surge in investor interest, with monthly net inflows rising 161 percent to Rs 9,077 crore in November from Rs 3,474 crore in October. Silver ETF inflows also surged 200 percent to Rs 9,278 crore. Interestingly, both gold and silver ETFs individually attracted more money than the entire equity mutual fund category in November... ( Read more ) -330 December 10, 2026 · 09:28 Gold, silver: Should investors buy, hold, or sell? The market's next direction will depend on US inflation data, Treasury yields, dollar movements and global geopolitical developments. If inflation moderates and bond yields retreat, gold could regain buying interest despite the Fed's current stance... ( Read more ) -330 December 10, 2026 · 09:03 Rupee opens at 92.57/$ vs Wednesday’s close of 92.53/$ -330 December 10, 2026 · 08:50 How White Gold is bringing transparency to gold resale For most Indian families, selling old gold jewellery has meant going back to the jeweller who sold it. The price is often fixed for the day, and the jeweller melts the jewellery before giving a final quote, giving customers less power to bargain. White Gold, a Bengaluru-based company founded in 2017, has built its business around changing these steps... ( Read more ) -330 December 10, 2026 · 08:38 Silver prices stand at Rs 1,69,900 per kg across major metro cities in India Silver prices stand at Rs 1,69,900 per kg across major metro cities in India -330 December 10, 2026 · 08:34 Silver fell 0.4% while palladium remained flat Silver fell 0.4% to $46.84 an ounce, after surging more than 4% in the previous session. Platinum declined, while palladium was flat... ( Read more ) -330 December 10, 2026 · 08:32 Oil holds losses on supply outlook; gold drops nearly 2% on Fed rate outlook Gold prices fell nearly 2% on Thursday, retreating from a three-week high hit in the previous session, as investors assessed the US Federal Reserve's interest-rate hike and signals of further tightening. Spot gold was down 1.9% at $3,763.08 per ounce, after hitting its highest level since November 18 on Wednesday. US gold futures fell 0.4% to $3,786.00... ( Read more ) -330 December 10, 2026 · 08:31 Gold rates in Ahmedabad and Vadodara In Ahmedabad and Vadodara, 24-carat gold is priced at Rs 1,31,060 per 10 grams, while 22-carat gold is at Rs 1,20,140 and 18-carat gold at Rs 98,310. -330 December 10, 2026 · 08:31 Gold rates in Delhi Delhi records the highest rate among the major metros, with 24-carat gold at Rs 1,31,160 per 10 grams. 22-carat gold is at Rs 1,20,240 and 18-carat gold at Rs 98,410. -330 December 10, 2026 · 08:31 Gold rates in Chennai In Chennai, 24-carat gold is at Rs 1,31,010 per 10 grams, while 22-carat and 18-carat gold are priced at Rs 1,20,090 and Rs 98,240. -330 December 10, 2026 · 08:31 Gold rates in Mumbai, Kolkata, Pune, Bangalore and Hyderabad In Mumbai, Kolkata, Bengaluru, Hyderabad and Pune, 24-carat gold is priced at Rs 1,31,010 per 10 grams. 22-carat and 18-carat gold stand at Rs 1,20,090 and Rs 98,260, respectively. Home Markets Loans Credit Cards News Portfolio Start --> Start --> Start --> Start --> Start --> You got 30 Day’s Trial of Grab it Now Ad-Free Experience Top Articles from Financial Times Actionable Insights MC Research Economic Calendar & Many More Start --> You are already a Moneycontrol Pro user."
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "MCX gold, silver prices decline for another session; what explains the fall",
+     "link": "https://www.cnbctv18.com/market/commodities/mcx-gold-silver-prices-decline-for-another-session-what-explains-fall-20052831.htm",
+     "text": "MCX gold, silver prices decline for another session; what explains the fall - CNBC TV18\nPublished On Dec 11, 2026 | 12:41 IST Last Updated On Dec 11, 2026 | 12:41 IST Twitter Whatsapp Facebook LinkedIn Copy Link Summary Gold and silver prices dropped on the MCX due to a stronger US dollar and US Federal Reserve rate hike expectations. + Follow on Google Add as preferred source Gold and silver prices extended their decline on the Multi Commodity Exchange (MCX) on Friday, December 11, as a stronger US dollar and expectations of further monetary tightening by the US Federal Reserve weighed on precious metals. MCX February 2027 gold futures fell 1.62% to ₹1.26 lakh per 10 grams, while March 2027 silver futures declined 2.80% to ₹1.51 lakh per kg. The fall in domestic prices follows a sharp correction in international bullion markets, where gold and silver witnessed selling pressure after the US Federal Reserve raised interest rates by 25 basis points and signalled the possibility of further rate hikes in 2027. So, what is driving the decline in gold and silver prices, why has silver fallen more sharply, and what should investors watch next? Why are gold and silver prices falling? The US Federal Reserve's latest interest rate decision has been a key factor behind the recent weakness in precious metals. The Fed's 25-basis-point rate hike, along with its projections of further tightening in 2027, has strengthened expectations that US interest rates could remain elevated for longer. Higher interest rates and bond yields tend to reduce the appeal of gold because the yellow metal does not generate regular interest income. When returns on interest-bearing assets become more attractive, investors may shift some money away from gold. A stronger US dollar has added to the pressure . Since gold and silver are internationally traded in dollars, a stronger dollar makes these metals more expensive for buyers using other currencies, potentially weighing on demand. According to Vikram Subburaj, CEO of Giottus.com, investors are reassessing the US Federal Reserve's interest rate outlook , with expectations of higher borrowing costs for longer weighing on precious metals. Why has silver fallen more than gold? Silver has witnessed a sharper correction than gold in the latest selloff. One reason is silver's relatively higher price volatility. Unlike gold, which is primarily considered an investment and safe-haven asset, silver also has significant industrial applications. Its prices are therefore influenced by both investment demand and expectations around industrial consumption. Any concerns about industrial demand can add to selling pressure. Subburaj said silver could continue to see wider price swings amid the current uncertainty over interest rates and global economic conditions. What are experts saying about the gold and silver outlook? Darshan Desai, CEO of Aspect Bullion & Refinery, said gold initially received support from safe-haven buying during the week but came under pressure following the US Federal Reserve's rate decision. He said the stronger dollar and expectations around future interest rates have weighed on prices, leading to a correction towards the end of the week. From the domestic bullion industry's perspective, consumer demand remains measured, with elevated prices encouraging selective and staggered purchases. Desai said the recent correction could attract some buying interest, particularly in the jewellery and wedding segments. However, consumers continue to remain watchful. He added that the Fed's policy outlook, dollar movements and geopolitical developments will influence gold prices in the coming weeks. Should investors buy gold and silver after the fall? The recent correction may attract buying interest, but price volatility remains an important consideration for investors. Subburaj said gold could remain under pressure if the US dollar and bond yields strengthen further. Silver, meanwhile, may witness wider price movements. Akshat Siddhant, lead quant analyst at Mudrex, noted that Indian investors continued to add exposure to precious metals in November, with gold and silver ETFs attracting a combined ₹18,355 crore. However, continued inflows into these funds do not necessarily prevent prices from falling when international markets face broader selling pressure. For investors, the US Federal Reserve's interest rate outlook, movements in the dollar, bond yields and the rupee will be important factors to track. The near-term direction of bullion prices will depend on how these factors evolve, while silver could remain more volatile than gold. Disclaimer: This article is for informational purposes only and should not be construed as investment advice. Readers should consult certified experts before making any investment decisions. Add as preferred source Follow CNBC-TV18 on Google and never miss an update! Check out our in-depth Market Coverage , Business News & get real-time Stock Market Updates on CNBC-TV18. Also, Watch our channels CNBC-TV18 , CNBC Awaaz and CNBC Bajar Live on-the-go! Home / Market News / Commodities News / MCX gold, silver prices decline for another session; what explains the fall More from Commodities Gold heads for worst year since 2013 after 15% fall; what lies ahead in 2027 Gold vs silver after Fed rate hike: Which metal faces greater downside risk Brent remains below $90 as crude oil flow through Persian Gulf overrides hostilities"
+    },
+    {
+     "publisher": "Business Today",
+     "title": "Gold, silver price today: Gold falls below ₹1.26 lakh, silver crashes 3%; Amit Gupta shares key levels",
+     "link": "https://www.businesstoday.in/markets/stocks/story/gold-silver-price-today-gold-falls-below-rs1-26-lakh-silver-crashes-3-amit-gupta-shares-key-levels-572541-2026-12-11",
+     "text": "Gold, silver price today: Gold falls below ₹1.26 lakh, silver crashes 3%; Amit Gupta shares key levels - BusinessToday\nKisan Tak Lallantop Malyalam Bangla Sports Tak Crime Tak Aajtak Campus Astro tak NRI Career & Jobs US News Investors Corner In Pics Weather Fuel Prices PMS Today BT Reels Search Advertisement Home Market BT TV Reels Magazine Shakshi Updated Dec 11, 2026 11:05 AM IST In the international market, spot gold declined 2.01% to $3,670 per ounce, while silver dropped 3.53% to $42 per ounce. Gold and silver prices witnessed a sharp sell-off on Friday, December 11, as a strengthening US dollar and the Federal Reserve's hawkish policy stance weighed heavily on precious metals. Both bullion metals came under pressure in domestic and international markets, with silver leading the losses. On the Multi Commodity Exchange (MCX), at around 10 am, gold futures were trading 2.12% lower at ₹1,25,649 per 10 grams. Silver futures plunged 3.34% to ₹1,50,961 per kilogram. In the international market, spot gold declined 2.01% to $3,670 per ounce, while silver dropped 3.53% to $42 per ounce. The sharp correction has raised concerns among investors about whether gold and silver could see further losses or stage a recovery in the coming sessions. Gold, silver outlook: More downside before recovery? According to Amit Gupta, Senior Research Head at Kedia Advisory, gold and silver could witness some additional weakness before attempting a recovery. For international gold, Gupta sees the possibility of prices slipping towards $3,640–$3,632. A recovery could subsequently take the yellow metal towards $3,700–$3,730. Silver, meanwhile, could decline towards $42–$41 per ounce before recovering to the $43–$45 range. Why are gold and silver prices falling? The strengthening US dollar has emerged as a major headwind for precious metals. The dollar is hovering near a 21-month high and is heading towards its seventh consecutive weekly gain. A stronger dollar makes gold and silver more expensive for buyers using other currencies, potentially weakening demand. The Federal Reserve's hawkish stance has added to the pressure. The US central bank raised interest rates by 25 basis points and signalled the possibility of further rate hikes next year, reducing the appeal of non-yielding assets such as gold and silver. Meanwhile, US consumer prices declined on a month-on-month basis in November. However, rising grocery prices continue to keep inflation concerns alive. According to the CME FedWatch Tool, markets are pricing in a 77% probability of another US interest rate hike in January. Gold, silver price outlook: Key MCX levels to watch On the domestic front, Gupta expects MCX gold to find support at lower levels before attempting a recovery. Gold prices could decline towards ₹1,23,500–₹1,24,000 per 10 grams. If buying interest returns, prices could recover towards ₹1,26,500–₹1,28,000. The key downside support for gold stands at ₹1,22,000. For MCX silver, Gupta sees the possibility of a decline towards ₹1,47,000–₹1,48,000 per kilogram. A subsequent recovery could take prices towards ₹1,55,000–₹1,58,000. The important support level for silver is placed at ₹1,45,000. For now, investors will closely track movements in the US dollar, inflation trends and the Federal Reserve's interest rate outlook for cues on the next direction of precious metals."
+    },
+    {
+     "publisher": "The Times of India",
+     "title": "Gold, Silver Rate Today Live Updates: Gold, silver, platinum, palladium all head for weekly declines",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/136641463.cms",
+     "text": "Gold, Silver Rate Today Live Updates: Gold, silver, platinum, palladium all head for weekly declines  - The Times of India\nSUMMARY Gold and silver are facing renewed selling pressure as investors reassess the US Federal Reserve's interest-rate outlook. The Fed's 25-basis-point rate increase on Wednesday, along with projections of further tightening in 2027, has strengthened expectations that borrowing costs will remain elevated for longer. This is weighing on precious metals by supporting the dollar and keeping bond yields high, which boosts returns on competing assets and makes non-yielding bullion less attractive. Internationally, spot gold fell 3.3% on Thursday and continued its slide on Friday, dropping 0.8%, its lowest level since December 4. Prices are down more than 3% for the week. US gold futures settled 1.5% lower on Thursday and fell another 1.9% on Friday. Silver saw a sharper decline, losing 6.6% on Thursday before falling another 1.1% on Friday, reflecting its higher volatility and sensitivity to industrial demand. Platinum and palladium also fell, with all three metals headed for weekly declines. For investors, the immediate concern is whether the correction will extend. US inflation remained at 3.7% annually in November, well above the Fed's 2% target, despite a 0.1% monthly decline. This limits the scope for an early shift towards lower interest rates, and traders now see a 77% chance of another US rate hike in January, according to CME's FedWatch Tool. Gold could remain under pressure if the dollar and yields strengthen further, while silver may see wider price swings. Investors should avoid rushing into fresh positions during this volatility. Live Events 16:37 (IST) Dec 11 Gold Rate Today: Prices rise 1.1% after hitting one-week low, but set for weekly loss Gold prices rose 1.1% after hitting a one-week low earlier in the session, supported by softer oil prices and a retreat in US Treasury yields. However, bullion remained on track for a weekly loss amid expectations of further tightening by the US Federal Reserve. Spot gold was up 1.1% at $3,722.36 per ounce by 0937 GMT, after falling to $3,640.99, its lowest level since December 4. The metal was headed for a weekly decline of nearly 2%. 15:25 (IST) Dec 11 Gold Rate Today: MCX gold falls Rs 1,805 to Rs 1,26,562 per 10 grams Gold futures fell for a second straight day on Friday, declining Rs 1,805 to Rs 1,26,562 per 10 grams on the MCX as a strong US dollar and expectations of further Fed rate hikes weighed on sentiment. 14:36 (IST) Dec 11 Gold Rate Today: Gold falls second day as investors eye central bank decisions Gold futures slid Rs 1,805 to Rs 1,26,562 per 10 grams on the MCX. Attention now shifts to policy decisions from the ECB, Bank of England and Bank of Japan next week. Join conversation Share your thoughts in the comments Be respectful · TOI community guidelines Gold prices on Friday declined Rs 1,805 to Rs 1,26,562 per 10 grams in futures trade amid weak spot demand. On the Multi Commodity Exchange, yellow metal contracts for February delivery traded lower by Rs 1,805, or 1.41 per cent, at Rs 1,26,562 per 10 grams in a business turnover of 2,881 lots. Analysts attributed the decline in the precious metal's prices to weak spot demand. Globally, gold futures fell 0.22 per cent to USD 3,675.64 per ounce in New York."
+    },
+    {
+     "publisher": "Analytics Insight",
+     "title": "Silver Rate Today: Prices Fall as Fed Outlook Weighs on Bullion",
+     "link": "https://www.analyticsinsight.net/silver-price-today/silver-rate-today-prices-fall-as-fed-outlook-weighs-on-bullion",
+     "text": "Silver Prices Today: MCX Prices, Fed Outlook and Market Trends\nReviewed By: Manisha Sharma Published on : 11 Dec 2026, 6:15 am Updated on : 11 Dec 2026, 6:15 am Copied Overview: Spot silver declined 1.1% to US$42.63 per ounce on Friday. MCX March 2027 silver futures opened lower at INR 1,60,223 per kg. Fed rate concerns, inflation, and dollar strength continue to weigh on precious metals. Silver prices remained under pressure on Friday, December 11, as investors reassessed the US Federal Reserve's interest-rate outlook following its latest policy decision. The white metal fell again in international markets after a sharp drop in the previous session, putting it on course for a weekly loss. Selling pressure followed the US Federal Reserve's 25-basis-point interest-rate increase on Wednesday and projections of further monetary tightening in 2027. The outlook strengthened expectations that borrowing costs could remain elevated for longer, supporting the US dollar and keeping bond yields high. For silver, which offers no interest income, higher yields make competing assets more attractive. Its sensitivity to industrial demand has also contributed to wider price swings than gold. Spot silver declined 6.6% on Thursday before extending its losses on Friday, falling another 1.1% to US$42.63 per ounce. The metal's decline was sharper than gold's, reflecting its higher volatility and sensitivity to changes in industrial demand. Platinum and palladium also recorded losses during the session. Platinum fell 1.6% to US$1,284.07per ounce, while palladium declined 1.7% to US$885.93 per ounce. All three precious metals headed toward weekly declines, along with gold. The broader weakness in bullion followed the Federal Reserve's latest policy announcement, which changed market expectations about the possibility of interest-rate cuts. Investors are now assessing whether monetary conditions will remain restrictive for longer than previously anticipated. Domestic silver futures also reflected the weakness in international markets. On the Multi Commodity Exchange (MCX), March 2027 silver futures opened at INR 1,60,223 per kg on Friday, December 11, declining 0.32%. The overnight correction in international prices pointed to another weak start for domestic bullion. The March silver contract had also faced pressure during the previous session as investors reacted to the Federal Reserve's policy outlook. The movement in domestic futures highlights how developments in international bullion markets and changes in the US dollar influence silver prices in India. Also Read: Silver Rates in India Fall Rs. 1,900 Per Kg as Fed Signals Further Rate Hikes The Federal Reserve's decision to raise its benchmark interest rate by 25 basis points has been a major factor behind the recent decline in precious metals. The central bank's projections of further tightening in 2027 strengthened expectations that interest rates could remain elevated. This supported the US dollar and kept bond yields high, reducing the appeal of non-yielding assets such as silver. US inflation also remains a concern. Consumer prices increased 3.7% annually in November, well above the Federal Reserve's 2% target, despite a 0.1% monthly decline. Persistent inflation has limited expectations of an early shift toward lower interest rates. According to the CME FedWatch Tool, traders are now pricing in a 77% chance of another US rate hike in January. Silver's sensitivity to industrial demand adds another layer of uncertainty. Unlike gold, the metal has substantial industrial applications, making its prices vulnerable to shifts in economic-activity expectations. The immediate direction of silver prices will depend on the Federal Reserve's policy outlook, US inflation data, movements in the dollar and bond yields, and expectations surrounding industrial demand. Investors will also monitor the rupee's movement and upcoming US economic data for further cues on domestic bullion prices. With silver moving more sharply than gold, the latest decline highlights volatility in the precious metals market. Investors are advised to avoid rushing into fresh positions during periods of heightened uncertainty."
+    }
+   ]
+  },
+  {
+   "n": "C3",
+   "segment": "commodity",
+   "score": 3.89,
+   "mark": "MOVER",
+   "headline": "Aluminium: global benchmark down 3.4% (11 Dec 15:58 IST), 1 Indian publishers covering it today",
+   "brief": "Trigger only: Aluminium 2778.25 $/t vs 2875.75 previous close (-3.39%). Say the MCX price/move in ₹ and the REASON exactly as 2+ publishers report it. Icon: brick.",
+   "publishers": [],
+   "articles": []
+  },
+  {
+   "n": "C4",
+   "segment": "commodity news",
+   "score": null,
+   "mark": "NEWS",
+   "headline": "Other commodity news today (pick one with 2+ publishers if it is bigger than a mover)",
+   "brief": "OPEC, government duties, MCX/NCDEX rules, agri prices, metals - only what 2+ publishers report.",
+   "publishers": [
+    "CNBCTV18",
+    "Mathrubhumi English",
+    "News Ghana",
+    "Times of"
+   ],
+   "articles": [
+    {
+     "publisher": "CNBCTV18",
+     "title": "Explained - Key factors currently pressuring metal prices and stocks",
+     "link": "https://www.cnbctv18.com/market/metal-prices-under-pressure-index-key-factors-explained-jindal-steel-vedanta-hind-zinc-shares-fall-20052743.htm",
+     "text": "Explained - Key factors currently pressuring metal prices and stocks - CNBC TV18\nPublished On Dec 11, 2026 | 10:38 IST Last Updated On Dec 11, 2026 | 10:38 IST Twitter Whatsapp Facebook LinkedIn Copy Link Summary Shares of Jindal Steel are the top underperformers on the Nifty Metal index on Friday, trading with losses of 2.4%, followed by NALCO, which is down by a similar quantum, and Vedanta, which is down 2%. + Follow on Google Add as preferred source Metals markets experienced a sharp overnight pullback as precious metals led the decline, with gold and silver dropping between 3% and 5%. Base metals also faced broad selling pressure, highlighted by a 2% slide in copper. As a result, the Nifty Metal index is the worst performing sectoral index on Friday for India's equity markets as well. All but one stock on the Nifty Metal index are trading with losses on Friday. One, the primary catalyst behind the sell-off is a surging US Dollar Index (DXY), which has climbed to a 21-month high and is on pace to secure its seventh consecutive weekly gain, its longest winning streak since early 2024. Two, A broader risk-off sentiment, sparked by a rout in global equities, has pushed investors out of commodities and into traditional safe havens like the greenback and US Treasuries. Three, monetary policy expectations are further fueling the dollar's momentum and weighing on non-yielding assets. After the US annual core inflation rose by 2.9% in November 2026, matching its highest level since May, traders are bracing for tighter financial conditions. According to the CME FedWatch Tool, markets are now pricing in a 81% probability of a 25 basis point interest rate hike in January, setting a cautious tone ahead of next week's pivotal central bank policy meetings from the ECB, Bank of England, and Bank of Japan. Meanwhile, industrial metals are grappling with additional demand-side headwinds. Beyond currency pressure, copper and other base metals are losing ground amid growing investor scrutiny over the long-term sustainability of artificial intelligence infrastructure spending, which has been a major driver of industrial demand forecasts. Shares of Jindal Steel are the top underperformers on the Nifty Metal index on Friday, trading with losses of 2.4%, followed by NALCO, which is down by a similar quantum, and Vedanta, which is down 2%. Add as preferred source Follow CNBC-TV18 on Google and never miss an update! Check out our in-depth Market Coverage , Business News & get real-time Stock Market Updates on CNBC-TV18. Also, Watch our channels CNBC-TV18 , CNBC Awaaz and CNBC Bajar Live on-the-go! Home / Market News / Explained - Key factors currently pressuring metal prices and stocks More from Market Infosys, TCS, three other IT stocks downgraded by CLSA; Check its two top IT bets for 2027 TMC Transformers IPO listing: Shares debut at up to 9% premium Travelstack shares make muted debut; list at discount on NSE, marginal premium on BSE"
+    },
+    {
+     "publisher": "The Times of India",
+     "title": "Stock Market Today Live Updates: BSE Sensex rises 500 points, NSE Nifty50 trades above 25,850",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-11-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136641370.cms",
+     "text": "Stock Market Today Live Updates: Sensex rises 765.42 points to settle at 84,605.19; Nifty above 25,920  - The Times of India\nSUMMARY Indian stock markets ended higher on Friday, recovering from early losses as falling crude oil prices helped offset concerns over global inflation, a hawkish US Federal Reserve outlook and a sell-off in technology stocks. The Sensex climbed 751.83 points, or 0.90%, to close at 84,591.60, while the Nifty 50 advanced 202.35 points, or 0.79%, to settle at 25,921.80. The gains came despite a sharp decline across Asian markets, where technology-heavy indices bore the brunt of selling amid renewed doubts over the sustainability of AI-related investments. South Korea's Kospi plunged 5.66%, Taiwan's Weighted Index dropped more than 5%, while Japan's Nikkei declined 3.55%. Vinod Nair, head of research at Geojit Investments, said Indian equities held up better than global peers because of their relatively lower exposure to AI-heavy stocks. Domestically, auto, private banking and realty stocks supported the rally, with the Nifty Auto index gaining 1.7%, Private Bank rising 1.45% and Realty advancing 0.96%. IT and metal stocks remained weak, falling 0.8% and 0.9%, respectively. Crude oil prices declined more than 4% to $85.88 per barrel. Nair said sustained softness in crude could help moderate inflation in the coming months and ease pressure on the RBI's monetary policy stance. Live Events 16:14 (IST) Dec 11 TMPV, Axis Bank lead Nifty gainers; Dr Reddy's, Infosys top losers TMPV was the top gainer on the Nifty 50, rising 3.35%, followed by Axis Bank (3.05%), IndiGo (2.75%), Bajaj Auto (2.20%) and M&M (2.17%). On the losing side, Dr Reddy's Laboratories fell the most, declining 3.47%, followed by Infosys (1.95%), Adani Enterprises (1.48%), HCL Technologies (1.31%) and ONGC (0.95%). 16:12 (IST) Dec 11 Axis Bank, IndiGo lead Sensex gainers; Infosys, HCL Tech top losers Axis Bank was the top gainer on the Sensex, rising 2.82%, followed by IndiGo (2.74%), M&M (2.42%), Asian Paints (2.31%) and Kotak Mahindra Bank (2.10%). On the other hand, Infosys was the biggest loser, falling 1.63%, followed by HCL Technologies (1.57%), TCS (0.99%), Hindustan Unilever (0.94%) and Adani Ports (0.66%). 15:54 (IST) Dec 11 Nifty jumps 202 points to close at 25,921, up 0.79% The NSE Nifty 50 rose 202.35 points, or 0.79%, to close at 25,921.80 on Friday. The index touched an intraday high of 25,953.90 and a low of 25,549.90. Join conversation Share your thoughts in the comments Be respectful · TOI community guidelines Indian equity benchmark indices traded mixed on Friday, with BSE Sensex rising 156.03 points, or 0.19%, to 83,995.80, while NSE Nifty50 fell 26.55 points, or 0.10%, to 25,653.95. Meanwhile, rupee strengthened 8 paise to 92.65 against the US dollar in early trade, supported by lower crude oil prices and sluggish demand for the American currency. Forex traders said sustained foreign fund inflows had also improved sentiment towards the domestic currency. The rupee could find further support from the RBI's 50-basis-point rate hike, softer Brent crude prices and record FPI equity inflows of $16.69 billion in November. These factors could ease import-related pressures and improve currency sentiment. Indian benchmark indices began Friday in red, with Sensex falling over 500 points and Nifty50 below 25,600 levels. BSE Sensex fell 503.95 points, or 0.60%, to 83,335.82 in opening trade while NSE Nifty50 declined 158.10 points, or 0.61%, to 25,568.65. The weakness followed a sharp fall in Asian markets after US equities declined overnight. South Korea's tech-heavy KOSPI and Japan's Nikkei dropped around 3% each, while Taiwan's stocks fell 4% after the Nasdaq slid more than 3%. The global selloff came after Nvidia-backed Nscale paused work on its West Virginia data centre while seeking financing. The development added to concerns over the strength of the artificial intelligence trade, which has been losing momentum over the past two months. International crude oil prices declined in early trade, with developments surrounding the Iran conflict and political changes in Israel easing some of the geopolitical risk premium that had supported prices since March. Brent crude futures fell $1.16, or 1.29%, to $89.02 per barrel, while US West Texas Intermediate crude declined $1.18, or 1.44%, to $80.73 per barrel. Both benchmarks were on track to register weekly losses of nearly 3%. The decline followed the US House of Representatives narrowly backing a resolution seeking to stop the Iran war unless hostilities are authorised by Congress. The political developments came weeks after sweeping Republican defeats in the midterm elections, which reflected voter frustration over the conflict. The easing in geopolitical concerns weighed on crude prices. India has benefited from the rotation of global investor funds away from artificial intelligence-heavy markets, with domestic equities attracting record monthly foreign inflows in November. The shift comes amid growing concerns over the sustainability of AI-related investments and financing requirements, following weakness across global technology stocks. India's relatively diversified market, stable corporate earnings and resilient economic outlook have supported investor interest during this period. The trend has contrasted with the pressure on technology-heavy markets such as South Korea, Japan and Taiwan, which witnessed sharp declines amid the latest global selloff. However, the broader international market environment remains influenced by concerns over AI financing and US monetary policy, with elevated inflation and the Federal Reserve's hawkish stance adding to investor considerations."
+    },
+    {
+     "publisher": "News Ghana",
+     "title": "OPEC puts oil investment need at US$17.7 trillion to 2050",
+     "link": "https://newsghana.com.gh/opec-puts-oil-investment-need-at-us17-7-trillion-to-2050/",
+     "text": "OPEC puts oil investment need at US$17.7 trillion to 2050\nOPEC Secretary General Haitham Al Ghais says the sum is needed to meet demand and replace output lost as existing oilfields decline Haitham Al Ghais Listen to this story 1 min 1x The oil industry will need $17.7 trillion of investment up to 2050 to meet expected demand and replace falling output, OPEC Secretary General Haitham Al Ghais has said. He gave the estimate in a commentary marking 10 years of the Declaration of Cooperation, the pact signed in December 2016 between OPEC and a group of non-OPEC producers. Part of the money is needed simply to stand still, as production from existing fields declines naturally every year. Without enough spending, supply would struggle to keep pace with consumption. Al Ghais said predictable markets were what draws long-term finance, which made the case for continued coordination among producers. The pact was born of the 2014 to 2016 downturn, when falling prices showed how exposed producers were to long periods of oversupply. It was tested again in 2020, when the COVID-19 pandemic crushed demand. Members adjust output voluntarily to manage supply. Al Ghais said transparency, equity and fairness had held the group together, and its flexibility had let it respond to changing conditions. The agreement had helped the market through downturns, pandemics and geopolitical shocks, he said, while warning that stability and energy security could not be taken for granted. The estimate arrives with governments still divided over energy policy and the future of oil demand. OPEC’s own outlook sees no peak in oil demand through 2050 , and the group has tied climate action to the fight against poverty . Follow NewsGhana on Google Get NewsGhana stories in Google News, and see more of our reporting at the top of your Google search results. Prefer NewsGhana on Google Got a story? Send news tips, press releases, photos and videos to the NewsGhana newsroom. No comments yet. Be the first to comment."
+    },
+    {
+     "publisher": "Mathrubhumi English",
+     "title": "Gold price today, December 11, 2026: Sharp fall in 24K, 22K and 18K rates across India",
+     "link": "https://english.mathrubhumi.com/news/money/gold-price-today-december-11-2026-india-24k-22k-18k-silver-rate-b1y9iblz",
+     "text": "Gold Rate Today, December 11: 24K gold drops by ₹398 per gram; check city-wise prices | Mathrubhumi English\nChoose Edition Change Mode NEWS COLUMNS MOVIES-MUSIC SPORTS EDUCATION FEATURES TECHNOLOGY LIFESTYLE GALLERY Astrology Home News Money 24 Carat Gold Business Desk Last Updated: 11 December 2026, 10:21 AM IST 2 min Share Follow us on Gold prices fell across all purity categories, with 24K gold recording the steepest decline of ₹398 per gram. Check the latest rates in major Indian cities. ❎ Representative image | Photo: AI generated Gold prices in India witnessed a sharp decline on December 11, 2026, compared with the previous day. The price of 24K gold fell by ₹398 per gram, from ₹13,118 to ₹12,720. Similarly, 22K gold rates dropped by ₹365 to ₹11,660 per gram, while 18K gold declined by ₹299 to ₹9,540 per gram. The fall marks a significant correction across all three purity categories. City-wise gold rate (1 gram) City-wise silver rate What causes gold prices in India to rise or fall? Gold prices in India are influenced by a combination of domestic and international factors. Local demand, changes in import duties, government regulations and currency movements can all affect domestic gold rates. Prices may rise or fall depending on changes in supply, taxation and trade policies, including customs duty revisions and bilateral trade agreements. An increase in gold supply or a reduction in import duties and other levies can ease domestic prices, while higher duties, supply constraints or stronger demand may push rates upwards. National average gold rates also serve as an important benchmark for local jewellery markets, although prices can vary across cities. Silver production and imports in India India relies heavily on silver imports, as domestic production is insufficient to meet the country's growing demand. Rajasthan, Gujarat and Jharkhand are among the major silver-producing states. Despite limited domestic output, India remains one of the world's largest silver consumers. The country imports silver from several markets, including China, the United Kingdom, the European Union and Australia, as well as through trading hubs such as Dubai. China accounts for a significant share of India's silver imports. Mumbai has traditionally been a major centre for silver imports, while Ahmedabad and Jaipur have also emerged as important trading hubs. Published: 11 Dec 2026, 10:21 am IST Share Related Topics 24 Carat Gold Gold Silver Gold Price Read articles on app Get Latest Mathrubhumi Updates in English Follow Disclaimer: Kindly avoid objectionable, derogatory, unlawful and lewd comments, while responding to reports. Such comments are punishable under cyber laws. Please keep away from personal attacks. The opinions expressed here are the personal opinions of readers and not that of Mathrubhumi."
+    }
+   ]
+  }
+ ]
+}

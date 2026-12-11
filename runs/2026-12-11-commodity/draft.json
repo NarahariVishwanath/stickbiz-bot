@@ -1,0 +1,76 @@
+{
+  "hook": {
+    "cap": "Silver ek din mein 6.6% gir gaya! Gold ka kya hua?",
+    "voice": "Silver एक दिन में 6.6% गिर गया! Gold का क्या हुआ?",
+    "head": ["SILVER CRASHES", "6.6% IN A DAY"],
+    "kicker": "Today's big commodity move",
+    "scene": {"type": "hook", "value": "-6.6%", "icon": "chart_decreasing", "tone": "down",
+              "label": "SPOT SILVER, THURSDAY", "tape": "BIG STORY · SILVER"}
+  },
+  "stories": [
+    {
+      "id": "bullion",
+      "tag": "GOLD & SILVER",
+      "headline": "Gold, silver slide on Fed",
+      "cap": "Fed ne rate 25 basis points badhaye, aur 2027 mein aur hikes ka signal diya. Dollar mazboot hua, to silver Thursday ko 6.6% gir gaya.",
+      "voice": "Fed ने rate 25 basis points बढ़ाए, और 2027 में और hikes का signal दिया. Dollar मज़बूत हुआ, तो silver Thursday को 6.6% गिर गया.",
+      "beats": [
+        {"at": null, "head": ["FED HIKES,", "METALS DROP"], "kicker": "Why bullion fell", "tone": "down",
+         "note": "The US Fed raised rates and hinted at *more hikes in 2027*, so *gold and silver* lost their shine.",
+         "scene": {"type": "clip", "image": "fed_eccles", "label": "FED HIKE: +25 BPS"}},
+        {"at": "Dollar mazboot hua", "head": ["SILVER", "FALLS 6.6%"], "kicker": "Stronger dollar", "tone": "down",
+         "note": "A *stronger dollar* and high yields hurt *non-interest metals*, and silver swings more than gold.",
+         "scene": {"type": "bignum", "icon": "gem_stone", "value": "-6.6%", "tone": "down", "label": "SPOT SILVER, THURSDAY"}}
+      ],
+      "sources": [
+        {"publisher": "CNBCTV18", "title": "MCX gold, silver prices decline for another session; what explains the fall", "link": "https://www.cnbctv18.com/market/commodities/mcx-gold-silver-prices-decline-for-another-session-what-explains-fall-20052831.htm"},
+        {"publisher": "Business Today", "title": "Gold, silver price today: Gold falls below ₹1.26 lakh, silver crashes 3%", "link": "https://www.businesstoday.in/markets/stocks/story/gold-silver-price-today-gold-falls-below-rs1-26-lakh-silver-crashes-3-amit-gupta-shares-key-levels-572541-2026-12-11"},
+        {"publisher": "The Times of India", "title": "Gold, Silver Rate Today Live Updates", "link": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/136641463.cms"},
+        {"publisher": "Analytics Insight", "title": "Silver Rate Today: Prices Fall as Fed Outlook Weighs on Bullion", "link": "https://www.analyticsinsight.net/silver-price-today/silver-rate-today-prices-fall-as-fed-outlook-weighs-on-bullion"}
+      ],
+      "summary": {"emoji": "📉", "line": "Silver fell 6.6% on Thursday and gold also slid after the Fed's 25 bps hike and a stronger dollar."}
+    },
+    {
+      "id": "crude",
+      "tag": "CRUDE OIL",
+      "headline": "Crude slips on Iran news",
+      "cap": "Crude oil bhi gira, MCX December futures 2.69% neeche ₹7,408 par. US House ne Iran war rokne ka resolution paas kiya, aur Israel mein Eisenkot ne Netanyahu ki jagah li.",
+      "voice": "Crude oil भी गिरा, MCX December futures 2.69% नीचे ₹7,408 पर. US House ने Iran war रोकने का resolution पास किया, और Israel में Eisenkot ने Netanyahu की जगह ली.",
+      "beats": [
+        {"at": null, "head": ["CRUDE DOWN", "2.69%"], "kicker": "MCX crude oil", "tone": "down",
+         "note": "MCX December crude futures fell from *₹7,613* to *₹7,408* in early trade.",
+         "scene": {"type": "bignum", "icon": "oil_drum", "value": "-2.69%", "tone": "down", "label": "MCX CRUDE ₹7,408"}},
+        {"at": "US House ne", "head": ["IRAN WAR", "VOTE + NEW PM"], "kicker": "Why it fell", "tone": "neutral",
+         "note": "The *US House* backed a resolution to stop the Iran war, and *Israel* got a new prime minister.",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "US HOUSE VOTE"}, {"icon": "handshake", "label": "LESS TENSION"}, {"icon": "oil_drum", "label": "OIL FALLS"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "The Hindu BusinessLine", "title": "Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu's departure", "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-amid-iran-war-developments-netanyahus-departure/article71802712.ece"},
+        {"publisher": "Free Press Journal", "title": "Crude Oil Prices Fall Over 2% As US House Votes To End Iran War", "link": "https://www.freepressjournal.in/business/crude-oil-prices-fall-over-2-as-us-house-votes-to-end-iran-war-gadi-eisenkot-replaces-netanyahu"}
+      ],
+      "summary": {"emoji": "🛢️", "line": "MCX December crude futures fell 2.69% to ₹7,408 in early trade as the US House voted to end the Iran war and Israel changed its PM."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Fed hike se silver 6.6% gira. Crude 2.69% neeche ₹7,408 par.",
+    "voice": "Quick recap. Fed hike से silver 6.6% गिरा. Crude 2.69% नीचे ₹7,408 पर.",
+    "items": [
+      {"icon": "chart_decreasing", "text": "Silver -6.6% after Fed hike"},
+      {"icon": "oil_drum", "text": "MCX crude -2.69% to ₹7,408"}
+    ]
+  },
+  "ask": {
+    "cap": "Silver aur gold girne ka asar aap par pada? Comment mein batao!",
+    "voice": "Silver और gold गिरने का असर आप पर पड़ा? Comment में बताओ!"
+  },
+  "ticker": ["Silver falls 6.6% as Fed hike lifts the dollar", "MCX crude falls 2.69% to ₹7,408 on Iran war vote"],
+  "titles": [
+    "Silver Price Today: Silver Crashes 6.6% After Fed Hike 📉",
+    "Gold Price Today: Why Gold and Silver Are Falling 🏦",
+    "Why Are Gold and Silver Falling Today? Fed Hike, Dollar 📉"
+  ],
+  "thumbnail_texts": ["SILVER CRASHES 6.6%", "GOLD, SILVER FALL", "FED HIKE HITS METALS"],
+  "pinned_comment": "Has the fall in gold and silver prices affected you? Tell us in the comments 👇",
+  "tags": "gold price today,silver price today,mcx gold,mcx silver,gold rate today,silver rate today,fed rate hike,crude oil price today,mcx crude oil,commodity news,bullion,dollar index,gold falls,stock market news india,stickbiz brief",
+  "description_intro": "📉 Silver slides 6.6% after the Fed hike and a stronger dollar, and crude oil dips on Iran news. Today's MCX moves in one minute! 🛢️"
+}

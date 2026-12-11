@@ -1,0 +1,255 @@
+{
+ "title": "Silver Price Today: Silver Crashes 6.6% After Fed Hike 📉 | StickBiz Brief | 11 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "11 DEC 2026 · 5:30 PM",
+ "ticker": [
+  "Silver falls 6.6% as Fed hike lifts the dollar",
+  "MCX crude falls 2.69% to ₹7,408 on Iran war vote"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Education is the most powerful weapon which you can use to change the world.",
+  "by": "Nelson Mandela",
+  "hi": "शिक्षा सबसे ताकतवर हथियार है, जिससे आप दुनिया बदल सकते हैं।",
+  "by_hi": "नेल्सन मंडेला"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Gold, silver slide on Fed",
+   "broll": "hook",
+   "cap": "Silver ek din mein 6.6% gir gaya! Gold ka kya hua?",
+   "tts": "Silver एक दिन में six point six percent गिर गया! Gold का क्या हुआ?",
+   "beats": [
+    {
+     "head": [
+      "SILVER CRASHES",
+      "6.6% IN A DAY"
+     ],
+     "kicker": "Today's big commodity move",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "-6.6%",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "SPOT SILVER, THURSDAY",
+      "tape": "BIG STORY · SILVER"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "bullion",
+   "tag": "GOLD & SILVER",
+   "headline": "Gold, silver slide on Fed",
+   "broll": "stocks",
+   "cap": "Fed ne rate 25 basis points badhaye, aur 2027 mein aur hikes ka signal diya. Dollar mazboot hua, to silver Thursday ko 6.6% gir gaya.",
+   "tts": "Fed ने rate पच्चीस basis points बढ़ाए, और दो हज़ार सत्ताईस में और hikes का signal दिया. Dollar मज़बूत हुआ, तो silver Thursday को six point six percent गिर गया.",
+   "beats": [
+    {
+     "head": [
+      "FED HIKES,",
+      "METALS DROP"
+     ],
+     "kicker": "Why bullion fell",
+     "tone": "down",
+     "note": "The US Fed raised rates and hinted at *more hikes in 2027*, so *gold and silver* lost their shine.",
+     "scene": {
+      "type": "clip",
+      "image": "fed_eccles",
+      "label": "FED HIKE: +25 BPS",
+      "credit": "Photo: Public domain"
+     }
+    },
+    {
+     "head": [
+      "SILVER",
+      "FALLS 6.6%"
+     ],
+     "kicker": "Stronger dollar",
+     "tone": "down",
+     "note": "A *stronger dollar* and high yields hurt *non-interest metals*, and silver swings more than gold.",
+     "scene": {
+      "type": "bignum",
+      "icon": "gem_stone",
+      "value": "-6.6%",
+      "tone": "down",
+      "label": "SPOT SILVER, THURSDAY"
+     },
+     "at": "Dollar mazboot hua"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBCTV18",
+     "title": "MCX gold, silver prices decline for another session; what explains the fall",
+     "link": "https://www.cnbctv18.com/market/commodities/mcx-gold-silver-prices-decline-for-another-session-what-explains-fall-20052831.htm"
+    },
+    {
+     "publisher": "Business Today",
+     "title": "Gold, silver price today: Gold falls below ₹1.26 lakh, silver crashes 3%",
+     "link": "https://www.businesstoday.in/markets/stocks/story/gold-silver-price-today-gold-falls-below-rs1-26-lakh-silver-crashes-3-amit-gupta-shares-key-levels-572541-2026-12-11"
+    },
+    {
+     "publisher": "The Times of India",
+     "title": "Gold, Silver Rate Today Live Updates",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/136641463.cms"
+    },
+    {
+     "publisher": "Analytics Insight",
+     "title": "Silver Rate Today: Prices Fall as Fed Outlook Weighs on Bullion",
+     "link": "https://www.analyticsinsight.net/silver-price-today/silver-rate-today-prices-fall-as-fed-outlook-weighs-on-bullion"
+    }
+   ]
+  },
+  {
+   "id": "crude",
+   "tag": "CRUDE OIL",
+   "headline": "Crude slips on Iran news",
+   "broll": "stocks",
+   "cap": "Crude oil bhi gira, MCX December futures 2.69% neeche ₹7,408 par. US House ne Iran war rokne ka resolution paas kiya, aur Israel mein Eisenkot ne Netanyahu ki jagah li.",
+   "tts": "Crude oil भी गिरा, MCX December futures two point six nine percent नीचे सात हज़ार चार सौ आठ रुपये पर. US House ने Iran war रोकने का resolution पास किया, और Israel में Eisenkot ने Netanyahu की जगह ली.",
+   "beats": [
+    {
+     "head": [
+      "CRUDE DOWN",
+      "2.69%"
+     ],
+     "kicker": "MCX crude oil",
+     "tone": "down",
+     "note": "MCX December crude futures fell from *₹7,613* to *₹7,408* in early trade.",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "-2.69%",
+      "tone": "down",
+      "label": "MCX CRUDE ₹7,408"
+     }
+    },
+    {
+     "head": [
+      "IRAN WAR",
+      "VOTE + NEW PM"
+     ],
+     "kicker": "Why it fell",
+     "tone": "neutral",
+     "note": "The *US House* backed a resolution to stop the Iran war, and *Israel* got a new prime minister.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "US HOUSE VOTE"
+       },
+       {
+        "icon": "handshake",
+        "label": "LESS TENSION"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "OIL FALLS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "US House ne"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu's departure",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-amid-iran-war-developments-netanyahus-departure/article71802712.ece"
+    },
+    {
+     "publisher": "Free Press Journal",
+     "title": "Crude Oil Prices Fall Over 2% As US House Votes To End Iran War",
+     "link": "https://www.freepressjournal.in/business/crude-oil-prices-fall-over-2-as-us-house-votes-to-end-iran-war-gadi-eisenkot-replaces-netanyahu"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. शिक्षा सबसे ताकतवर हथियार है, जिससे आप दुनिया बदल सकते हैं। नेल्सन मंडेला.",
+   "tts": "आज का Thought of the Day. शिक्षा सबसे ताकतवर हथियार है, जिससे आप दुनिया बदल सकते हैं। नेल्सन मंडेला.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Fed hike se silver 6.6% gira. Crude 2.69% neeche ₹7,408 par. Yeh sirf information ke liye hai, investment advice nahi. Silver aur gold girne ka asar aap par pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Fed hike से silver six point six percent गिरा. Crude two point six nine percent नीचे सात हज़ार चार सौ आठ रुपये पर. यह सिर्फ़ information के लिए है, investment advice नहीं। Silver और gold गिरने का असर आप पर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "text": "Silver -6.6% after Fed hike"
+       },
+       {
+        "icon": "oil_drum",
+        "text": "MCX crude -2.69% to ₹7,408"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "commodity",
+ "ask_en": "Has the fall in gold and silver prices affected you? Tell us in the comments 👇"
+}

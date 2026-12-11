@@ -1,0 +1,7 @@
+{
+ "blocking": [
+  "[hook] spells a number in words (“ek din”) — write digits (e.g. 5 lakh, 3 mahine).",
+  "Too long: about 58 s (828 spoken characters). Aim for ~45 s - 2 stories, 2-3 short sentences each (all story voice texts together 280-420 characters)."
+ ],
+ "warnings": []
+}
