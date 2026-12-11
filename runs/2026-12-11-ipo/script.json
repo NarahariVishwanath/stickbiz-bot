@@ -1,0 +1,301 @@
+{
+ "title": "TMC Transformers IPO Listing Today: 9.03% Premium on NSE 📈 | StickBiz Brief | 11 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "11 DEC 2026 · 12:30 PM",
+ "ticker": [
+  "TMC Transformers lists at ₹700 on NSE, 9.03% above issue price",
+  "NSE adds 7 stocks incl. Groww, Lenskart to F&O from 30 Dec"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Strive not to be a success, but rather to be of value.",
+  "by": "Albert Einstein",
+  "hi": "सिर्फ सफल बनने की कोशिश मत करो, बल्कि काम का इंसान बनने की कोशिश करो।",
+  "by_hi": "अल्बर्ट आइंस्टीन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "TMC lists at a premium",
+   "broll": "hook",
+   "cap": "TMC Transformers ki listing mein kya hua? NSE par 9.03% premium!",
+   "tts": "TMC Transformers की listing में क्या हुआ? NSE पर nine point zero three percent premium!",
+   "beats": [
+    {
+     "head": [
+      "TMC LISTING",
+      "9.03% PREMIUM?"
+     ],
+     "kicker": "Listing day",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "+9.03%",
+      "icon": "chart_increasing",
+      "tone": "up",
+      "label": "TMC TRANSFORMERS LISTING",
+      "tape": "LISTING DAY · TMC"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "tmc",
+   "tag": "TMC TRANSFORMERS",
+   "headline": "TMC lists at a premium",
+   "broll": "stocks",
+   "cap": "TMC Transformers ke share NSE par ₹700 par list hue, ₹642 ke issue price se 9.03% premium. BSE par yeh ₹685.10 par khula. Lekin kamaal ki baat yeh hai ki ₹550 crore ka IPO sirf 3.32 times subscribe hua tha.",
+   "tts": "TMC Transformers के share NSE पर सात सौ रुपये पर list हुए, छह सौ बयालीस रुपये के issue price से nine point zero three percent premium. BSE पर यह six hundred eighty-five point one zero rupees पर खुला. लेकिन कमाल की बात यह है कि पाँच सौ पचास करोड़ रुपये का IPO सिर्फ़ three point three two times subscribe हुआ था.",
+   "beats": [
+    {
+     "head": [
+      "LISTED AT",
+      "₹700 ON NSE"
+     ],
+     "kicker": "Listing day",
+     "tone": "up",
+     "note": "Shares opened *9.03% above* the ₹642 issue price on the *NSE.*",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_increasing",
+      "left": {
+       "label": "ISSUE PRICE",
+       "value": "₹642",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "NSE LISTING",
+       "value": "₹700",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "BSE LISTING",
+      "₹685.10"
+     ],
+     "kicker": "Other exchange",
+     "tone": "up",
+     "note": "On the *BSE* the stock opened at *₹685.10.*",
+     "scene": {
+      "type": "clip",
+      "image": "bse",
+      "label": "BSE: ₹685.10",
+      "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+     },
+     "at": "BSE par yeh"
+    },
+    {
+     "head": [
+      "ONLY 3.32X",
+      "SUBSCRIBED"
+     ],
+     "kicker": "Before listing",
+     "tone": "neutral",
+     "note": "The *₹550 crore* issue got *3.32 times* subscription, a modest response.",
+     "scene": {
+      "type": "bignum",
+      "icon": "bar_chart",
+      "value": "3.32X",
+      "tone": "neutral",
+      "label": "TOTAL SUBSCRIPTION"
+     },
+     "at": "Lekin kamaal ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBCTV18",
+     "title": "TMC Transformers IPO listing: Shares debut at up to 9% premium",
+     "link": "https://www.cnbctv18.com/market/tmc-transformers-ipo-listing-share-price-debuts-premium-nse-bse-20052706.htm"
+    },
+    {
+     "publisher": "Upstox",
+     "title": "TMC Transformers shares list at 9% premium on NSE; here's how much investors made per lot",
+     "link": "https://upstox.com/news/market-news/ipo/tmc-transformers-shares-list-at-9-premium-on-nse-here-s-how-much-investors-made-per-lot/article-204867/"
+    },
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "IPO listings today: TMC Transformers, Integris Medtech and Travelstack Tech make contrasting stock market debuts",
+     "link": "https://www.thehindubusinessline.com/markets/ipo-listings-today-tmc-transformers-integris-medtech-and-travelstack-tech-make-contrasting-stock-market-debuts/article71802808.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "TMC Transformers shares list at over 9% premium over IPO price",
+     "link": "https://www.business-standard.com/markets/news/tmc-transformers-shares-list-at-over-9-premium-over-ipo-price-126121100204_1.html"
+    },
+    {
+     "publisher": "Zee Business",
+     "title": "TMC Transformers shares debut at up to 9% premium; what Anil Singhvi suggests now",
+     "link": "https://www.zeebiz.com/markets/stocks/news-tmc-transformers-shares-debut-at-up-to-9-premium-what-anil-singhvi-suggests-now-406871"
+    }
+   ]
+  },
+  {
+   "id": "fno",
+   "tag": "F&O LIST",
+   "headline": "7 stocks join F&O",
+   "broll": "stocks",
+   "cap": "NSE ne 7 naye stocks F&O mein add kiye, jinmein Groww, Lenskart aur Cupid hain. F&O yaani futures aur options ke contracts. Inka trading 30 December se shuru hoga.",
+   "tts": "NSE ने सात नए stocks F&O में add किए, जिनमें Groww, Lenskart और Cupid हैं. F&O यानी futures और options के contracts. इनका trading तीस December से शुरू होगा.",
+   "beats": [
+    {
+     "head": [
+      "7 NEW STOCKS",
+      "IN F&O"
+     ],
+     "kicker": "NSE circular",
+     "tone": "neutral",
+     "note": "NSE added *seven stocks* including *Groww, Lenskart and Cupid* to its F&O segment.",
+     "scene": {
+      "type": "clip",
+      "image": "nse",
+      "label": "NSE: 7 STOCKS ADDED",
+      "credit": "Photo: 312user · CC BY-SA 4.0"
+     }
+    },
+    {
+     "head": [
+      "WHAT IS",
+      "F&O?"
+     ],
+     "kicker": "Quick explainer",
+     "tone": "neutral",
+     "note": "F&O are contracts to trade a stock at a *price fixed today* for a *future date.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "CONTRACT"
+       },
+       {
+        "icon": "calendar",
+        "label": "FUTURE DATE"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "F&O yaani futures"
+    },
+    {
+     "head": [
+      "STARTS",
+      "30 DECEMBER"
+     ],
+     "kicker": "When",
+     "tone": "neutral",
+     "note": "Trading starts on *30 December* for the *seven stocks.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "30 DEC",
+      "tone": "neutral",
+      "label": "F&O TRADING BEGINS"
+     },
+     "at": "Inka trading 30"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Economic Times",
+     "title": "NSE adds Groww, Lenskart and five others to F&O segment",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-adds-groww-lenskart-and-five-others-to-fo-segment/articleshow/136608886.cms"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list",
+     "link": "https://www.cnbctv18.com/market/nse-to-add-seven-stocks-to-f-cupid-groww-lenskart-in-list-20051624.htm"
+    },
+    {
+     "publisher": "Upstox",
+     "title": "Cupid, Groww, Lenskart among 7 stocks set to enter NSE's F&O segment from Dec 30",
+     "link": "https://upstox.com/news/market-news/stocks/cupid-groww-lenskart-among-7-stocks-set-to-enter-nse-s-f-and-o-segment-from-dec-30/article-204805/"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. सिर्फ सफल बनने की कोशिश मत करो, बल्कि काम का इंसान बनने की कोशिश करो। अल्बर्ट आइंस्टीन.",
+   "tts": "आज का Thought of the Day. सिर्फ सफल बनने की कोशिश मत करो, बल्कि काम का इंसान बनने की कोशिश करो। अल्बर्ट आइंस्टीन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. TMC Transformers 9.03% premium par list hua. NSE ne 7 stocks F&O mein jode. Yeh sirf information ke liye hai, investment advice nahi. Kya aapne TMC Transformers IPO mein apply kiya tha? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. TMC Transforme nine point zero three rupees % premium पर list हुआ. NSE ने सात stocks F&O में जोड़े. यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आपने TMC Transformers IPO में apply किया था? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_increasing",
+        "text": "TMC lists at ₹700, 9.03% premium"
+       },
+       {
+        "icon": "clipboard",
+        "text": "7 stocks join NSE F&O on 30 Dec"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "ipo",
+ "ask_en": "Did you apply for the TMC Transformers IPO? Tell us in the comments! 💬"
+}

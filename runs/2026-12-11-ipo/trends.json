@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "virat kohli",
+  "चाँदी",
+  "taiwan index",
+  "ఇడుపు కాయితం",
+  "priyanka gandhi",
+  "rahul gandhi",
+  "ব্যাংক",
+  "tata sons",
+  "முதலமைச்சர்",
+  "പ്രതിഷേധം"
+ ],
+ "top_news": [
+  "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+  "Forced listing of Tata Sons is coerced transfer of control: Rahul Gandhi",
+  "IT, Reliance lead decline as Indian shares fall after US rate hike",
+  "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators",
+  "OYO IPO review: strong growth abroad, stalled bookings at home",
+  "Boeing lays off hundreds of Washington workers as it struggles to ramp up 737 MAX production",
+  "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+  "JSW raises stake in MG Motor India to 47.5%, tightens control",
+  "Vedanta announces Rs 80,000-crore investment in Rajasthan to double Hindustan Zinc capacity",
+  "Lakshmi Venu is shedding ‘crocodile tears,’ says her father Venu Srinivasan before Madras High Court"
+ ],
+ "tags": [
+  "tmc transformers ipo",
+  "tmc transformers listing",
+  "nse f&o list",
+  "share market today",
+  "ipo news",
+  "stock market news",
+  "ipo india",
+  "tmc transformers share price",
+  "ipo listing today",
+  "mainboard ipo",
+  "groww f&o",
+  "lenskart f&o",
+  "stickbiz brief"
+ ],
+ "why": {
+  "tmc transformers ipo": "lead story tag, hype 1.0",
+  "tmc transformers listing": "lead story tag, hype 0.7",
+  "nse f&o list": "story tag, hype 3.5",
+  "share market today": "story tag, hype 3.5",
+  "ipo news": "story tag, hype 3.0",
+  "stock market news": "story tag, hype 3.0",
+  "ipo india": "story tag, hype 3.0",
+  "tmc transformers share price": "story tag, hype 2.8",
+  "ipo listing today": "story tag, hype 2.5",
+  "mainboard ipo": "story tag, hype 1.5",
+  "groww f&o": "story tag, hype 0.0",
+  "lenskart f&o": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#TmcTransformersIpo",
+  "#TmcTransformersListing",
+  "#NseFOList",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
