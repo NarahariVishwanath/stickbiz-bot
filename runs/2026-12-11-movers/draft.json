@@ -1,0 +1,92 @@
+{
+  "hook": {
+    "cap": "Sensex 765 points uchhla! Lekin kaun se stocks gire?",
+    "voice": "Sensex 765 points उछला! लेकिन कौन से stocks गिरे?",
+    "head": ["SENSEX +765 PTS", "WHO FELL?"],
+    "kicker": "Today's movers",
+    "scene": {"type": "hook", "value": "+765 PTS", "icon": "chart_increasing", "tone": "up", "label": "SENSEX CLOSE TODAY", "tape": "MOVERS · NIFTY 50"}
+  },
+  "stories": [
+    {
+      "id": "close",
+      "tag": "NIFTY 50 TODAY",
+      "headline": "Market ends in green",
+      "cap": "Sensex aaj 765 points badhkar 84,605 par close hua. Nifty 202 points upar 25,922 par band hua.",
+      "voice": "Sensex आज 765 points बढ़कर 84,605 पर close हुआ. Nifty 202 points ऊपर 25,922 पर बंद हुआ.",
+      "beats": [
+        {"at": null, "head": ["SENSEX ENDS", "765 PTS UP"], "kicker": "Market close", "tone": "up",
+         "note": "The Sensex rose *765 points* to finish the day at *84,605.*",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "+765", "tone": "up", "label": "SENSEX POINTS"}},
+        {"at": "Nifty 202 points", "head": ["NIFTY AT", "25,922"], "kicker": "Nifty close", "tone": "up",
+         "note": "The Nifty gained *202 points* and settled at *25,922.*",
+         "scene": {"type": "compare", "icon": "bar_chart", "left": {"label": "SENSEX", "value": "84,605", "tone": "up"}, "right": {"label": "NIFTY", "value": "25,922", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"},
+        {"publisher": "CNBCTV18", "title": "Sensex, Nifty rally nearly 1%: 5 reasons why stock market recovered", "link": "https://www.cnbctv18.com/market/sensex-nifty-rally-nearly-1-5-reasons-why-stock-market-recovered-to-end-at-days-high-20052958.htm"}
+      ],
+      "summary": {"emoji": "📈", "line": "Sensex rose 765 points to 84,605 and Nifty gained 202 points to 25,922."}
+    },
+    {
+      "id": "gainers",
+      "tag": "AUTO & BANKS",
+      "headline": "Autos and banks lead",
+      "cap": "Auto aur bank stocks ne market ko sambhala. Tata Motors PV aur Axis Bank Nifty ke top gainers rahe.",
+      "voice": "Auto और bank stocks ने market को संभाला. Tata Motors PV और Axis Bank Nifty के top gainers रहे.",
+      "beats": [
+        {"at": null, "head": ["AUTO & BANKS", "LEAD THE RALLY"], "kicker": "Why it rose", "tone": "up",
+         "note": "*Auto* and *private bank* shares rose the most today.",
+         "scene": {"type": "icons", "items": [{"icon": "automobile", "label": "AUTO"}, {"icon": "bank", "label": "BANKS"}], "arrows": false}},
+        {"at": "Tata Motors PV", "head": ["TOP NIFTY", "GAINERS"], "kicker": "Biggest gainers", "tone": "up",
+         "note": "*Tata Motors PV* and *Axis Bank* were among the top gainers in the Nifty 50.",
+         "scene": {"type": "icons", "items": [{"icon": "automobile", "label": "TATA MOTORS PV"}, {"icon": "bank", "label": "AXIS BANK"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"},
+        {"publisher": "Moneycontrol", "title": "Sensex Rebounds 1,200 Pts From Day's Low, Nifty Reclaims 25,900", "link": "https://www.moneycontrol.com/news/videos/business/earnings/sensex-rebounds-1-200-pts-from-day-s-low-nifty-reclaims-25-900-what-drove-the-reversal-closing-bell-14101785.html"},
+        {"publisher": "CNBCTV18", "title": "Sensex, Nifty rally nearly 1%: 5 reasons why stock market recovered", "link": "https://www.cnbctv18.com/market/sensex-nifty-rally-nearly-1-5-reasons-why-stock-market-recovered-to-end-at-days-high-20052958.htm"}
+      ],
+      "summary": {"emoji": "🚗", "line": "Auto and private bank stocks led, with Tata Motors PV and Axis Bank among top Nifty gainers."}
+    },
+    {
+      "id": "losers",
+      "tag": "IT & METALS",
+      "headline": "IT and metals lag",
+      "cap": "Lekin IT aur metal stocks dabav mein rahe. Infosys Nifty ke top losers mein tha.",
+      "voice": "लेकिन IT और metal stocks दबाव में रहे. Infosys Nifty के top losers में था.",
+      "beats": [
+        {"at": null, "head": ["IT & METALS", "UNDER PRESSURE"], "kicker": "Who lagged", "tone": "down",
+         "note": "*IT* and *metal* stocks stayed weak even as the market rose.",
+         "scene": {"type": "icons", "items": [{"icon": "laptop", "label": "IT"}, {"icon": "factory", "label": "METALS"}], "arrows": false}},
+        {"at": "Infosys Nifty", "head": ["INFOSYS AMONG", "TOP LOSERS"], "kicker": "Biggest losers", "tone": "down",
+         "note": "*Infosys* was one of the *top losers* in the Nifty 50 today.",
+         "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "IT ↓", "tone": "down", "label": "INFOSYS A TOP LOSER"}}
+      ],
+      "sources": [
+        {"publisher": "Moneycontrol", "title": "Sensex Rebounds 1,200 Pts From Day's Low, Nifty Reclaims 25,900", "link": "https://www.moneycontrol.com/news/videos/business/earnings/sensex-rebounds-1-200-pts-from-day-s-low-nifty-reclaims-25-900-what-drove-the-reversal-closing-bell-14101785.html"},
+        {"publisher": "Business Standard", "title": "Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"},
+        {"publisher": "CNBCTV18", "title": "Sensex, Nifty rally nearly 1%: 5 reasons why stock market recovered", "link": "https://www.cnbctv18.com/market/sensex-nifty-rally-nearly-1-5-reasons-why-stock-market-recovered-to-end-at-days-high-20052958.htm"}
+      ],
+      "summary": {"emoji": "📉", "line": "IT and metal stocks lagged; Infosys was among the top Nifty losers."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Sensex 765 points upar. Auto aur banks aage. IT aur metal peeche.",
+    "voice": "Quick recap. Sensex 765 points ऊपर. Auto और banks आगे. IT और metal पीछे.",
+    "items": [
+      {"icon": "chart_increasing", "text": "Sensex +765 pts to 84,605"},
+      {"icon": "automobile", "text": "Autos, banks lead Nifty gainers"},
+      {"icon": "chart_decreasing", "text": "IT, metals lag; Infosys a top loser"}
+    ]
+  },
+  "ask": {
+    "cap": "Aaj ke movers mein aapka koi stock tha? Comment mein batao!",
+    "voice": "आज के movers में आपका कोई stock था? Comment में बताओ!"
+  },
+  "ticker": ["Sensex ends 765 points higher at 84,605", "Auto and bank stocks lead Nifty gainers", "IT and metal stocks lag as Infosys slips"],
+  "titles": ["Top Gainers & Losers Today: Sensex +765, Infosys Lags 📊", "Sensex Closing Today: +765 Points, Nifty 25,922 📈", "Nifty 50 Movers Today: Sensex Ends 765 Points Up 📊"],
+  "thumbnail_texts": ["SENSEX +765 PTS", "TOP MOVERS TODAY", "IT DOWN, AUTO UP"],
+  "pinned_comment": "Was any of today's Nifty movers in your portfolio? Tell us in the comments 👇",
+  "tags": "top gainers today,top losers today,nifty 50 movers,sensex today,nifty today,stock market closing,sensex closing bell,tata motors,axis bank,infosys,nifty auto,nifty it,share market news,stickbiz brief",
+  "description_intro": "📊 Sensex jumped 765 points today — see which Nifty 50 stocks led and which lagged! 🇮🇳"
+}
