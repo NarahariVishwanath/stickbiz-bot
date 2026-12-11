@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "భారతీయ రిజర్వ్ బ్యాంక్",
+  "পশ্চিমবঙ্গ সরকার",
+  "सीमा सुरक्षा बल",
+  "రాజ్యాంగం",
+  "meteorology",
+  "హేమ",
+  "மக்கள் காவலன்",
+  "हेमंत सोरेन",
+  "high court of bombay",
+  "cmo"
+ ],
+ "top_news": [
+  "Reliance Agrees To Pay Centre In Settlement Of KG Basin Claims, Supreme Court Lauds Mediation",
+  "Gold Rate Today: 24K Gold Falls ₹3,980 to ₹1,27,200",
+  "SpiceJet shares suspended from BSE trading: What it means for shareholders",
+  "Tata Motors to hike commercial vehicle prices by up to 2% from January 1",
+  "Asia stocks tumble as AI funding fears hammer chipmakers",
+  "From Nagarjuna to Ram Charan: Why Telugu film stars are buying shares in this Rs 2,200-crore company",
+  "GDP monthly estimate, UK: October 2026",
+  "Stock Market Today: Sensex Jumps 765 Points, Nifty Ends Above 25,900; Tata Motors PV, Axis Bank, IndiGo Lead Gains",
+  "'They Don't Understand': Anthropic CEO Takes A Swipe At Jensen Huang, Mark Zuckerberg Over AI Risks",
+  "The Atomberg Technologies IPO explained"
+ ],
+ "tags": [
+  "oil price explained",
+  "sensex today",
+  "iran war oil",
+  "why oil fell",
+  "finance shorts",
+  "business news india",
+  "market news hindi",
+  "share market news",
+  "oil price today",
+  "stock market today",
+  "crude oil price",
+  "brent crude",
+  "stickbiz brief"
+ ],
+ "why": {
+  "oil price explained": "lead story tag, hype 4.3",
+  "sensex today": "lead story tag, hype 2.0",
+  "iran war oil": "lead story tag, hype 0.7",
+  "why oil fell": "lead story tag, hype 0.5",
+  "finance shorts": "story tag, hype 17.0",
+  "business news india": "story tag, hype 12.0",
+  "market news hindi": "story tag, hype 7.5",
+  "share market news": "story tag, hype 6.5",
+  "oil price today": "story tag, hype 6.0",
+  "stock market today": "story tag, hype 6.0",
+  "crude oil price": "story tag, hype 4.0",
+  "brent crude": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#OilPriceExplained",
+  "#SensexToday",
+  "#IranWarOil",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "title": "Why Did Oil Fall Below $90? Explained 🛢️ | StickBiz Brief | 11 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "11 DEC 2026 · 7 PM",
+ "ticker": [
+  "Brent crude slips below $90, lowest since August",
+  "Sensex gains 765 points as oil prices ease"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Why oil fell below $90",
+   "broll": "hook",
+   "cap": "Oil $90 se neeche kyun gir gaya? Sensex 765 points uchhal gaya!",
+   "tts": "Oil नब्बे डॉलर से नीचे क्यों गिर गया? Sensex सात सौ पैंसठ points उछल गया!",
+   "beats": [
+    {
+     "head": [
+      "WHY DID OIL",
+      "FALL BELOW $90?"
+     ],
+     "kicker": "Today's money question",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "$90",
+      "icon": "oil_drum",
+      "tone": "down",
+      "label": "OIL FALLS · SENSEX JUMPS",
+      "tape": "BIG QUESTION · OIL"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "oil",
+   "tag": "OIL FALL EXPLAINED",
+   "headline": "Why oil fell below $90",
+   "broll": "stocks",
+   "cap": "Brent crude oil ab $90 per barrel se neeche aa gaya hai. Yeh August ke baad ka sabse kam level hai. Iran war ke de-escalation ki ummeed badhi hai. Isliye oil ke daam girne lage. Lekin kamaal ki baat to yeh hai ki duniya bhar ke markets mein selloff tha. Phir bhi India ka market upar close hua. Sasta oil aur auto, bank shares ki buying ne market ko sahara diya. Sensex 765 points badhkar 84,605.19 par close hua. Iska matlab, oil sasta hua to India ke market ko raahat mili.",
+   "tts": "Brent crude oil अब नब्बे डॉलर per barrel से नीचे आ गया है. यह August के बाद का सबसे कम level है. Iran war के de-escalation की उम्मीद बढ़ी है. इसलिए oil के दाम गिरने लगे. लेकिन कमाल की बात तो यह है कि दुनिया भर के markets में selloff था. फिर भी India का market ऊपर close हुआ. सस्ते oil और auto, bank shares की buying ने market को सहारा दिया. Sensex सात सौ पैंसठ points बढ़कर चौरासी हज़ार छह सौ पाँच.19 पर close हुआ. इसका मतलब, oil सस्ता हुआ तो India के market को राहत मिली.",
+   "beats": [
+    {
+     "head": [
+      "OIL BELOW",
+      "$90 A BARREL"
+     ],
+     "kicker": "The big number",
+     "tone": "down",
+     "note": "Brent crude is now *under $90 a barrel*, its *lowest level since August.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "<$90",
+      "tone": "down",
+      "label": "BRENT CRUDE, PER BARREL"
+     }
+    },
+    {
+     "head": [
+      "WAR RISK",
+      "EASES"
+     ],
+     "kicker": "Reason 1",
+     "tone": "neutral",
+     "note": "Hopes of *de-escalation* in the Iran war are *pulling oil prices down.*",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "IRAN WAR CALM HOPES"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "OIL PRICES FALL"
+       }
+      ]
+     },
+     "at": "Iran war ke"
+    },
+    {
+     "head": [
+      "WORLD SELLS,",
+      "INDIA RISES?"
+     ],
+     "kicker": "The twist",
+     "tone": "neutral",
+     "note": "Global markets saw a *selloff*, yet Indian markets *still closed higher.*",
+     "scene": {
+      "type": "compare",
+      "icon": "balance_scale",
+      "left": {
+       "label": "GLOBAL MARKETS",
+       "value": "SELLOFF",
+       "tone": "down"
+      },
+      "right": {
+       "label": "INDIA",
+       "value": "HIGHER",
+       "tone": "up"
+      }
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "CHEAPER OIL,",
+      "STRONGER MARKET"
+     ],
+     "kicker": "So…",
+     "tone": "up",
+     "note": "The *crude fall* and *buying in auto and bank stocks* lifted investor sentiment.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "IRAN WAR CALM HOPES"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "OIL PRICES FALL"
+       },
+       {
+        "icon": "chart_increasing",
+        "label": "SENSEX +765 POINTS"
+       }
+      ]
+     },
+     "at": "Sasta oil aur"
+    },
+    {
+     "head": [
+      "SENSEX AT",
+      "84,605"
+     ],
+     "kicker": "What it means",
+     "tone": "up",
+     "note": "Sensex rose *0.91%* to close at *84,605.19* as oil prices dropped.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "+765",
+      "tone": "up",
+      "label": "SENSEX POINTS TODAY"
+     },
+     "at": "Iska matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Oil prices slump 5% to lowest level since August as Iran war risks ease",
+     "link": "https://www.business-standard.com/markets/commodities/oil-prices-fall-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-126121100092_1.html"
+    },
+    {
+     "publisher": "Guardian Business",
+     "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August",
+     "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex today | Stock Market Highlights: Sensex up 765 pts, Nifty up 202 pts on easing oil",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-11-december-2026/article71799429.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Stock Market Live Highlights: Sensex rallies 765 pts, Nifty ends above 25,900",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922",
+     "link": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+    }
+   ],
+   "bg": {
+    "image": "maruti",
+    "credit": "Photo: Alishahessle · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Ek line mein: Iran war ki ummeed se oil $90 se neeche gaya, aur Sensex 765 points badha. Yeh sirf information ke liye hai, investment advice nahi. Oil sasta hone ka asar aap par pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "एक line में: Iran war की उम्मीद से oil नब्बे डॉलर से नीचे गया, और Sensex सात सौ पैंसठ points बढ़ा. यह सिर्फ़ information के लिए है, investment advice नहीं। Oil सस्ता होने का असर आप पर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "text": "War hopes → oil below $90"
+       },
+       {
+        "icon": "chart_increasing",
+        "text": "Cheaper oil → Sensex +765 pts"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "Has cheaper oil made a difference to you? Tell us in the comments! 🛢️"
+}
