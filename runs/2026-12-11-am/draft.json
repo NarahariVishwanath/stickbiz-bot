@@ -1,0 +1,72 @@
+{
+  "hook": {
+    "cap": "Tata Sons ne RBI ko 180 din ka plan bheja! Ab aage kya hoga?",
+    "voice": "Tata Sons ने RBI को 180 दिन का plan भेजा! अब आगे क्या होगा?",
+    "head": ["180 DAYS TO", "LIST TATA SONS?"],
+    "kicker": "Big story this morning",
+    "scene": {"type": "hook", "value": "180 DAYS", "icon": "scroll", "tone": "neutral", "label": "TATA SONS × RBI LETTER", "tape": "BIG STORY · TATA SONS"}
+  },
+  "stories": [
+    {
+      "id": "tata",
+      "tag": "TATA SONS × RBI",
+      "headline": "Tata Sons' listing letter",
+      "cap": "Tata Sons ne RBI ko letter bheja hai ki shareholders ke nod ke 180 din ke andar listing hogi. Lekin 66% hissa rakhne wala Tata Trusts is listing ke khilaaf hai.",
+      "voice": "Tata Sons ने RBI को letter भेजा है कि shareholders के nod के 180 दिन के अंदर listing होगी. लेकिन 66% हिस्सा रखने वाला Tata Trusts इस listing के ख़िलाफ़ है.",
+      "beats": [
+        {"at": null, "head": ["180-DAY", "LISTING PLAN"], "kicker": "Letter to RBI", "tone": "neutral",
+         "note": "Tata Sons told the regulator it will list *within 180 days* of getting *shareholder approval.*",
+         "scene": {"type": "flow", "from": {"icon": "office_building", "label": "TATA SONS"}, "to": {"icon": "bank", "label": "RBI"}, "chip": "180 DAYS"}},
+        {"at": "Lekin 66%", "head": ["TRUSTS SAY", "NO"], "kicker": "The opposition", "tone": "down",
+         "note": "Tata Trusts owns *66%* of Tata Sons and *opposes* the listing.",
+         "scene": {"type": "bignum", "icon": "cross_mark", "value": "66%", "tone": "down", "label": "TATA TRUSTS STAKE"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Tata Sons sends 180-day listing roadmap to RBI amid ongoing court battle", "link": "https://www.business-standard.com/companies/news/tata-sons-sends-180-day-listing-roadmap-to-rbi-amid-ongoing-court-battle-126121001369_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Tata Sons submits IPO roadmap to RBI", "link": "https://www.thehindubusinessline.com/markets/tata-sons-submits-ipo-roadmap-to-rbi/article71800952.ece"},
+        {"publisher": "Economic Times", "title": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod", "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms"},
+        {"publisher": "Mint", "title": "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline", "link": "https://www.livemint.com/market/stock-market-news/best-tata-group-stock-to-buy-ahead-of-tata-sons-ipo-listing-plan-submission-deadline-on-december-11-experts-views-11796915039559.html"}
+      ],
+      "summary": {"emoji": "🏛️", "line": "Tata Sons told RBI it will list within 180 days of shareholder approval; Tata Trusts (66%) opposes the listing."}
+    },
+    {
+      "id": "wallstreet",
+      "tag": "WALL STREET SELLOFF",
+      "headline": "Wall Street sells off",
+      "cap": "Wall Street mein bhaari selloff hua, Dow 3.1% aur Nasdaq 3% gir gaye. Wajah hai AI financing ki chinta aur US interest rate badhne ka dar.",
+      "voice": "Wall Street में भारी selloff हुआ, Dow 3.1% और Nasdaq 3% गिर गए. वजह है AI financing की चिंता और US interest rate बढ़ने का डर.",
+      "beats": [
+        {"at": null, "head": ["WALL STREET", "SELLS OFF"], "kicker": "Overnight in the US", "tone": "down",
+         "note": "The *Dow fell 3.1%* and the *Nasdaq 3%* in one session.",
+         "scene": {"type": "compare", "icon": "chart_decreasing", "left": {"label": "DOW", "value": "-3.1%", "tone": "down"}, "right": {"label": "NASDAQ", "value": "-3%", "tone": "down"}}},
+        {"at": "Wajah hai", "head": ["WHY THE", "FALL?"], "kicker": "The reasons", "tone": "down",
+         "note": "Worries about *AI financing costs* and possible *higher US interest rates* hit tech shares.",
+         "scene": {"type": "icons", "items": [{"icon": "laptop", "label": "AI COSTS"}, {"icon": "up_arrow", "label": "US RATES"}, {"icon": "chart_decreasing", "label": "SELLOFF"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Stock market outlook today, 11 Dec", "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-11-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cue-11796949395038.html"},
+        {"publisher": "Yahoo Finance", "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results", "link": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/"},
+        {"publisher": "Business Standard", "title": "Stock Market Close: RIL, financials drag Sensex 673 pts lower; Nifty at 25,719", "link": "https://www.business-standard.com/companies/news/tata-sons-sends-180-day-listing-roadmap-to-rbi-amid-ongoing-court-battle-126121001369_1.html"}
+      ],
+      "summary": {"emoji": "📉", "line": "Wall Street sold off on AI financing and rate worries (Dow -3.1%, Nasdaq -3%)."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Tata Sons ka 180 din ka listing plan. Wall Street mein 3% ki giravat.",
+    "voice": "Quick recap. Tata Sons का 180 दिन का listing plan. Wall Street में 3% की गिरावट.",
+    "items": [
+      {"icon": "scroll", "text": "Tata Sons tells RBI: list in 180 days"},
+      {"icon": "chart_decreasing", "text": "Wall Street falls about 3%"}
+    ]
+  },
+  "ask": {
+    "cap": "Tata Sons ki listing par aapki kya raay hai? Comment mein batao!",
+    "voice": "Tata Sons की listing पर आपकी क्या राय है? Comment में बताओ!"
+  },
+  "ticker": ["Tata Sons tells RBI it will list within 180 days of shareholder nod", "Dow falls 3.1%, Nasdaq 3% on AI financing worries"],
+  "titles": ["Tata Sons IPO News: 180-Day Listing Plan Sent to RBI 🏛️", "Tata Sons Listing: RBI Letter, Tata Trusts Opposes 📜", "Tata Sons IPO Update: Tata Trusts 66% Oppose 🏛️"],
+  "thumbnail_texts": ["TATA SONS 180 DAYS", "TATA SONS IPO", "RBI LETTER SENT"],
+  "pinned_comment": "What do you think about the Tata Sons listing plan? Tell us in the comments 🏛️",
+  "tags": "tata sons ipo,tata sons listing,tata sons rbi,tata trusts,noel tata,bombay high court,wall street selloff,sensex today,nifty today,dow jones,stock market news,finance shorts,stickbiz brief",
+  "description_intro": "🏛️ Tata Sons sends its 180-day listing plan to RBI, and Wall Street sells off — your morning market brief! 📉"
+}

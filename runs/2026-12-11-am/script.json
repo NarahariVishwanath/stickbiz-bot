@@ -1,0 +1,285 @@
+{
+ "title": "Tata Sons IPO News: 180-Day Listing Plan Sent to RBI 🏛️ | StickBiz Brief | 11 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "11 DEC 2026 · 8 AM",
+ "ticker": [
+  "Tata Sons tells RBI it will list within 180 days of shareholder nod",
+  "Dow falls 3.1%, Nasdaq 3% on AI financing worries"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "He who has a why to live can bear almost any how.",
+  "by": "Friedrich Nietzsche",
+  "hi": "जिसके पास जीने की वजह है, वह लगभग हर मुश्किल सह सकता है।",
+  "by_hi": "फ्रेडरिक नीत्शे"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Tata Sons' listing letter",
+   "broll": "hook",
+   "cap": "Tata Sons ne RBI ko 180 din ka plan bheja! Ab aage kya hoga?",
+   "tts": "Tata Sons ने RBI को एक सौ अस्सी दिन का plan भेजा! अब आगे क्या होगा?",
+   "beats": [
+    {
+     "head": [
+      "180 DAYS TO",
+      "LIST TATA SONS?"
+     ],
+     "kicker": "Big story this morning",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "180 DAYS",
+      "icon": "scroll",
+      "tone": "neutral",
+      "label": "TATA SONS × RBI LETTER",
+      "tape": "BIG STORY · TATA SONS"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "tata",
+   "tag": "TATA SONS × RBI",
+   "headline": "Tata Sons' listing letter",
+   "broll": "stocks",
+   "cap": "Tata Sons ne RBI ko letter bheja hai ki shareholders ke nod ke 180 din ke andar listing hogi. Lekin 66% hissa rakhne wala Tata Trusts is listing ke khilaaf hai.",
+   "tts": "Tata Sons ने RBI को letter भेजा है कि shareholders के nod के एक सौ अस्सी दिन के अंदर listing होगी. लेकिन छियासठ percent हिस्सा रखने वाला Tata Trusts इस listing के ख़िलाफ़ है.",
+   "beats": [
+    {
+     "head": [
+      "180-DAY",
+      "LISTING PLAN"
+     ],
+     "kicker": "Letter to RBI",
+     "tone": "neutral",
+     "note": "Tata Sons told the regulator it will list *within 180 days* of getting *shareholder approval.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "TATA SONS"
+      },
+      "to": {
+       "icon": "bank",
+       "label": "RBI"
+      },
+      "chip": "180 DAYS"
+     }
+    },
+    {
+     "head": [
+      "TRUSTS SAY",
+      "NO"
+     ],
+     "kicker": "The opposition",
+     "tone": "down",
+     "note": "Tata Trusts owns *66%* of Tata Sons and *opposes* the listing.",
+     "scene": {
+      "type": "bignum",
+      "icon": "cross_mark",
+      "value": "66%",
+      "tone": "down",
+      "label": "TATA TRUSTS STAKE"
+     },
+     "at": "Lekin 66%"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Tata Sons sends 180-day listing roadmap to RBI amid ongoing court battle",
+     "link": "https://www.business-standard.com/companies/news/tata-sons-sends-180-day-listing-roadmap-to-rbi-amid-ongoing-court-battle-126121001369_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Tata Sons submits IPO roadmap to RBI",
+     "link": "https://www.thehindubusinessline.com/markets/tata-sons-submits-ipo-roadmap-to-rbi/article71800952.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline",
+     "link": "https://www.livemint.com/market/stock-market-news/best-tata-group-stock-to-buy-ahead-of-tata-sons-ipo-listing-plan-submission-deadline-on-december-11-experts-views-11796915039559.html"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "wallstreet",
+   "tag": "WALL STREET SELLOFF",
+   "headline": "Wall Street sells off",
+   "broll": "stocks",
+   "cap": "Wall Street mein bhaari selloff hua, Dow 3.1% aur Nasdaq 3% gir gaye. Wajah hai AI financing ki chinta aur US interest rate badhne ka dar.",
+   "tts": "Wall Street में भारी selloff हुआ, Dow three point one percent और Nasdaq तीन percent गिर गए. वजह है AI financing की चिंता और US interest rate बढ़ने का डर.",
+   "beats": [
+    {
+     "head": [
+      "WALL STREET",
+      "SELLS OFF"
+     ],
+     "kicker": "Overnight in the US",
+     "tone": "down",
+     "note": "The *Dow fell 3.1%* and the *Nasdaq 3%* in one session.",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_decreasing",
+      "left": {
+       "label": "DOW",
+       "value": "-3.1%",
+       "tone": "down"
+      },
+      "right": {
+       "label": "NASDAQ",
+       "value": "-3%",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "WHY THE",
+      "FALL?"
+     ],
+     "kicker": "The reasons",
+     "tone": "down",
+     "note": "Worries about *AI financing costs* and possible *higher US interest rates* hit tech shares.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI COSTS"
+       },
+       {
+        "icon": "up_arrow",
+        "label": "US RATES"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "SELLOFF"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Wajah hai"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Stock market outlook today, 11 Dec",
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-11-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cue-11796949395038.html"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Stock Market Close: RIL, financials drag Sensex 673 pts lower; Nifty at 25,719",
+     "link": "https://www.business-standard.com/companies/news/tata-sons-sends-180-day-listing-roadmap-to-rbi-amid-ongoing-court-battle-126121001369_1.html"
+    }
+   ],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. जिसके पास जीने की वजह है, वह लगभग हर मुश्किल सह सकता है। फ्रेडरिक नीत्शे.",
+   "tts": "आज का Thought of the Day. जिसके पास जीने की वजह है, वह लगभग हर मुश्किल सह सकता है। फ्रेडरिक नीत्शे.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Tata Sons ka 180 din ka listing plan. Wall Street mein 3% ki giravat. Yeh sirf information ke liye hai, investment advice nahi. Tata Sons ki listing par aapki kya raay hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Tata Sons का एक सौ अस्सी दिन का listing plan. Wall Street में तीन percent की गिरावट. यह सिर्फ़ information के लिए है, investment advice नहीं। Tata Sons की listing पर आपकी क्या राय है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "scroll",
+        "text": "Tata Sons tells RBI: list in 180 days"
+       },
+       {
+        "icon": "chart_decreasing",
+        "text": "Wall Street falls about 3%"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "What do you think about the Tata Sons listing plan? Tell us in the comments 🏛️"
+}

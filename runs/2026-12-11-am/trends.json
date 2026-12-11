@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "mausam",
+  "apple ios 27.3 release date",
+  "సుకన్య సమృద్ధి ఖాతా",
+  "പലിശ നിരക്ക്",
+  "कर्जमाफी",
+  "এশিয়া কাপ",
+  "जितेश अंतापूरकर",
+  "రాగ్ మయూర్",
+  "అధికారి",
+  "dnk movie"
+ ],
+ "top_news": [
+  "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline on December 11 | Experts' views",
+  "Gold Rate Today December 10: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+  "Lakshmi Venu is shedding ‘crocodile tears,’ says her father Venu Srinivasan before Madras High Court",
+  "Australia calls for global response to wave of AI-fuelled hacks",
+  "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+  "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions",
+  "SpiceJet shares suspended from BSE trading: What it means for shareholders",
+  "Trade Setup for December 11: Top 15 things to know before the opening bell",
+  "Whisky row: India releases 50,000 litres of seized Scotch as UK urges full trade deal rollout",
+  "Gold price below $3,800/oz after U.S. weekly jobless claims rise to 193k"
+ ],
+ "tags": [
+  "tata sons ipo",
+  "tata sons listing",
+  "tata sons rbi",
+  "tata trusts",
+  "stock market news",
+  "finance shorts",
+  "sensex today",
+  "nifty today",
+  "bombay high court",
+  "dow jones",
+  "noel tata",
+  "wall street selloff",
+  "stickbiz brief"
+ ],
+ "why": {
+  "tata sons ipo": "lead story tag, hype 28.3",
+  "tata sons listing": "lead story tag, hype 2.0",
+  "tata sons rbi": "lead story tag, hype 1.7",
+  "tata trusts": "lead story tag, hype 1.0",
+  "stock market news": "story tag, hype 5.5",
+  "finance shorts": "story tag, hype 3.0",
+  "sensex today": "story tag, hype 2.0",
+  "nifty today": "story tag, hype 2.0",
+  "bombay high court": "story tag, hype 1.7",
+  "dow jones": "story tag, hype 1.5",
+  "noel tata": "story tag, hype 1.0",
+  "wall street selloff": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#TataSonsIpo",
+  "#TataSonsListing",
+  "#TataSonsRbi",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
