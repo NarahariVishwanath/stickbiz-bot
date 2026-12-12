@@ -1,0 +1,293 @@
+{
+ "title": "RBI Draft NBFC Rules: What It Means for Tata Sons 🏛️ | StickBiz Brief | 12 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "12 DEC 2026 · 9 PM",
+ "ticker": [
+  "RBI drafts tighter ownership rules for NBFCs, Tata Sons in focus",
+  "President clears women's quota and delimitation laws; Lok Sabha up to 850 seats"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "The only way to do great work is to love what you do.",
+  "by": "Steve Jobs",
+  "hi": "बेहतरीन काम करने का एक ही तरीका है, जो करते हो उससे प्यार करो।",
+  "by_hi": "स्टीव जॉब्स"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "RBI eyes NBFC owners",
+   "broll": "hook",
+   "cap": "RBI ke ek draft se Tata Trusts par nazar! Ab Tata Sons ka kya hoga?",
+   "tts": "RBI के एक draft से Tata Trusts पर नज़र! अब Tata Sons का क्या होगा?",
+   "beats": [
+    {
+     "head": [
+      "RBI DRAFT:",
+      "TATA TRUSTS?"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "RBI DRAFT",
+      "icon": "magnifying_glass_tilted_left",
+      "tone": "neutral",
+      "label": "RBI × TATA SONS",
+      "tape": "BIG STORY · RBI × TATA"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "tata",
+   "tag": "RBI × TATA SONS",
+   "headline": "RBI eyes NBFC owners",
+   "broll": "stocks",
+   "cap": "RBI ne NBFC ke owners par tighter rules ka draft diya hai. Tata Sons ek upper-layer NBFC hai. Iska matlab, trustees ke badlav par bhi RBI ki closer nazar ho sakti hai.",
+   "tts": "RBI ने NBFC के owners पर tighter rules का draft दिया है। Tata Sons एक upper-layer NBFC है। इसका मतलब, trustees के बदलाव पर भी RBI की closer नज़र हो सकती है।",
+   "beats": [
+    {
+     "head": [
+      "TIGHTER RULES",
+      "FOR OWNERS?"
+     ],
+     "kicker": "RBI draft",
+     "tone": "neutral",
+     "note": "The RBI wants *closer checks* on who owns and controls *non-banking finance companies.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "RBI"
+       },
+       {
+        "icon": "scroll",
+        "label": "DRAFT RULES"
+       },
+       {
+        "icon": "office_building",
+        "label": "NBFC OWNERS"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "TATA SONS",
+      "IS UPPER-LAYER"
+     ],
+     "kicker": "Tata Sons",
+     "tone": "neutral",
+     "note": "Tata Sons is an *upper-layer NBFC*, so the *draft rules* matter to it.",
+     "scene": {
+      "type": "clip",
+      "image": "bombay_house",
+      "label": "BOMBAY HOUSE, MUMBAI",
+      "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
+     },
+     "at": "Tata Sons ek"
+    },
+    {
+     "head": [
+      "TRUSTEE CHANGES",
+      "UNDER WATCH"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "Changes in *trustees* of trusts that control an NBFC could face *closer regulatory scrutiny.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "CLOSER LOOK"
+       },
+       {
+        "icon": "office_building",
+        "label": "TRUSTS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Iska matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "RBI's draft NBFC ownership rules: What they mean for investors and trusts",
+     "link": "https://www.business-standard.com/industry/news/rbi-s-draft-nbfc-ownership-rules-what-they-mean-for-investors-and-trusts-126121200454_1.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "N Chandrasekaran, Shapoor Mistry discuss buyback of SP Group's 18.37% stake in Tata Sons: Report",
+     "link": "https://www.livemint.com/companies/news/n-chandrasekaran-shapoor-mistry-discuss-buyback-of-sp-group-s-18-37-stake-in-tata-sons-report-11797039153452.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms"
+    }
+   ],
+   "bg": {
+    "image": "bombay_house",
+    "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "quota",
+   "tag": "WOMEN'S QUOTA",
+   "headline": "Delimitation laws notified",
+   "broll": "stocks",
+   "cap": "President ne women's quota aur delimitation ke 3 laws ko manzoori de di hai. Lok Sabha ki seats ab maximum 850 tak ja sakti hain.",
+   "tts": "President ने women's quota और delimitation के तीन laws को मंज़ूरी दे दी है। Lok Sabha की seats अब maximum आठ सौ पचास तक जा सकती हैं।",
+   "beats": [
+    {
+     "head": [
+      "3 LAWS",
+      "NOW APPROVED"
+     ],
+     "kicker": "President's assent",
+     "tone": "up",
+     "note": "The President gave *assent* to the laws on *women's reservation* and *delimitation.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "3 LAWS"
+       },
+       {
+        "icon": "check_mark_button",
+        "label": "PRESIDENT'S NOD"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "LOK SABHA",
+      "UP TO 850"
+     ],
+     "kicker": "Bigger House",
+     "tone": "neutral",
+     "note": "The upper limit of *Lok Sabha seats* goes up to *850*, with a *33% quota* for women.",
+     "scene": {
+      "type": "bignum",
+      "icon": "ballot_box_with_ballot",
+      "value": "850",
+      "tone": "up",
+      "label": "MAX LOK SABHA SEATS"
+     },
+     "at": "Lok Sabha ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "President gives assent to 3 legislation for women's quota, delimitation",
+     "link": "https://www.business-standard.com/india-news/president-gives-assent-to-3-legislation-for-women-s-quota-delimitation-126121200718_1.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Delimitation Bill gets the final nod from President",
+     "link": "https://economictimes.indiatimes.com/news/india/president-murmu-grants-assent-to-delimitation-bills-linked-to-womens-quota/articleshow/136679892.cms"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. बेहतरीन काम करने का एक ही तरीका है, जो करते हो उससे प्यार करो। स्टीव जॉब्स.",
+   "tts": "आज का Thought of the Day. बेहतरीन काम करने का एक ही तरीका है, जो करते हो उससे प्यार करो। स्टीव जॉब्स.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. RBI draft se Tata Trusts par nazar. Women's quota laws ko President ki manzoori. Yeh sirf information ke liye hai, investment advice nahi. Tata Sons par RBI ke draft ka kya asar hoga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. RBI draft से Tata Trusts पर नज़र। Women's quota laws को President की मंज़ूरी। यह सिर्फ़ information के लिए है, investment advice नहीं। Tata Sons पर RBI के draft का क्या असर होगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "text": "RBI draft eyes NBFC owners, Tata Sons in focus"
+       },
+       {
+        "icon": "ballot_box_with_ballot",
+        "text": "Women's quota laws cleared, 850 seats max"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "night",
+ "ask_en": "What will RBI's draft NBFC rules mean for Tata Sons? Tell us in the comments 👇🏛️"
+}
