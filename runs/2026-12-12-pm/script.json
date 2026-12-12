@@ -1,0 +1,310 @@
+{
+ "title": "Gold vs Bitcoin: Jefferies' Chris Wood Picks Gold 🪙 | StickBiz Brief | 12 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "12 DEC 2026 · 4 PM",
+ "ticker": [
+  "Jefferies' Wood prefers gold over Bitcoin, sees gold floor near $3,500",
+  "Vedanta Iron and Steel board approves merger of 3 subsidiaries"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Education is the most powerful weapon which you can use to change the world.",
+  "by": "Nelson Mandela",
+  "hi": "शिक्षा सबसे ताकतवर हथियार है, जिससे आप दुनिया बदल सकते हैं।",
+  "by_hi": "नेल्सन मंडेला"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Wood picks gold over Bitcoin",
+   "broll": "hook",
+   "cap": "Bitcoin $41,000 ke neeche! Expert ne gold kyun chuna?",
+   "tts": "Bitcoin इकतालीस हज़ार डॉलर के नीचे! Expert ने gold क्यों चुना?",
+   "beats": [
+    {
+     "head": [
+      "BITCOIN CRASH",
+      "GOLD INSTEAD?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "$41,000",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "BITCOIN VS GOLD",
+      "tape": "BIG STORY · BITCOIN"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "gold",
+    "credit": "Photo: Public domain"
+   }
+  },
+  {
+   "id": "woodgold",
+   "tag": "BITCOIN VS GOLD",
+   "headline": "Wood picks gold over Bitcoin",
+   "broll": "stocks",
+   "cap": "Jefferies ke Chris Wood ne gold ko chuna hai. Bitcoin $126,251 ke record se $41,000 ke neeche aa gaya. Lekin kamaal ki baat yeh hai ki gold ka floor $3,500 ke aas-paas dikhta hai.",
+   "tts": "Jefferies के Chris Wood ने gold को चुना है. Bitcoin एक लाख छब्बीस हज़ार दो सौ इक्यावन डॉलर के record से इकतालीस हज़ार डॉलर के नीचे आ गया. लेकिन कमाल की बात यह है कि gold का floor तीन हज़ार पाँच सौ डॉलर के आसपास दिखता है.",
+   "beats": [
+    {
+     "head": [
+      "GOLD OR",
+      "BITCOIN?"
+     ],
+     "kicker": "Jefferies' Chris Wood",
+     "tone": "neutral",
+     "note": "The strategist says he *prefers gold over Bitcoin* for a global pension-style portfolio.",
+     "scene": {
+      "type": "clip",
+      "image": "gold",
+      "label": "GOLD",
+      "credit": "Photo: Public domain"
+     }
+    },
+    {
+     "head": [
+      "BITCOIN FELL",
+      "HARD"
+     ],
+     "kicker": "From the peak",
+     "tone": "down",
+     "note": "Bitcoin *peaked at $126,251* and has since slid to *below $41,000* this month.",
+     "scene": {
+      "type": "compare",
+      "icon": "coin",
+      "left": {
+       "label": "RECORD HIGH",
+       "value": "$126,251",
+       "tone": "up"
+      },
+      "right": {
+       "label": "RECENT LOW",
+       "value": "<$41,000",
+       "tone": "down"
+      }
+     },
+     "at": "Bitcoin $126,251 ke"
+    },
+    {
+     "head": [
+      "GOLD FLOOR",
+      "NEAR $3,500?"
+     ],
+     "kicker": "Wood's view",
+     "tone": "neutral",
+     "note": "Gold's *recent low was $3,427* an ounce, and Wood sees *a floor near $3,500.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "gem_stone",
+      "value": "$3,500",
+      "tone": "neutral",
+      "label": "WOOD'S GOLD FLOOR VIEW"
+     },
+     "at": "Lekin kamaal ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Gold, Bitcoin, Nvidia & more: What Jefferies' Chris Wood said in his latest GREED & fear report",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "Greed and Fear Report: Chris Wood of Jefferies prefers gold over Bitcoin, sees yellow metal bottoming out soon",
+     "link": "https://www.livemint.com/market/commodities/greed-and-fear-report-chris-wood-of-jefferies-prefers-gold-over-bitcoin-sees-yellow-metal-bottoming-out-soon-11797048868665.html"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "vedanta",
+   "tag": "VEDANTA IRON & STEEL",
+   "headline": "Vedanta merges 3 units",
+   "broll": "stocks",
+   "cap": "Vedanta Iron and Steel ne 3 subsidiaries ka merger approve kiya. ESL ke shareholders ko 196 shares par VISL ke 107 shares milenge. Abhi sirf board ki manzoori hai.",
+   "tts": "Vedanta Iron and Steel ने तीन subsidiaries का merger approve किया. ESL के shareholders को एक सौ छियानवे shares पर VISL के एक सौ सात shares मिलेंगे. अभी सिर्फ़ board की मंज़ूरी है.",
+   "beats": [
+    {
+     "head": [
+      "3 UNITS",
+      "BECOME 1"
+     ],
+     "kicker": "Vedanta restructuring",
+     "tone": "neutral",
+     "note": "ESL Steel, Sesa Resources and Sesa Mining would be *merged into the listed company* to *simplify its structure.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "3 SUBSIDIARIES"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "VEDANTA IRON & STEEL"
+      },
+      "chip": "3 → 1"
+     }
+    },
+    {
+     "head": [
+      "196 ESL SHARES",
+      "= 107 VISL"
+     ],
+     "kicker": "Share swap",
+     "tone": "neutral",
+     "note": "Only *ESL shareholders* get new shares; the other two units are *already wholly owned.*",
+     "scene": {
+      "type": "compare",
+      "icon": "handshake",
+      "left": {
+       "label": "ESL SHARES",
+       "value": "196",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "VISL SHARES",
+       "value": "107",
+       "tone": "up"
+      }
+     },
+     "at": "ESL ke shareholders"
+    },
+    {
+     "head": [
+      "ONLY STEP",
+      "ONE DONE"
+     ],
+     "kicker": "What's next",
+     "tone": "neutral",
+     "note": "Exchanges, shareholders, creditors and *NCLT must still approve*, so it may take *10-12 months.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "check_mark_button",
+        "label": "BOARD OK"
+       },
+       {
+        "icon": "scroll",
+        "label": "NCLT & OTHERS"
+       },
+       {
+        "icon": "hourglass_done",
+        "label": "10-12 MONTHS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Abhi sirf board"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp",
+     "link": "https://www.thehindubusinessline.com/companies/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/article71805271.ece"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "Big Vedanta Group restructuring! Vedanta Iron and Steel approves merger of 3 subsidiaries: 10 key things to know",
+     "link": "https://www.livemint.com/market/stock-market-news/big-vedanta-group-restructuring-vedanta-iron-and-steel-approves-merger-of-3-subsidiaries-10-key-things-to-know-11797056541265.html"
+    }
+   ],
+   "bg": {
+    "image": "tata_steel",
+    "credit": "Photo: Kharbaan Ghaltaan · CC BY 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. शिक्षा सबसे ताकतवर हथियार है, जिससे आप दुनिया बदल सकते हैं। नेल्सन मंडेला.",
+   "tts": "आज का Thought of the Day. शिक्षा सबसे ताकतवर हथियार है, जिससे आप दुनिया बदल सकते हैं। नेल्सन मंडेला.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Wood ne gold chuna. Vedanta ke 3 units ka merger. Yeh sirf information ke liye hai, investment advice nahi. Bitcoin ki girawat par aapka kya khayal hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Wood ने gold चुना. Vedanta के तीन units का merger. यह सिर्फ़ information के लिए है, investment advice नहीं। Bitcoin की गिरावट पर आपका क्या ख़याल है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "gem_stone",
+        "text": "Wood prefers gold; sees floor near $3,500"
+       },
+       {
+        "icon": "factory",
+        "text": "Vedanta merges 3 units: 107 shares per 196"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "What do you think about Bitcoin's fall from $126,251 to below $41,000? Tell us below! 🪙"
+}
