@@ -1,0 +1,76 @@
+{
+  "hook": {
+    "cap": "F&O mein 7 naye stocks! 30 December se kaun jud rahe hain?",
+    "voice": "F&O में 7 नए stocks! 30 December से कौन जुड़ रहे हैं?",
+    "head": ["7 NEW STOCKS", "ENTER F&O"],
+    "kicker": "NSE list change",
+    "scene": {"type": "hook", "value": "7 STOCKS", "icon": "bar_chart", "tone": "neutral", "label": "NSE F&O LIST", "tape": "BIG STORY · NSE F&O"}
+  },
+  "stories": [
+    {
+      "id": "fno",
+      "tag": "NSE F&O LIST",
+      "headline": "7 new stocks join F&O",
+      "planned": "fno:2026-12-12",
+      "cap": "NSE F&O segment mein 7 naye stocks jod raha hai. F&O matlab futures aur options, yaani tay date ke contracts. Groww, Lenskart aur Cupid list mein hain, 30 December se.",
+      "voice": "NSE F&O segment में 7 नए stocks जोड़ रहा है। F&O यानी futures और options, यानी तय date के contracts। Groww, Lenskart और Cupid list में हैं, 30 December से।",
+      "beats": [
+        {"at": null, "head": ["7 STOCKS", "JOIN F&O"], "kicker": "NSE announcement", "tone": "neutral",
+         "note": "NSE is adding *seven stocks* to its *derivatives* list, as per SEBI's selection criteria.",
+         "scene": {"type": "flow", "from": {"icon": "classical_building", "label": "NSE"}, "to": {"icon": "bar_chart", "label": "F&O SEGMENT"}, "chip": "7 STOCKS"}},
+        {"at": "F&O matlab futures", "head": ["WHAT IS", "F&O?"], "kicker": "Quick explainer", "tone": "neutral",
+         "note": "F&O contracts let people trade a stock at a *price fixed today* for a *future date.*",
+         "scene": {"type": "icons", "items": [{"icon": "calendar", "label": "FUTURE DATE"}, {"icon": "receipt", "label": "CONTRACT"}], "arrows": true}},
+        {"at": "Groww, Lenskart aur", "head": ["GROWW, LENSKART", "CUPID + 4"], "kicker": "The names", "tone": "up",
+         "note": "Also in: *HBL Engineering, Lloyds Metals, TD Power, Wockhardt*; start needs *eligibility criteria* met.",
+         "scene": {"type": "clip", "image": "nse", "label": "NSE LIST"}}
+      ],
+      "sources": [
+        {"publisher": "Upstox", "title": "Cupid, Groww, Lenskart among 7 stocks set to enter NSE's F&O segment from Dec 30", "link": "https://upstox.com/news/market-news/stocks/cupid-groww-lenskart-among-7-stocks-set-to-enter-nse-s-f-and-o-segment-from-dec-30/article-204805/"},
+        {"publisher": "Trade Brains", "title": "Groww, Lenskart, Cupid and 4 Other Stocks to Enter F&O Segment", "link": "https://tradebrains.in/indian-markets/groww-lenskart-cupid-and-4-other-stocks-to-enter-fo-segment-check-the-full-list-12882602"}
+      ],
+      "summary": {"emoji": "🔄", "line": "NSE is adding 7 stocks, including Groww, Lenskart and Cupid, to F&O from 30 December, subject to eligibility criteria."}
+    },
+    {
+      "id": "navi",
+      "tag": "NAVI IPO FILING",
+      "headline": "Navi eyes ₹3,000 cr listing",
+      "cap": "Sachin Bansal ki Navi ne ₹3,000 crore ke IPO ka DRHP file kiya. ₹1,200 crore lending arm mein jayenge. ₹500 crore karz chukane mein lagenge.",
+      "voice": "Sachin Bansal की Navi ने ₹3,000 crore के IPO का DRHP file किया। ₹1,200 crore lending arm में जाएंगे। ₹500 crore कर्ज़ चुकाने में लगेंगे।",
+      "beats": [
+        {"at": null, "head": ["NAVI FILES", "₹3,000 CR IPO"], "kicker": "Draft papers filed", "tone": "neutral",
+         "note": "The *draft papers (DRHP)* were filed on *10 December*; this is only the first step before an IPO.",
+         "scene": {"type": "bignum", "icon": "scroll", "value": "₹3,000 CR", "tone": "neutral", "label": "PLANNED IPO SIZE"}},
+        {"at": "₹1,200 crore lending", "head": ["₹1,200 CR TO", "LENDING ARM"], "kicker": "Use of money", "tone": "neutral",
+         "note": "The money will *strengthen the capital* of its lending business, *Navi Finserv.*",
+         "scene": {"type": "flow", "from": {"icon": "office_building", "label": "NAVI"}, "to": {"icon": "bank", "label": "NAVI FINSERV"}, "chip": "₹1,200 CR"}},
+        {"at": "₹500 crore karz", "head": ["₹500 CR FOR", "DEBT"], "kicker": "Use of money", "tone": "neutral",
+         "note": "Another part will go to *repay or prepay* some *outstanding borrowings.*",
+         "scene": {"type": "bignum", "icon": "money_bag", "value": "₹500 CR", "tone": "neutral", "label": "DEBT REPAYMENT"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Sachin Bansal-led Navi plans ₹3,000 crore IPO", "link": "https://www.thehindubusinessline.com/markets/sachin-bansal-led-navi-plans-3000-crore-ipo-entire-issue-to-comprise-fresh-shares/article71804557.ece"},
+        {"publisher": "Inc42", "title": "Sachin Bansal's Navi Files DRHP For ₹3,000 Cr IPO", "link": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/"}
+      ],
+      "summary": {"emoji": "📄", "line": "Navi has filed draft papers for a ₹3,000 crore IPO; ₹1,200 crore is planned for Navi Finserv and ₹500 crore for debt."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. F&O mein 7 naye stocks. Navi ka ₹3,000 crore ka IPO filing.",
+    "voice": "Quick recap. F&O में 7 नए stocks. Navi का ₹3,000 crore का IPO filing.",
+    "items": [
+      {"icon": "bar_chart", "text": "7 stocks join F&O from 30 December"},
+      {"icon": "scroll", "text": "Navi files DRHP for ₹3,000 cr IPO"}
+    ]
+  },
+  "ask": {
+    "cap": "Kya aapka koi stock is list mein hai? Comment mein batao!",
+    "voice": "क्या आपका कोई stock इस list में है? Comment में बताओ!"
+  },
+  "ticker": ["NSE to add 7 stocks to F&O from 30 December", "Navi files draft papers for ₹3,000 crore IPO"],
+  "titles": ["F&O List Changes: NSE Adds 7 New Stocks 🔄", "New F&O Stocks: Groww, Lenskart, Cupid Join 📊", "NSE F&O List Update: 7 Stocks From 30 Dec ✅"],
+  "thumbnail_texts": ["7 NEW F&O STOCKS", "F&O LIST CHANGE", "GROWW, LENSKART IN"],
+  "pinned_comment": "Is any stock from the new F&O list in your portfolio? Tell us in the comments 👇",
+  "tags": "f&o list change,new f&o stocks,nse f&o list,groww f&o,lenskart f&o,cupid f&o,derivatives segment,navi ipo,navi drhp,ipo news,share market news,finance shorts,stickbiz brief",
+  "description_intro": "📊 NSE is adding 7 new stocks to F&O — and Navi has filed for a ₹3,000 crore IPO! Here is the quick brief."
+}

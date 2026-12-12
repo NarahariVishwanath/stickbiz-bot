@@ -1,0 +1,285 @@
+{
+ "title": "F&O List Changes: NSE Adds 7 New Stocks 🔄 | StickBiz Brief | 12 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "12 DEC 2026 · 12:30 PM",
+ "ticker": [
+  "NSE to add 7 stocks to F&O from 30 December",
+  "Navi files draft papers for ₹3,000 crore IPO"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Stay hungry, stay foolish.",
+  "by": "Steve Jobs",
+  "hi": "भूखे रहो, नादान रहो, यानी सीखते रहो।",
+  "by_hi": "स्टीव जॉब्स"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "7 new stocks join F&O",
+   "broll": "hook",
+   "cap": "F&O mein 7 naye stocks! 30 December se kaun jud rahe hain?",
+   "tts": "F&O में सात नए stocks! तीस December से कौन जुड़ रहे हैं?",
+   "beats": [
+    {
+     "head": [
+      "7 NEW STOCKS",
+      "ENTER F&O"
+     ],
+     "kicker": "NSE list change",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "7 STOCKS",
+      "icon": "bar_chart",
+      "tone": "neutral",
+      "label": "NSE F&O LIST",
+      "tape": "BIG STORY · NSE F&O"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "fno",
+   "tag": "NSE F&O LIST",
+   "headline": "7 new stocks join F&O",
+   "broll": "stocks",
+   "cap": "NSE F&O segment mein 7 naye stocks jod raha hai. F&O matlab futures aur options, yaani tay date ke contracts. Groww, Lenskart aur Cupid list mein hain, 30 December se.",
+   "tts": "NSE F&O segment में सात नए stocks जोड़ रहा है। F&O यानी futures और options, यानी तय date के contracts। Groww, Lenskart और Cupid list में हैं, तीस December से।",
+   "beats": [
+    {
+     "head": [
+      "7 STOCKS",
+      "JOIN F&O"
+     ],
+     "kicker": "NSE announcement",
+     "tone": "neutral",
+     "note": "NSE is adding *seven stocks* to its *derivatives* list, as per SEBI's selection criteria.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "classical_building",
+       "label": "NSE"
+      },
+      "to": {
+       "icon": "bar_chart",
+       "label": "F&O SEGMENT"
+      },
+      "chip": "7 STOCKS"
+     }
+    },
+    {
+     "head": [
+      "WHAT IS",
+      "F&O?"
+     ],
+     "kicker": "Quick explainer",
+     "tone": "neutral",
+     "note": "F&O contracts let people trade a stock at a *price fixed today* for a *future date.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "FUTURE DATE"
+       },
+       {
+        "icon": "receipt",
+        "label": "CONTRACT"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "F&O matlab futures"
+    },
+    {
+     "head": [
+      "GROWW, LENSKART",
+      "CUPID + 4"
+     ],
+     "kicker": "The names",
+     "tone": "up",
+     "note": "Also in: *HBL Engineering, Lloyds Metals, TD Power, Wockhardt*; start needs *eligibility criteria* met.",
+     "scene": {
+      "type": "clip",
+      "image": "nse",
+      "label": "NSE LIST",
+      "credit": "Photo: 312user · CC BY-SA 4.0"
+     },
+     "at": "Groww, Lenskart aur"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Upstox",
+     "title": "Cupid, Groww, Lenskart among 7 stocks set to enter NSE's F&O segment from Dec 30",
+     "link": "https://upstox.com/news/market-news/stocks/cupid-groww-lenskart-among-7-stocks-set-to-enter-nse-s-f-and-o-segment-from-dec-30/article-204805/"
+    },
+    {
+     "publisher": "Trade Brains",
+     "title": "Groww, Lenskart, Cupid and 4 Other Stocks to Enter F&O Segment",
+     "link": "https://tradebrains.in/indian-markets/groww-lenskart-cupid-and-4-other-stocks-to-enter-fo-segment-check-the-full-list-12882602"
+    }
+   ]
+  },
+  {
+   "id": "navi",
+   "tag": "NAVI IPO FILING",
+   "headline": "Navi eyes ₹3,000 cr listing",
+   "broll": "stocks",
+   "cap": "Sachin Bansal ki Navi ne ₹3,000 crore ke IPO ka DRHP file kiya. ₹1,200 crore lending arm mein jayenge. ₹500 crore karz chukane mein lagenge.",
+   "tts": "Sachin Bansal की Navi ने तीन हज़ार करोड़ रुपये के IPO का DRHP file किया। एक हज़ार दो सौ करोड़ रुपये lending arm में जाएंगे। पाँच सौ करोड़ रुपये कर्ज़ चुकाने में लगेंगे।",
+   "beats": [
+    {
+     "head": [
+      "NAVI FILES",
+      "₹3,000 CR IPO"
+     ],
+     "kicker": "Draft papers filed",
+     "tone": "neutral",
+     "note": "The *draft papers (DRHP)* were filed on *10 December*; this is only the first step before an IPO.",
+     "scene": {
+      "type": "bignum",
+      "icon": "scroll",
+      "value": "₹3,000 CR",
+      "tone": "neutral",
+      "label": "PLANNED IPO SIZE"
+     }
+    },
+    {
+     "head": [
+      "₹1,200 CR TO",
+      "LENDING ARM"
+     ],
+     "kicker": "Use of money",
+     "tone": "neutral",
+     "note": "The money will *strengthen the capital* of its lending business, *Navi Finserv.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "NAVI"
+      },
+      "to": {
+       "icon": "bank",
+       "label": "NAVI FINSERV"
+      },
+      "chip": "₹1,200 CR"
+     },
+     "at": "₹1,200 crore lending"
+    },
+    {
+     "head": [
+      "₹500 CR FOR",
+      "DEBT"
+     ],
+     "kicker": "Use of money",
+     "tone": "neutral",
+     "note": "Another part will go to *repay or prepay* some *outstanding borrowings.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "₹500 CR",
+      "tone": "neutral",
+      "label": "DEBT REPAYMENT"
+     },
+     "at": "₹500 crore karz"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sachin Bansal-led Navi plans ₹3,000 crore IPO",
+     "link": "https://www.thehindubusinessline.com/markets/sachin-bansal-led-navi-plans-3000-crore-ipo-entire-issue-to-comprise-fresh-shares/article71804557.ece"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Sachin Bansal's Navi Files DRHP For ₹3,000 Cr IPO",
+     "link": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. भूखे रहो, नादान रहो, यानी सीखते रहो। स्टीव जॉब्स.",
+   "tts": "आज का Thought of the Day. भूखे रहो, नादान रहो, यानी सीखते रहो। स्टीव जॉब्स.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. F&O mein 7 naye stocks. Navi ka ₹3,000 crore ka IPO filing. Yeh sirf information ke liye hai, investment advice nahi. Kya aapka koi stock is list mein hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. F&O में सात नए stocks. Navi का तीन हज़ार करोड़ रुपये का IPO filing. यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आपका कोई stock इस list में है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "bar_chart",
+        "text": "7 stocks join F&O from 30 December"
+       },
+       {
+        "icon": "scroll",
+        "text": "Navi files DRHP for ₹3,000 cr IPO"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "ipo",
+ "ask_en": "Is any stock from the new F&O list in your portfolio? Tell us in the comments 👇"
+}
