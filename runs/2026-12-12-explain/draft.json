@@ -1,0 +1,72 @@
+{
+  "question": "Where will OYO's IPO money go?",
+  "hook": {
+    "cap": "OYO ke IPO ka paisa jayega kahan? ₹3,350 crore ka issue!",
+    "voice": "OYO के IPO का पैसा जाएगा कहाँ? ₹3,350 crore का issue!",
+    "head": ["WHERE DOES THE", "OYO IPO CASH GO?"],
+    "kicker": "Today's big question",
+    "scene": {"type": "hook", "value": "₹3,350 CR", "icon": "money_bag", "tone": "neutral",
+              "label": "OYO PARENT PRISM IPO", "tape": "BIG QUESTION · OYO IPO"}
+  },
+  "stories": [
+    {
+      "id": "oyoipo",
+      "tag": "OYO IPO MONEY",
+      "headline": "Where OYO IPO cash goes",
+      "cap": "PRISM ka IPO ₹3,350 crore ka hai, aur yeh 11 December ko khula. Yeh poora fresh issue hai, yaani paisa seedha company ke paas jayega. Aur sabse badi baat, ₹2,512.5 crore borrowings chukane mein lagenge. Lekin kamaal ki baat to yeh hai ki GIC aur LIC jaise anchor investors ne pehle hi ₹1,507 crore laga diye. IPO 15 December ko band hoga. Iska matlab, zyada tar paisa debt kam karne mein jayega.",
+      "voice": "PRISM का IPO ₹3,350 crore का है, और यह 11 December को खुला. यह पूरा fresh issue है, यानी पैसा सीधा company के पास जाएगा. और सबसे बड़ी बात, ₹2,512.5 crore borrowings चुकाने में लगेंगे. लेकिन कमाल की बात तो यह है कि GIC और LIC जैसे anchor investors ने पहले ही ₹1,507 crore लगा दिए. IPO 15 December को बंद होगा. इसका मतलब, ज़्यादा तर पैसा debt कम करने में जाएगा.",
+      "beats": [
+        {"at": null, "head": ["₹3,350 CR", "OYO PARENT IPO"], "kicker": "The big number", "tone": "neutral",
+         "note": "PRISM, the parent of OYO, is raising *₹3,350 crore* through an *IPO* that opened on 11 December.",
+         "scene": {"type": "bignum", "icon": "money_bag", "value": "₹3,350 CR", "tone": "neutral", "label": "PRISM IPO SIZE"}},
+        {"at": "Yeh poora fresh", "head": ["ONLY NEW", "SHARES"], "kicker": "Reason 1", "tone": "neutral",
+         "note": "It is *entirely a fresh issue*, so the money goes to *the company*, not to old shareholders.",
+         "scene": {"type": "chain", "items": [{"icon": "scroll", "label": "ONLY FRESH SHARES"},
+                                               {"icon": "office_building", "label": "MONEY GOES TO COMPANY"}]}},
+        {"at": "Aur sabse badi", "head": ["₹2,512.5 CR", "FOR DEBT"], "kicker": "Reason 2", "tone": "neutral",
+         "note": "The company plans to use *₹2,512.5 crore* to *repay or prepay borrowings*.",
+         "scene": {"type": "chain", "items": [{"icon": "scroll", "label": "ONLY FRESH SHARES"},
+                                               {"icon": "office_building", "label": "MONEY GOES TO COMPANY"},
+                                               {"icon": "receipt", "label": "₹2,512.5 CR PAYS DEBT"}]}},
+        {"at": "Lekin kamaal ki", "head": ["BIG NAMES", "BACKED IT"], "kicker": "The twist", "tone": "up",
+         "note": "Before the IPO opened, *anchor investors* including GIC and LIC put in *₹1,507 crore*; it *closes 15 December*.",
+         "scene": {"type": "flow", "from": {"icon": "bank", "label": "GIC, LIC, OTHERS"},
+                   "to": {"icon": "office_building", "label": "PRISM"}, "chip": "₹1,507 CR"}},
+        {"at": "Iska matlab", "head": ["MOSTLY", "FOR DEBT"], "kicker": "What it means", "tone": "neutral",
+         "note": "About *three-quarters* of the issue is planned for *repaying debt*.",
+         "scene": {"type": "compare", "icon": "balance_scale",
+                   "left": {"label": "IPO SIZE", "value": "₹3,350 CR", "tone": "neutral"},
+                   "right": {"label": "FOR DEBT", "value": "₹2,512.5 CR", "tone": "down"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Marriott bids for ₹50 cr worth of shares in Oyo parent PRISM's IPO: Report", "link": "https://www.business-standard.com/companies/news/marriott-bids-for-50-cr-worth-of-shares-in-oyo-parent-prisms-ipo-report-126121200568_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Marriott among investors in OYO parent PRISM's ₹3,350-crore IPO: Sources", "link": "https://www.thehindubusinessline.com/markets/marriott-among-investors-in-oyo-parent-prisms-3350-crore-ipo-sources/article71807477.ece"},
+        {"publisher": "Economic Times", "title": "Marriott invests Rs 50 crore in Oyo parent PRISM's IPO: Sources", "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/marriott-invests-rs-50-crore-in-oyo-parent-prisms-ipo-sources/articleshow/136678565.cms"},
+        {"publisher": "Inc42", "title": "[Update] PRISM IPO: Issue Subscribed 40% On Day 1", "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/"}
+      ],
+      "summary": {"emoji": "🏨", "line": "OYO parent PRISM's ₹3,350 crore IPO is all fresh shares, with ₹2,512.5 crore planned to repay borrowings."}
+    }
+  ],
+  "recap": {
+    "cap": "Ek line mein: ₹3,350 crore ke IPO mein se ₹2,512.5 crore debt chukane mein jayenge.",
+    "voice": "Ek line में: ₹3,350 crore के IPO में से ₹2,512.5 crore debt चुकाने में जाएंगे.",
+    "items": [
+      {"icon": "money_bag", "text": "₹3,350 cr fresh issue goes to company"},
+      {"icon": "money_with_wings", "text": "₹2,512.5 cr to repay borrowings"}
+    ]
+  },
+  "ask": {
+    "cap": "IPO ka paisa debt mein jaye, kaisa laga? Comment mein batao!",
+    "voice": "IPO का पैसा debt में जाए, कैसा लगा? Comment में बताओ!"
+  },
+  "ticker": ["OYO parent PRISM's ₹3,350 cr IPO: ₹2,512.5 cr set for repaying borrowings"],
+  "titles": [
+    "OYO IPO Explained: Where Will ₹3,350 Cr Go? 💰",
+    "PRISM IPO: ₹2,512.5 Cr To Repay Debt, Explained 🏨",
+    "Where Will OYO IPO Money Go? Explained 🤔"
+  ],
+  "thumbnail_texts": ["OYO IPO MONEY?", "₹2,512 CR FOR DEBT", "WHERE DOES IT GO?"],
+  "pinned_comment": "How do you feel about most of the OYO IPO money going to repay debt? 🤔 Tell us in the comments!",
+  "tags": "oyo ipo,prism ipo,oyo ipo news,oyo ipo explained,prism ipo subscription,oyo ipo date,ipo explained,fresh issue,anchor investors,marriott oyo,share market news,indian stock market,finance shorts,stickbiz brief",
+  "description_intro": "🏨💰 OYO parent PRISM is raising ₹3,350 crore — here is where the IPO money goes, explained in one minute!"
+}

@@ -1,0 +1,252 @@
+{
+ "title": "OYO IPO Explained: Where Will ₹3,350 Cr Go? 💰 | StickBiz Brief | 12 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "12 DEC 2026 · 7 PM",
+ "ticker": [
+  "OYO parent PRISM's ₹3,350 cr IPO: ₹2,512.5 cr set for repaying borrowings"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Where OYO IPO cash goes",
+   "broll": "hook",
+   "cap": "OYO ke IPO ka paisa jayega kahan? ₹3,350 crore ka issue!",
+   "tts": "OYO के IPO का पैसा जाएगा कहाँ? तीन हज़ार तीन सौ पचास करोड़ रुपये का issue!",
+   "beats": [
+    {
+     "head": [
+      "WHERE DOES THE",
+      "OYO IPO CASH GO?"
+     ],
+     "kicker": "Today's big question",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "₹3,350 CR",
+      "icon": "money_bag",
+      "tone": "neutral",
+      "label": "OYO PARENT PRISM IPO",
+      "tape": "BIG QUESTION · OYO IPO"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "oyoipo",
+   "tag": "OYO IPO MONEY",
+   "headline": "Where OYO IPO cash goes",
+   "broll": "stocks",
+   "cap": "PRISM ka IPO ₹3,350 crore ka hai, aur yeh 11 December ko khula. Yeh poora fresh issue hai, yaani paisa seedha company ke paas jayega. Aur sabse badi baat, ₹2,512.5 crore borrowings chukane mein lagenge. Lekin kamaal ki baat to yeh hai ki GIC aur LIC jaise anchor investors ne pehle hi ₹1,507 crore laga diye. IPO 15 December ko band hoga. Iska matlab, zyada tar paisa debt kam karne mein jayega.",
+   "tts": "PRISM का IPO तीन हज़ार तीन सौ पचास करोड़ रुपये का है, और यह ग्यारह December को खुला. यह पूरा fresh issue है, यानी पैसा सीधा company के पास जाएगा. और सबसे बड़ी बात, दो हज़ार पाँच सौ बारह रुपये.5 crore borrowings चुकाने में लगेंगे. लेकिन कमाल की बात तो यह है कि GIC और LIC जैसे anchor investors ने पहले ही एक हज़ार पाँच सौ सात करोड़ रुपये लगा दिए. IPO पंद्रह December को बंद होगा. इसका मतलब, ज़्यादा तर पैसा debt कम करने में जाएगा.",
+   "beats": [
+    {
+     "head": [
+      "₹3,350 CR",
+      "OYO PARENT IPO"
+     ],
+     "kicker": "The big number",
+     "tone": "neutral",
+     "note": "PRISM, the parent of OYO, is raising *₹3,350 crore* through an *IPO* that opened on 11 December.",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "₹3,350 CR",
+      "tone": "neutral",
+      "label": "PRISM IPO SIZE"
+     }
+    },
+    {
+     "head": [
+      "ONLY NEW",
+      "SHARES"
+     ],
+     "kicker": "Reason 1",
+     "tone": "neutral",
+     "note": "It is *entirely a fresh issue*, so the money goes to *the company*, not to old shareholders.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "ONLY FRESH SHARES"
+       },
+       {
+        "icon": "office_building",
+        "label": "MONEY GOES TO COMPANY"
+       }
+      ]
+     },
+     "at": "Yeh poora fresh"
+    },
+    {
+     "head": [
+      "₹2,512.5 CR",
+      "FOR DEBT"
+     ],
+     "kicker": "Reason 2",
+     "tone": "neutral",
+     "note": "The company plans to use *₹2,512.5 crore* to *repay or prepay borrowings*.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "ONLY FRESH SHARES"
+       },
+       {
+        "icon": "office_building",
+        "label": "MONEY GOES TO COMPANY"
+       },
+       {
+        "icon": "receipt",
+        "label": "₹2,512.5 CR PAYS DEBT"
+       }
+      ]
+     },
+     "at": "Aur sabse badi"
+    },
+    {
+     "head": [
+      "BIG NAMES",
+      "BACKED IT"
+     ],
+     "kicker": "The twist",
+     "tone": "up",
+     "note": "Before the IPO opened, *anchor investors* including GIC and LIC put in *₹1,507 crore*; it *closes 15 December*.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "bank",
+       "label": "GIC, LIC, OTHERS"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "PRISM"
+      },
+      "chip": "₹1,507 CR"
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "MOSTLY",
+      "FOR DEBT"
+     ],
+     "kicker": "What it means",
+     "tone": "neutral",
+     "note": "About *three-quarters* of the issue is planned for *repaying debt*.",
+     "scene": {
+      "type": "compare",
+      "icon": "balance_scale",
+      "left": {
+       "label": "IPO SIZE",
+       "value": "₹3,350 CR",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "FOR DEBT",
+       "value": "₹2,512.5 CR",
+       "tone": "down"
+      }
+     },
+     "at": "Iska matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Marriott bids for ₹50 cr worth of shares in Oyo parent PRISM's IPO: Report",
+     "link": "https://www.business-standard.com/companies/news/marriott-bids-for-50-cr-worth-of-shares-in-oyo-parent-prisms-ipo-report-126121200568_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Marriott among investors in OYO parent PRISM's ₹3,350-crore IPO: Sources",
+     "link": "https://www.thehindubusinessline.com/markets/marriott-among-investors-in-oyo-parent-prisms-3350-crore-ipo-sources/article71807477.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Marriott invests Rs 50 crore in Oyo parent PRISM's IPO: Sources",
+     "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/marriott-invests-rs-50-crore-in-oyo-parent-prisms-ipo-sources/articleshow/136678565.cms"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "[Update] PRISM IPO: Issue Subscribed 40% On Day 1",
+     "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Ek line mein: ₹3,350 crore ke IPO mein se ₹2,512.5 crore debt chukane mein jayenge. Yeh sirf information ke liye hai, investment advice nahi. IPO ka paisa debt mein jaye, kaisa laga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Ek line में: तीन हज़ार तीन सौ पचास करोड़ रुपये के IPO में से दो हज़ार पाँच सौ बारह रुपये.5 crore debt चुकाने में जाएंगे. यह सिर्फ़ information के लिए है, investment advice नहीं। IPO का पैसा debt में जाए, कैसा लगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "money_bag",
+        "text": "₹3,350 cr fresh issue goes to company"
+       },
+       {
+        "icon": "money_with_wings",
+        "text": "₹2,512.5 cr to repay borrowings"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "How do you feel about most of the OYO IPO money going to repay debt? 🤔 Tell us in the comments!"
+}
