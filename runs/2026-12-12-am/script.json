@@ -1,0 +1,327 @@
+{
+ "title": "SpiceJet Share News: BSE Suspends Trading ✈️ | StickBiz Brief | 12 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "12 DEC 2026 · 8 AM",
+ "ticker": [
+  "BSE suspends trading in SpiceJet shares; SAT reserves order",
+  "SAT asks Sebi to share trade data with Jane Street",
+  "Sun Pharma completes $11.75 billion Organon acquisition"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Strive not to be a success, but rather to be of value.",
+  "by": "Albert Einstein",
+  "hi": "सिर्फ सफल बनने की कोशिश मत करो, बल्कि काम का इंसान बनने की कोशिश करो।",
+  "by_hi": "अल्बर्ट आइंस्टीन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "SpiceJet shares frozen",
+   "broll": "hook",
+   "cap": "SpiceJet ke shares ki trading band ho gayi! Ab SAT ka order kya kahega?",
+   "tts": "SpiceJet के shares की trading बंद हो गई! अब SAT का order क्या कहेगा?",
+   "beats": [
+    {
+     "head": [
+      "SPICEJET TRADING",
+      "SUSPENDED!"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "SUSPENDED",
+      "icon": "airplane",
+      "tone": "down",
+      "label": "SPICEJET × BSE",
+      "tape": "BIG STORY · SPICEJET"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "spicejet",
+   "tag": "SPICEJET × BSE",
+   "headline": "SpiceJet shares frozen",
+   "broll": "stocks",
+   "cap": "BSE ne 10 December ko SpiceJet ke shares ki trading suspend kar di. Company ne do quarters ke results nahi diye, aur SAT ne apna order reserve rakha hai.",
+   "tts": "BSE ने दस December को SpiceJet के shares की trading suspend कर दी. Company ने दो quarters के results नहीं दिए, और SAT ने अपना order reserve रखा है.",
+   "beats": [
+    {
+     "head": [
+      "TRADING",
+      "HALTED"
+     ],
+     "kicker": "BSE action",
+     "tone": "down",
+     "note": "The exchange stopped trading in the airline's shares on *10 December* after it missed *results filings.*",
+     "scene": {
+      "type": "clip",
+      "image": "bse",
+      "label": "BSE SUSPENDS SPICEJET",
+      "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+     }
+    },
+    {
+     "head": [
+      "NO RESULTS",
+      "FOR 2 QUARTERS"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "The airline appealed to the tribunal, which has *reserved its order* after hearing all sides.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "MISSED RESULTS"
+       },
+       {
+        "icon": "balance_scale",
+        "label": "SAT ORDER PENDING"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Company ne do"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SpiceJet says suspension of stock trading will drive away investors, seeks time till December 31 to file results",
+     "link": "https://www.thehindubusinessline.com/companies/spicejet-says-suspension-of-stock-trading-will-drive-away-investors-seeks-time-till-december-31-to-file-results/article71804267.ece"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next?",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "janestreet",
+   "tag": "JANE STREET × SAT",
+   "headline": "Jane Street gets data",
+   "broll": "stocks",
+   "cap": "SAT ne Sebi ko Jane Street ko trade aur order log data dene ko kaha. Sebi ne ₹4,843 crore ka order diya tha, ab case mein naya mod hai.",
+   "tts": "SAT ने Sebi को Jane Street को trade और order log data देने को कहा. Sebi ने चार हज़ार आठ सौ तैंतालीस करोड़ रुपये का order दिया था, अब case में नया मोड़ है.",
+   "beats": [
+    {
+     "head": [
+      "SAT TO SEBI:",
+      "SHARE THE DATA"
+     ],
+     "kicker": "Tribunal order",
+     "tone": "neutral",
+     "note": "The tribunal asked the regulator to hand over *trade and order log data* the hedge fund had sought.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "classical_building",
+       "label": "SEBI"
+      },
+      "to": {
+       "icon": "briefcase",
+       "label": "JANE STREET"
+      },
+      "chip": "TRADE DATA"
+     }
+    },
+    {
+     "head": [
+      "₹4,843 CR",
+      "ORDER"
+     ],
+     "kicker": "The background",
+     "tone": "down",
+     "note": "In July, Sebi barred four entities and imposed *₹4,843 crore*, which Jane Street is *challenging.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "balance_scale",
+      "value": "₹4,843 CR",
+      "tone": "down",
+      "label": "SEBI ORDER"
+     },
+     "at": "Sebi ne"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint Companies",
+     "title": "SAT order gives Jane Street fresh ammunition to challenge Sebi's manipulation case",
+     "link": "https://www.livemint.com/companies/sat-order-gives-jane-street-fresh-ammunition-to-challenge-sebi-s-manipulation-case-11796980669255.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "SAT asks Sebi to share additional data sought by Jane Street",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms"
+    }
+   ],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sunpharma",
+   "tag": "SUN PHARMA × ORGANON",
+   "headline": "Sun Pharma closes deal",
+   "broll": "stocks",
+   "cap": "Sun Pharma ne $11.75 billion mein Organon ka deal poora kar liya. Combined revenue $12.7 billion hai, aur company ab top 25 global pharma mein hai.",
+   "tts": "Sun Pharma ने eleven point seven five billion dollars में Organon का deal पूरा कर लिया. Combined revenue twelve point seven billion dollars है, और company अब top पच्चीस global pharma में है.",
+   "beats": [
+    {
+     "head": [
+      "$11.75 BILLION",
+      "DEAL DONE"
+     ],
+     "kicker": "Acquisition complete",
+     "tone": "up",
+     "note": "Organon is now a *wholly owned subsidiary* of Sun Pharma after an *all-cash* deal.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "pill",
+       "label": "SUN PHARMA"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "ORGANON"
+      },
+      "chip": "$11.75 BN"
+     }
+    },
+    {
+     "head": [
+      "TOP 25",
+      "GLOBAL PHARMA"
+     ],
+     "kicker": "Why it matters",
+     "tone": "up",
+     "note": "The combined business has *$12.7 billion* in revenue and ranks among the *top 25* pharma firms.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "$12.7 BN",
+      "tone": "up",
+      "label": "COMBINED REVENUE"
+     },
+     "at": "Combined revenue"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sun Pharma completes $11.75 b acquisition of Organon, catapults combined entity into top 25 global pharma league",
+     "link": "https://www.thehindubusinessline.com/companies/sun-pharma-completes-1175-b-acquisition-of-organon-catapults-combined-entity-into-top-25-global-pharma-league/article71805143.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Sun Pharma completes acquisition of Organon & Co",
+     "link": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sun-pharmaceutical-completes-acquisition-of-us-based-organon-co/articleshow/136658976.cms"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. सिर्फ सफल बनने की कोशिश मत करो, बल्कि काम का इंसान बनने की कोशिश करो। अल्बर्ट आइंस्टीन.",
+   "tts": "आज का Thought of the Day. सिर्फ सफल बनने की कोशिश मत करो, बल्कि काम का इंसान बनने की कोशिश करो। अल्बर्ट आइंस्टीन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. SpiceJet ki trading band. Jane Street ko SAT se data. Sun Pharma ka $11.75 billion deal poora. Yeh sirf information ke liye hai, investment advice nahi. SpiceJet ki trading band hone ka aap par kya asar pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. SpiceJet की trading बंद. Jane Street को SAT से data. Sun Pharma का eleven point seven five billion dollars deal पूरा. यह सिर्फ़ information के लिए है, investment advice नहीं। SpiceJet की trading बंद होने का आप पर क्या असर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "airplane",
+        "text": "BSE halts SpiceJet trading, SAT reserves order"
+       },
+       {
+        "icon": "balance_scale",
+        "text": "SAT: Sebi to share data in ₹4,843 cr case"
+       },
+       {
+        "icon": "pill",
+        "text": "Sun Pharma closes $11.75 bn Organon deal"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "How has SpiceJet's trading suspension affected you? Tell us below 👇✈️"
+}

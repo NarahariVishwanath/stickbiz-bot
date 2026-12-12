@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "everton f.c. women vs arsenal w.f.c. standings",
+  "वेदर",
+  "आज शाम का मौसम",
+  "రాజా రవీంద్ర",
+  "బ్యాంకు",
+  "todays weather",
+  "মোহাম্মদ শামি",
+  "faisal devji",
+  "राष्ट्रीय पेंशन प्रणाली",
+  "भुवनेश्वर कुमार"
+ ],
+ "top_news": [
+  "Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration",
+  "Trading suspension could hurt fundraise: Cash-strapped SpiceJet to SAT",
+  "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks",
+  "Ananya Birla's Svatantra Microfin sets Rs 104-110 price band for Rs 2,115 crore IPO, eyes Rs 10,200...",
+  "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants",
+  "Gold Rate Today December 11: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Stock Market Today: Sensex Jumps 765 Points, Nifty Ends Above 25,900; Tata Motors PV, Axis Bank, IndiGo Lead Gains",
+  "Thousands to lose jewellery as gold prices make borrowers default on loans",
+  "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+  "Highlights: Wall Street off to a cautious start as Dow, Nasdaq, S&P trade flat"
+ ],
+ "tags": [
+  "spicejet trading suspended",
+  "spicejet bse suspension",
+  "finance shorts",
+  "business news india",
+  "stock market news",
+  "share market news today",
+  "spicejet share news",
+  "spicejet sat",
+  "jane street sat",
+  "sun pharma organon",
+  "jane street sebi",
+  "sun pharma acquisition",
+  "stickbiz brief"
+ ],
+ "why": {
+  "spicejet trading suspended": "lead story tag, hype 1.0",
+  "spicejet bse suspension": "lead story tag, hype 0.7",
+  "finance shorts": "story tag, hype 17.0",
+  "business news india": "story tag, hype 14.0",
+  "stock market news": "story tag, hype 4.5",
+  "share market news today": "story tag, hype 4.0",
+  "spicejet share news": "story tag, hype 2.5",
+  "spicejet sat": "story tag, hype 1.0",
+  "jane street sat": "story tag, hype 1.0",
+  "sun pharma organon": "story tag, hype 1.0",
+  "jane street sebi": "story tag, hype 0.7",
+  "sun pharma acquisition": "story tag, hype 0.7",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#SpicejetBseSuspension",
+  "#FinanceShorts",
+  "#BusinessNewsIndia",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

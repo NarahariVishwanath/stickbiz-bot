@@ -1,0 +1,98 @@
+{
+  "hook": {
+    "cap": "SpiceJet ke shares ki trading band ho gayi! Ab SAT ka order kya kahega?",
+    "voice": "SpiceJet के shares की trading बंद हो गई! अब SAT का order क्या कहेगा?",
+    "head": ["SPICEJET TRADING", "SUSPENDED!"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "SUSPENDED", "icon": "airplane", "tone": "down", "label": "SPICEJET × BSE", "tape": "BIG STORY · SPICEJET"}
+  },
+  "stories": [
+    {
+      "id": "spicejet",
+      "tag": "SPICEJET × BSE",
+      "headline": "SpiceJet shares frozen",
+      "cap": "BSE ne 10 December ko SpiceJet ke shares ki trading suspend kar di. Company ne do quarters ke results nahi diye, aur SAT ne apna order reserve rakha hai.",
+      "voice": "BSE ने 10 December को SpiceJet के shares की trading suspend कर दी. Company ने दो quarters के results नहीं दिए, और SAT ने अपना order reserve रखा है.",
+      "beats": [
+        {"at": null, "head": ["TRADING", "HALTED"], "kicker": "BSE action", "tone": "down",
+         "note": "The exchange stopped trading in the airline's shares on *10 December* after it missed *results filings.*",
+         "scene": {"type": "clip", "image": "bse", "label": "BSE SUSPENDS SPICEJET"}},
+        {"at": "Company ne do", "head": ["NO RESULTS", "FOR 2 QUARTERS"], "kicker": "Why it matters", "tone": "down",
+         "note": "The airline appealed to the tribunal, which has *reserved its order* after hearing all sides.",
+         "scene": {"type": "icons", "items": [{"icon": "warning", "label": "MISSED RESULTS"}, {"icon": "balance_scale", "label": "SAT ORDER PENDING"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "SpiceJet says suspension of stock trading will drive away investors, seeks time till December 31 to file results", "link": "https://www.thehindubusinessline.com/companies/spicejet-says-suspension-of-stock-trading-will-drive-away-investors-seeks-time-till-december-31-to-file-results/article71804267.ece"},
+        {"publisher": "Economic Times Markets", "title": "SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next?", "link": "https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms"}
+      ],
+      "summary": {"emoji": "✈️", "line": "BSE suspended trading in SpiceJet shares on 10 December after missed results; SAT has reserved its order."}
+    },
+    {
+      "id": "janestreet",
+      "tag": "JANE STREET × SAT",
+      "headline": "Jane Street gets data",
+      "cap": "SAT ne Sebi ko Jane Street ko trade aur order log data dene ko kaha. Sebi ne ₹4,843 crore ka order diya tha, ab case mein naya mod hai.",
+      "voice": "SAT ने Sebi को Jane Street को trade और order log data देने को कहा. Sebi ने ₹4,843 crore का order दिया था, अब case में नया मोड़ है.",
+      "beats": [
+        {"at": null, "head": ["SAT TO SEBI:", "SHARE THE DATA"], "kicker": "Tribunal order", "tone": "neutral",
+         "note": "The tribunal asked the regulator to hand over *trade and order log data* the hedge fund had sought.",
+         "scene": {"type": "flow", "from": {"icon": "classical_building", "label": "SEBI"}, "to": {"icon": "briefcase", "label": "JANE STREET"}, "chip": "TRADE DATA"}},
+        {"at": "Sebi ne", "head": ["₹4,843 CR", "ORDER"], "kicker": "The background", "tone": "down",
+         "note": "In July, Sebi barred four entities and imposed *₹4,843 crore*, which Jane Street is *challenging.*",
+         "scene": {"type": "bignum", "icon": "balance_scale", "value": "₹4,843 CR", "tone": "down", "label": "SEBI ORDER"}}
+      ],
+      "sources": [
+        {"publisher": "Mint Companies", "title": "SAT order gives Jane Street fresh ammunition to challenge Sebi's manipulation case", "link": "https://www.livemint.com/companies/sat-order-gives-jane-street-fresh-ammunition-to-challenge-sebi-s-manipulation-case-11796980669255.html"},
+        {"publisher": "Economic Times Markets", "title": "SAT asks Sebi to share additional data sought by Jane Street", "link": "https://economictimes.indiatimes.com/markets/stocks/news/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms"}
+      ],
+      "summary": {"emoji": "⚖️", "line": "SAT told Sebi to share trade and order log data with Jane Street in the ₹4,843 crore manipulation case."}
+    },
+    {
+      "id": "sunpharma",
+      "tag": "SUN PHARMA × ORGANON",
+      "headline": "Sun Pharma closes deal",
+      "cap": "Sun Pharma ne $11.75 billion mein Organon ka deal poora kar liya. Combined revenue $12.7 billion hai, aur company ab top 25 global pharma mein hai.",
+      "voice": "Sun Pharma ने $11.75 billion में Organon का deal पूरा कर लिया. Combined revenue $12.7 billion है, और company अब top 25 global pharma में है.",
+      "beats": [
+        {"at": null, "head": ["$11.75 BILLION", "DEAL DONE"], "kicker": "Acquisition complete", "tone": "up",
+         "note": "Organon is now a *wholly owned subsidiary* of Sun Pharma after an *all-cash* deal.",
+         "scene": {"type": "flow", "from": {"icon": "pill", "label": "SUN PHARMA"}, "to": {"icon": "office_building", "label": "ORGANON"}, "chip": "$11.75 BN"}},
+        {"at": "Combined revenue", "head": ["TOP 25", "GLOBAL PHARMA"], "kicker": "Why it matters", "tone": "up",
+         "note": "The combined business has *$12.7 billion* in revenue and ranks among the *top 25* pharma firms.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "$12.7 BN", "tone": "up", "label": "COMBINED REVENUE"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Sun Pharma completes $11.75 b acquisition of Organon, catapults combined entity into top 25 global pharma league", "link": "https://www.thehindubusinessline.com/companies/sun-pharma-completes-1175-b-acquisition-of-organon-catapults-combined-entity-into-top-25-global-pharma-league/article71805143.ece"},
+        {"publisher": "Economic Times", "title": "Sun Pharma completes acquisition of Organon & Co", "link": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sun-pharmaceutical-completes-acquisition-of-us-based-organon-co/articleshow/136658976.cms"}
+      ],
+      "summary": {"emoji": "💊", "line": "Sun Pharma completed its $11.75 billion Organon acquisition, creating a $12.7 billion revenue business."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. SpiceJet ki trading band. Jane Street ko SAT se data. Sun Pharma ka $11.75 billion deal poora.",
+    "voice": "Quick recap. SpiceJet की trading बंद. Jane Street को SAT से data. Sun Pharma का $11.75 billion deal पूरा.",
+    "items": [
+      {"icon": "airplane", "text": "BSE halts SpiceJet trading, SAT reserves order"},
+      {"icon": "balance_scale", "text": "SAT: Sebi to share data in ₹4,843 cr case"},
+      {"icon": "pill", "text": "Sun Pharma closes $11.75 bn Organon deal"}
+    ]
+  },
+  "ask": {
+    "cap": "SpiceJet ki trading band hone ka aap par kya asar pada? Comment mein batao!",
+    "voice": "SpiceJet की trading बंद होने का आप पर क्या असर पड़ा? Comment में बताओ!"
+  },
+  "ticker": [
+    "BSE suspends trading in SpiceJet shares; SAT reserves order",
+    "SAT asks Sebi to share trade data with Jane Street",
+    "Sun Pharma completes $11.75 billion Organon acquisition"
+  ],
+  "titles": [
+    "SpiceJet Share News: BSE Suspends Trading ✈️",
+    "SpiceJet Trading Suspended: SAT Reserves Order ⚖️",
+    "SpiceJet Share Suspension: What We Know Today 📉"
+  ],
+  "thumbnail_texts": ["SPICEJET HALTED", "TRADING SUSPENDED", "SAT ORDER NEXT"],
+  "pinned_comment": "How has SpiceJet's trading suspension affected you? Tell us below 👇✈️",
+  "tags": "spicejet share news,spicejet trading suspended,spicejet bse suspension,spicejet sat,jane street sebi,jane street sat,sun pharma organon,sun pharma acquisition,stock market news,business news india,share market news today,finance shorts,stickbiz brief",
+  "description_intro": "✈️📉 SpiceJet shares frozen by BSE, Jane Street gets SAT relief, and Sun Pharma closes a $11.75 billion deal — today's market news in under a minute!"
+}
