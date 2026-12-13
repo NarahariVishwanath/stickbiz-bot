@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "harsha bhogle",
+  "atlético vs valencia",
+  "king",
+  "বিরাট কোহলি",
+  "விராட் கோலி",
+  "പ്രവാസി",
+  "সূর্যগ্রহণ",
+  "अर्शदीप सिंह",
+  "சிம்மம்",
+  "ব্যাঙ্ক ছুটি"
+ ],
+ "top_news": [
+  "Budget 2027: CII flags over Rs 60,000 crore that could be freed up by reviewing schemes that underspend",
+  "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
+  "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
+  "Thousands May Lose Pledged Jewellery As Gold Rates Cause Loan Defaults",
+  "ICICI Direct picks 9 stocks for Nifty’s march towards 30,000 in 2027. Do you own any?",
+  "Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch",
+  "RBI's draft NBFC ownership rules: What they mean for investors and trusts",
+  "Maruti Suzuki flags production disruption after supplier fire",
+  "Sensex settles 750 pts higher, Nifty closes above 25,900: Key reasons behind market rally",
+  "Gold Rate Today December 13: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities"
+ ],
+ "tags": [
+  "india canada trade deal",
+  "canada tariffs",
+  "us tariffs canada",
+  "finance shorts",
+  "business news india",
+  "market news hindi",
+  "trade deal explained",
+  "india canada cepa",
+  "india exports",
+  "textile exports",
+  "potash india",
+  "stickbiz brief"
+ ],
+ "why": {
+  "india canada trade deal": "lead story tag, hype 0.3",
+  "canada tariffs": "lead story tag, hype 0.0",
+  "us tariffs canada": "lead story tag, hype 0.0",
+  "finance shorts": "story tag, hype 17.0",
+  "business news india": "story tag, hype 15.0",
+  "market news hindi": "story tag, hype 5.0",
+  "trade deal explained": "story tag, hype 0.7",
+  "india canada cepa": "story tag, hype 0.0",
+  "india exports": "story tag, hype 0.0",
+  "textile exports": "story tag, hype 0.0",
+  "potash india": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#IndiaCanadaTradeDeal",
+  "#CanadaTariffs",
+  "#UsTariffsCanada",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

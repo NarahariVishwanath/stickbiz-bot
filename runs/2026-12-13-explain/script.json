@@ -1,0 +1,277 @@
+{
+ "title": "Why Is Canada Rushing a Trade Deal With India? Explained 🤝 | StickBiz Brief | 13 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "13 DEC 2026 · 7 PM",
+ "ticker": [
+  "Canada to cut duty on nearly 98% tariff lines for Indian goods"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Why Canada wants India",
+   "broll": "hook",
+   "cap": "Canada ne 98% tariff lines par duty hata di! Itni jaldi kyun?",
+   "tts": "Canada ने अट्ठानवे percent tariff lines पर duty हटा दी! इतनी जल्दी क्यों?",
+   "beats": [
+    {
+     "head": [
+      "WHY IS CANADA",
+      "RUSHING INDIA?"
+     ],
+     "kicker": "Today's big question",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "98%",
+      "icon": "handshake",
+      "tone": "up",
+      "label": "INDIA × CANADA TRADE DEAL",
+      "tape": "EXPLAINED · CANADA × INDIA"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "canada",
+   "tag": "INDIA × CANADA",
+   "headline": "Why Canada wants India",
+   "broll": "stocks",
+   "cap": "Canada India ke 98% tariff lines par duty hata raha hai. Aakhir Canada ko is deal ki itni jaldi kyun hai? Pehli wajah, US ne Canada ke saamaan par tariff laga diya. Isse Canada ke export par asar pada aur economy slow hui. Isliye Canada US se bahar naye partners dhoond raha hai. India bada market hai, aur Canadian pension funds India mein investment chahte hain. Iska matlab, India ko textile aur jewellery export mein fayda, aur potash jaisi fertiliser ki supply milegi. Lekin kamaal ki baat to yeh hai ki India ne dairy ko deal se bahar rakha hai. Abhi deal ko legal review aur approvals chahiye, tabhi woh lagu hogi.",
+   "tts": "Canada India के अट्ठानवे percent tariff lines पर duty हटा रहा है. आख़िर Canada को इस deal की इतनी जल्दी क्यों है? पहली वजह, US ने Canada के सामान पर tariff लगा दिया. इससे Canada के export पर असर पड़ा और economy slow हुई. इसलिए Canada US से बाहर नए partners ढूँढ रहा है. India बड़ा market है, और Canadian pension funds India में investment चाहते हैं. इसका मतलब, India को textile और jewellery export में फ़ायदा, और potash जैसी fertiliser की supply मिलेगी. लेकिन कमाल की बात तो यह है कि India ने dairy को deal से बाहर रखा है. अभी deal को legal review और approvals चाहिए, तभी वह लागू होगी.",
+   "beats": [
+    {
+     "head": [
+      "CANADA CUTS",
+      "98% TARIFFS"
+     ],
+     "kicker": "The big number",
+     "tone": "up",
+     "note": "Canada will remove duties on *nearly 98%* of its tariff lines for Indian goods, so the real question is *why now.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "handshake",
+      "value": "98%",
+      "tone": "up",
+      "label": "CANADIAN TARIFF LINES CUT"
+     }
+    },
+    {
+     "head": [
+      "US TARIFFS",
+      "HIT CANADA"
+     ],
+     "kicker": "Reason 1",
+     "tone": "down",
+     "note": "US tariffs on Canadian goods *hurt Canada's exports* and *slowed its economy.*",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "US TARIFFS HIT CANADA"
+       }
+      ]
+     },
+     "at": "Pehli wajah"
+    },
+    {
+     "head": [
+      "CANADA WANTS",
+      "NEW PARTNERS"
+     ],
+     "kicker": "Reason 2",
+     "tone": "neutral",
+     "note": "Canada wants to *diversify away from the US*, and Canadian pension funds want to *invest in India.*",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "US TARIFFS HIT CANADA"
+       },
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "CANADA SEEKS NEW PARTNERS"
+       }
+      ]
+     },
+     "at": "Isliye Canada"
+    },
+    {
+     "head": [
+      "INDIA GETS",
+      "A NEW MARKET"
+     ],
+     "kicker": "So…",
+     "tone": "up",
+     "note": "Textiles and jewellery get *cheaper entry* into Canada, and India gets *more potash supply.*",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "US TARIFFS HIT CANADA"
+       },
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "CANADA SEEKS NEW PARTNERS"
+       },
+       {
+        "icon": "ship",
+        "label": "INDIA GETS NEW MARKET"
+       }
+      ]
+     },
+     "at": "Iska matlab"
+    },
+    {
+     "head": [
+      "DAIRY STAYS",
+      "OUT OF DEAL"
+     ],
+     "kicker": "The twist",
+     "tone": "neutral",
+     "note": "India kept *dairy* and other sensitive farm products *outside* the agreement to protect farmers.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "shield",
+        "label": "FARMERS PROTECTED"
+       },
+       {
+        "icon": "cross_mark",
+        "label": "DAIRY LEFT OUT"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Lekin kamaal"
+    },
+    {
+     "head": [
+      "NOT DONE",
+      "YET"
+     ],
+     "kicker": "What next",
+     "tone": "neutral",
+     "note": "The deal still needs a *legal review* and *domestic approvals* before it comes into force.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "LEGAL REVIEW"
+       },
+       {
+        "icon": "check_mark_button",
+        "label": "APPROVALS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Abhi deal"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "India, Canada conclude trade deal talks, Ottawa to cut tariffs on 98% lines",
+     "link": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html"
+    },
+    {
+     "publisher": "CNBC Top News",
+     "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+     "link": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "India, Canada seal mega trade pact; agree on 21 outcomes to deepen strategic ties",
+     "link": "https://www.thehindubusinessline.com/economy/india-canada-seal-mega-trade-pact-agree-on-21-outcomes-to-deepen-strategic-ties/article71809968.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "India-Canada trade pact to boost potash imports",
+     "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Ek line mein: US tariffs ki wajah se Canada ne India ke saath deal ki. Yeh sirf information ke liye hai, investment advice nahi. India-Canada deal se aapko kaunsa sector faydemand lagta hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "एक line में: US tariffs की वजह से Canada ने India के साथ deal की. यह सिर्फ़ information के लिए है, investment advice नहीं। India-Canada deal से आपको कौन सा sector फ़ायदेमंद लगता है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "warning",
+        "text": "US tariffs hit Canada's exports"
+       },
+       {
+        "icon": "handshake",
+        "text": "Canada cuts duty on 98% tariff lines"
+       },
+       {
+        "icon": "shield",
+        "text": "India keeps dairy out of the deal"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "Which sector do you think gains most from the India-Canada deal? Tell us below 👇🤝"
+}
