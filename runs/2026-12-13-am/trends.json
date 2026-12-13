@@ -1,0 +1,80 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "weather",
+  "cavaliers vs warriors",
+  "vandalur tiger",
+  "indonesia vs cambodia",
+  "76ers vs magic",
+  "bigg boss malayalam season 8 winner",
+  "today's weather",
+  "clat result 2027",
+  "odi",
+  "to day weather"
+ ],
+ "top_news": [
+  "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
+  "Gold prices on course to log worst year since 2013 as prices crash 15%. What should bullion investors do i",
+  "Reliance Industries to pay 16k crore, settle KG Basin dispute",
+  "Marriott bids for Rs 50 crore worth of shares in OYO parent PRISM's IPO",
+  "After sliding to nearly 97 against dollar, rupee could head towards 90 as RBI curbs, narrowing gap betwee",
+  "Why did the stock market rise today?",
+  "Jensen Huang’s new chip controls turn Nvidia into world’s AI gatekeeper",
+  "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+  "\"Debt Not A Bad Thing, It's Cheapest Source Of Capital\": Jeet Adani At IIT Bombay Event",
+  "Trading suspension could hurt fundraise: Cash-strapped SpiceJet to SAT"
+ ],
+ "tags": [
+  "g20 summit 2026",
+  "india us trade deal",
+  "india us trade deal news",
+  "trade deal today",
+  "g20 miami",
+  "ipo news today",
+  "oyo ipo",
+  "prism ipo",
+  "marriott prism ipo",
+  "business news today",
+  "hinglish business news",
+  "share market news",
+  "oyo ipo review 2026",
+  "oyo ipo review",
+  "oyo ipo analysis",
+  "stickbiz brief"
+ ],
+ "why": {
+  "g20 summit 2026": "lead story tag, hype 7.3",
+  "india us trade deal": "lead story tag, hype 0.0",
+  "india us trade deal news": "lead story tag, hype 0.0",
+  "trade deal today": "lead story tag, hype 0.0",
+  "g20 miami": "lead story tag, hype 0.0",
+  "ipo news today": "story tag, hype 94.0",
+  "oyo ipo": "story tag, hype 53.5",
+  "prism ipo": "story tag, hype 48.0",
+  "marriott prism ipo": "story tag, hype 32.3",
+  "business news today": "story tag, hype 17.0",
+  "hinglish business news": "story tag, hype 8.5",
+  "share market news": "story tag, hype 2.5",
+  "oyo ipo review 2026": "tag on competitors' top Shorts this week (25,433 views)",
+  "oyo ipo review": "tag on competitors' top Shorts this week (25,433 views)",
+  "oyo ipo analysis": "tag on competitors' top Shorts this week (25,433 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#G20Summit2026",
+  "#IndiaUsTradeDeal",
+  "#IndiaUsTradeDealNews",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

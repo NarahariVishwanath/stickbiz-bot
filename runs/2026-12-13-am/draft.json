@@ -1,0 +1,75 @@
+{
+  "hook": {
+    "cap": "India-US trade deal ka announcement ho sakta hai! G20 mein kya hoga?",
+    "voice": "India-US trade deal का announcement हो सकता है! G20 में क्या होगा?",
+    "head": ["TRADE DEAL", "AT G20?"],
+    "kicker": "Big story today",
+    "scene": {"type": "hook", "value": "G20 DEAL?", "icon": "handshake", "tone": "neutral", "label": "INDIA × US TRADE DEAL", "tape": "BIG STORY · G20"}
+  },
+  "stories": [
+    {
+      "id": "g20",
+      "tag": "INDIA-US TRADE × G20",
+      "headline": "India-US deal at G20?",
+      "cap": "G20 summit Miami mein ho raha hai. US officials ke mutabik India ke saath trade talks mein progress hua hai, aur announcement ho sakta hai. Lekin abhi kuch pakka nahi hai.",
+      "voice": "G20 summit Miami में हो रहा है. US officials के मुताबिक India के साथ trade talks में progress हुआ है, और announcement हो सकता है. लेकिन अभी कुछ पक्का नहीं है.",
+      "beats": [
+        {"at": null, "head": ["G20 SUMMIT", "IN MIAMI"], "kicker": "Where it happens", "tone": "neutral",
+         "note": "World leaders meet at the *G20 summit* in Miami, hosted by the *US President.*",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "G20 SUMMIT"}, {"icon": "handshake", "label": "MIAMI"}], "arrows": false}},
+        {"at": "US officials", "head": ["TALKS MOVE", "FORWARD"], "kicker": "India × US", "tone": "up",
+         "note": "US officials say *trade talks with India* have progressed and an *announcement is possible.*",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "US"}, {"icon": "handshake", "label": "TRADE TALKS"}, {"icon": "up_arrow", "label": "INDIA"}], "arrows": true}},
+        {"at": "Lekin abhi", "head": ["NOTHING", "FINAL YET"], "kicker": "The catch", "tone": "down",
+         "note": "An announcement is only a *possibility*, so the deal is *not final* yet.",
+         "scene": {"type": "clip", "image": "trump", "label": "US HOSTS THE G20"}}
+      ],
+      "sources": [
+        {"publisher": "Economic Times", "title": "India, US eye final trade deal breakthrough at G20", "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-countries-can-announce-substantial-conclusion-of-pact-on-g20-sidelines/articleshow/136684443.cms"},
+        {"publisher": "Business Standard", "title": "Trump to host Xi, Erdogan and other leaders at G20 summit in Miami", "link": "https://www.business-standard.com/world-news/trump-to-host-xi-erdogan-and-other-leaders-at-g20-summit-in-miami-126121201064_1.html"},
+        {"publisher": "CNBC", "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit", "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"}
+      ],
+      "summary": {"emoji": "🤝", "line": "US officials say India trade talks have progressed and an announcement is possible at the G20 summit in Miami."}
+    },
+    {
+      "id": "prism",
+      "tag": "OYO PARENT PRISM IPO",
+      "headline": "Marriott bids in PRISM IPO",
+      "cap": "Marriott ne OYO ki parent company PRISM ke ₹3,350 crore ke IPO mein lagbhag ₹50 crore ka bid kiya hai. Pehle din yeh IPO 40% subscribe hua.",
+      "voice": "Marriott ने OYO की parent company PRISM के ₹3,350 crore के IPO में लगभग ₹50 crore का bid किया है. पहले दिन यह IPO 40% subscribe हुआ.",
+      "beats": [
+        {"at": null, "head": ["MARRIOTT", "JOINS IN"], "kicker": "PRISM IPO", "tone": "up",
+         "note": "Sources say the US hotel major bid for *about ₹50 crore* of shares in OYO's *parent company.*",
+         "scene": {"type": "flow", "from": {"icon": "office_building", "label": "MARRIOTT"}, "to": {"icon": "briefcase", "label": "PRISM (OYO) IPO"}, "chip": "₹50 CR"}},
+        {"at": "Pehle din", "head": ["DAY 1:", "40% BOOKED"], "kicker": "IPO status", "tone": "neutral",
+         "note": "The ₹3,350 crore issue was *40% subscribed* on *day one.*",
+         "scene": {"type": "bignum", "icon": "bar_chart", "value": "40%", "tone": "neutral", "label": "DAY-1 SUBSCRIPTION"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Marriott bids for ₹50 cr worth of shares in Oyo parent PRISM's IPO: Report", "link": "https://www.business-standard.com/companies/news/marriott-bids-for-50-cr-worth-of-shares-in-oyo-parent-prism-s-ipo-report-126121200568_1.html"},
+        {"publisher": "Inc42", "title": "Marriott Invests ₹50 Cr In OYO Parent PRISM's IPO", "link": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/"},
+        {"publisher": "Hindu BusinessLine", "title": "Marriott among investors in OYO parent PRISM's ₹3,350-crore IPO: Sources", "link": "https://www.thehindubusinessline.com/markets/marriott-among-investors-in-oyo-parent-prisms-3350-crore-ipo-sources/article71807477.ece"},
+        {"publisher": "Economic Times", "title": "Marriott invests Rs 50 crore in Oyo parent PRISM's IPO: Sources", "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/marriott-invests-rs-50-crore-in-oyo-parent-prisms-ipo-sources/articleshow/136678565.cms"}
+      ],
+      "summary": {"emoji": "🏨", "line": "Marriott reportedly bid for about ₹50 crore of shares in the ₹3,350 crore PRISM (OYO) IPO, which was 40% subscribed on day one."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. India-US trade deal par G20 mein nazar. PRISM IPO mein Marriott ka ₹50 crore bid.",
+    "voice": "Quick recap. India-US trade deal पर G20 में नज़र. PRISM IPO में Marriott का ₹50 crore bid.",
+    "items": [
+      {"icon": "handshake", "text": "India-US trade deal: G20 announcement possible"},
+      {"icon": "office_building", "text": "Marriott bids ₹50 cr in PRISM IPO"}
+    ]
+  },
+  "ask": {
+    "cap": "India-US trade deal se aapko kya umeed hai? Comment mein batao!",
+    "voice": "India-US trade deal से आपको क्या उम्मीद है? Comment में बताओ!"
+  },
+  "ticker": ["India-US trade deal announcement possible at G20 in Miami", "Marriott bids about ₹50 crore in OYO parent PRISM's IPO"],
+  "titles": ["India US Trade Deal News: G20 Announcement Possible? 🤝", "India-US Trade Deal at G20: What We Know 🌏", "US India Trade Deal Update: Talks Progress 📈"],
+  "thumbnail_texts": ["TRADE DEAL AT G20?", "INDIA × US DEAL", "G20 BIG NEWS"],
+  "pinned_comment": "What do you expect from the India-US trade deal? Tell us in the comments! 🤝",
+  "tags": "india us trade deal,g20 summit 2026,india us trade deal news,trade deal today,g20 miami,oyo ipo,prism ipo,marriott prism ipo,ipo news today,business news today,share market news,hinglish business news,stickbiz brief",
+  "description_intro": "🤝 India-US trade deal: could the G20 in Miami bring an announcement? Plus Marriott's ₹50 crore bid in OYO parent PRISM's IPO 🏨"
+}
