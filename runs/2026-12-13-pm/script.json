@@ -1,0 +1,296 @@
+{
+ "title": "India-Canada Trade Deal: 97.77% Tariff Lines Cut 🤝 | StickBiz Brief | 13 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "13 DEC 2026 · 4 PM",
+ "ticker": [
+  "India and Canada conclude CEPA trade talks",
+  "Canada to drop duty on 97.77% of tariff lines for India",
+  "India-US trade deal could see G20 announcement"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "The secret of success is constancy to purpose.",
+  "by": "Benjamin Disraeli",
+  "hi": "सफलता का राज़ है, अपने लक्ष्य पर टिके रहना।",
+  "by_hi": "बेंजामिन डिज़रायली"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Canada trade deal done",
+   "broll": "hook",
+   "cap": "Canada ne India par 97.77% tariff lines khol di! Ab kya badlega?",
+   "tts": "Canada ने India के लिए ninety-seven point seven seven percent tariff lines खोल दीं! अब क्या बदलेगा?",
+   "beats": [
+    {
+     "head": [
+      "CANADA CUTS DUTY",
+      "ON 97.77% LINES"
+     ],
+     "kicker": "Today's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "97.77%",
+      "icon": "handshake",
+      "tone": "up",
+      "label": "INDIA × CANADA TRADE DEAL",
+      "tape": "BIG STORY · INDIA × CANADA"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "canada",
+   "tag": "INDIA × CANADA CEPA",
+   "headline": "Canada trade deal done",
+   "broll": "stocks",
+   "cap": "Canada ne India ke saath trade deal ki baat poori kar li. Canada 97.77% tariff lines par duty hata dega. Iska matlab, textile jaise sectors ko edge mil sakta hai.",
+   "tts": "Canada ने India के साथ trade deal की बात पूरी कर ली. Canada ninety-seven point seven seven percent tariff lines पर duty हटा देगा. इसका मतलब, textile जैसे sectors को edge मिल सकता है.",
+   "beats": [
+    {
+     "head": [
+      "TRADE TALKS",
+      "CONCLUDED!"
+     ],
+     "kicker": "India × Canada",
+     "tone": "up",
+     "note": "CEPA is a *trade pact* that cuts duties; both sides have *finished negotiating* it.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "handshake",
+        "label": "INDIA × CANADA"
+       },
+       {
+        "icon": "check_mark_button",
+        "label": "TALKS DONE"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "DUTY GONE ON",
+      "97.77% LINES"
+     ],
+     "kicker": "Canada's offer",
+     "tone": "up",
+     "note": "Canada will remove *import duty* on 97.77% of its tariff lines for *Indian goods.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "ship",
+      "value": "97.77%",
+      "tone": "up",
+      "label": "CANADA TARIFF LINES CUT"
+     },
+     "at": "Canada 97.77%"
+    },
+    {
+     "head": [
+      "TEXTILES GET",
+      "AN EDGE"
+     ],
+     "kicker": "Why it matters",
+     "tone": "up",
+     "note": "Labour-heavy sectors like *textiles and apparel* are expected to gain from *lower duties.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "INDIAN MAKERS"
+      },
+      "to": {
+       "icon": "package",
+       "label": "CANADA MARKET"
+      },
+      "chip": "LOWER DUTY"
+     },
+     "at": "Iska matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "India-Canada CEPA to open ₹4.65 trillion market for Indian MSMEs: CTI",
+     "link": "https://www.business-standard.com/economy/news/india-canada-cepa-to-open-4-65-trillion-market-for-indian-msmes-cti-126121300206_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "India-Canada CEPA may lift apparel exports by 25%, open up $13-billion Canadian market",
+     "link": "https://www.thehindubusinessline.com/economy/india-canada-cepa-may-lift-apparel-exports-by-25-open-up-13-billion-canadian-market/article71810334.ece"
+    },
+    {
+     "publisher": "CNBC Top News",
+     "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+     "link": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "ustrade",
+   "tag": "INDIA × US TRADE",
+   "headline": "India-US deal at G20?",
+   "broll": "stocks",
+   "cap": "Udhar India-US trade deal bhi G20 mein aage badh sakti hai. US official ko substantial completion ke announcement ka achha chance dikhta hai.",
+   "tts": "उधर India-US trade deal भी G20 में आगे बढ़ सकती है. US official को substantial completion के announcement का अच्छा chance दिखता है.",
+   "beats": [
+    {
+     "head": [
+      "INDIA-US DEAL",
+      "AT G20?"
+     ],
+     "kicker": "Trade talks",
+     "tone": "neutral",
+     "note": "The *G20 summit* in Miami could be the *stage for news* on the deal.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "handshake",
+        "label": "INDIA × US"
+       },
+       {
+        "icon": "calendar",
+        "label": "G20 SUMMIT"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "GOOD CHANCE OF",
+      "AN ANNOUNCEMENT"
+     ],
+     "kicker": "US official says",
+     "tone": "up",
+     "note": "A senior US official sees a *good chance* of announcing *substantial completion* of the deal.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "megaphone",
+        "label": "ANNOUNCEMENT"
+       },
+       {
+        "icon": "check_mark_button",
+        "label": "SUBSTANTIAL COMPLETION"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "US official"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "India, US can announce substantial completion of trade deal on G20 margins",
+     "link": "https://www.thehindubusinessline.com/news/world/india-us-can-announce-substantial-completion-of-trade-deal-on-g20-margins/article71810049.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "India, US eye final trade deal breakthrough at G20",
+     "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-countries-can-announce-substantial-conclusion-of-pact-on-g20-sidelines/articleshow/136684443.cms"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. सफलता का राज़ है, अपने लक्ष्य पर टिके रहना। बेंजामिन डिज़रायली.",
+   "tts": "आज का Thought of the Day. सफलता का राज़ है, अपने लक्ष्य पर टिके रहना। बेंजामिन डिज़रायली.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Canada CEPA par 97.77% lines par duty khatam. India-US deal par G20 mein nazar. Yeh sirf information ke liye hai, investment advice nahi. India-Canada trade deal se aapke sector ko kya asar dikhta hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Canada CEPA पर ninety-seven point seven seven percent lines पर duty ख़त्म. India-US deal पर G20 में नज़र. यह सिर्फ़ information के लिए है, investment advice नहीं। India-Canada trade deal से आपके sector को क्या असर दिखता है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "handshake",
+        "text": "India-Canada CEPA: duty off 97.77% lines"
+       },
+       {
+        "icon": "calendar",
+        "text": "India-US trade deal eyed at G20"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Do you think the India-Canada trade deal will help your sector? Tell us below! 🤝"
+}

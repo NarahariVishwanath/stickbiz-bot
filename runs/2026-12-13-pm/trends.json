@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "rrb ntpc exam city intimation slip",
+  "district",
+  "ಭಾರತ ವಿರುದ್ಧ ಶ್ರೀಲಂಕಾ",
+  "ബാബ വാംഗ",
+  "வன்னி அரசு",
+  "bjp",
+  "దక్షిణాఫ్రికా జాతీయ క్రికెట్ జట్టు",
+  "vijay gatlewar",
+  "international border tunnel samba",
+  "ind vs zim"
+ ],
+ "top_news": [
+  "Venu Srinivasan out of Tata Trusts' SRTT; name removed from trustees' list",
+  "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
+  "Indian stocks stage $814 billion comeback as global investors turn away from AI, Nifty eyes historic...",
+  "RBI's draft NBFC ownership rules: What they mean for investors and trusts",
+  "Maruti Suzuki flags production disruption after supplier fire",
+  "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
+  "Gold Rate Today December 12: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Sensex settles 750 pts higher, Nifty closes above 25,900: Key reasons behind market rally",
+  "4 Transformer Stocks with Strong Revenue Growth",
+  "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China"
+ ],
+ "tags": [
+  "trade deal india",
+  "india us trade deal",
+  "india canada trade deal",
+  "india canada cepa",
+  "business news india",
+  "finance shorts",
+  "stock market news",
+  "canada tariff",
+  "g20 summit",
+  "textile exports",
+  "apparel exports",
+  "indian exports",
+  "stickbiz brief"
+ ],
+ "why": {
+  "trade deal india": "lead story tag, hype 0.5",
+  "india us trade deal": "lead story tag, hype 0.5",
+  "india canada trade deal": "lead story tag, hype 0.3",
+  "india canada cepa": "lead story tag, hype 0.0",
+  "business news india": "story tag, hype 17.0",
+  "finance shorts": "story tag, hype 16.0",
+  "stock market news": "story tag, hype 4.0",
+  "canada tariff": "story tag, hype 0.0",
+  "g20 summit": "story tag, hype 0.0",
+  "textile exports": "story tag, hype 0.0",
+  "apparel exports": "story tag, hype 0.0",
+  "indian exports": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#TradeDealIndia",
+  "#IndiaUsTradeDeal",
+  "#IndiaCanadaTradeDeal",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "hook": {
+    "cap": "Canada ne India par 97.77% tariff lines khol di! Ab kya badlega?",
+    "voice": "Canada ने India के लिए 97.77% tariff lines खोल दीं! अब क्या बदलेगा?",
+    "head": ["CANADA CUTS DUTY", "ON 97.77% LINES"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "97.77%", "icon": "handshake", "tone": "up", "label": "INDIA × CANADA TRADE DEAL", "tape": "BIG STORY · INDIA × CANADA"}
+  },
+  "stories": [
+    {
+      "id": "canada",
+      "tag": "INDIA × CANADA CEPA",
+      "headline": "Canada trade deal done",
+      "cap": "Canada ne India ke saath trade deal ki baat poori kar li. Canada 97.77% tariff lines par duty hata dega. Iska matlab, textile jaise sectors ko edge mil sakta hai.",
+      "voice": "Canada ने India के साथ trade deal की बात पूरी कर ली. Canada 97.77% tariff lines पर duty हटा देगा. इसका मतलब, textile जैसे sectors को edge मिल सकता है.",
+      "beats": [
+        {"at": null, "head": ["TRADE TALKS", "CONCLUDED!"], "kicker": "India × Canada", "tone": "up",
+         "note": "CEPA is a *trade pact* that cuts duties; both sides have *finished negotiating* it.",
+         "scene": {"type": "icons", "items": [{"icon": "handshake", "label": "INDIA × CANADA"}, {"icon": "check_mark_button", "label": "TALKS DONE"}], "arrows": true}},
+        {"at": "Canada 97.77%", "head": ["DUTY GONE ON", "97.77% LINES"], "kicker": "Canada's offer", "tone": "up",
+         "note": "Canada will remove *import duty* on 97.77% of its tariff lines for *Indian goods.*",
+         "scene": {"type": "bignum", "icon": "ship", "value": "97.77%", "tone": "up", "label": "CANADA TARIFF LINES CUT"}},
+        {"at": "Iska matlab", "head": ["TEXTILES GET", "AN EDGE"], "kicker": "Why it matters", "tone": "up",
+         "note": "Labour-heavy sectors like *textiles and apparel* are expected to gain from *lower duties.*",
+         "scene": {"type": "flow", "from": {"icon": "factory", "label": "INDIAN MAKERS"}, "to": {"icon": "package", "label": "CANADA MARKET"}, "chip": "LOWER DUTY"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "India-Canada CEPA to open ₹4.65 trillion market for Indian MSMEs: CTI", "link": "https://www.business-standard.com/economy/news/india-canada-cepa-to-open-4-65-trillion-market-for-indian-msmes-cti-126121300206_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "India-Canada CEPA may lift apparel exports by 25%, open up $13-billion Canadian market", "link": "https://www.thehindubusinessline.com/economy/india-canada-cepa-may-lift-apparel-exports-by-25-open-up-13-billion-canadian-market/article71810334.ece"},
+        {"publisher": "CNBC Top News", "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges", "link": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html"}
+      ],
+      "summary": {"emoji": "🤝", "line": "India and Canada finished CEPA talks, with Canada removing duty on 97.77% of its tariff lines for Indian goods."}
+    },
+    {
+      "id": "ustrade",
+      "tag": "INDIA × US TRADE",
+      "headline": "India-US deal at G20?",
+      "cap": "Udhar India-US trade deal bhi G20 mein aage badh sakti hai. US official ko substantial completion ke announcement ka achha chance dikhta hai.",
+      "voice": "उधर India-US trade deal भी G20 में आगे बढ़ सकती है. US official को substantial completion के announcement का अच्छा chance दिखता है.",
+      "beats": [
+        {"at": null, "head": ["INDIA-US DEAL", "AT G20?"], "kicker": "Trade talks", "tone": "neutral",
+         "note": "The *G20 summit* in Miami could be the *stage for news* on the deal.",
+         "scene": {"type": "icons", "items": [{"icon": "handshake", "label": "INDIA × US"}, {"icon": "calendar", "label": "G20 SUMMIT"}], "arrows": true}},
+        {"at": "US official", "head": ["GOOD CHANCE OF", "AN ANNOUNCEMENT"], "kicker": "US official says", "tone": "up",
+         "note": "A senior US official sees a *good chance* of announcing *substantial completion* of the deal.",
+         "scene": {"type": "icons", "items": [{"icon": "megaphone", "label": "ANNOUNCEMENT"}, {"icon": "check_mark_button", "label": "SUBSTANTIAL COMPLETION"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "India, US can announce substantial completion of trade deal on G20 margins", "link": "https://www.thehindubusinessline.com/news/world/india-us-can-announce-substantial-completion-of-trade-deal-on-g20-margins/article71810049.ece"},
+        {"publisher": "Economic Times", "title": "India, US eye final trade deal breakthrough at G20", "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-countries-can-announce-substantial-conclusion-of-pact-on-g20-sidelines/articleshow/136684443.cms"}
+      ],
+      "summary": {"emoji": "🌐", "line": "A US official says India and the US may announce substantial completion of their trade deal at the G20 in Miami."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Canada CEPA par 97.77% lines par duty khatam. India-US deal par G20 mein nazar.",
+    "voice": "Quick recap. Canada CEPA पर 97.77% lines पर duty ख़त्म. India-US deal पर G20 में नज़र.",
+    "items": [
+      {"icon": "handshake", "text": "India-Canada CEPA: duty off 97.77% lines"},
+      {"icon": "calendar", "text": "India-US trade deal eyed at G20"}
+    ]
+  },
+  "ask": {
+    "cap": "India-Canada trade deal se aapke sector ko kya asar dikhta hai? Comment mein batao!",
+    "voice": "India-Canada trade deal से आपके sector को क्या असर दिखता है? Comment में बताओ!"
+  },
+  "ticker": ["India and Canada conclude CEPA trade talks", "Canada to drop duty on 97.77% of tariff lines for India", "India-US trade deal could see G20 announcement"],
+  "titles": ["India-Canada Trade Deal: 97.77% Tariff Lines Cut 🤝", "India Canada CEPA Explained: What Changes? 🇮🇳🇨🇦", "India-Canada CEPA Done: Who Gains? 📦"],
+  "thumbnail_texts": ["CANADA DEAL DONE", "97.77% DUTY CUT", "INDIA × CANADA"],
+  "pinned_comment": "Do you think the India-Canada trade deal will help your sector? Tell us below! 🤝",
+  "tags": "india canada cepa,india canada trade deal,canada tariff,trade deal india,india us trade deal,g20 summit,textile exports,apparel exports,indian exports,business news india,stock market news,finance shorts,stickbiz brief",
+  "description_intro": "🤝 India and Canada finish their CEPA trade talks, and Canada drops duty on 97.77% of tariff lines! Plus, India-US deal eyes the G20 🌐"
+}
