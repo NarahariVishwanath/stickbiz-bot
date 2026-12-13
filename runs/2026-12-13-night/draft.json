@@ -1,0 +1,72 @@
+{
+  "hook": {
+    "cap": "Maruti ke plants par fire ka asar! 2.25 lakh gaadiyon ka backlog pehle se hai.",
+    "voice": "Maruti के plants पर fire का असर! 2.25 lakh गाड़ियों का backlog पहले से है.",
+    "head": ["MARUTI HIT BY", "A SUPPLIER FIRE"],
+    "kicker": "Tonight's big story",
+    "scene": {"type": "hook", "value": "2.25 LAKH", "icon": "fire", "tone": "down", "label": "MARUTI ORDER BACKLOG", "tape": "BIG STORY · MARUTI FIRE"}
+  },
+  "stories": [
+    {
+      "id": "maruti",
+      "tag": "MARUTI SUZUKI",
+      "headline": "Maruti output at risk",
+      "cap": "Maruti Suzuki ke ek supplier ke yahan 12 December ko fire lag gayi. Isse Haryana ke plants mein production par asar ka khatra hai, aur 2.25 lakh gaadiyon ka backlog pehle se hai.",
+      "voice": "Maruti Suzuki के एक supplier के यहाँ 12 December को fire लग गई. इससे Haryana के plants में production पर असर का ख़तरा है, और 2.25 lakh गाड़ियों का backlog पहले से है.",
+      "beats": [
+        {"at": null, "head": ["SUPPLIER", "FIRE"], "kicker": "What happened", "tone": "down",
+         "note": "A fire at a *supplier's premises* on 12 December has *disrupted component supply.*",
+         "scene": {"type": "icons", "items": [{"icon": "fire", "label": "SUPPLIER FIRE"}, {"icon": "package", "label": "PARTS SUPPLY HIT"}], "arrows": true}},
+        {"at": "Isse Haryana ke", "head": ["HARYANA", "PLANTS AT RISK"], "kicker": "Production impact", "tone": "down",
+         "note": "Output at the *Haryana plants* may be hit, and *2.25 lakh* orders are already pending.",
+         "scene": {"type": "bignum", "icon": "automobile", "value": "2.25 LAKH", "tone": "down", "label": "PENDING BOOKINGS"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Maruti Suzuki flags potential production disruption after fire incident", "link": "https://www.business-standard.com/industry/auto/maruti-suzuki-flags-potential-production-disruption-after-fire-incident-126121300299_1.html"},
+        {"publisher": "Mint Companies", "title": "Maruti Suzuki flags production hit at Haryana plants after fire at supplier's facility", "link": "https://www.livemint.com/companies/news/maruti-suzuki-flags-production-hit-at-haryana-plants-after-fire-at-supplier-s-facility-amid-2-25-lakh-vehicle-backlog-11797155160039.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Maruti Suzuki flags potential production disruption after fire incident at supplier's premises", "link": "https://www.thehindubusinessline.com/companies/maruti-suzuki-flags-potential-production-disruption-after-fire-incident-at-suppliers-premises/article71810199.ece"},
+        {"publisher": "Economic Times", "title": "Maruti Suzuki faces a fresh production headache", "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-flags-production-disruption-at-haryana-plants-after-suppliers-factory-fire/articleshow/136696124.cms"}
+      ],
+      "summary": {"emoji": "🔥", "line": "Maruti Suzuki says a supplier fire on 12 December may hit production at its Haryana plants, with 2.25 lakh bookings pending."}
+    },
+    {
+      "id": "ustrade",
+      "tag": "INDIA-US TRADE",
+      "headline": "India-US deal at G20?",
+      "cap": "US official ke mutabik India ke saath trade deal ka announcement G20 mein ho sakta hai. Lekin kamaal ki baat to yeh hai ki US Supreme Court ne IEEPA tariffs hata diye the, isliye baat dobara shuru hui.",
+      "voice": "US official के मुताबिक India के साथ trade deal का announcement G20 में हो सकता है. लेकिन कमाल की बात तो यह है कि US Supreme Court ने IEEPA tariffs हटा दिए थे, इसलिए बात दोबारा शुरू हुई.",
+      "beats": [
+        {"at": null, "head": ["INDIA-US DEAL", "AT G20?"], "kicker": "US official's hint", "tone": "up",
+         "note": "A US official says the two countries could *announce progress* on the trade pact at the *G20 meet.*",
+         "scene": {"type": "flow", "from": {"icon": "classical_building", "label": "INDIA"}, "to": {"icon": "classical_building", "label": "UNITED STATES"}, "chip": "TRADE DEAL"}},
+        {"at": "Lekin kamaal ki", "head": ["COURT STRUCK", "TARIFFS DOWN"], "kicker": "The twist", "tone": "neutral",
+         "note": "The *US Supreme Court* struck down the IEEPA tariffs the framework was built on, so talks had to be *redone.*",
+         "scene": {"type": "icons", "items": [{"icon": "balance_scale", "label": "SUPREME COURT"}, {"icon": "scroll", "label": "TALKS REOPENED"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Trump to sign trade deal with Vietnam during G20 summit: White House", "link": "https://www.business-standard.com/world-news/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-126121300110_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "India, US can announce substantial completion of trade deal on G20 margins", "link": "https://www.thehindubusinessline.com/news/world/india-us-can-announce-substantial-completion-of-trade-deal-on-g20-margins/article71810049.ece"},
+        {"publisher": "Economic Times", "title": "India, US eye final trade deal breakthrough at G20", "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-countries-can-announce-substantial-conclusion-of-pact-on-g20-sidelines/articleshow/136684443.cms"}
+      ],
+      "summary": {"emoji": "🤝", "line": "A US official hints the India-US trade pact could see an announcement on the sidelines of the G20 in Miami."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Maruti ke Haryana plants par fire ka asar. India US trade deal ka announcement possible.",
+    "voice": "Quick recap. Maruti के Haryana plants पर fire का असर. India US trade deal का announcement possible.",
+    "items": [
+      {"icon": "fire", "text": "Supplier fire hits Maruti; 2.25 lakh backlog"},
+      {"icon": "handshake", "text": "India-US trade deal may be announced at G20"}
+    ]
+  },
+  "ask": {
+    "cap": "Maruti ki delivery mein delay ka asar aap par padega? Comment mein batao!",
+    "voice": "Maruti की delivery में delay का असर आप पर पड़ेगा? Comment में बताओ!"
+  },
+  "ticker": ["Maruti flags production hit at Haryana plants after supplier fire", "US official hints at India trade deal news on G20 sidelines"],
+  "titles": ["Maruti Suzuki Share News: Supplier Fire Hits Production 🔥", "Maruti Suzuki Production Hit: 2.25 Lakh Orders Pending 🚗", "Maruti Suzuki Fire News: Haryana Plants at Risk 🏭"],
+  "thumbnail_texts": ["MARUTI FIRE", "PLANTS HIT?", "2.25 LAKH ORDERS"],
+  "pinned_comment": "Will Maruti's possible production delay affect you? Tell us in the comments! 🚗",
+  "tags": "maruti suzuki,maruti suzuki share news,maruti production,maruti fire,haryana plants,maruti backlog,india us trade deal,g20 summit,trade deal news,stock market news,business news india,stickbiz brief",
+  "description_intro": "🔥 Maruti Suzuki warns of a production hit after a supplier fire, and the India-US trade deal may get a G20 boost! 🤝"
+}

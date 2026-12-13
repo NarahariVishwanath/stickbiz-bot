@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "उत्तर प्रदेश",
+  "राहुल गांधी",
+  "dv vs gg",
+  "umar sadiq",
+  "കെ. മുരളീധരന്",
+  "രോഹിത് ശര്മ",
+  "ദുബായ്",
+  "press information bureau",
+  "વિરાટ કોહલી",
+  "campus"
+ ],
+ "top_news": [
+  "Budget 2027: CII flags over Rs 60,000 crore that could be freed up by reviewing schemes that underspend",
+  "Gold's 2026 roller coaster: Prices fall 31% from peak - How often has gold crashed but still ended year with gains?",
+  "What was behind the 13-year long RIL’s dispute with ONGC at KG Basin? | Explained",
+  "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
+  "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
+  "Thousands May Lose Pledged Jewellery As Gold Rates Cause Loan Defaults",
+  "Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch",
+  "Sensex settles 750 pts higher, Nifty closes above 25,900: Key reasons behind market rally",
+  "Maruti Suzuki flags production disruption after supplier fire",
+  "Carlsberg India, Svatantra Microfin among eight companies launching IPOs next week"
+ ],
+ "tags": [
+  "maruti suzuki",
+  "maruti suzuki share news",
+  "maruti fire",
+  "haryana plants",
+  "business news india",
+  "stock market news",
+  "maruti production",
+  "maruti backlog",
+  "india us trade deal",
+  "trade deal news",
+  "g20 summit",
+  "stickbiz brief"
+ ],
+ "why": {
+  "maruti suzuki": "lead story tag, hype 2.0",
+  "maruti suzuki share news": "lead story tag, hype 2.0",
+  "maruti fire": "lead story tag, hype 1.5",
+  "haryana plants": "lead story tag, hype 0.0",
+  "business news india": "story tag, hype 15.0",
+  "stock market news": "story tag, hype 3.0",
+  "maruti production": "story tag, hype 1.5",
+  "maruti backlog": "story tag, hype 1.0",
+  "india us trade deal": "story tag, hype 0.5",
+  "trade deal news": "story tag, hype 0.5",
+  "g20 summit": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#MarutiSuzuki",
+  "#MarutiSuzukiShareNews",
+  "#MarutiFire",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
