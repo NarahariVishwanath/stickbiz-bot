@@ -1,0 +1,418 @@
+{
+ "slot": "commodity",
+ "focus": "Commodities (5:30 PM IST): the day's biggest commodity moves in India (MCX: gold, silver, crude oil, natural gas, base metals; agri if big) - which moved most, by how much in ₹, WHY (dollar, Fed, OPEC, supply, demand, duties - as the articles say) and any other big commodity news. No stock-market stories.",
+ "generated_ist": "2026-12-14T16:50+05:30",
+ "recent": [
+  {
+   "title": "Top Gainers & Losers Today: Pharma, Realty Up 1% 📊 #Shorts",
+   "published": "2026-12-14T11:00"
+  },
+  {
+   "title": "SpiceJet Auditor Quits: SEBI Starts Probe ✈️ #Shorts",
+   "published": "2026-12-14T10:30"
+  },
+  {
+   "title": "InCred Holdings IPO Allotment Status Out? ✅ How to Check #Shorts",
+   "published": "2026-12-14T07:00"
+  },
+  {
+   "title": "Maruti Suzuki Share News: Supplier Fire Hits Production 🔥 #Shorts",
+   "published": "2026-12-13T15:30"
+  },
+  {
+   "title": "India-Canada Trade Deal: 97.77% Tariff Lines Cut 🤝 #Shorts",
+   "published": "2026-12-13T10:30"
+  },
+  {
+   "title": "RBI Draft NBFC Rules: What It Means for Tata Sons 🏛️ #Shorts",
+   "published": "2026-12-12T15:30"
+  },
+  {
+   "title": "OYO IPO Explained: Where Will ₹3,350 Cr Go? 💰 #Shorts",
+   "published": "2026-12-12T13:30"
+  },
+  {
+   "title": "Gold vs Bitcoin: Jefferies' Chris Wood Picks Gold 🪙 #Shorts",
+   "published": "2026-12-12T10:30"
+  },
+  {
+   "title": "SpiceJet Share News: BSE Suspends Trading ✈️ #Shorts",
+   "published": "2026-12-12T02:45"
+  }
+ ],
+ "planned": [],
+ "movers": [
+  {
+   "symbol": "GC=F",
+   "name": "Gold",
+   "unit": "$/oz",
+   "last": 3705.7,
+   "prev_close": 3743.7,
+   "pct": -1.02,
+   "as_of": "14 Dec 16:39 IST",
+   "query": "gold price today MCX",
+   "must": "\\bgold\\b",
+   "icon": "coin",
+   "news_pubs": 11,
+   "rank": 5.02
+  },
+  {
+   "symbol": "SI=F",
+   "name": "Silver",
+   "unit": "$/oz",
+   "last": 42.77,
+   "prev_close": 43.292,
+   "pct": -1.21,
+   "as_of": "14 Dec 16:39 IST",
+   "query": "silver price today MCX",
+   "must": "\\bsilver\\b",
+   "icon": "gem_stone",
+   "items": [
+    {
+     "title": "Gold rate falls 1% on MCX, silver price down by Rs 2300 per kg | Check city-wise price",
+     "link": "https://www.indiatvnews.com/business/markets/gold-rate-falls-1-pc-on-mcx-silver-price-down-by-rs-2300-per-kg-check-city-wise-price-2026-12-14-1061817",
+     "publisher": "India TV News",
+     "date": "2026-12-14T00:39:00+00:00"
+    },
+    {
+     "title": "Silver Rate Today: MCX Prices Fall 1%, Analysts Flag Key Levels",
+     "link": "https://www.analyticsinsight.net/silver-price-today/silver-rate-today-mcx-prices-fall-1-analysts-flag-key-levels",
+     "publisher": "Analytics Insight",
+     "date": "2026-12-14T00:24:00+00:00"
+    },
+    {
+     "title": "Gold, silver rate today, December 14 live: MCX gold slips; check prices in Delhi, Kolkata, Mumbai, Chennai",
+     "link": "https://www.msn.com/en-in/money/investment/gold-silver-rate-today-december-14-live-mcx-gold-slips-check-prices-in-delhi-kolkata-mumbai-chennai/ar-AA2juhVU",
+     "publisher": "India.com on MSN",
+     "date": "2026-12-13T20:36:49+00:00"
+    },
+    {
+     "title": "Gold, Silver Prices Today (December 14) - Live Updates: Gold, silver decline amid stronger dollar; Key triggers to watch",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14102902.html",
+     "publisher": "Moneycontrol",
+     "date": "2026-12-13T18:23:00+00:00"
+    },
+    {
+     "title": "Gold, silver this week: US inflation, Fed tightening, dollar to set the tone in bullion",
+     "link": "https://www.msn.com/en-in/news/other/gold-silver-this-week-us-inflation-fed-tightening-dollar-to-set-the-tone-in-bullion/ar-AA2ju2gi?ocid=BingNewsVerp",
+     "publisher": "News9 Live on MSN",
+     "date": "2026-12-13T17:27:00+00:00"
+    }
+   ],
+   "news_pubs": 5,
+   "rank": 3.71
+  },
+  {
+   "symbol": "CL=F",
+   "name": "Crude oil (WTI)",
+   "unit": "$/bbl",
+   "last": 78.3,
+   "prev_close": 77.2,
+   "pct": 1.42,
+   "as_of": "14 Dec 16:39 IST",
+   "query": "crude oil price today MCX",
+   "must": "\\bcrude\\b",
+   "icon": "oil_drum",
+   "news_pubs": 6,
+   "rank": 4.42
+  },
+  {
+   "symbol": "BZ=F",
+   "name": "Brent crude",
+   "unit": "$/bbl",
+   "last": 85.94,
+   "prev_close": 84.77,
+   "pct": 1.38,
+   "as_of": "14 Dec 16:39 IST",
+   "query": "Brent crude oil price today",
+   "must": "\\bbrent\\b",
+   "icon": "oil_drum",
+   "items": [
+    {
+     "title": "Crude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation",
+     "link": "https://www.msn.com/en-in/news/other/crude-oil-rebounds-as-saudi-supply-risks-offset-hopes-of-west-asia-de-escalation/ar-AA2jv6Ha",
+     "publisher": "Press Trust of India on MSN",
+     "date": "2026-12-14T02:28:00+00:00"
+    },
+    {
+     "title": "Oil prices rebound from four-month lows as Middle East attacks raise global supply concerns",
+     "link": "https://www.msn.com/en-in/money/economy/oil-prices-rebound-from-four-month-lows-as-middle-east-attacks-raise-global-supply-concerns/ar-AA2jw2n3",
+     "publisher": "Hindustan Times on MSN",
+     "date": "2026-12-14T02:24:03+00:00"
+    },
+    {
+     "title": "Crude oil prices rise as reports of attacks on Saudi energy targets emerge",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece",
+     "publisher": "The Hindu BusinessLine",
+     "date": "2026-12-14T02:09:00+00:00"
+    },
+    {
+     "title": "BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead",
+     "link": "https://www.msn.com/en-in/money/economy/bpcl-hpcl-ongc-to-asian-paints-crude-oil-price-below-90-impact-on-indian-stocks-sectors-outlook-what-lies-ahead/ar-AA2jvANV",
+     "publisher": "Mint on MSN",
+     "date": "2026-12-14T01:57:32+00:00"
+    },
+    {
+     "title": "Oil Nudges Higher After Friday’s Losses Amid Surplus Prospects, Gulf Risks",
+     "link": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10",
+     "publisher": "The Wall Street Journal",
+     "date": "2026-12-14T01:01:00+00:00"
+    },
+    {
+     "title": "Stock Market Today (December 14): Sensex, Nifty Edge Higher; Experts See Rupee Gains, FII Inflows On Falling Oil Prices",
+     "link": "https://www.timesnownews.com/business-economy/markets/stock-market-today-december-14-sensex-nifty-edge-higher-experts-see-rupee-gains-fii-inflows-on-falling-oil-prices-article-156669613",
+     "publisher": "Times Now",
+     "date": "2026-12-13T23:58:00+00:00"
+    },
+    {
+     "title": "Nifty at 30,000 in 2027? Geojit’s Vijayakumar bets on cheaper oil, earnings growth",
+     "link": "https://www.moneycontrol.com/news/business/markets/nifty-at-30-000-in-2027-geojit-s-vijayakumar-bets-on-cheaper-oil-earnings-growth-14101903.html",
+     "publisher": "Moneycontrol",
+     "date": "2026-12-13T23:44:00+00:00"
+    },
+    {
+     "title": "Brent crude prices edge higher amid oversupply and inventory worries",
+     "link": "https://www.newsbytesapp.com/news/business/brent-crude-prices-edge-higher-amid-oversupply-and-inventory-worries/tldr",
+     "publisher": "NewsBytes",
+     "date": "2026-12-13T23:30:00+00:00"
+    },
+    {
+     "title": "Brent trades near $85 as oil supply from Persian Gulf reaches pre-war levels despite hostilities",
+     "link": "https://www.cnbctv18.com/market/commodities/brent-trades-near-85-as-oil-supply-from-persian-gulf-reaches-pre-war-levels-despite-hostilities-20053734.htm",
+     "publisher": "CNBCTV18",
+     "date": "2026-12-13T17:01:00+00:00"
+    },
+    {
+     "title": "Brent crude oil price has formed a rare pattern pointing to a crash to $23 in 2027",
+     "link": "https://invezz.com/news/2026/12/14/brent-crude-oil-price-has-formed-a-rare-pattern-pointing-to-a-crash-to-23-in-2027/",
+     "publisher": "Invezz",
+     "date": "2026-12-13T15:51:00+00:00"
+    },
+    {
+     "title": "BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead",
+     "link": "https://www.msn.com/en-in/news/other/bpcl-hpcl-ongc-to-asian-paints-crude-oil-price-below-90-impact-on-indian-stocks-sectors-outlook-what-lies-ahead/ar-AA2jvANV",
+     "publisher": "Mint on MSN",
+     "date": "2026-12-14T01:57:32+00:00"
+    },
+    {
+     "title": "Crude oil price today: Brent trades near $85 per barrel; what's the outlook",
+     "link": "https://www.msn.com/en-in/money/economy/crude-oil-price-today-brent-trades-near-85-per-barrel-what-s-the-outlook/ar-AA2jtCM2",
+     "publisher": "The Times of India on MSN",
+     "date": "2026-12-13T17:44:00+00:00"
+    }
+   ],
+   "news_pubs": 4,
+   "rank": 3.38
+  },
+  {
+   "symbol": "NG=F",
+   "name": "Natural gas",
+   "unit": "$/mmBtu",
+   "last": 3.908,
+   "prev_close": 3.971,
+   "pct": -1.59,
+   "as_of": "14 Dec 16:39 IST",
+   "query": "natural gas price today MCX",
+   "must": "natural gas",
+   "icon": "fire",
+   "items": [
+    {
+     "title": "MCX Natural Gas Futures: Makes a bullish breakout",
+     "link": "https://www.thehindubusinessline.com/portfolio/technical-analysis/commodity-calls/mcx-natural-gas-futures-makes-a-bullish-breakout/article71812857.ece",
+     "publisher": "The Hindu BusinessLine",
+     "date": "2026-12-14T03:13:00+00:00"
+    },
+    {
+     "title": "European Gas Set for Fourth Weekly Drop as LNG Flows Near Record",
+     "link": "https://www.livemint.com/market/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record-11797197999684.html",
+     "publisher": "Mint",
+     "date": "2026-12-13T13:39:00+00:00"
+    }
+   ],
+   "news_pubs": 1,
+   "rank": 2.09
+  },
+  {
+   "symbol": "HG=F",
+   "name": "Copper",
+   "unit": "$/lb",
+   "last": 5.38,
+   "prev_close": 5.389,
+   "pct": -0.17,
+   "as_of": "14 Dec 16:39 IST",
+   "query": "copper price today MCX",
+   "must": "\\bcopper\\b",
+   "icon": "brick",
+   "items": [
+    {
+     "title": "Copper down 20% from peak: Will tariff shifts and rate hikes push prices lower?",
+     "link": "https://www.msn.com/en-in/money/economy/copper-down-20-from-peak-will-tariff-shifts-and-rate-hikes-push-prices-lower/ar-AA2jvcdM",
+     "publisher": "The Financial Express on MSN",
+     "date": "2026-12-13T22:43:42+00:00"
+    },
+    {
+     "title": "SunSirs: Supply Likely to See Slight Surplus; Copper Price Center Expected to Shift Lower in 2027",
+     "link": "https://www.sunsirs.com/commodity-news/petail-38443.html",
+     "publisher": "sunsirs",
+     "date": "2026-12-13T17:17:00+00:00"
+    }
+   ],
+   "news_pubs": 2,
+   "rank": 1.17
+  },
+  {
+   "symbol": "ALI=F",
+   "name": "Aluminium",
+   "unit": "$/t",
+   "last": 2778.75,
+   "prev_close": 2901.0,
+   "pct": -4.21,
+   "as_of": "14 Dec 16:36 IST",
+   "query": "aluminium price today MCX",
+   "must": "\\balumin(i)?um\\b",
+   "icon": "brick",
+   "news_pubs": 2,
+   "rank": 5.21
+  },
+  {
+   "symbol": "INR=X",
+   "name": "Rupee vs dollar",
+   "unit": "₹/$",
+   "last": 92.17,
+   "prev_close": 92.746,
+   "pct": -0.62,
+   "as_of": "14 Dec 15:32 IST",
+   "query": "",
+   "must": "",
+   "icon": ""
+  }
+ ],
+ "competitor_titles": [],
+ "stories": [
+  {
+   "n": "C1",
+   "segment": "commodity",
+   "score": 5.21,
+   "mark": "MOVER",
+   "headline": "Aluminium: global benchmark down 4.2% (14 Dec 16:36 IST), 2 Indian publishers covering it today",
+   "brief": "Trigger only: Aluminium 2778.75 $/t vs 2901.0 previous close (-4.21%). Say the MCX price/move in ₹ and the REASON exactly as 2+ publishers report it. Icon: brick.",
+   "publishers": [
+    "Mint"
+   ],
+   "articles": [
+    {
+     "publisher": "Mint",
+     "title": "Vedanta Aluminium shares jump 3%: Anil Agarwal's growth push puts stock in focus; what lies ahead? Check key levels",
+     "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-price-rises-3-after-major-expansion-push-whats-driving-rally-check-analyst-views-key-levels-11797230752368.html",
+     "text": "Vedanta Aluminium shares jump 3%: Anil Agarwal's growth push puts stock in focus; what lies ahead? Check key levels | Stock Market News\nDhanya Nagasundaram Updated 14 Dec 2026, 01:32 PM IST Prefer Livemint on Google Vedanta Aluminium shares jump 3%: Anil Agarwal's growth push puts stock in focus ( Photo: AI generated ) Vedanta Aluminium Metal share price surged over 3% on Monday, 14 December, tracking positive sentiment around the company's expansion plans and strong quarterly performance. The stock gained investor attention after Vedanta Aluminium Metal Limited (VAML) announced plans to expand its aluminium billet manufacturing capacity at its Bharat Aluminium Company (BALCO) plant in Korba, Chhattisgarh. The company is targeting a combined billet capacity of 12.5 lakh tonnes per annum (LTPA) following the commissioning of its second billet caster. The development is expected to strengthen the company's position in the global aluminium market and help it cater to rising demand from India's infrastructure, manufacturing, automotive and aerospace sectors. On 8 December, Vedanta Aluminium announced the launch of three specialised aluminium billet variants — High Strength, High Speed and Long Length — designed for applications across artificial intelligence (AI) infrastructure, construction, automotive and aerospace industries. The products were unveiled at ExtruEdge, an industry conclave organised by Vedanta Aluminium, which brought together companies from India's downstream aluminium ecosystem. The company said the expansion of its billet capacity, alongside the introduction of specialised products, would help address the growing demand for extruded aluminium applications in thermal management, power distribution and complex structural systems. The growing development of AI infrastructure and large-scale data centres is also creating new opportunities for specialised aluminium products that offer strength, lightweight properties, design flexibility and manufacturing efficiency. Vedanta Aluminium said India's aluminium industry was entering a defining phase of growth, with downstream manufacturing emerging as an important driver of demand and innovation. The company added that it was working closely with customers to develop new aluminium applications and improve productivity, design flexibility and manufacturing efficiency across the extrusion industry. The company's strong September-quarter performance has also remained in focus. Vedanta Aluminium Metal reported a more than two-fold year-on-year increase in consolidated net profit to ₹ 5,167 crore in Q2FY27, compared with ₹ 2,373 crore in the corresponding quarter last year. Revenue from operations increased 41% year-on-year to ₹ 22,066 crore in the September quarter, against ₹ 15,670 crore in the year-ago period. The company attributed the revenue growth to higher volumes and an improved marketing mix. Operationally, Vedanta Aluminium achieved its highest-ever quarterly aluminium production of 6.49 lakh tonnes, registering a 5% year-on-year increase. Value-added production reached a record 4.32 lakh tonnes, up 31% year-on-year, while alumina production touched a new quarterly high of 8.95 lakh tonnes, rising 37% from the corresponding period last year. Rajesh Kumar, Whole-Time Director and CEO of Vedanta Aluminium, said the quarterly performance reflected continued progress in scaling the business into a globally competitive and integrated aluminium producer. The company also highlighted its healthy balance sheet and progress across growth and integration projects, saying it remained well positioned to fund its strategic priorities while maintaining financial discipline. Rajesh Bhosale, Technical Analyst at My Advisor Alpha, said the stock was witnessing a recovery in Monday's session following the correction last week. However, the next directional move would be crucial in determining whether the recovery could sustain. He said a continued upmove could push the stock towards the ₹ 410 level, while Friday's low around ₹ 370 would act as an important support. A break below ₹ 370 could extend the ongoing correction towards ₹ 350, Bhosale cautioned. Sudeep Shah, Head of Technical and Derivatives Research at SBI Securities, said Vedanta Aluminium Metal had been trading within a rising parallel channel since hitting a low of ₹ 334 on 26 October. The stock recently encountered resistance in the ₹ 415–420 zone, which coincides with the upper boundary of the rising parallel channel. The zone also aligns with the 38.2% Fibonacci retracement of the previous decline from ₹ 537 to ₹ 334, making it an important resistance area to watch. Shah said a decisive breakout above ₹ 415–420 could pave the way for further recovery in the stock. On the downside, the ₹ 345–350 zone is likely to act as immediate support. A breach below this range could trigger an extension of weakness, he added. Disclaimer: This story is for educational purposes only. The views and recommendations above are those of individual analysts or broking companies, not Mint. We advise investors to check with certified experts before making any investment decisions. Dhanya Nagasundaram works as a Content Producer at LiveMint, specializing in news related to financial markets, stocks, and business. With over eight years of experience in journalism and content creation, she has honed her skills in data-driven reporting and market analysis. Her focus is on monitoring stock trends, initial public offerings (IPOs), corporate news, policy shifts, and larger economic trends that affect investors and market players. <br><br> At LiveMint, Dhanya consistently writes and produces articles that make complex financial topics accessible to readers. She keeps a close eye on equity markets, commodities, and macroeconomic indicators, assisting audiences in comprehending how global and domestic events influence investment perspectives. Her stories frequently underscore emerging trends within sectors, the IPO market, company earnings results, and market strategies pertinent to both retail and institutional investors. <br><br> Before her tenure at LiveMint, Dhanya accumulated a wealth of professional experience at various companies, including MintGenie, Informist, Cogenics, Chary Publications, KPMG, and the Royal Bank of Scotland. These positions allowed her to establish a solid foundation in financial research, reporting, and content creation. <br><br> Throughout her career, she has explored numerous subjects such as trading strategies, commodities, IPOs, wealth generation, corporate profits, and macroeconomic indicators. Her background in both financial journalism and corporate settings has given her the ability to tackle stories with analytical rigor while ensuring clarity for her audience. Through her contributions, Dhanya strives to deliver insightful, trustworthy, and investor-centric financial content. Catch all the Business News , Market News , Breaking News Events, JIO IPO Listing Today LIVE and Latest News Updates on Live Mint. Download The Mint News App to get Daily Market Updates. Log in to our website to save your bookmarks. It'll just take a moment. Oops! Looks like you have exceeded the limit to bookmark the image. Remove some to bookmark this image."
+    }
+   ]
+  },
+  {
+   "n": "C2",
+   "segment": "commodity",
+   "score": 5.02,
+   "mark": "MOVER",
+   "headline": "Gold: global benchmark down 1.0% (14 Dec 16:39 IST), 11 Indian publishers covering it today",
+   "brief": "Trigger only: Gold 3705.7 $/oz vs 3743.7 previous close (-1.02%). Say the MCX price/move in ₹ and the REASON exactly as 2+ publishers report it. Icon: coin.",
+   "publishers": [
+    "Analytics Insight",
+    "CNBCTV18",
+    "Hindu BusinessLine",
+    "India TV",
+    "Moneycontrol"
+   ],
+   "articles": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Gold, Silver Prices Today (December 14) - Live Updates: Gold, silver decline amid stronger dollar; Key triggers to watch",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14102902.html",
+     "text": "Gold, Silver Prices Today (December 14) - Live Updates: Gold, silver decline amid stronger dollar; Key triggers to watch | Moneycontrol News\nInvest in Unlisted stocks Powered by Wealth Review Powered by Invest in U.S. Stocks & ETFs Powered by Start --> Start --> Start --> Start --> 15 Start --> Start --> Start --> Start --> Start --> Array ( [direction] => -1 [utm_campaign] => News [market_status] => red ) Start --> Start --> Start --> Start --> Home News business personal finance Live Gold, Silver Prices Today (December 14) - Live Updates: Gold, silver decline amid stronger dollar; Key triggers to watch Moneycontrol News -330 December 14, 2026 · 16:23 Gold and silver traded lower in the early session on Monday (December 14), after both metals recorded losses last week. While gold declined marginally, silver recorded a sharp loss as investors await US inflation data and further clarity on the US Fed rate trajectory. -330 December 14, 2026 · 16:23 Gold trades below Rs 1.27 lakh, silver slips to Rs 1,49,999: IBJA rates The India Bullion Jewellers Association (IBJA) pegged the price of 999-pure gold at Rs 1,26,178 per 10 grams in their afternoon session, representing 0.83 decline from previous session. Silver fell 0.81 percent to Rs 1,49,999 per kilogram. -330 December 14, 2026 · 16:18 Fed's hawkish stance weighs, but softer oil and Treasury yields offer relief While the Fed rate hike by 25 basis points and the signal of further hikes have pressured bullion, softer crude oil prices and declining US Treasury yields have eased inflation concerns and expectations of aggressive Fed tightening. According to Manav Modi, commodities analyst at Motilal Oswal Financial Services, \"The pullback in oil prices touched their lowest levels since August, which helped cool concerns over energy-driven inflation, while the US 10-year Treasury yield declined to a two-week low.\" He added, \"The recovery follows a sharp correction after the Fed’s widely anticipated 25-basis-point rate hike, with its projections of further increases in 2027 keeping the broader monetary outlook restrictive. However, November’s US consumer inflation data offered some relief, as lower gasoline prices pulled monthly headline inflation into negative territory, although underlying price pressures remained sufficiently elevated to keep another rate increase in early 2027 on the table.\" Investors are now awaiting the PPI and further inflation indicators for clarity on the Fed’s policy trajectory. The near-term outlook remains data-dependent, with inflation readings, crude oil movements, Treasury yields and the dollar likely to determine whether gold can rebound. -330 December 14, 2026 · 14:20 Gold falls 2.29% below Rs 1.26 lakh; silver declines 1.77% below Rs 1.50 lakh Gold and silver continued to trade lower on December 14 than prices recorded last week. Domestic spot gold was quoted at Rs 1,25,825 per 10 grams as of 1:24 p.m. IST, down 2.29 percent from the previous session's Rs 1,28,780 on the Multi Commodity Exchange. Silver prices fell 1.77 percent to Rs 1,49,816 per kilogram, compared with Rs 1,52,523 in the previous session. MCX February gold futures also traded lower, down 0.93 percent to Rs 1,26,500 per 10 grams, and silver fell 1.67 percent to Rs 1,51,054 per kilogram (14:10 PM IST) . On the international front, spot gold (XAUUSD) fell 1.06 percent to $3,690.17 per ounce (08:37 AM GMT), and silver (XAGUSD) edged 2.44 percent down to $42.74 per ounce from the previous session. Comex gold futures were priced at $3,710.50 per ounce, down 0.89 percent from previous close (03:39 AM ET). -330 December 14, 2026 · 13:00 Gold 0.62% down to Rs 1,26,958, silver nearly 1% down: Is this the right time to buy silver? Gold and silver traded lower in the early session on Monday (December 14), after both metals recorded losses last week. While gold declined marginally, silver recorded sharp loss as investors await US inflation data, and further clarity on US Fed rate trajectory. Spot gold (XAUUSD) fell 0.65 percent to $3,705.46 per ounce (05:52 AM GMT), and silver (XAGUSD) edged 1.29 percent down to $43.25 per troy ounce. On the domestic front, February gold futures traded 0.62 percent down to Rs 1,26,958 per 10 grams, and silver 0.94 percent below to Rs 1,52,174 per kilogram (12:53 AM IST) on the Multi Commodity Exchange. MCX spot gold ended the Friday (Dec. 11) session at Rs 1,28,780 per 10 grams, and silver at Rs 1,52,523 per kilogram. \"Silver’s sharper fall is the development investors should watch as bullion markets enter December 14. Over the preceding week, silver futures lost more than 5 percent on MCX and COMEX, compared with gold’s declines of approximately 2 percent. Silver’s larger swings mean investors need to assess how much volatility their allocation can withstand,\" Vikram Subburaj, CEO of Giottus, said. He suggests that silver’s roughly 5 percent weekly fall is particularly relevant for leveraged futures traders. \"A manageable price decline can produce a much larger percentage loss on margin.\" -330 December 14, 2026 · 11:32 Gold, silver decline amid strong dollar; US inflation data in focus Gold and silver traded lower in the early session on Monday (December 14) amid a firmer dollar. While gold declined marginally, silver fell sharply as investors await US inflation data and further clarity on the US Fed rate trajectory. Spot gold (XAUUSD) fell 0.65 percent to $3,705.46 per ounce (05:52 AM GMT), and silver (XAGUSD) edged 1.29 percent down to $43.25 per troy ounce. On the domestic front, February gold futures declined 0.57 percent to Rs 1,26,958 per 10 grams, and silver declined 0.8 percent to Rs 1,52,400 per kilogram (11:21 AM IST) on the Multi Commodity Exchange. MCX spot gold ended the Friday (December 11) session at Rs 1,28,780 per 10 grams, and silver at Rs 1,52,523 per kilogram. The Indian rupee opened 21 paise higher to 92.22 against the US dollar on Monday. The dollar index is hovering near 105.50, close to a 21-month high, after registering its seventh consecutive weekly gain. \"A stronger US dollar and tightening global financial liquidity are once again weighing on the entire metals complex. Selling pressure across copper, zinc and aluminium is spilling over into silver and, to some extent, gold as well,\" Anindya Banerjee, Head of Commodity and Currency Research at Kotak NEO, said. He noted that pressure on precious metals persists despite a decline in US bond yields. The US 10-year Treasury yield eased to around 4.88 percent on Friday, with the gap between the two-year and 10-year yields narrowing to just 14 basis points. \"In our assessment, the availability of dollar liquidity is becoming as important as the cost of borrowing dollars. When liquidity tightens, and investors begin reducing risk across asset classes, even gold can come under selling pressure. Silver faces an additional challenge from its industrial exposure. The gold–silver ratio is hovering around 85, and a sustained breakout above this level could signal a fresh phase of gold outperforming silver,\" Banerjee said. -330 December 14, 2026 · 10:22 Gold steadies, silver decline sharply ahead of US inflation data; Key trigger to watch Gold and silver prices traded lower in early Monday (December 14) trade, extending last week's losses. Gold slipped marginally, while silver saw a sharper decline as investors awaited US inflation data for cues on the Federal Reserve's monetary policy trajectory. Spot gold (XAUUSD) fell 0.42 percent to $3,714.21 per ounce, while spot silver (XAGUSD) declined 0.72 percent to $43.50 per troy ounce as of 02:52 GMT. On the domestic front, February gold futures on the Multi Commodity Exchange (MCX) declined 0.54 percent to Rs 1,27,000 per 10 grams, while silver futures fell 1.59 percent to Rs 1,53,701 per kilogram. In the previous session on Friday (December 11), MCX spot gold settled at Rs 1,28,780 per 10 grams, while silver closed at Rs 1,52,523 per kilogram. The near-term direction of precious metals will hinge on incoming inflation data and signals on the Fed's interest rate trajectory. Movements in crude oil prices, US Treasury yields, and the dollar will also influence whether the recent recovery regains momentum. -330 December 14, 2026 · 09:02 Rupee opens at 92.27/$ vs Friday’s close of 92.42/$ -330 December 14, 2026 · 08:45 Gold and silver outlook for investors Manav Modi, Commodities Analyst at Motilal Oswal Financial Services, noted that the pullback in oil prices touched its lowest level since August, amid Israel's change in leadership and a US majority forcing de-escalation, which helped cool concerns over energy-driven inflation, while the US 10-year Treasury yield declined to a two-week low... ( Read more ) -330 December 14, 2026 · 08:44 Spot gold (XAUUSD) fell 0.42 percent to $3,714.21 per ounce (02:52 GMT), and silver (XAGUSD) edged 0.72 percent down to $43.50 per troy ounce. Spot gold (XAUUSD) fell 0.42 percent to $3,714.21 per ounce (02:52 GMT), and silver (XAGUSD) edged 0.72 percent down to $43.50 per troy ounce. -330 December 14, 2026 · 08:27 Silver prices stand at Rs 1.70 lakh per kg in Delhi and Mumbai Silver prices stand at Rs 1,69,900 lakh per kg in across major cities in India -330 December 14, 2026 · 08:25 Gold rates in Ahmedabad and Vadodara In Ahmedabad and Vadodara, 24-carat gold is priced at Rs 1,29,420 per 10 grams, while 22-carat gold is at Rs 1,18,640 and 18-carat gold at Rs 97,080. -330 December 14, 2026 · 08:25 Gold rates in Delhi Delhi records the highest rate among the major metros, with 24-carat gold at Rs 1,29,520 per 10 grams. 22-carat gold is at Rs 1,18,740 and 18-carat gold at Rs 97,180. -330 December 14, 2026 · 08:25 Gold rates in Chennai In Chennai, 24-carat gold is at Rs 1,29,370 per 10 grams, while 22-carat and 18-carat gold are priced at Rs 1,18,590 and Rs 97,040. -330 December 14, 2026 · 08:25 Gold rates in Mumbai, Kolkata, Pune, Bangalore and Hyderabad In Mumbai, Kolkata, Bengaluru, Hyderabad and Pune, 24-carat gold is priced at Rs 1,29,370 per 10 grams. 22-carat and 18-carat gold stand at Rs 1,18,590 and Rs 97,030, respectively. Home Markets Loans Credit Cards News Portfolio Start --> Start --> Start --> Start --> Start --> You got 30 Day’s Trial of Grab it Now Ad-Free Experience Top Articles from Financial Times Actionable Insights MC Research Economic Calendar & Many More Start --> You are already a Moneycontrol Pro user."
+    },
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Today’s Gold Rate in India December 14: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+     "link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-14-2026/article71813257.ece",
+     "text": "Gold Rate Today December 14: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - The HinduBusinessLine\n-308.52 -59.25 + 30.00 -1,248.00 -2,562.00 -308.52 -59.25 -59.25 + 30.00 + 30.00 -1,248.00 Important Stories Kalyani family inheritance dispute: Supreme Court proposes former CJI as sole arbitrator India’s wholesale inflation eases to 11.9% in November, but experts flag retail price risks Civil Aviation Ministry monitoring IndiGo disruption, says 12% flights cancelled Microsoft on Azure outage: Services restored, teams working on resolving residual impact WhatsApp, Instagram and Facebook down in India as Meta services face global outage Follow Us FOLLOW US ON WHATSAPP Home GO BACK TO HOME THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS. THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS. Today’s Gold Rate in India December 14: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru 22, 24 carat Gold prices down across metro cities on December 14 By R Dinakaran Updated - December 14, 2026 at 02:04 PM. × Share WhatsApp X Facebook LinkedIn Messenger Reddit Mail https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-14-2026/article71813257.ece Copy Gold prices in India today were ₹11,855 for 1 gram of 22-carat gold (down by ₹90) and ₹94,840 for 8 grams of 22-carat gold (down by ₹720). | Photo Credit: REUTERS/FRANCIS MASCARENHAS Gold prices declined across most metro cities today compared to yesterday. Below is a detailed breakdown of gold prices in these cities. Gold rates in India: Gold prices in India today were ₹11,855 for 1 gram of 22-carat gold (down by ₹90) and ₹94,840 for 8 grams of 22-carat gold (down by ₹720). 22 Carat: The gold prices in Delhi today were ₹11,875 for 1 gram of 22-carat gold (down by ₹90) and ₹95,000 for 8 grams of 22-carat gold (down by ₹720). 24 Carat: The gold prices in Delhi today were ₹12,469 for 1 gram of 24-carat gold (down by ₹94) and ₹99,752 for 8 grams of 24-carat gold (down by ₹752). 22 Carat: The gold prices in Mumbai today were ₹11,825 for 1 gram of 22-carat gold (down by ₹90) and ₹94,600 for 8 grams of 22-carat gold (down by ₹720). 24 Carat: The gold prices in Mumbai today were ₹12,416 for 1 gram of 24-carat gold (down by ₹95) and ₹99,328 for 8 grams of 24-carat gold (down by ₹760). 22 Carat: The gold prices in Kolkata today were ₹11,925 for 1 gram of 22-carat gold (down by ₹90) and ₹95,400 for 8 grams of 22-carat gold (down by ₹720). 24 Carat: The gold prices in Kolkata today were ₹12,521 for 1 gram of 24-carat gold (down by ₹95) and ₹1,00,168 for 8 grams of 24-carat gold (down by ₹760). 22 Carat: The gold prices in Chennai today were ₹11,775 for 1 gram of 22-carat gold (down by ₹90) and ₹94,200 for 8 grams of 22-carat gold (down by ₹720). 24 Carat: The gold prices in Chennai today were ₹12,364 for 1 gram of 24-carat gold (down by ₹94) and ₹98,912 for 8 grams of 24-carat gold (down by ₹752). 22 Carat: The gold prices in Bengaluru today were ₹11,885 for 1 gram of 22-carat gold (down by ₹90) and ₹95,080 for 8 grams of 22-carat gold (down by ₹720). 24 Carat: The gold prices in Bengaluru today were ₹12,479 for 1 gram of 24-carat gold (down by ₹95) and ₹99,832 for 8 grams of 24-carat gold (down by ₹760). 22 Carat: The gold prices in Hyderabad today were ₹11,775 for 1 gram of 22-carat gold (down by ₹90) and ₹94,200 for 8 grams of 22-carat gold (down by ₹720). 24 Carat: The gold prices in Hyderabad today were ₹12,364 for 1 gram of 24-carat gold (down by ₹94) and ₹98,912 for 8 grams of 24-carat gold (down by ₹752). 22 Carat: The gold prices in Pune today were ₹11,825 for 1 gram of 22-carat gold (down by ₹90) and ₹94,600 for 8 grams of 22-carat gold (down by ₹720). 24 Carat: The gold prices in Pune today were ₹12,416 for 1 gram of 24-carat gold (down by ₹95) and ₹99,328 for 8 grams of 24-carat gold (down by ₹760). 22 Carat: The gold prices in Ahmedabad today were ₹11,879 for 1 gram of 22-carat gold (down by ₹90) and ₹95,032 for 8 grams of 22-carat gold (down by ₹720). 24 Carat: The gold prices in Ahmedabad today were ₹12,473 for 1 gram of 24-carat gold (down by ₹94) and ₹99,784 for 8 grams of 24-carat gold (down by ₹752). Gold Rates Courtesy: bankbazaar.com Published on December 14, 2026 Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already a registered user of TheHindu Businessline and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle. Terms & conditions | Institutional Subscriber"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "Gold, silver prices under pressure: Key factors investors should watch this week",
+     "link": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-under-pressure-factors-investors-should-watch-20053754.htm",
+     "text": "Gold, silver prices under pressure: Key factors investors should watch this week - CNBC TV18\nPublished On Dec 14, 2026 | 07:20 IST Last Updated On Dec 14, 2026 | 07:20 IST Twitter Whatsapp Facebook LinkedIn Copy Link Summary Gold and silver prices remained under pressure following weekly losses, as investors awaited US inflation data and signals on the Federal Reserve interest-rate trajectory. + Follow on Google Add as preferred source Gold and silver prices remained under pressure on Monday, December 14, after both metals recorded losses last week. While gold held largely steady in international trade, silver edged lower as investors awaited US inflation data and further signals on the Federal Reserve's interest-rate trajectory. Spot gold was little changed at $3,725.79 per ounce as of 0119 GMT, after touching its lowest level since December 4 on Friday (December 11). US gold futures rose 0.1% to $3,748.10 per ounce. Spot silver declined 0.1% to $43.73 per ounce. Gold and silver rates on MCX : How did prices perform last week? On the Multi Commodity Exchange (MCX), February gold futures declined ₹2,554, or 2%, over the previous week to close at ₹1.27 lakh per 10 grams. March silver futures fell ₹8,755, or 5.4%, to ₹1.53 lakh per kg. In international markets, February gold futures on Comex settled at $3,743.7 per ounce, down $39.6, or 1.05%, for the week. March silver futures dropped $2.44, or 5.3%, to $43.68 per ounce. Jateen Trivedi, VP Research Analyst – Commodity and Currency at LKP Securities, attributed the weakness in bullion to the US Federal Reserve's latest policy decision and strength in the dollar. The US Fed raised interest rates by 25 basis points to a target range of 4-4.25% and indicated that further increases may be required in 2027 to contain inflation. The hawkish guidance raised concerns about prolonged monetary tightening, while the US dollar index trading above 104.5 added to the pressure on bullion, Trivedi said. US inflation data : What could it mean for gold and silver? Investors will closely track US inflation readings this week for clues on the Fed's next policy moves. The US Producer Price Index (PPI) report is scheduled for release on Tuesday (December 15). Inflation data from India, the US, the UK, the European Union and Japan will also be in focus. The latest US consumer price data showed that prices declined in November as gasoline prices fell, although higher grocery costs partly offset the decline. A moderation in inflation could strengthen expectations of a less restrictive Fed stance and support precious metal prices. However, persistently high inflation could increase expectations of further rate hikes and keep the dollar firm. Higher interest rates generally weigh on gold because the metal does not generate interest income. When rates rise, interest-bearing assets such as bonds can become more attractive to investors. Tim Waterer, chief market analyst at KCM Trade, said the decline in oil prices could ease inflationary pressures and potentially influence the Fed's policy stance in 2027. He also noted that calmer Asian equity markets were reducing the need for investors to use gold as a source of liquidity. Other factors that could influence bullion prices this week Apart from inflation data, investors will monitor manufacturing and services Purchasing Managers' Index (PMI) readings, US retail sales, housing market indicators and consumer sentiment figures. Speeches by Federal Reserve officials and geopolitical developments in West Asia, particularly around the Strait of Hormuz, could also influence market sentiment. The Bank of England, European Central Bank and Bank of Japan are scheduled to announce their monetary policy decisions this week. Pranav Mer, Senior Vice President, EBG – Commodity and Currency Research at JM Financial Services, said bullion could enter a consolidation phase as investors await fresh cues before taking major directional positions. Should investors exit gold after the recent correction? The recent decline in gold prices may prompt investors to reassess their allocations, but short-term corrections need to be viewed in the context of overall portfolio objectives. Rishabh Nahar, Partner and Fund Manager at Qode Advisors, said gold can act as a portfolio stabiliser during periods of high inflation or rupee depreciation, which can also be challenging for equities. However, gold is not a perfect hedge, and there have been periods when both equities and the precious metal corrected together. Nahar said investors should decide on a fixed allocation to gold and use price corrections to rebalance their portfolios rather than exit investments in response to short-term movements. For the coming week, US inflation data, movements in the dollar and central bank policy signals are likely to be key drivers of gold and silver prices. -With agencies inputs Disclaimer: This article is for informational purposes only and should not be construed as investment advice. Readers should consult certified experts before making any investment decisions. Add as preferred source Follow CNBC-TV18 on Google and never miss an update! Check out our in-depth Market Coverage , Business News & get real-time Stock Market Updates on CNBC-TV18. Also, Watch our channels CNBC-TV18 , CNBC Awaaz and CNBC Bajar Live on-the-go! Home / Market News / Commodities News / Gold, silver prices under pressure: Key factors investors should watch this week More from Commodities Brent trades near $85 as oil supply from Persian Gulf reaches pre-war levels despite hostilities India extends duty free import of raw sugar by 4 months Oil supply may exceed demand by 2.6 million bpd in 2027 despite Hormuz risks: Kpler's Amena Bakr"
+    },
+    {
+     "publisher": "India TV News",
+     "title": "Gold rate falls 1% on MCX, silver price down by Rs 2300 per kg | Check city-wise price",
+     "link": "https://www.indiatvnews.com/business/markets/gold-rate-falls-1-pc-on-mcx-silver-price-down-by-rs-2300-per-kg-check-city-wise-price-2026-12-14-1061817",
+     "text": "Gold rate falls 1% on MCX, silver price down by Rs 2300 per kg | Check city-wise price - India TV News\nRates of precious metals in futures fell amid a stronger US dollar and concerns over further interest rate hikes by the Federal Reserve. The gold February 5 contract on the Multi Commodity Exchange (MCX) opened down Rs 688, or 0.50 per cent, to Rs 1,27,000 per 10 grams, down from the previous close of 1,27,688. It fell further to touch the intraday low of Rs 1,26,411, dropping Rs 1,277 or 1 per cent. Last seen, it was trading at Rs 1,26,494 with a drop of Rs 1,1194 or 0.94 per cent. On the MCX, yellow metal futures for April 2027 were down Rs 1,134 or 0.88 per cent to trade at Rs 1,28,205 per 10 grams, with a business turnover of 2,178 lots. Silver Price On MCX Similarly, the silver futures, maturing on March 5, 2026, opened in the red. It began the trading session at Rs 1,52,595 against the previous close of Rs 1,53,624, a drop of Rs 1,029 or 0.66 per cent. It later touched the intraday low of Rs 1,50,856, a drop of Rs 2,768 or 1.80 per cent. Last seen, it was trading at Rs 1,51,092 with a fall of Rs 2,532 or 1.65 per cent. Gold Price in the International Market In the international market , the COMEX gold price dropped 0.65 per cent to approximately USD 3,719.3 per troy ounce. The spot gold price at 2 pm was USD 3,690.46 per ounce, down by USD 41.34 or 1.11 per cent. Will gold rate fall further? According to experts, the near-term bias remains cautiously bearish and a decisive break below the Rs 1,23,000–1,24,000 support zone could accelerate the decline towards Rs 1,17,500–1,18,500. \"MCX gold opened at Rs 1,27,000 and was trading around Rs 1,26,940, down 0.59 per cent, remaining below the Rs 1,27,300–1,28,000 zone, which continues to act as immediate resistance. The next resistance is placed at Rs 1,31,300–1,32,000. On the downside, initial support lies at Rs 1,23,000–1,24,000, followed by a stronger support zone at Rs 1,17,500–1,18,500. Momentum indicators remain subdued, with the RSI hovering near 40, while the MACD histogram remains positive but shows signs of fading momentum,\" said Ponmudi R, CEO of Enrich Money. Check Gold, Silver Prices In Major Cities Gold price in Delhi In Delhi, the 24-carat gold price was quoted at Rs 1,28,610 per 10 grams. For 22-carat gold, the consumer would have to spend Rs 1,17,900 per 10 grams. Gold price in Mumbai In Mumbai, 24-carat gold was available at Rs 1,28,460 per 10 grams, while 22-carat gold stood at Rs 1,17,750 per 10 grams. Gold price in Kolkata The 24-carat gold price in Kolkata today was Rs 1,28,460 per 10 grams, while the rate for 22-carat gold was Rs 1,17,750 per 10 grams. Gold price in Chennai In Chennai, the 24-carat gold was available for Rs 1,28,460 per 10 grams. For 22-carat gold, the rate was Rs 1,17,750 per 10 grams. Silver prices in Delhi The price of silver per kg in the national capital was Rs 1,70,000. Silver price in Mumbai In Mumbai, the consumer would have to pay Rs 1,70,000 per kg today to buy the precious metal. Silver price in Kolkata In Kolkata, the price of 1 kg of silver stood at Rs 1,70,000. Silver price in Chennai In Chennai, the price of the precious metal stood at Rs 1,70,000 per kg. ALSO READ: (This article is for informational purposes only and should not be construed as investment, financial, or other advice.)"
+    },
+    {
+     "publisher": "Analytics Insight",
+     "title": "Gold Rate Today Declines 0.47% to INR 1,27,084 Amid Softer US Dollar and Upcoming Inflation Data, Brent at US$85.70",
+     "link": "https://www.analyticsinsight.net/business/gold/gold-rate-today-declines-047-to-inr-127084-amid-softer-us-dollar-and-upcoming-inflation-data-brent-at-us8570",
+     "text": "Gold Rate Today Declines 0.47% to INR 1,27,084 Amid Softer US Dollar and Upcoming Inflation Data, Brent at US$85.70\nReviewed By: Manisha Sharma Published on : 14 Dec 2026, 6:30 am Updated on : 14 Dec 2026, 6:30 am Copied Gold prices traded lower on MCX on December 14 amid a firmer US dollar and expectations that the Federal Reserve could maintain a hawkish policy stance. February gold futures fell 0.47% to INR 1,27,084 per 10 grams, and March silver futures declined 0.59% to INR 1,52,721. Brent crude futures rose 1.10% to US$85.70 per barrel. US West Texas Intermediate (WTI) dipped 0.95% to US$77.93 per barrel. 24K gold declined by INR 92 to INR 1,28,460 per 10 grams in the Indian retail market, while 22K gold also dipped by INR 85 to INR 1,17,750. City-wise, Mumbai and Kolkata mirrored prices at INR 1,28,460, while Delhi stood at INR 1,28,610 and Chennai at INR 1,28,460. US gold prices weighed down by expectations of further interest ‌rate hikes by the Federal Reserve, as investors awaited US inflation data for fresh clues on the central bank's policy outlook. Spot gold dipped 0.78% to US$3,702.22 per ounce. US gold futures for December delivery fell 0.56% to US$3,722.70. Spot silver declined 1.32% to US$43.26 per ounce, platinum fell 1.14% to US$1,295.26, and palladium fell 0.99% to US$904.55. Also Read: Why are Gold, Silver, and Bitcoin Prices Falling Together? \"For the rest of December, gold ⁠is likely to remain sensitive to oil prices, the dollar, and incoming US ​data,\" said Tim Waterer, chief market analyst at KCM Trade. \"Looking into 2027, a ​further decline in oil toward pre-war levels would be clearly favourable. The strong US dollar and a still-hawkish Federal Reserve remain headwinds,\" he further added. Gold traded at US$3,702, maintaining a bearish near-term outlook following Thursday’s breakdown from a rising wedge pattern. The metal remains below its key moving averages, while the RSI near 45 indicates subdued momentum. Immediate resistance is placed at US$3,812.62, followed by the 50-day SMA at US$3,907.63. A sustained breakout above these levels could pave the way towards US$4,117.80 and US$4,293.57. On the downside, the 21-day SMA at US$3,691.79 serves as immediate support. A decisive break below this level could intensify selling pressure and extend the ongoing correction."
+    }
+   ]
+  },
+  {
+   "n": "C3",
+   "segment": "commodity",
+   "score": 4.42,
+   "mark": "MOVER",
+   "headline": "Crude oil (WTI): global benchmark up 1.4% (14 Dec 16:39 IST), 6 Indian publishers covering it today",
+   "brief": "Trigger only: Crude oil (WTI) 78.3 $/bbl vs 77.2 previous close (+1.42%). Say the MCX price/move in ₹ and the REASON exactly as 2+ publishers report it. Icon: oil_drum.",
+   "publishers": [
+    "ET EnergyWorld",
+    "Hindu BusinessLine"
+   ],
+   "articles": [
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Crude oil prices rise as reports of attacks on Saudi energy targets emerge",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece",
+     "text": "Crude oil prices rise as reports of attacks on Saudi energy targets emerge - The HinduBusinessLine\n-98.76 -3.65 + 62.00 -669.00 -1,229.00 -98.76 -3.65 -3.65 + 62.00 + 62.00 -669.00 Important Stories SpiceJet appoints new auditor as ₹5,500 crore fundraising hangs in balance Microsoft outage: 38 Chennai flights cancelled Coal India mine explosion: Centre, state working together for swift rescue, recovery IndiGo services stabilise after Microsoft outage; airline urges passengers to check flight status Microsoft Azure outage continues across regions; 80% of affected virtual machines restored Follow Us FOLLOW US ON WHATSAPP Home GO BACK TO HOME THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS. THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS. Crude oil prices rise as reports of attacks on Saudi energy targets emerge Markets tracked fresh developments around key Middle East energy infrastructure and shipping routes as crude futures advanced during early trade. By BL Mangaluru Bureau Updated - December 14, 2026 at 10:10 AM. | Mangaluru, December 14 × Share WhatsApp X Facebook LinkedIn Messenger Reddit Mail https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece Copy Crude oil futures rose on Monday amid reports of attacks on Saudi energy targets and an incident involving a tanker near Oman. | Photo Credit: iStockphoto Crude oil futures traded higher on Monday morning amid reports of attacks on energy targets in Saudi Arabia. At 10 am on Monday, February Brent oil futures were at $85.68, up by 1.07 per cent, and February crude oil futures on WTI (West Texas Intermediate) were at $77.19, up by 0.84 per cent. December crude oil futures were trading at ₹7206 on Multi Commodity Exchange (MCX) during the initial hour of trading on Monday against the previous close of ₹7146, up by 0.81 per cent, and January futures were trading at ₹7178 against the previous close of ₹7121, up by 0.80 per cent. Reports said the Houthis carried out five operations on targets in Saudi Arabia on Saturday. These targets included Jeddah’s port and a pumping station on Saudi’s East-West oil. However, Saudi Arabia did not comment. Islamic Revolutionary Guard Corps (IRGC) of Iran claimed that five commercial vessels struck naval mines while transiting international shipping lanes in the Strait of Hormuz. However, US Central Command denied this. In a post on X, it said: “No ships have ever hit sea mines while transiting internationally recognised traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by US forces earlier this year and remain clear today.” The United Kingdom Maritime Trade Operations (UKMTO) Centre said it received a report of an incident 11 nautical miles northeast of Limah, Oman. A tanker on an outbound transit of the Strait of Hormuz was struck on its starboard side by an unknown projectile, causing a fire on board. No casualties are reported at this time, it said. December natural gas futures were trading at ₹361.80 on MCX during the initial hour of trading on Monday against the previous close of ₹372.80, down by 2.95 per cent. On the National Commodities and Derivatives Exchange (NCDEX), December dhaniya contracts were trading at ₹16026 in the initial hour of trading on Monday against the previous close of ₹15410, up by 4 per cent. December cottonseed oilcake futures were trading at ₹4364 on NCDEX in the initial hour of trading on Monday against the previous close of ₹4323, up by 0.95 per cent. Published on December 14, 2026 Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already a registered user of TheHindu Businessline and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle. Terms & conditions | Institutional Subscriber"
+    },
+    {
+     "publisher": "ET EnergyWorld",
+     "title": "Crude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation",
+     "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/crude-oil-rebounds-as-saudi-supply-risks-offset-hopes-of-west-asia-de-escalation/136723235",
+     "text": "Crude Oil Rebounds as Saudi Supply Risks Offset West Asia De-escalation Hopes, ETEnergyworld\nCrude Oil Rebounds as Saudi Supply Risks Offset West Asia De-escalation Hopes, ETEnergyworld Oil & Gas 2 min Read Crude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation On the Multi Commodity Exchange (MCX), crude oil futures for December delivery rose ₹31, or 0.43 per cent, to ₹7,177 per barrel. The January contract gained ₹33, or 0.46 per cent, to ₹7,154 per barrel. PTI Published On Dec 14, 2026 at 03:16 PM IST Set ETEnergyworld as your preferred source on Google Share Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on Facebook Bookmark Comment Representative image New Delhi, Crude oil futures rebounded on Monday, rising ₹31 to ₹7,177 per barrel as renewed concerns over possible attacks on Saudi Arabia's energy infrastructure revived supply disruption worries, offsetting hopes of easing tensions in West Asia . On the Multi Commodity Exchange (MCX), crude oil futures for December delivery rose ₹31, or 0.43 per cent, to ₹7,177 per barrel. The January contract gained ₹33, or 0.46 per cent, to ₹7,154 per barrel. The recovery follows a sharp correction last week, when December crude futures shed ₹572, or 7.4 per cent, to settle at ₹7,146 per barrel. The January contract lost ₹535, or 7 per cent, to close at ₹7,121 per barrel on the MCX. Analysts said renewed concerns over possible attacks by Yemen's Houthi rebels on Saudi Arabia have lent support to crude prices, countering the impact of political developments in the US and Israel that had raised hopes of de-escalation in the region. In global markets, West Texas Intermediate (WTI) futures for February delivery rose nearly 1 per cent to ₹77.21 per barrel on the New York Mercantile Exchange (NYMEX). It had declined ₹5.95, or 7.15 per cent, last week to settle at ₹77.20 per barrel. In addition, Brent crude futures for February delivery also advanced 1 per cent to ₹85.57 per barrel. The contract had plunged ₹6.86, or 7.5 per cent, last week to settle at ₹84.77 per barrel on the Intercontinental Exchange (ICE). Analysts said crude futures in global trade rebounded as fresh supply-side concerns provided support after last week's sharp correction. According to reports, Iran claimed an attack on Kuwait's Ali Al Salem airbase, saying it had targeted a US drone centre supporting \"oil smuggling\" operations in the Strait of Hormuz. US President Donald Trump said he would veto any defence bill that restricts operations against Iran, adding that Washington \"may go offensive and just finish it all off\". Iran's Foreign Minister Abbas Araghchi said Tehran would never surrender to Washington's economic pressure campaign and called for dialogue based on justice and fairness. Brent crude has seen a significant unwinding of its geopolitical risk premium, falling 6 per cent on Friday to settle at ₹84.77 a barrel, its lowest level since August, said Anindya Banerjee , Head of Commodity and Currency Research at brokerage platform Kotak Neo . Political developments in Washington and Israel have raised hopes of a possible de-escalation in West Asia. However, risks to physical supplies remain elevated, he said. The International Energy Agency estimates that Gulf oil exports declined by nearly one million barrels per day in November and has lowered its projected global oil surplus for 2027, Banerjee said. PTI Comments What are your thoughts?"
+    }
+   ]
+  },
+  {
+   "n": "C4",
+   "segment": "commodity news",
+   "score": null,
+   "mark": "NEWS",
+   "headline": "Other commodity news today (pick one with 2+ publishers if it is bigger than a mover)",
+   "brief": "OPEC, government duties, MCX/NCDEX rules, agri prices, metals - only what 2+ publishers report.",
+   "publishers": [
+    "21st Century Chronicle",
+    "BizWatchNigeria.Ng",
+    "Economic Confidential"
+   ],
+   "articles": [
+    {
+     "publisher": "BizWatchNigeria.Ng",
+     "title": "NUPRC reports nigeria oil output rises to 1.716 million barrels",
+     "link": "https://bizwatchnigeria.ng/nuprc-reports-nigeria-oil-output-rises-to-1-716-million-barrels/",
+     "text": "NUPRC reports nigeria oil output rises to 1.716 million barrels\nBy Boluwatife Oshadiya| December 14, 2026 Nigeria’s crude oil and condensate production rose by 1.72% to 1.716 million barrels per day in November, as the country maintained compliance with its Organisation of the Petroleum Exporting Countries (OPEC) crude oil production quota for a seventh consecutive month. The Nigerian Upstream Petroleum Regulatory Commission (NUPRC) disclosed the figures in a statement issued by its Head of Media and Corporate Communications, Eniola Akinkuotu. Crude oil production averaged 1.522 million barrels per day, while condensate output was approximately 190,000 barrels per day. According to the commission, crude production alone represented 101% of Nigeria’s OPEC-approved daily quota of 1.5 million barrels. Nigeria has maintained quota compliance since May, when crude production reached 1.53 million barrels per day. Output subsequently stood at 1.55 million barrels in June, 1.51 million in July, 1.5 million in August and 1.53 million in September. Production eased to 1.513 million barrels in October before increasing to 1.522 million barrels in November. The NUPRC also reported that combined crude oil and condensate production reached a daily peak of 1.83 million barrels in November, while the lowest recorded output was 1.62 million barrels. Akinkuotu attributed the improvement to operational stability across most producing assets and the absence of major pipeline outages. He said production performance remained positive despite temporary disruptions at some strategic platforms undergoing turnaround maintenance. The commission said improved operational stability supported production uptime and crude evacuation efficiency, while highlighting efforts by industry stakeholders to strengthen asset integrity and reliability. A terminal breakdown showed Bonny recording the highest combined daily crude oil and condensate output at 332,340 barrels. Forcados followed with 319,430 barrels per day, while Qua Iboe accounted for 165,790 barrels per day. The improvement was driven by operational stability across most producing assets and the absence of major pipeline outages, the NUPRC said through its Head of Media and Corporate Communications, Eniola Akinkuotu. The supplied statement does not include an independent industry or analyst response to the production figures. The Bottom Line: Nigeria’s seventh consecutive month of OPEC quota compliance points to improved production performance, supported by greater operational stability. Sustaining the gains will depend on maintaining producing-asset reliability, limiting pipeline disruptions and managing maintenance-related interruptions. This website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognising you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful. Strictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings."
+    },
+    {
+     "publisher": "21st Century Chronicle",
+     "title": "Nigeria’s oil output hits 1.716 million barrels daily, sustains OPEC quota",
+     "link": "https://21stcenturychronicle.com/nigerias-oil-output-hits-1-716-million-barrels-daily-sustains-opec-quota/",
+     "text": "Nigeria’s oil output hits 1.716 million barrels daily, sustains OPEC quota - 21st CENTURY CHRONICLE\nNigeria’s crude oil and condensate production rose by 1.72 per cent to 1.716 million barrels per day (mbpd) in November, says the Nigerian Upstream Petroleum Regulatory Commission (NUPRC). The commission said Nigeria also met its Organisation of the Petroleum Exporting Countries (OPEC) crude oil production quota for the seventh consecutive month. Mr Eniola Akinkuotu, Head of Media and Corporate Communications, NUPRC, disclosed this in a statement made available to newsmen in Abuja. Akinkuotu said the country recorded an average daily crude oil production of 1.522 million barrels and condensate output of approximately 190,000 barrels during the period. He said crude oil production alone represented 101 per cent of Nigeria’s OPEC-approved daily production quota of 1.5 million barrels. Nigeria has consistently met its OPEC production quota since May, when crude oil output reached 1.53 mbpd. Production stood at 1.55 mbpd in June, 1.51 mbpd in July, 1.5 mbpd in August and 1.53 mbpd in September. Output subsequently stood at 1.513 mbpd in October before rising to 1.522 mbpd in November. Akinkuotu said combined daily crude oil and condensate production peaked at 1.83 million barrels in November, while the lowest output stood at 1.62 million barrels. He attributed the improved performance to operational stability across most producing assets and the absence of major pipeline outages. He said the improvement was achieved despite temporary disruptions at some strategic production platforms undergoing turnaround maintenance. According to him, operational stability enhanced production uptime and crude oil evacuation efficiency. Akinkuotu said the sustained performance reflected stakeholders’ commitment to improving operational efficiency, maintaining asset integrity and strengthening production reliability in the upstream petroleum sector. A breakdown of production by terminal showed that Bonny led with a combined daily crude oil and condensate output of 332,340 barrels. Forcados recorded 319,430 barrels per day, while Qua Iboe accounted for 165,790 barrels per day. © 2020 21st Century Chronicle © 2020 21st Century Chronicle"
+    },
+    {
+     "publisher": "Economic Confidential",
+     "title": "Nigeria Records 1.7mbpd Oil Output, Meets OPEC Quota for 7th Month",
+     "link": "https://economicconfidential.com/nigeria-records-1-7mbpd-oil-output/",
+     "text": "Nigeria Records 1.7mbpd Oil Output, Meets OPEC Quota for 7th Month - Economic Confidential\nNigeria Hits 1.7mbpd Oil Output, Meets OPEC Quota for 7th Month Nigeria’s crude oil and condensate production rose by 1.72 per cent to 1.716 million barrels per day in November, extending the country’s streak of meeting its Organisation of Petroleum Exporting Countries’ crude oil production quota to seven consecutive months. The latest production figure represented an increase from the 1.69mbpd recorded in October, according to data released by the Nigerian Upstream Petroleum Regulatory Commission (NUPRC). The development means Nigeria has continued to meet its 1.5mbpd OPEC crude oil production quota since May, despite operational challenges, including downtime at some strategic oil platforms. A breakdown of the November output showed that crude oil production stood at 1.52mbpd, while condensate contributed 0.19mbpd, with the crude oil figure representing 101 per cent of Nigeria’s OPEC quota. Nigeria produced 1.53mbpd in May, 1.55mbpd in June, 1.51mbpd in July, 1.5mbpd in August, 1.53mbpd in September, 1.513mbpd in October and 1.522mbpd in November. The latest performance also followed a decline in combined crude oil and condensate production from 1.74mbpd in June to 1.67mbpd in July, before output recovered in subsequent months. In November, daily production peaked at 1.83mbpd, while the lowest output was 1.62mbpd. The commission attributed the improvement to stable operations across most producing assets and the absence of major pipeline outages, despite turnaround maintenance at some strategic platforms. In a statement signed by its Head of Media and Corporate Communications, Eniola Akinkuotu, the regulator said the operational stability improved production uptime and crude oil evacuation efficiency, adding that the performance reflected efforts by operators and other industry stakeholders to improve operational efficiency, maintain asset integrity and strengthen production reliability. A breakdown of production by terminal showed that Bonny recorded 332.34 thousand barrels per day, while Forcados accounted for 319.43 thousand barrels per day, and Qua Iboe recorded 165.79 thousand barrels per day. Economic Confidential is a magazine published and produced by Image Merchant Promotion (IMPR) Limited, an Abuja-based Public Relations (PR) outfit with specialty in Media Relations, Crisis Communication, Social Media, Publishing, and Integrated Marketing Communication. © 2025 EconomicConfidential.com. All Rights Reserved. Home About Advert Contact"
+    }
+   ]
+  }
+ ]
+}

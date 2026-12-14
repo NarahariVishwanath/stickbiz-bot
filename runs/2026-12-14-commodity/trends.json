@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "new streaming shows dec 14 20",
+  "അടൂര് ഗോപാലകൃഷ്ണന്",
+  "उत्तर प्रदेश पुलिस",
+  "karun nair",
+  "വിമാനത്താവളം",
+  "गोविंदा",
+  "gta v",
+  "आनंद मोहन",
+  "द एवेंजर्स",
+  "अनिल मेनन"
+ ],
+ "top_news": [
+  "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+  "Meta fixes WhatsApp Cloud API, Ads Manager issues after widespread outage",
+  "Sensex today | Stock Market Live: Sensex, Nifty reverse opening gains as SBI, ICICI Bank weigh on markets",
+  "Accenture drops selected IIT students from Rs 22-23 lakh jobs without giving a reason; suspected assessme",
+  "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+  "Gold, Silver Rates Today December 14 Live Updates: MCX Silver Slips 2%, Gold 1%; Check City-Wise 24K, 22K, 18K Gold Prices, Silver Rates",
+  "‘We never dump loans’: How Ananya Birla built a Rs 25,933-crore microfinance powerhouse on strict...",
+  "Hyundai announces price hike of up to ₹30,000 from January, second in two months",
+  "Kotak Bank Outage: When Can Users Expect UPI, ATM Services To Resume?",
+  "Setback to Volkswagen as Bombay High Court dismisses challenge to $1.4 billion tax notice"
+ ],
+ "tags": [
+  "us fed rate hike",
+  "silver price today",
+  "gold price today",
+  "gold rate today",
+  "silver rate today",
+  "mcx silver",
+  "mcx gold",
+  "crude oil price today",
+  "mcx crude",
+  "commodity news",
+  "dollar index",
+  "brent crude",
+  "stickbiz brief"
+ ],
+ "why": {
+  "us fed rate hike": "lead story tag, hype 1.7",
+  "silver price today": "story tag, hype 4.0",
+  "gold price today": "story tag, hype 4.0",
+  "gold rate today": "story tag, hype 3.0",
+  "silver rate today": "story tag, hype 3.0",
+  "mcx silver": "story tag, hype 2.5",
+  "mcx gold": "story tag, hype 2.5",
+  "crude oil price today": "story tag, hype 2.0",
+  "mcx crude": "story tag, hype 0.5",
+  "commodity news": "story tag, hype 0.0",
+  "dollar index": "story tag, hype 0.0",
+  "brent crude": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#UsFedRateHike",
+  "#SilverPriceToday",
+  "#GoldPriceToday",
+  "#Commodities",
+  "#MCX",
+  "#GoldPrice",
+  "#CrudeOil",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

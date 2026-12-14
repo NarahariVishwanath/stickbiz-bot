@@ -1,0 +1,275 @@
+{
+ "title": "Silver Price Today: MCX Silver Falls Again 📉 | StickBiz Brief | 14 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "14 DEC 2026 · 5:30 PM",
+ "ticker": [
+  "Silver slips again on MCX after a weak week",
+  "Gold futures slip about 1% on Fed hike, strong dollar",
+  "Brent crude rises about 1% on Saudi attack reports"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Where the mind is without fear and the head is held high.",
+  "by": "Rabindranath Tagore",
+  "hi": "जहाँ मन बिना डर के हो, और सिर ऊँचा हो।",
+  "by_hi": "रवीन्द्रनाथ टैगोर"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Gold, silver slip again",
+   "broll": "hook",
+   "cap": "Silver ek hafte mein 5% se zyada gira. Aaj phir giravat, ab kya hua?",
+   "tts": "Silver एक हफ़्ते में पाँच percent से ज़्यादा गिरा. आज फिर गिरावट, अब क्या हुआ?",
+   "beats": [
+    {
+     "head": [
+      "SILVER FELL 5%",
+      "FALLING AGAIN?"
+     ],
+     "kicker": "Commodity big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "-5%",
+      "icon": "coin",
+      "tone": "down",
+      "label": "SILVER ON MCX",
+      "tape": "BIG STORY · SILVER"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "bullion",
+   "tag": "GOLD & SILVER",
+   "headline": "Gold, silver slip again",
+   "broll": "stocks",
+   "cap": "Pichhle hafte 5% se zyada giravat ke baad silver aaj phir neeche hai. Gold futures bhi lagbhag 1% gire hain. Wajah hai US Fed ka 25 bps rate hike aur mazboot dollar.",
+   "tts": "पिछले हफ़्ते पाँच percent से ज़्यादा गिरावट के बाद silver आज फिर नीचे है. Gold futures भी लगभग एक percent गिरे हैं. वजह है US Fed का पच्चीस bps rate hike और मज़बूत dollar.",
+   "beats": [
+    {
+     "head": [
+      "SILVER SLIPS",
+      "AGAIN TODAY"
+     ],
+     "kicker": "After a weak week",
+     "tone": "down",
+     "note": "Silver is down again today after losing *over 5%* last week on MCX.",
+     "scene": {
+      "type": "bignum",
+      "icon": "coin",
+      "value": "-5%",
+      "tone": "down",
+      "label": "SILVER LAST WEEK"
+     }
+    },
+    {
+     "head": [
+      "GOLD ALSO",
+      "DOWN ~1%"
+     ],
+     "kicker": "MCX gold futures",
+     "tone": "down",
+     "note": "Gold futures are down about *1%* on MCX today.",
+     "scene": {
+      "type": "clip",
+      "image": "gold",
+      "label": "MCX GOLD ~ -1%",
+      "credit": "Photo: Public domain"
+     },
+     "at": "Gold futures"
+    },
+    {
+     "head": [
+      "FED HIKE +",
+      "STRONG DOLLAR"
+     ],
+     "kicker": "Why it fell",
+     "tone": "down",
+     "note": "The US Fed raised rates by *25 bps* and the *stronger dollar* weighs on bullion.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "FED HIKE 25 BPS"
+       },
+       {
+        "icon": "dollar_banknote",
+        "label": "STRONG DOLLAR"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "GOLD, SILVER DOWN"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Wajah hai"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Gold, Silver Prices Today (December 14) - Live Updates",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14102902.html"
+    },
+    {
+     "publisher": "India TV News",
+     "title": "Gold rate falls 1% on MCX, silver price down by Rs 2300 per kg",
+     "link": "https://www.indiatvnews.com/business/markets/gold-rate-falls-1-pc-on-mcx-silver-price-down-by-rs-2300-per-kg-check-city-wise-price-2026-12-14-1061817"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "Gold, silver prices under pressure: Key factors investors should watch this week",
+     "link": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-under-pressure-factors-investors-should-watch-20053754.htm"
+    }
+   ]
+  },
+  {
+   "id": "crude",
+   "tag": "CRUDE OIL",
+   "headline": "Crude climbs on Saudi risk",
+   "broll": "stocks",
+   "cap": "Crude oil aaj upar gaya, Brent lagbhag 1% chadh kar $85 se upar. Wajah hai Saudi Arabia ke energy targets par attacks ki reports.",
+   "tts": "Crude oil आज ऊपर गया, Brent लगभग एक percent चढ़कर पचासी डॉलर से ऊपर. वजह है Saudi Arabia के energy targets पर attacks की reports.",
+   "beats": [
+    {
+     "head": [
+      "BRENT UP",
+      "ABOUT 1%"
+     ],
+     "kicker": "Crude oil today",
+     "tone": "up",
+     "note": "Brent crude rose about *1%* to above *$85* a barrel on Monday.",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "+1%",
+      "tone": "up",
+      "label": "BRENT ABOVE $85"
+     }
+    },
+    {
+     "head": [
+      "SAUDI ATTACK",
+      "REPORTS"
+     ],
+     "kicker": "Why it rose",
+     "tone": "down",
+     "note": "Reports of *attacks* on Saudi *energy targets* revived supply worries.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "SAUDI ATTACK REPORTS"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "OIL SUPPLY RISK"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Wajah hai"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Crude oil prices rise as reports of attacks on Saudi energy targets emerge",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece"
+    },
+    {
+     "publisher": "ET EnergyWorld",
+     "title": "Crude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation",
+     "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/crude-oil-rebounds-as-saudi-supply-risks-offset-hopes-of-west-asia-de-escalation/136723235"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. जहाँ मन बिना डर के हो, और सिर ऊँचा हो। रवीन्द्रनाथ टैगोर.",
+   "tts": "आज का Thought of the Day. जहाँ मन बिना डर के हो, और सिर ऊँचा हो। रवीन्द्रनाथ टैगोर.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Silver phir neeche, gold lagbhag 1%. Brent crude 1% upar. Yeh sirf information ke liye hai, investment advice nahi. Gold-silver ki giravat ka aap par kya asar pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Silver फिर नीचे, gold लगभग एक percent. Brent crude एक percent ऊपर. यह सिर्फ़ information के लिए है, investment advice नहीं। Gold-silver की गिरावट का आप पर क्या असर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "coin",
+        "text": "Silver falls again, gold ~-1% on MCX"
+       },
+       {
+        "icon": "oil_drum",
+        "text": "Brent crude up ~1% to above $85"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "commodity",
+ "ask_en": "How has the fall in gold and silver prices affected you? Tell us in the comments 👇🪙"
+}
