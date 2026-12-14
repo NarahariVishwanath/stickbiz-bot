@@ -1,0 +1,271 @@
+{
+ "title": "India Inflation Today: CPI Rises to 6.17% in November 📈 | StickBiz Brief | 14 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "14 DEC 2026 · 9 PM",
+ "ticker": [
+  "Retail inflation at 6.17% in November, above RBI's 6% limit",
+  "SEBI likely to scrap extra FPI disclosure rules on 22 December"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "All the powers in the universe are already ours.",
+  "by": "Swami Vivekananda",
+  "hi": "ब्रह्मांड की सारी शक्तियाँ पहले से ही हमारे अंदर हैं।",
+  "by_hi": "स्वामी विवेकानंद"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Inflation stays above 6%",
+   "broll": "hook",
+   "cap": "Inflation 6.17% par pahunch gaya! RBI ki limit ke upar, ab aage kya?",
+   "tts": "Inflation six point one seven percent पर पहुँच गया! RBI की limit के ऊपर, अब आगे क्या?",
+   "beats": [
+    {
+     "head": [
+      "INFLATION AT",
+      "6.17%!"
+     ],
+     "kicker": "Tonight's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "6.17%",
+      "icon": "chart_increasing",
+      "tone": "down",
+      "label": "RETAIL INFLATION · NOV",
+      "tape": "BIG STORY · CPI vs RBI"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "inflation",
+   "tag": "RETAIL INFLATION",
+   "headline": "Inflation stays above 6%",
+   "broll": "stocks",
+   "cap": "November mein retail inflation 6.17% rahi, October ke 6.09% se zyada. Yeh lagatar doosre mahine RBI ki 6% limit ke upar hai.",
+   "tts": "November में retail inflation six point one seven percent रही, October के six point zero nine percent से ज़्यादा. यह लगातार दूसरे महीने RBI की छह percent limit के ऊपर है.",
+   "beats": [
+    {
+     "head": [
+      "PRICES UP",
+      "AGAIN"
+     ],
+     "kicker": "November inflation",
+     "tone": "down",
+     "note": "Costlier food pushed prices up, and food inflation was *9.04%* in November.",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_increasing",
+      "left": {
+       "label": "OCTOBER",
+       "value": "6.09%",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "NOVEMBER",
+       "value": "6.17%",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "ABOVE RBI'S",
+      "LIMIT"
+     ],
+     "kicker": "Second month in a row",
+     "tone": "down",
+     "note": "RBI's upper *tolerance limit is 6%*, and inflation has now crossed it for *two months.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "warning",
+      "value": "6%",
+      "tone": "down",
+      "label": "RBI UPPER LIMIT CROSSED"
+     },
+     "at": "Yeh lagatar"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Retail inflation stays above RBI's 6% ceiling for 2nd month at 6.17% in Nov",
+     "link": "https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Retail inflation edges up to 6.2% in Nov on food prices",
+     "link": "https://www.thehindubusinessline.com/economy/retail-inflation-rises-a-tad-to-62-in-nov/article71813694.ece"
+    }
+   ],
+   "bg": {
+    "image": "rupee_notes",
+    "credit": "Photo: Monito - Money Transfer Comparison · CC BY 2.0"
+   }
+  },
+  {
+   "id": "sebi_fpi",
+   "tag": "SEBI × FOREIGN INVESTORS",
+   "headline": "SEBI eyes easier FPI rules",
+   "broll": "stocks",
+   "cap": "SEBI foreign investors ke extra disclosure rules hatane ki taiyaari mein hai, board meeting 22 December ko hai. Lekin kamaal ki baat, November-December mein ₹1.8 trillion se zyada paisa aaya.",
+   "tts": "SEBI foreign investors के extra disclosure rules हटाने की तैयारी में है, board meeting बाईस December को है. लेकिन कमाल की बात, November-December में one point eight trillion rupees से ज़्यादा पैसा आया.",
+   "beats": [
+    {
+     "head": [
+      "SEBI MAY",
+      "DROP RULES"
+     ],
+     "kicker": "Board meets 22 Dec",
+     "tone": "neutral",
+     "note": "The extra rules came in *2023* and asked some funds to *name their underlying investors.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "SEBI"
+       },
+       {
+        "icon": "scroll",
+        "label": "EXTRA RULES GO"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "FLOWS",
+      "TURNED"
+     ],
+     "kicker": "Nov–Dec",
+     "tone": "up",
+     "note": "SEBI wants *easier compliance* for foreign investors, with *tougher penalties* only for suspected misuse.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "dollar_banknote",
+       "label": "FOREIGN FUNDS"
+      },
+      "to": {
+       "icon": "bar_chart",
+       "label": "INDIAN MARKETS"
+      },
+      "chip": "₹1.8 TRILLION+"
+     },
+     "at": "Lekin kamaal ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SEBI set to scrap extra disclosure rules for foreign investors, sources say",
+     "link": "https://www.thehindubusinessline.com/markets/sebi-set-to-scrap-extra-disclosure-rules-for-foreign-investors-sources-say/article71813200.ece"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Sebi likely to drop additional disclosure rules for foreign investors",
+     "link": "https://www.business-standard.com/markets/news/sebi-likely-to-drop-additional-disclosure-rules-for-foreign-investors-126121400473_1.html"
+    }
+   ],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. ब्रह्मांड की सारी शक्तियाँ पहले से ही हमारे अंदर हैं। स्वामी विवेकानंद.",
+   "tts": "आज का Thought of the Day. ब्रह्मांड की सारी शक्तियाँ पहले से ही हमारे अंदर हैं। स्वामी विवेकानंद.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Inflation 6.17%, RBI ki limit ke upar. SEBI foreign investors ke rules hata sakta hai. Yeh sirf information ke liye hai, investment advice nahi. Mehngai ka asar aapke ghar ke budget par pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Inflation six point one seven percent, RBI की limit के ऊपर. SEBI foreign investors के rules हटा सकता है. यह सिर्फ़ information के लिए है, investment advice नहीं। महँगाई का असर आपके घर के budget पर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_increasing",
+        "text": "Retail inflation 6.17%, above RBI's 6% cap"
+       },
+       {
+        "icon": "classical_building",
+        "text": "SEBI may scrap FPI extra rules on 22 Dec"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "night",
+ "ask_en": "Has rising inflation hit your household budget? Tell us in the comments 🛒"
+}

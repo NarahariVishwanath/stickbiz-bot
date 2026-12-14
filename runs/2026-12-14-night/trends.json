@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "रेखा गुप्ता",
+  "dc vs adkr",
+  "gate 2027",
+  "abu dhabi knight riders vs dubai capitals match scorecard",
+  "fabrizio romano",
+  "सिकंदर रज़ा",
+  "india women vs england women odi",
+  "mohsin naqvi",
+  "चण्डीगढ़",
+  "അധ്യാപകന്"
+ ],
+ "top_news": [
+  "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+  "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931",
+  "Meta fixes WhatsApp Cloud API, Ads Manager issues after widespread outage",
+  "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+  "Gold Rate Today December 14: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+  "Setback to Volkswagen as Bombay High Court dismisses challenge to $1.4 billion tax notice",
+  "PM Modi four-nation tour highlights: PM Modi holds bilateral meeting with U.K. Prime Minister Andy Burnham",
+  "‘We never dump loans’: How Ananya Birla built a Rs 25,933-crore microfinance powerhouse on strict...",
+  "Hyundai Motor India hikes vehicle prices by up to 30,000 rupees",
+  "AI industry committing ‘treason against the human race’? Anthropic CEO Dario Amodei responds"
+ ],
+ "tags": [
+  "retail inflation november",
+  "inflation india",
+  "inflation news today",
+  "stock market news",
+  "finance shorts",
+  "hindi finance news",
+  "rbi repo rate",
+  "cpi inflation",
+  "sebi",
+  "fpi rules",
+  "foreign investors india",
+  "india economy",
+  "stickbiz brief"
+ ],
+ "why": {
+  "retail inflation november": "lead story tag, hype 1.7",
+  "inflation india": "lead story tag, hype 1.0",
+  "inflation news today": "lead story tag, hype 1.0",
+  "stock market news": "story tag, hype 5.0",
+  "finance shorts": "story tag, hype 4.0",
+  "hindi finance news": "story tag, hype 4.0",
+  "rbi repo rate": "story tag, hype 2.0",
+  "cpi inflation": "story tag, hype 0.5",
+  "sebi": "story tag, hype 0.0",
+  "fpi rules": "story tag, hype 0.0",
+  "foreign investors india": "story tag, hype 0.0",
+  "india economy": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#RetailInflationNovember",
+  "#InflationIndia",
+  "#InflationNewsToday",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
