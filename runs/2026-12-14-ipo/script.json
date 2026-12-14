@@ -1,0 +1,297 @@
+{
+ "title": "InCred Holdings IPO Allotment Status Out? ✅ How to Check | StickBiz Brief | 14 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "14 DEC 2026 · 12:30 PM",
+ "ticker": [
+  "InCred Holdings IPO allotment due today; listing on 16 December",
+  "Carlsberg India sets ₹404-425 price band for its ₹3,673 crore IPO"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Truth can be stated in a thousand different ways, yet each one can be true.",
+  "by": "Swami Vivekananda",
+  "hi": "सच को हज़ार तरीकों से कहा जा सकता है, और फिर भी हर तरीका सच हो सकता है।",
+  "by_hi": "स्वामी विवेकानंद"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "InCred IPO allotment day",
+   "broll": "hook",
+   "cap": "InCred IPO 4.41 times bhara, lekin retail hissa poora nahi bhara! Aaj allotment ka din hai.",
+   "tts": "InCred IPO four point four one times भरा, लेकिन retail हिस्सा पूरा नहीं भरा! आज allotment का दिन है.",
+   "beats": [
+    {
+     "head": [
+      "INCRED IPO",
+      "ALLOTMENT DAY"
+     ],
+     "kicker": "Today's big IPO story",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "4.41X",
+      "icon": "bar_chart",
+      "tone": "neutral",
+      "label": "INCRED HOLDINGS IPO",
+      "tape": "BIG STORY · INCRED IPO"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "incred",
+   "tag": "INCRED HOLDINGS IPO",
+   "headline": "InCred IPO allotment day",
+   "broll": "stocks",
+   "cap": "InCred Holdings ke ₹1,494 crore ke IPO ka allotment aaj final hoga. Issue 4.41 times bhara, QIB 13.05 times, lekin retail sirf 0.88 times. Status MUFG Intime, NSE ya BSE par dikhta hai, aur listing 16 December ko hai.",
+   "tts": "InCred Holdings के एक हज़ार चार सौ चौरानवे करोड़ रुपये के IPO का allotment आज final होगा. Issue four point four one times भरा, QIB thirteen point zero five times, लेकिन retail सिर्फ़ zero point eight eight times. Status MUFG Intime, NSE या BSE पर दिखता है, और listing सोलह December को है.",
+   "beats": [
+    {
+     "head": [
+      "ALLOTMENT",
+      "DAY IS HERE"
+     ],
+     "kicker": "InCred Holdings IPO",
+     "tone": "neutral",
+     "note": "The *₹1,494 crore* issue closed after three days, and the *basis of allotment* is due today.",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "₹1,494 CR",
+      "tone": "neutral",
+      "label": "INCRED HOLDINGS IPO SIZE"
+     }
+    },
+    {
+     "head": [
+      "BIG FUNDS IN",
+      "RETAIL SHORT"
+     ],
+     "kicker": "Subscription",
+     "tone": "neutral",
+     "note": "Institutions bid *13.05 times* their quota, but the *retail portion* was not fully subscribed.",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "QIB",
+       "value": "13.05X",
+       "tone": "up"
+      },
+      "right": {
+       "label": "RETAIL",
+       "value": "0.88X",
+       "tone": "down"
+      }
+     },
+     "at": "Issue 4.41 times"
+    },
+    {
+     "head": [
+      "CHECK YOUR",
+      "STATUS"
+     ],
+     "kicker": "How to check",
+     "tone": "neutral",
+     "note": "Refunds and shares in demat accounts are due on *15 December*, and *listing* is on 16 December.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "MUFG INTIME"
+       },
+       {
+        "icon": "bank",
+        "label": "NSE"
+       },
+       {
+        "icon": "classical_building",
+        "label": "BSE"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Status MUFG Intime,"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Economic Times",
+     "title": "InCred Holdings IPO allotment today: How to check if you got shares on NSE, BSE and registrar",
+     "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-ipo-allotment-today-how-to-check-if-you-got-shares-on-nse-bse-and-registrar/articleshow/136713850.cms"
+    },
+    {
+     "publisher": "Moneycontrol",
+     "title": "InCred Holdings IPO allotment today; check status on BSE, NSE and registrar",
+     "link": "https://www.moneycontrol.com/news/business/ipo/incred-holdings-ipo-allotment-today-check-status-on-bse-nse-and-registrar-14103012.html"
+    },
+    {
+     "publisher": "Upstox",
+     "title": "InCred Holdings IPO allotment: How to check status online on NSE, BSE, MUFG Intime India; listing date, time here",
+     "link": "https://upstox.com/news/market-news/ipo/incred-holdings-ipo-allotment-how-to-check-status-online-on-nse-bse-mufg-intime-india-listing-date-time-here/article-204961/"
+    }
+   ]
+  },
+  {
+   "id": "carlsberg",
+   "tag": "CARLSBERG INDIA IPO",
+   "headline": "Carlsberg India IPO opens",
+   "broll": "stocks",
+   "cap": "Carlsberg India ka ₹3,673 crore ka IPO 17 December ko khulega. Price band ₹404-425 hai, aur poora issue offer for sale hai. Iska matlab, company ko paisa nahi milega, poori raqam bechne wale shareholder ko jayegi.",
+   "tts": "Carlsberg India का तीन हज़ार छह सौ तिहत्तर करोड़ रुपये का IPO सत्रह December को खुलेगा. Price band चार सौ चार से चार सौ पच्चीस रुपये है, और पूरा issue offer for sale है. इसका मतलब, company को पैसा नहीं मिलेगा, पूरी रक़म बेचने वाले shareholder को जाएगी.",
+   "beats": [
+    {
+     "head": [
+      "CARLSBERG",
+      "IPO OPENS"
+     ],
+     "kicker": "Opens 17 December",
+     "tone": "neutral",
+     "note": "The Danish brewer's India arm is selling shares worth *₹3,673 crore*, and the issue *opens 17 December.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "factory",
+      "value": "₹3,673 CR",
+      "tone": "neutral",
+      "label": "CARLSBERG INDIA IPO"
+     }
+    },
+    {
+     "head": [
+      "PRICE BAND",
+      "₹404-425"
+     ],
+     "kicker": "Issue details",
+     "tone": "neutral",
+     "note": "The whole issue is an *offer for sale*, with *no fresh issue* of shares.",
+     "scene": {
+      "type": "bignum",
+      "icon": "receipt",
+      "value": "₹404-425",
+      "tone": "neutral",
+      "label": "PRICE BAND PER SHARE"
+     },
+     "at": "Price band ₹404-425"
+    },
+    {
+     "head": [
+      "NO MONEY",
+      "FOR COMPANY"
+     ],
+     "kicker": "Why it matters",
+     "tone": "neutral",
+     "note": "Since there is *no fresh issue*, the money goes to the *selling shareholder*, not to the company.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "money_bag",
+       "label": "IPO MONEY"
+      },
+      "to": {
+       "icon": "briefcase",
+       "label": "SELLING HOLDER"
+      },
+      "chip": "100% OFS"
+     },
+     "at": "Iska matlab, company"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Carlsberg India to launch ₹3,673-cr IPO on Dec 17; price band fixed at ₹404-425",
+     "link": "https://www.thehindubusinessline.com/markets/carlsberg-india-to-launch-3673-cr-ipo-on-dec-17-price-band-fixed-at-404-425/article71812794.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Carlsberg India sets IPO price band, seeks valuation of up to $2.65 bn",
+     "link": "https://www.business-standard.com/companies/news/carlsberg-india-sets-ipo-price-band-seeks-valuation-of-up-to-2-65-bn-126121400092_1.html"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. सच को हज़ार तरीकों से कहा जा सकता है, और फिर भी हर तरीका सच हो सकता है। स्वामी विवेकानंद.",
+   "tts": "आज का Thought of the Day. सच को हज़ार तरीकों से कहा जा सकता है, और फिर भी हर तरीका सच हो सकता है। स्वामी विवेकानंद.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. InCred IPO 4.41 times bhara, allotment aaj. Carlsberg ka ₹3,673 crore IPO 17 December ko khulega. Yeh sirf information ke liye hai, investment advice nahi. Kya aapko InCred Holdings IPO ka allotment mila? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. InCred IPO four point four one times भरा, allotment आज. Carlsberg का तीन हज़ार छह सौ तिहत्तर करोड़ रुपये IPO सत्रह December को खुलेगा. यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आपको InCred Holdings IPO का allotment मिला? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "check_mark_button",
+        "text": "InCred IPO: 4.41x, allotment today"
+       },
+       {
+        "icon": "calendar",
+        "text": "Carlsberg ₹3,673 cr IPO opens 17 Dec"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "ipo",
+ "ask_en": "Did you get an allotment in the InCred Holdings IPO? Tell us in the comments! ✅"
+}
