@@ -1,0 +1,80 @@
+{
+  "hook": {
+    "cap": "Wall Street ka bura hafta, Dow 3.5% neeche! Ab India ka kya hoga?",
+    "voice": "Wall Street का बुरा हफ़्ता, Dow 3.5% नीचे! अब India का क्या होगा?",
+    "head": ["WALL ST'S", "BAD WEEK"],
+    "kicker": "Today's big story",
+    "scene": {"type": "hook", "value": "-3.5%", "icon": "chart_decreasing", "tone": "down", "label": "DOW JONES · LAST WEEK", "tape": "BIG STORY · WALL ST"}
+  },
+  "stories": [
+    {
+      "id": "wallst",
+      "tag": "WALL ST × INDIA",
+      "headline": "Wall St slides, India holds",
+      "cap": "Dow pichhle hafte 3.5% aur S&P 500 3.2% gir gaye. Wajah thi AI spending ki chinta aur Fed ke hawkish signals. Lekin Sunday ko US futures upar the, aur Nifty 26,000 ke upar tik nahi paa raha.",
+      "voice": "Dow पिछले हफ़्ते 3.5% और S&P 500 3.2% गिर गए. वजह थी AI spending की चिंता और Fed के hawkish signals. लेकिन Sunday को US futures ऊपर थे, और Nifty 26,000 के ऊपर टिक नहीं पा रहा.",
+      "beats": [
+        {"at": null, "head": ["US STOCKS", "FALL HARD"], "kicker": "Last week on Wall Street", "tone": "down",
+         "note": "Both the *Dow* and the *S&P 500* ended the week with big losses.",
+         "scene": {"type": "compare", "icon": "chart_decreasing", "left": {"label": "DOW", "value": "-3.5%", "tone": "down"}, "right": {"label": "S&P 500", "value": "-3.2%", "tone": "down"}}},
+        {"at": "Wajah thi AI", "head": ["WHY THE", "SELL-OFF?"], "kicker": "Two worries", "tone": "down",
+         "note": "Investors worried about *AI spending* and a *hawkish Fed*, which hurt tech shares.",
+         "scene": {"type": "icons", "items": [{"icon": "laptop", "label": "AI SPENDING WORRY"}, {"icon": "bank", "label": "HAWKISH FED"}, {"icon": "chart_decreasing", "label": "STOCKS FALL"}], "arrows": true}},
+        {"at": "Lekin Sunday ko", "head": ["FUTURES UP,", "NIFTY STUCK"], "kicker": "What next", "tone": "neutral",
+         "note": "US futures rose on Sunday, but the Nifty still *struggles to stay above 26,000.*",
+         "scene": {"type": "clip", "image": "nse", "label": "NIFTY NEAR 26,000"}}
+      ],
+      "sources": [
+        {"publisher": "CNBC Top News", "title": "Stock futures rise following a losing week for traders: Live updates", "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"},
+        {"publisher": "Mint Markets", "title": "US stock market this week: Oracle, Micron earnings, retail sales, producer inflation, manufacturing data in focus", "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-this-week-oracle-micron-earnings-retail-sales-producer-inflation-manufacturing-data-in-focus-11797178728150.html"},
+        {"publisher": "Economic Times Markets", "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?", "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms"}
+      ],
+      "summary": {"emoji": "📉", "line": "Dow fell 3.5% and the S&P 500 3.2% last week on AI-spending worries and a hawkish Fed; US futures rose on Sunday while the Nifty still struggles near 26,000."}
+    },
+    {
+      "id": "usindia",
+      "tag": "US-INDIA TRADE",
+      "headline": "Trump: India deal very close",
+      "cap": "Trump ne kaha, US aur India trade deal ke very close hain. Lekin final deal abhi nahi hui, baat 1 saal se zyada se chal rahi hai.",
+      "voice": "Trump ने कहा, US और India trade deal के very close हैं. लेकिन final deal अभी नहीं हुई, बात 1 साल से ज़्यादा से चल रही है.",
+      "beats": [
+        {"at": null, "head": ["US-INDIA DEAL", "VERY CLOSE?"], "kicker": "G20 summit, Miami", "tone": "up",
+         "note": "Trump said this on arriving in Miami for the *G20 summit*, where *Modi* is also present.",
+         "scene": {"type": "flow", "from": {"icon": "dollar_banknote", "label": "UNITED STATES"}, "to": {"icon": "handshake", "label": "INDIA"}, "chip": "TRADE DEAL"}},
+        {"at": "Lekin final deal", "head": ["NOT DONE", "YET"], "kicker": "Still pending", "tone": "neutral",
+         "note": "Talks have run for *more than a year*, but a *final pact* has not been signed.",
+         "scene": {"type": "icons", "items": [{"icon": "hourglass_done", "label": "1+ YEAR OF TALKS"}, {"icon": "scroll", "label": "NO FINAL PACT"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Trump says US and India are 'very close' to a trade deal", "link": "https://www.thehindubusinessline.com/news/trump-says-us-and-india-are-very-close-to-a-trade-deal/article71812606.ece"},
+        {"publisher": "Guardian Business", "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit", "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"}
+      ],
+      "summary": {"emoji": "🤝", "line": "Trump says the US and India are very close to a trade deal, but a final pact is still pending after more than a year of talks."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Dow 3.5% neeche. US-India deal very close.",
+    "voice": "Quick recap. Dow 3.5% नीचे. US-India deal very close.",
+    "items": [
+      {"icon": "chart_decreasing", "text": "Dow -3.5%, S&P 500 -3.2% last week"},
+      {"icon": "handshake", "text": "Trump: US-India deal 'very close'"}
+    ]
+  },
+  "ask": {
+    "cap": "Wall Street ki girawat ka asar dikha? Comment mein batao!",
+    "voice": "Wall Street की गिरावट का असर दिखा? Comment में बताओ!"
+  },
+  "ticker": [
+    "Dow down 3.5%, S&P 500 down 3.2% last week",
+    "Trump says US-India trade deal is very close"
+  ],
+  "titles": [
+    "Stock Market Today: Dow Falls 3.5%, What Next for Nifty? 📉",
+    "Wall Street Crash Week: Dow -3.5%, S&P -3.2% 🇺🇸",
+    "Sensex Nifty Today: Wall Street Sell-Off Explained 📊"
+  ],
+  "thumbnail_texts": ["DOW -3.5%", "WALL ST SELL-OFF", "NIFTY AT 26,000?"],
+  "pinned_comment": "Did last week's Wall Street fall show up in your portfolio? Tell us in the comments 👇📉",
+  "tags": "stock market today,sensex today,nifty today,wall street,dow jones,share market news,gift nifty,us india trade deal,trump india trade deal,g20 summit,finance shorts,stickbiz brief",
+  "description_intro": "📉 Wall Street's rough week and a US-India trade deal update: your market brief in 45 seconds!"
+}

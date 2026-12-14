@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "আবহাওয়া",
+  "indonesia vs cambodia",
+  "weather forecast",
+  "up kamal yojana apply online",
+  "weather report today",
+  "ಹಕ್ಕುಗಳು",
+  "శుభ్మన్ గిల్",
+  "बॉम्ब",
+  "ന്യൂസ്",
+  "नेपाल"
+ ],
+ "top_news": [
+  "Over 230 flights cancelled: IndiGo operations hit by global Microsoft outage; refunds, rescheduling offer",
+  "Kalyani Feud: 'Baba Controlled Family Assets, Will Urge Arbitration', Says Rohini Kalyani",
+  "Trading suspension could hurt fundraise: Cash-strapped SpiceJet to SAT",
+  "Oil prices slump 6% to lowest since August on easing Iran war concerns",
+  "RBI's draft NBFC ownership rules: What they mean for investors and trusts",
+  "Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch",
+  "Marriott joins OYO parent PRISM’s IPO with Rs 50 Cr investment",
+  "Azim Premji's $20 Billion Investment Firm Gets New CEO After 10 Years",
+  "More aluminium smelters, more demand, tighter alumina supplies: NALCO flags an alumina shortage ahead",
+  "India to release bulk whisky held in trade tariff row"
+ ],
+ "tags": [
+  "nifty today",
+  "finance shorts",
+  "stock market today",
+  "share market news",
+  "gift nifty",
+  "sensex today",
+  "wall street",
+  "trump india trade deal",
+  "us india trade deal",
+  "dow jones",
+  "g20 summit",
+  "stickbiz brief"
+ ],
+ "why": {
+  "nifty today": "lead story tag, hype 4.0",
+  "finance shorts": "story tag, hype 16.0",
+  "stock market today": "story tag, hype 5.0",
+  "share market news": "story tag, hype 2.5",
+  "gift nifty": "story tag, hype 2.5",
+  "sensex today": "story tag, hype 2.0",
+  "wall street": "story tag, hype 1.0",
+  "trump india trade deal": "story tag, hype 0.7",
+  "us india trade deal": "story tag, hype 0.5",
+  "dow jones": "story tag, hype 0.0",
+  "g20 summit": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#NiftyToday",
+  "#FinanceShorts",
+  "#GiftNifty",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

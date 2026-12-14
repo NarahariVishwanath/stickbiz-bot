@@ -1,0 +1,298 @@
+{
+ "title": "Stock Market Today: Dow Falls 3.5%, What Next for Nifty? 📉 | StickBiz Brief | 14 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "14 DEC 2026 · 8 AM",
+ "ticker": [
+  "Dow down 3.5%, S&P 500 down 3.2% last week",
+  "Trump says US-India trade deal is very close"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Never give in, never, never, never.",
+  "by": "Winston Churchill",
+  "hi": "कभी हार मत मानो, कभी नहीं, कभी नहीं।",
+  "by_hi": "विंस्टन चर्चिल"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Wall St slides, India holds",
+   "broll": "hook",
+   "cap": "Wall Street ka bura hafta, Dow 3.5% neeche! Ab India ka kya hoga?",
+   "tts": "Wall Street का बुरा हफ़्ता, Dow three point five percent नीचे! अब India का क्या होगा?",
+   "beats": [
+    {
+     "head": [
+      "WALL ST'S",
+      "BAD WEEK"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "-3.5%",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "DOW JONES · LAST WEEK",
+      "tape": "BIG STORY · WALL ST"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "wallst",
+   "tag": "WALL ST × INDIA",
+   "headline": "Wall St slides, India holds",
+   "broll": "stocks",
+   "cap": "Dow pichhle hafte 3.5% aur S&P 500 3.2% gir gaye. Wajah thi AI spending ki chinta aur Fed ke hawkish signals. Lekin Sunday ko US futures upar the, aur Nifty 26,000 ke upar tik nahi paa raha.",
+   "tts": "Dow पिछले हफ़्ते three point five percent और S&P पाँच सौ three point two percent गिर गए. वजह थी AI spending की चिंता और Fed के hawkish signals. लेकिन Sunday को US futures ऊपर थे, और Nifty छब्बीस हज़ार के ऊपर टिक नहीं पा रहा.",
+   "beats": [
+    {
+     "head": [
+      "US STOCKS",
+      "FALL HARD"
+     ],
+     "kicker": "Last week on Wall Street",
+     "tone": "down",
+     "note": "Both the *Dow* and the *S&P 500* ended the week with big losses.",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_decreasing",
+      "left": {
+       "label": "DOW",
+       "value": "-3.5%",
+       "tone": "down"
+      },
+      "right": {
+       "label": "S&P 500",
+       "value": "-3.2%",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "WHY THE",
+      "SELL-OFF?"
+     ],
+     "kicker": "Two worries",
+     "tone": "down",
+     "note": "Investors worried about *AI spending* and a *hawkish Fed*, which hurt tech shares.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI SPENDING WORRY"
+       },
+       {
+        "icon": "bank",
+        "label": "HAWKISH FED"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "STOCKS FALL"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Wajah thi AI"
+    },
+    {
+     "head": [
+      "FUTURES UP,",
+      "NIFTY STUCK"
+     ],
+     "kicker": "What next",
+     "tone": "neutral",
+     "note": "US futures rose on Sunday, but the Nifty still *struggles to stay above 26,000.*",
+     "scene": {
+      "type": "clip",
+      "image": "nse",
+      "label": "NIFTY NEAR 26,000",
+      "credit": "Photo: 312user · CC BY-SA 4.0"
+     },
+     "at": "Lekin Sunday ko"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC Top News",
+     "title": "Stock futures rise following a losing week for traders: Live updates",
+     "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "US stock market this week: Oracle, Micron earnings, retail sales, producer inflation, manufacturing data in focus",
+     "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-this-week-oracle-micron-earnings-retail-sales-producer-inflation-manufacturing-data-in-focus-11797178728150.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "usindia",
+   "tag": "US-INDIA TRADE",
+   "headline": "Trump: India deal very close",
+   "broll": "stocks",
+   "cap": "Trump ne kaha, US aur India trade deal ke very close hain. Lekin final deal abhi nahi hui, baat 1 saal se zyada se chal rahi hai.",
+   "tts": "Trump ने कहा, US और India trade deal के very close हैं. लेकिन final deal अभी नहीं हुई, बात एक साल से ज़्यादा से चल रही है.",
+   "beats": [
+    {
+     "head": [
+      "US-INDIA DEAL",
+      "VERY CLOSE?"
+     ],
+     "kicker": "G20 summit, Miami",
+     "tone": "up",
+     "note": "Trump said this on arriving in Miami for the *G20 summit*, where *Modi* is also present.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "dollar_banknote",
+       "label": "UNITED STATES"
+      },
+      "to": {
+       "icon": "handshake",
+       "label": "INDIA"
+      },
+      "chip": "TRADE DEAL"
+     }
+    },
+    {
+     "head": [
+      "NOT DONE",
+      "YET"
+     ],
+     "kicker": "Still pending",
+     "tone": "neutral",
+     "note": "Talks have run for *more than a year*, but a *final pact* has not been signed.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "hourglass_done",
+        "label": "1+ YEAR OF TALKS"
+       },
+       {
+        "icon": "scroll",
+        "label": "NO FINAL PACT"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Lekin final deal"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Trump says US and India are 'very close' to a trade deal",
+     "link": "https://www.thehindubusinessline.com/news/trump-says-us-and-india-are-very-close-to-a-trade-deal/article71812606.ece"
+    },
+    {
+     "publisher": "Guardian Business",
+     "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+     "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. कभी हार मत मानो, कभी नहीं, कभी नहीं। विंस्टन चर्चिल.",
+   "tts": "आज का Thought of the Day. कभी हार मत मानो, कभी नहीं, कभी नहीं। विंस्टन चर्चिल.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Dow 3.5% neeche. US-India deal very close. Yeh sirf information ke liye hai, investment advice nahi. Wall Street ki girawat ka asar dikha? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Dow three point five percent नीचे. US-India deal very close. यह सिर्फ़ information के लिए है, investment advice नहीं। Wall Street की गिरावट का असर दिखा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_decreasing",
+        "text": "Dow -3.5%, S&P 500 -3.2% last week"
+       },
+       {
+        "icon": "handshake",
+        "text": "Trump: US-India deal 'very close'"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "Did last week's Wall Street fall show up in your portfolio? Tell us in the comments 👇📉"
+}
