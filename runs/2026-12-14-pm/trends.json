@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "தங்கம்",
+  "ஒருநாள் பன்னாட்டுத் துடுப்பாட்டம்",
+  "hdfc bank",
+  "fred vasseur",
+  "खिलाड़ी",
+  "विजय हजारे",
+  "अनीत पड्डा",
+  "गौरी खान",
+  "rufc vs bengaluru united",
+  "अधिग्रहण"
+ ],
+ "top_news": [
+  "IndiGo cancels 287 flights as Microsoft outage strands thousands",
+  "Meta fixes WhatsApp Cloud API, Ads Manager issues after widespread outage",
+  "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash",
+  "Gold Rate Today December 13: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Kalyani Feud: 'Baba Controlled Family Assets, Will Urge Arbitration', Says Rohini Kalyani Ahead Of SC Hearing",
+  "Stock Market Today Live: Sensex, Nifty reverse opening gains as SBI, ICICI Bank weigh on markets",
+  "Kotak Bank outage: Net banking, UPI and mobile apps hit; what customers need to know",
+  "Hyundai announces price hike of up to ₹30,000 from January, second in two months",
+  "Hero MotoCorp, TVS Motor, Bajaj Auto shares fall up to 5% on stricter two-wheeler norms; Details here",
+  "Budget may scrap LTCG tax, make options trading costlier"
+ ],
+ "tags": [
+  "spicejet auditor resignation",
+  "spicejet news",
+  "sebi spicejet",
+  "business news india",
+  "finance shorts",
+  "stock market news today",
+  "share market news",
+  "spicejet share news",
+  "spicejet fundraise",
+  "wholesale inflation india",
+  "wpi inflation november",
+  "india economy",
+  "stickbiz brief"
+ ],
+ "why": {
+  "spicejet auditor resignation": "lead story tag, hype 1.3",
+  "spicejet news": "lead story tag, hype 1.0",
+  "sebi spicejet": "lead story tag, hype 0.5",
+  "business news india": "story tag, hype 17.0",
+  "finance shorts": "story tag, hype 16.0",
+  "stock market news today": "story tag, hype 7.0",
+  "share market news": "story tag, hype 2.5",
+  "spicejet share news": "story tag, hype 1.0",
+  "spicejet fundraise": "story tag, hype 0.5",
+  "wholesale inflation india": "story tag, hype 0.5",
+  "wpi inflation november": "story tag, hype 0.3",
+  "india economy": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#SpicejetNews",
+  "#SebiSpicejet",
+  "#BusinessNewsIndia",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

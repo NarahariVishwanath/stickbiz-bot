@@ -1,0 +1,311 @@
+{
+ "title": "SpiceJet Auditor Quits: SEBI Starts Probe ✈️ | StickBiz Brief | 14 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "14 DEC 2026 · 4 PM",
+ "ticker": [
+  "SEBI looks into SpiceJet auditor's resignation",
+  "Wholesale inflation eases to 11.92% in November"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Patience and diligence, like faith, remove mountains.",
+  "by": "William Penn",
+  "hi": "धैर्य और मेहनत, विश्वास की तरह, पहाड़ भी हटा देते हैं।",
+  "by_hi": "विलियम पेन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "SEBI checks SpiceJet exit",
+   "broll": "hook",
+   "cap": "SpiceJet ke auditor ne chhoda saath, ab SEBI ki nazar! Aage kya hoga?",
+   "tts": "SpiceJet के auditor ने छोड़ा साथ, और अब SEBI की नज़र! आगे क्या होगा?",
+   "beats": [
+    {
+     "head": [
+      "AUDITOR QUITS,",
+      "SEBI WATCHES"
+     ],
+     "kicker": "Airline in trouble",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "₹5,500 CR",
+      "icon": "magnifying_glass_tilted_left",
+      "tone": "down",
+      "label": "SPICEJET × SEBI",
+      "tape": "BIG STORY · SPICEJET"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "spicejet",
+   "tag": "SPICEJET × SEBI",
+   "headline": "SEBI checks SpiceJet exit",
+   "broll": "stocks",
+   "cap": "SEBI ab SpiceJet ke auditor ke exit ki jaanch kar raha hai. Kalyaniwalla & Mistry LLP ne 5 December ko resign kiya, kyunki unhe audit ke documents nahi mile. Naye auditor SRGA & Co hain, aur ₹5,500 crore ka fundraise khatre mein hai.",
+   "tts": "SEBI अब SpiceJet के auditor के exit की जाँच कर रहा है. Kalyaniwalla & Mistry LLP ने पाँच December को resign किया, क्योंकि उन्हें audit के documents नहीं मिले. नए auditor SRGA & Co हैं, और पाँच हज़ार पाँच सौ करोड़ रुपये का fundraise ख़तरे में है।",
+   "beats": [
+    {
+     "head": [
+      "SEBI IS",
+      "LOOKING IN"
+     ],
+     "kicker": "Auditor exit probe",
+     "tone": "down",
+     "note": "Sources say the regulator calls the auditor's exit a *serious issue* and is *looking into it.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "SEBI"
+       },
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "AUDITOR EXIT"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "AUDITOR",
+      "WALKS OUT"
+     ],
+     "kicker": "Resigned 5 December",
+     "tone": "down",
+     "note": "The auditor said it could not get *enough audit evidence*, so it could not give an *opinion on the accounts.*",
+     "scene": {
+      "type": "clip",
+      "image": "sebi_bhavan",
+      "label": "SEBI LOOKS AT THE EXIT",
+      "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+     },
+     "at": "Kalyaniwalla & Mistry"
+    },
+    {
+     "head": [
+      "NEW AUDITOR,",
+      "₹5,500 CR AT RISK"
+     ],
+     "kicker": "Race to raise cash",
+     "tone": "down",
+     "note": "SRGA & Co is in, but the *share trading suspension* threatens the planned *fundraise.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "airplane",
+       "label": "SPICEJET"
+      },
+      "to": {
+       "icon": "money_bag",
+       "label": "FUNDRAISE"
+      },
+      "chip": "₹5,500 CR"
+     },
+     "at": "Naye auditor SRGA"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Sebi examines SpiceJet auditor's exit over lack of supporting documents",
+     "link": "https://www.business-standard.com/companies/news/sebi-looks-into-spicejet-auditor-s-resignation-over-lack-of-documents-126121400558_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SEBI to investigate resignation of auditors at SpiceJet",
+     "link": "https://www.thehindubusinessline.com/markets/sebi-to-investigate-resignation-of-auditors-at-spicejet-not-to-challenge-court-order-in-jane-street-case/article71813369.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "SpiceJet names SRGA & Co as new auditor in race to file results, raise cash",
+     "link": "https://www.business-standard.com/companies/news/india-s-spicejet-names-srga-co-as-new-auditor-in-race-to-file-results-raise-cash-126121400016_1.html"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "wpi",
+   "tag": "WHOLESALE INFLATION",
+   "headline": "WPI cools to 11.92%",
+   "broll": "stocks",
+   "cap": "Wholesale inflation November mein 11.92% par aa gaya, October ke 12.29% se kam. Lekin yeh lagatar teesre mahine double digit mein hai. Experts ko darr hai ki iska asar retail prices par aa sakta hai.",
+   "tts": "Wholesale inflation November में eleven point nine two percent पर आ गया, October के twelve point two nine percent से कम. लेकिन यह लगातार तीसरे महीने double digit में है. Experts को डर है कि इसका असर retail prices पर आ सकता है।",
+   "beats": [
+    {
+     "head": [
+      "WPI EASES",
+      "TO 11.92%"
+     ],
+     "kicker": "November data",
+     "tone": "up",
+     "note": "Falling *fuel and power* prices and food prices helped inflation cool from *October's 12.29%.*",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_decreasing",
+      "left": {
+       "label": "OCTOBER",
+       "value": "12.29%",
+       "tone": "down"
+      },
+      "right": {
+       "label": "NOVEMBER",
+       "value": "11.92%",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "STILL HIGH,",
+      "3RD MONTH"
+     ],
+     "kicker": "Double digits",
+     "tone": "down",
+     "note": "It is the *third month in a row* of double-digit wholesale inflation.",
+     "scene": {
+      "type": "bignum",
+      "icon": "warning",
+      "value": "11.92%",
+      "tone": "down",
+      "label": "THIRD MONTH OF DOUBLE DIGITS"
+     },
+     "at": "Lekin yeh lagatar"
+    },
+    {
+     "head": [
+      "WILL RETAIL",
+      "PRICES RISE?"
+     ],
+     "kicker": "Why it matters",
+     "tone": "neutral",
+     "note": "Economists say higher *input costs* could pass into *retail inflation* with a lag.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "factory",
+        "label": "COSTS"
+       },
+       {
+        "icon": "receipt",
+        "label": "RETAIL PRICES"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Experts ko darr"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Wholesale inflation eases to 11.92% in Nov as food, fuel prices moderate",
+     "link": "https://www.business-standard.com/economy/news/india-wpi-wholesale-inflation-november-2026-fuel-food-manufactured-products-126121400389_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "India's wholesale inflation eases to 11.9% in November, but experts flag retail price risks",
+     "link": "https://www.thehindubusinessline.com/economy/indias-wholesale-inflation-eases-to-119-in-november-but-experts-flag-retail-price-risks/article71813292.ece"
+    }
+   ],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. धैर्य और मेहनत, विश्वास की तरह, पहाड़ भी हटा देते हैं। विलियम पेन.",
+   "tts": "आज का Thought of the Day. धैर्य और मेहनत, विश्वास की तरह, पहाड़ भी हटा देते हैं। विलियम पेन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. SpiceJet auditor exit par SEBI ki jaanch. Wholesale inflation 11.92% par. Yeh sirf information ke liye hai, investment advice nahi. SpiceJet ke auditor exit par SEBI ki jaanch sahi hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. SpiceJet auditor exit पर SEBI की जाँच. Wholesale inflation eleven point nine two percent पर. यह सिर्फ़ information के लिए है, investment advice नहीं। SpiceJet के auditor exit पर SEBI की जाँच सही है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "text": "SEBI probes SpiceJet auditor exit"
+       },
+       {
+        "icon": "chart_decreasing",
+        "text": "Wholesale inflation 11.92% vs 12.29%"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Do you think SEBI's probe into SpiceJet's auditor exit is the right step? Tell us below! 👇"
+}
