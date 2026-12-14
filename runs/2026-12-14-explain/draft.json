@@ -1,0 +1,67 @@
+{
+  "question": "Why won't SEBI extend trading hours?",
+  "hook": {
+    "cap": "Market ke ghante SEBI kyun nahi badha raha? Liquidity 3 saal mein double hui!",
+    "voice": "Market के घंटे SEBI क्यों नहीं बढ़ा रहा? Liquidity 3 साल में double हुई!",
+    "head": ["WHY WON'T SEBI", "EXTEND HOURS?"],
+    "kicker": "Today's money question",
+    "scene": {"type": "hook", "value": "2X", "icon": "stopwatch", "tone": "neutral", "label": "SEBI × TRADING HOURS", "tape": "WHY? · MARKET HOURS"}
+  },
+  "stories": [
+    {
+      "id": "hours",
+      "tag": "SEBI × MARKET HOURS",
+      "headline": "Why no longer hours?",
+      "cap": "Pehle number dekho: cash market ki liquidity 3 saal mein double ho gayi hai. Ghante badhe, to exchange ke saath brokers aur intermediaries ko bhi lamba chalna padega. Kyunki trading lambe time mein faili, to liquidity patli ho sakti hai. Aur patli liquidity mein price manipulation ka risk bhi badh sakta hai. Lekin kamaal ki baat to yeh hai ki SEBI ab SLB, yaani securities lending and borrowing framework, ka review kar raha hai. Iska consultation paper January mein aayega. Iska matlab, abhi focus trading ke ghanton par nahi, cash liquidity badhane par hai.",
+      "voice": "पहले number देखो: cash market की liquidity 3 साल में double हो गई है. घंटे बढ़े, तो exchange के साथ brokers और intermediaries को भी लंबा चलना पड़ेगा. क्योंकि trading लंबे time में फैली, तो liquidity पतली हो सकती है. और पतली liquidity में price manipulation का risk भी बढ़ सकता है. लेकिन कमाल की बात तो यह है कि SEBI अब SLB, यानी securities lending and borrowing framework, का review कर रहा है. इसका consultation paper January में आएगा. इसका मतलब, अभी focus trading के घंटों पर नहीं, cash liquidity बढ़ाने पर है.",
+      "beats": [
+        {"at": null, "head": ["LIQUIDITY", "DOUBLED"], "kicker": "The number", "tone": "up",
+         "note": "Cash-market *liquidity doubled* in the last *3 years*, but SEBI wants it even better.",
+         "scene": {"type": "bignum", "icon": "bar_chart", "value": "2X", "tone": "up", "label": "CASH LIQUIDITY IN 3 YEARS"}},
+        {"at": "Ghante badhe", "head": ["LONGER HOURS?", "EVERYONE STAYS"], "kicker": "Reason 1", "tone": "neutral",
+         "note": "Exchanges, *brokers* and other *intermediaries* would all have to run for longer.",
+         "scene": {"type": "chain", "items": [{"icon": "stopwatch", "label": "LONGER TRADING HOURS"}, {"icon": "briefcase", "label": "BROKERS MUST EXTEND TOO"}]}},
+        {"at": "Kyunki trading", "head": ["SPREAD", "TOO THIN"], "kicker": "Reason 2", "tone": "down",
+         "note": "Buyers and sellers crowd into *certain hours*, so a longer day can *dilute liquidity.*",
+         "scene": {"type": "chain", "items": [{"icon": "stopwatch", "label": "LONGER TRADING HOURS"}, {"icon": "briefcase", "label": "BROKERS MUST EXTEND TOO"}, {"icon": "chart_decreasing", "label": "LIQUIDITY GETS THINNER"}]}},
+        {"at": "Aur patli liquidity", "head": ["THIN HOURS,", "MORE RISK"], "kicker": "So…", "tone": "down",
+         "note": "With *fewer participants*, it may be easier to *influence prices.*",
+         "scene": {"type": "chain", "items": [{"icon": "stopwatch", "label": "LONGER TRADING HOURS"}, {"icon": "briefcase", "label": "BROKERS MUST EXTEND TOO"}, {"icon": "chart_decreasing", "label": "LIQUIDITY GETS THINNER"}, {"icon": "warning", "label": "MANIPULATION RISK RISES"}]}},
+        {"at": "Lekin kamaal ki", "head": ["BUT SEBI IS", "REVIEWING SLB"], "kicker": "The twist", "tone": "neutral",
+         "note": "SLB lets investors *lend and borrow shares*; a *consultation paper* is due in January.",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "SEBI"}, {"icon": "magnifying_glass_tilted_left", "label": "SLB REVIEW"}, {"icon": "scroll", "label": "PAPER IN JANUARY"}], "arrows": true}},
+        {"at": "Iska matlab", "head": ["FOCUS ON", "LIQUIDITY"], "kicker": "What it means", "tone": "neutral",
+         "note": "For now, *trading hours stay a low priority* and the push is for *deeper cash-market liquidity.*",
+         "scene": {"type": "clip", "image": "nse", "label": "CASH MARKET FIRST"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Extending equity market hours not a priority for SEBI, focus on improving liquidity", "link": "https://www.thehindubusinessline.com/markets/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquidity/article71813496.ece"},
+        {"publisher": "Mint Markets", "title": "SEBI not keen on extending Indian stock market trading hours like Nasdaq; cash liquidity remains priority: Report", "link": "https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html"}
+      ],
+      "summary": {"emoji": "⏱️", "line": "Sources say longer equity trading hours are not SEBI's priority: it would stretch the whole market ecosystem and thin out liquidity, which has doubled in 3 years."}
+    }
+  ],
+  "recap": {
+    "cap": "Ek line mein: SEBI abhi trading ghante nahi, cash liquidity badhane par focus kar raha hai.",
+    "voice": "एक line में: SEBI अभी trading के घंटे नहीं, cash liquidity बढ़ाने पर focus कर रहा है.",
+    "items": [
+      {"icon": "stopwatch", "text": "Longer hours → brokers must extend too"},
+      {"icon": "chart_decreasing", "text": "Thinner liquidity → manipulation risk"},
+      {"icon": "scroll", "text": "SLB paper due in January"}
+    ]
+  },
+  "ask": {
+    "cap": "Kya trading ke ghante badhne chahiye? Comment mein batao!",
+    "voice": "क्या trading के घंटे बढ़ने चाहिए? Comment में बताओ!"
+  },
+  "ticker": ["SEBI says longer equity trading hours are not a priority"],
+  "titles": [
+    "Why Won't SEBI Extend Stock Market Trading Hours? ⏱️",
+    "Stock Market Timing: SEBI Says No Longer Hours 📊",
+    "Trading Hours Explained: SEBI Eyes Cash Liquidity 🏛️"
+  ],
+  "thumbnail_texts": ["NO LONGER HOURS?", "SEBI SAYS NO", "WHY NOT 24 HOURS?"],
+  "pinned_comment": "Should Indian stock market trading hours be longer? Tell us what you think 👇⏱️",
+  "tags": "stock market timing,trading hours,sebi news,sebi trading hours,cash market liquidity,slb framework,stock market news,share market today,indian stock market,finance shorts,market explained,stickbiz brief",
+  "description_intro": "⏱️ Why is SEBI not extending stock market trading hours? Here is the cause-and-effect chain, explained in under a minute!"
+}

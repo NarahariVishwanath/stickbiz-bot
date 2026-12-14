@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "court",
+  "dear jackpot result",
+  "பொள்ளாச்சி",
+  "ক্রিকেট",
+  "স্থায়ী আমানত",
+  "इंडेक्स फंड",
+  "ক্যারেট",
+  "കേരള പോലീസ്",
+  "শচীন তেন্ডুলকর",
+  "ఎరువు"
+ ],
+ "top_news": [
+  "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+  "Meta fixes WhatsApp Cloud API, Ads Manager issues after widespread outage",
+  "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931",
+  "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+  "Gold, Silver Rates Today December 14 Live Updates: Check Prices In Hyderabad, Ahmedabad, Navi Mumbai, Thane",
+  "Setback to Volkswagen as Bombay High Court dismisses challenge to $1.4 billion tax notice",
+  "Hyundai announces price hike of up to ₹30,000 from January, second in two months",
+  "Carlsberg seeks $2.65 billion valuation in India's fast-growing beer market",
+  "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash",
+  "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia"
+ ],
+ "tags": [
+  "cash market liquidity",
+  "sebi news",
+  "sebi trading hours",
+  "finance shorts",
+  "stock market news",
+  "indian stock market",
+  "share market today",
+  "stock market timing",
+  "market explained",
+  "trading hours",
+  "slb framework",
+  "stickbiz brief"
+ ],
+ "why": {
+  "cash market liquidity": "lead story tag, hype 2.3",
+  "sebi news": "lead story tag, hype 0.0",
+  "sebi trading hours": "lead story tag, hype 0.0",
+  "finance shorts": "story tag, hype 16.0",
+  "stock market news": "story tag, hype 5.0",
+  "indian stock market": "story tag, hype 5.0",
+  "share market today": "story tag, hype 3.5",
+  "stock market timing": "story tag, hype 3.3",
+  "market explained": "story tag, hype 3.0",
+  "trading hours": "story tag, hype 0.0",
+  "slb framework": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#CashMarketLiquidity",
+  "#SebiNews",
+  "#SebiTradingHours",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
