@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 50,
+  "youtube": 0,
+  "competitors": 0
+ },
+ "errors": {},
+ "top_trends": [
+  "kerala lottery result today live",
+  "தங்கம்",
+  "భోగాపురం",
+  "ವಿರಾಟ್ ಕೊಹ್ಲಿ",
+  "उत्तर प्रदेश पुलिस",
+  "ఎస్. ఎస్. రాజమౌళి",
+  "యాక్సెంచర్",
+  "deloitte",
+  "करीना कपूर खान",
+  "अनीत पड्डा"
+ ],
+ "top_news": [
+  "Rupee steady; Goldman sees appeal as hedge against global growth worries",
+  "India bonds tread water as market awaits CPI data",
+  "Sebi to drop additional disclosure rules for foreign investors next week: Report",
+  "Sagar Defence likely to launch nearly Rs 3,400 crore IPO next week",
+  "Alphabet vs Meta: Which AI stock is a better buy for 2027?",
+  "AI trade, inflation and central bank decisions: 5 global market themes to watch this week",
+  "12 IPOs to track this week. Check price bands, issue sizes before subscription",
+  "OYO IPO Day 2 Live Updates: OYO IPO gets subscribed over 71% on day 2 so far, retail quota fully booked. Should you apply?",
+  "JSW Energy among 5 stocks closing above VWAP",
+  "Apollo Tyres among 4 stocks showing White Marubozu Pattern"
+ ],
+ "tags": [
+  "nifty today",
+  "sensex today",
+  "share market news",
+  "tvs motor share",
+  "pharma stocks",
+  "realty stocks",
+  "hero motocorp share",
+  "psu bank index",
+  "top gainers today",
+  "top losers today",
+  "abs draft rule",
+  "stickbiz brief"
+ ],
+ "why": {
+  "nifty today": "lead story tag, hype 4.0",
+  "sensex today": "lead story tag, hype 2.0",
+  "share market news": "story tag, hype 12.0",
+  "tvs motor share": "story tag, hype 4.7",
+  "pharma stocks": "story tag, hype 4.5",
+  "realty stocks": "story tag, hype 4.0",
+  "hero motocorp share": "story tag, hype 4.0",
+  "psu bank index": "story tag, hype 3.0",
+  "top gainers today": "story tag, hype 1.0",
+  "top losers today": "story tag, hype 1.0",
+  "abs draft rule": "story tag, hype 0.3",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#NiftyToday",
+  "#SensexToday",
+  "#TvsMotorShare",
+  "#TopGainers",
+  "#TopLosers",
+  "#Nifty50",
+  "#StockMarket",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

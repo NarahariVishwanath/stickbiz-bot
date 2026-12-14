@@ -1,0 +1,290 @@
+{
+ "title": "Top Gainers & Losers Today: Pharma, Realty Up 1% 📊 | StickBiz Brief | 14 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "14 DEC 2026 · 4:30 PM",
+ "ticker": [
+  "Sensex ends flat at 84,602.55; Nifty at 25,931.50",
+  "Hero, TVS slip as draft proposes ABS on most two-wheelers"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "You can't cross the sea merely by standing and staring at the water.",
+  "by": "Rabindranath Tagore",
+  "hi": "सिर्फ खड़े होकर पानी को देखते रहने से, समंदर पार नहीं होता।",
+  "by_hi": "रवीन्द्रनाथ टैगोर"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Flat day, sectors split",
+   "broll": "hook",
+   "cap": "Sensex flat raha, lekin pharma aur realty 1% upar gaye. Kaun sa sector gira?",
+   "tts": "Sensex flat रहा, लेकिन pharma और realty एक percent ऊपर गए. कौन सा sector गिरा?",
+   "beats": [
+    {
+     "head": [
+      "SENSEX FLAT,",
+      "WHO MOVED?"
+     ],
+     "kicker": "Today's close",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "+0.04%",
+      "icon": "bar_chart",
+      "tone": "neutral",
+      "label": "NIFTY AT 25,931.50",
+      "tape": "MARKET MOVERS · TODAY"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "movers",
+   "tag": "NIFTY TODAY",
+   "headline": "Flat day, sectors split",
+   "broll": "stocks",
+   "cap": "Sensex aaj flat close hua, 84,602.55 par. Nifty 0.04% upar raha, 25,931.50 par. Pharma aur realty 1% upar rahe, aur PSU Bank index sabse zyada gira.",
+   "tts": "Sensex आज flat close हुआ, चौरासी हज़ार छह सौ दो.55 पर. Nifty zero point zero four percent ऊपर रहा, पच्चीस हज़ार नौ सौ इकतीस.50 पर. Pharma और realty एक percent ऊपर रहे, और PSU Bank index सबसे ज़्यादा गिरा.",
+   "beats": [
+    {
+     "head": [
+      "SENSEX FLAT,",
+      "NIFTY +0.04%"
+     ],
+     "kicker": "Today's close",
+     "tone": "neutral",
+     "note": "Both indices ended in a *narrow range*, with Sensex at *84,602.55.*",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "SENSEX",
+       "value": "84,602",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "NIFTY",
+       "value": "25,931",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "PHARMA, REALTY",
+      "UP 1%"
+     ],
+     "kicker": "Sector board",
+     "tone": "up",
+     "note": "*Pharma* and *realty* indices rose about 1%, while the *PSU Bank* index fell the most.",
+     "scene": {
+      "type": "movers",
+      "label": "NIFTY SECTORS TODAY",
+      "gainers": [
+       {
+        "name": "Pharma",
+        "pct": "1"
+       },
+       {
+        "name": "Realty",
+        "pct": "1"
+       }
+      ],
+      "losers": [
+       {
+        "name": "FMCG",
+        "pct": "1"
+       },
+       {
+        "name": "PSU Bank",
+        "pct": "3"
+       }
+      ]
+     },
+     "at": "Pharma aur realty"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Sensex Today | Stock Market Live: Sensex down 300 pts, Nifty at 25,850; PSU Bank index down 3%, pharma, realty shine",
+     "link": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-14-12-2026-alpha-liveblog-14102866.html"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Stock Market Close: Sensex ends flat, Nifty at 25,932; realty, pharma indices rise 1% each",
+     "link": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+    }
+   ]
+  },
+  {
+   "id": "twowheeler",
+   "tag": "TWO-WHEELER STOCKS",
+   "headline": "Two-wheeler stocks slip",
+   "broll": "stocks",
+   "cap": "Hero MotoCorp aur TVS Motor ke shares subah gire. Government ke draft ke mutabik April 2028 se ABS brakes zaroori honge. Lekin yeh abhi sirf draft hai.",
+   "tts": "Hero MotoCorp और TVS Motor के shares सुबह गिरे. Government के draft के मुताबिक April दो हज़ार अट्ठाईस से ABS brakes ज़रूरी होंगे. लेकिन यह अभी सिर्फ़ draft है.",
+   "beats": [
+    {
+     "head": [
+      "HERO, TVS",
+      "SLID EARLY"
+     ],
+     "kicker": "Morning trade",
+     "tone": "down",
+     "note": "Both stocks fell in *morning trade* after a new *safety draft* was released.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "automobile",
+        "label": "HERO, TVS"
+       },
+       {
+        "icon": "down_arrow",
+        "label": "SHARES FELL"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "ABS BRAKES",
+      "FROM 2028"
+     ],
+     "kicker": "The draft rule",
+     "tone": "neutral",
+     "note": "The draft would make *ABS brakes* mandatory on most two-wheelers from *April 2028.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "shield",
+      "value": "APR 2028",
+      "tone": "neutral",
+      "label": "ABS DEADLINE IN DRAFT"
+     },
+     "at": "Government ke draft"
+    },
+    {
+     "head": [
+      "ONLY A",
+      "DRAFT"
+     ],
+     "kicker": "Not final yet",
+     "tone": "neutral",
+     "note": "This is a *proposal*, not a *final rule*, so details can still change.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "scroll",
+        "label": "DRAFT RULE"
+       },
+       {
+        "icon": "hourglass_done",
+        "label": "NOT FINAL"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Lekin yeh abhi"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBCTV18",
+     "title": "Hero MotoCorp, TVS Motor, Bajaj Auto shares fall up to 5% on stricter two-wheeler norms",
+     "link": "https://www.cnbctv18.com/market/hero-moto-bajaj-auto-tvs-motor-draft-notification-two-wheelers-morth-stipulations-helmets-price-hikes-20053772.htm"
+    },
+    {
+     "publisher": "Business Today",
+     "title": "Hero MotoCorp, TVS, Bajaj Auto: Why two-wheeler stocks are falling; ABS draft impact",
+     "link": "https://www.businesstoday.in/markets/stocks/story/hero-motocorp-tvs-bajaj-auto-why-two-wheeler-stocks-are-falling-abs-draft-impact-573005-2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. सिर्फ खड़े होकर पानी को देखते रहने से, समंदर पार नहीं होता। रवीन्द्रनाथ टैगोर.",
+   "tts": "आज का Thought of the Day. सिर्फ खड़े होकर पानी को देखते रहने से, समंदर पार नहीं होता। रवीन्द्रनाथ टैगोर.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Sensex flat, Nifty 25,931.50 par. Hero aur TVS gire ABS draft se. Yeh sirf information ke liye hai, investment advice nahi. Aaj ke flat market par aapki kya raay hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Sensex flat, Nifty पच्चीस हज़ार नौ सौ इकतीस.50 पर. Hero और TVS गिरे ABS draft से. यह सिर्फ़ information के लिए है, investment advice नहीं। आज के flat market पर आपकी क्या राय है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "bar_chart",
+        "text": "Sensex flat, Nifty 25,931.50"
+       },
+       {
+        "icon": "automobile",
+        "text": "Hero, TVS slip on ABS draft rule"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "movers",
+ "ask_en": "What do you think about today's flat market? Tell us in the comments! 📊"
+}
