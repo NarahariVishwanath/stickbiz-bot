@@ -1,0 +1,80 @@
+{
+  "hook": {
+    "cap": "Lalbaba ka IPO 62.71 times bhara! Allotment status kaise check karein?",
+    "voice": "Lalbaba का IPO 62.71 times भरा! Allotment status कैसे check करें?",
+    "head": ["62.71X BHARA", "ALLOTMENT TODAY"],
+    "kicker": "Allotment day",
+    "scene": {"type": "hook", "value": "62.71X", "icon": "party_popper", "tone": "up", "label": "LALBABA ENGINEERING IPO", "tape": "ALLOTMENT DAY · LALBABA"}
+  },
+  "stories": [
+    {
+      "id": "lalbaba",
+      "tag": "LALBABA ENGINEERING",
+      "headline": "Lalbaba IPO allotment",
+      "cap": "Lalbaba Engineering ke ₹967 crore ke IPO ka allotment aaj hai. Refund aur demat credit 16 December ko, listing 17 December ko.",
+      "voice": "Lalbaba Engineering के ₹967 crore के IPO का allotment आज है। Refund और demat credit 16 December को, listing 17 December को।",
+      "beats": [
+        {"at": null, "head": ["ALLOTMENT", "DAY TODAY"], "kicker": "Lalbaba Engineering IPO", "tone": "up",
+         "note": "The *₹967 crore* issue was bid *62.71 times* over; status shows on *BSE, NSE or MUFG Intime.*",
+         "scene": {"type": "bignum", "icon": "check_mark_button", "value": "62.71X", "tone": "up", "label": "TOTAL SUBSCRIPTION"}},
+        {"at": "Refund aur demat", "head": ["REFUND 16 DEC", "LISTING 17 DEC"], "kicker": "What happens next", "tone": "neutral",
+         "note": "*Refunds and share credit* come on 16 December, and shares are set to *list on BSE and NSE* on 17 December.",
+         "scene": {"type": "compare", "icon": "calendar", "left": {"label": "REFUND + DEMAT", "value": "16 DEC", "tone": "neutral"}, "right": {"label": "LISTING", "value": "17 DEC", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "The Economic Times", "title": "Social Worth Technologies, Lalbaba Engineering IPO allotment today: How to check status on NSE, BSE, MUFG Intime", "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/social-worth-technologies-lalbaba-engineering-ipo-allotment-today-how-to-check-status-on-nse-bse-mufg-intime/articleshow/136744441.cms"},
+        {"publisher": "Moneycontrol", "title": "Lalbaba Engineering IPO allotment today; check status on BSE, NSE and registrar", "link": "https://www.moneycontrol.com/news/business/ipo/lalbaba-engineering-ipo-allotment-today-check-status-on-bse-nse-and-registrar-14104078.html"},
+        {"publisher": "ET Now", "title": "Lalbaba Engineering IPO allotment: How to check live status on BSE, NSE and MUFG Intime?", "link": "https://www.etnownews.com/markets/ipo/lalbaba-engineering-ipo-allotment-how-to-check-live-status-on-bse-nse-and-mufg-intime-article-156675038"}
+      ],
+      "summary": {"emoji": "✅", "line": "Lalbaba Engineering's ₹967 crore IPO was subscribed 62.71 times; allotment is due 15 December and listing is on 17 December."},
+      "planned": "ipo:lalbaba-engineering:allotment"
+    },
+    {
+      "id": "oyo",
+      "tag": "OYO IPO",
+      "headline": "OYO IPO final day",
+      "cap": "OYO ki parent company ka ₹3,350 crore ka IPO last day par fully subscribe ho gaya. Allotment 16 December ko, listing 18 December ko.",
+      "voice": "OYO की parent company का ₹3,350 crore का IPO last day पर fully subscribe हो गया। Allotment 16 December को, listing 18 December को।",
+      "beats": [
+        {"at": null, "head": ["OYO IPO", "FULLY BOOKED"], "kicker": "Final bidding day", "tone": "up",
+         "note": "The *₹3,350 crore* issue of OYO's parent company was *fully subscribed* on its last day of bidding.",
+         "scene": {"type": "bignum", "icon": "office_building", "value": "₹3,350 CR", "tone": "up", "label": "OYO PARENT IPO SIZE"}},
+        {"at": "Allotment 16 December", "head": ["ALLOTMENT 16 DEC", "LISTING 18 DEC"], "kicker": "What happens next", "tone": "neutral",
+         "note": "*Allotment* is due on 16 December, and the *stock market debut* is planned for 18 December.",
+         "scene": {"type": "compare", "icon": "calendar", "left": {"label": "ALLOTMENT", "value": "16 DEC", "tone": "neutral"}, "right": {"label": "LISTING", "value": "18 DEC", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Moneycontrol", "title": "OYO IPO fully subscribed on last day of bidding; retail portion booked 1.5x", "link": "https://www.moneycontrol.com/news/business/ipo/oyo-ipo-fully-subscribed-check-latest-subscription-status-today-december-15-should-you-apply-14104098.html"},
+        {"publisher": "Upstox", "title": "OYO IPO fully subscribed on Day 3; check allotment date and steps", "link": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"},
+        {"publisher": "The Economic Times", "title": "OYO IPO Day 3 Live Updates: OYO IPO sails through as QIB demand picks up on Day 3", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-live-updates-oravel-stays-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136715386.cms"}
+      ],
+      "summary": {"emoji": "🏨", "line": "OYO parent's ₹3,350 crore IPO was fully subscribed on the last day; allotment 16 December, listing 18 December."},
+      "planned": "ipo:oyo:opens"
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Lalbaba IPO 62.71 times bhara. OYO ka ₹3,350 crore ka IPO fully subscribe.",
+    "voice": "Quick recap. Lalbaba IPO 62.71 times भरा. OYO का ₹3,350 crore का IPO fully subscribe.",
+    "items": [
+      {"icon": "check_mark_button", "text": "Lalbaba IPO 62.71x; lists 17 Dec"},
+      {"icon": "office_building", "text": "OYO parent's ₹3,350 cr IPO fully booked"}
+    ]
+  },
+  "ask": {
+    "cap": "Kya aapko Lalbaba Engineering IPO ka allotment mila? Comment mein batao!",
+    "voice": "क्या आपको Lalbaba Engineering IPO का allotment मिला? Comment में बताओ!"
+  },
+  "ticker": [
+    "Lalbaba Engineering IPO allotment due today after 62.71x subscription",
+    "OYO parent's ₹3,350 crore IPO fully subscribed on final day"
+  ],
+  "titles": [
+    "Lalbaba Engineering IPO Allotment Status Today ✅ How to Check",
+    "Lalbaba IPO Allotment Out? 62.71x Subscribed 📋",
+    "Lalbaba Engineering IPO: Allotment, Refund, Listing Dates 📅"
+  ],
+  "thumbnail_texts": ["ALLOTMENT TODAY", "LALBABA IPO 62.71X", "CHECK STATUS"],
+  "pinned_comment": "Did you get an allotment in the Lalbaba Engineering IPO? Tell us in the comments! ✅",
+  "tags": "lalbaba engineering ipo allotment status,lalbaba engineering ipo,lalbaba engineering ipo 2026,ipo allotment status,ipo allotment today,mufg intime allotment,oyo ipo,oyo ipo allotment date,ipo news today,ipo listing date,share market news,finance shorts,stickbiz brief",
+  "description_intro": "📋 Lalbaba Engineering IPO allotment day: how to check status, plus OYO parent's IPO final-day update! 🚀"
+}
