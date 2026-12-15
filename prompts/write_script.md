@@ -250,7 +250,7 @@ Every beat (on-screen moment) is one scene.
   Never invent a slug.
 
 ## Publishing text (own words, emojis welcome, India-first)
-- 3 `titles` (max 70 characters each, 1–2 emojis, no "BUY NOW", no guarantees) — **about the LEAD story only**
+- 3 `titles` (max 70 characters each, 1–2 emojis, **no hashtags** — they go in the description, no "BUY NOW", no guarantees) — **about the LEAD story only**
   (4 Dec 2026: titles listing several stories match no search). Never name another story's company or topic in a title.
   Start with the words people type into YouTube search, e.g. "RBI Policy Today: Repo Rate Hiked 25 bps 🏦",
   "Mahanadi IPO Allotment Status Out? ✅", "Stock Market Holiday Tomorrow? 📅", "Tata Steel Share News: APL Deal Scrapped 📉".

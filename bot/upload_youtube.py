@@ -4,7 +4,7 @@
 Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
 Note: until Google audits the API project, YouTube keeps API uploads PRIVATE - switch them to public in Studio.
 """
-import json, os, sys, urllib.parse, urllib.request
+import json, os, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 RUN = Path(__file__).parent.parent / "run"
@@ -14,6 +14,22 @@ def token():
     data = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"].strip(), "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
                                    "refresh_token": os.environ["YT_REFRESH_TOKEN"].strip(), "grant_type": "refresh_token"}).encode()
     return json.loads(urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data, timeout=30).read())["access_token"]
+
+
+def clean_title(title, description):
+    """Owner, 15 Dec 2026: the title box holds only the title. Hashtags (#Shorts...) are taken out of it and live in the
+    description; '#1' style numbers stay. Returns (title, description), the description always with #Shorts."""
+    tag = r"(?<!\S)#[^\W\d]\w*"
+    moved = re.findall(tag, title)
+    title = re.sub(r"\s{2,}", " ", re.sub(tag, "", title)).strip()
+    have = {h.lower() for h in re.findall(r"#\w+", description)}
+    add = []
+    for h in moved + ["#Shorts"]:
+        if h.lower() not in have:
+            have.add(h.lower())
+            add.append(h)
+    tail = (" " if description.rstrip().rsplit("\n", 1)[-1].startswith("#") else "\n\n") + " ".join(add) if add else ""
+    return title[:100], description.rstrip()[:4990 - len(tail)] + tail
 
 
 def main(video):
@@ -28,10 +44,8 @@ def main(video):
             break
         tags.append(t)
         total += len(t) + 3
-    title = kit["titles"][0]
-    if "#shorts" not in title.lower() and len(title) <= 90:
-        title += " #Shorts"
-    meta = {"snippet": {"title": title[:100], "description": kit["description"][:4990], "tags": tags,
+    title, description = clean_title(kit["titles"][0], kit["description"])
+    meta = {"snippet": {"title": title, "description": description, "tags": tags,
                         "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "hi"},
             "status": {"privacyStatus": "private" if os.environ.get("YT_TEST") == "1" else "public", "selfDeclaredMadeForKids": False}}
     at = token()

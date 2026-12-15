@@ -201,6 +201,9 @@ YouTube's spam policy.) The **lead
 story's** tags come first, then the other stories' tags, each group by hype, so the first 3 hashtags (shown above the
 title) are about the story the title is about (4 Dec 2026: an RBI title had 3 IPO hashtags), then the fixed core set
 `#StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief`. If a source is down, the post still goes out.
+
+**Clean titles (owner, 15 Dec 2026):** the YouTube title holds only the title. `upload_youtube.clean_title` no longer adds
+`#Shorts`; any hashtag in a title moves to the description, which always has `#Shorts`.
 Since 4 Dec 2026 a 4th source: the tags on the **tracked competitors' best Shorts of the week** (`run/competitors.json`,
 see below) — same 60% rule and the same cap of 3 added terms, so only their tags that describe our own stories get in. Advice-style tags ("apply or avoid", "buy", "target", "listing gain", "prediction", "tips") are never added from any source (SEBI).
 
