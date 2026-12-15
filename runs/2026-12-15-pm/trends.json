@@ -1,0 +1,80 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "பொங்கல்",
+  "டி37 புலி",
+  "ಬೆಂಗಳೂರು",
+  "केरल कांग्रेस",
+  "om",
+  "মিচেল মার্শ",
+  "కిల్లర్",
+  "கல்வி",
+  "സാബു സിറില്",
+  "patanjali share price"
+ ],
+ "top_news": [
+  "Big Blow To SpiceJet: Tribunal Rejects Appeal Against Share Trading Ban",
+  "Gold Rate Today December 15: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Stock Market Today LIVE: Sensex Flat, Nifty 50 Around 25,900; Sun Pharma, SBI Life, Eicher Lead Gains",
+  "Elon Musk, Sam Altman And Other Tech Billionaires Attend Trump’s G20 Dinner At Mar-a-Lago",
+  "PepsiCo CEO's Wife Attends Leadership Meetings, Raises Concerns Among Staff",
+  "India rupee hits two-week high as inflows blunt upbeat dollar",
+  "Nvidia invests $24 million in AI infrastructure unit of India's L&T",
+  "Up to 8.50% interest rate for senior citizens: Shriram Finance and Bajaj Finance increase FD rates on sele",
+  "India-US Trade Deal Faces Section 301 Test: Here's Why It Matters",
+  "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026"
+ ],
+ "tags": [
+  "ixigo yatra deal",
+  "yatra open offer",
+  "oyo ipo",
+  "prism ipo",
+  "business news hindi",
+  "stock market india",
+  "finance shorts",
+  "share market news",
+  "yatra share news today",
+  "ixigo share news",
+  "travel stocks india",
+  "ixigo acquisition",
+  "oyo ipo review 2026",
+  "oyo ipo review",
+  "oyo ipo analysis",
+  "stickbiz brief"
+ ],
+ "why": {
+  "ixigo yatra deal": "lead story tag, hype 0.7",
+  "yatra open offer": "lead story tag, hype 0.0",
+  "oyo ipo": "story tag, hype 50.5",
+  "prism ipo": "story tag, hype 44.5",
+  "business news hindi": "story tag, hype 10.0",
+  "stock market india": "story tag, hype 5.0",
+  "finance shorts": "story tag, hype 5.0",
+  "share market news": "story tag, hype 4.5",
+  "yatra share news today": "story tag, hype 2.0",
+  "ixigo share news": "story tag, hype 2.0",
+  "travel stocks india": "story tag, hype 0.5",
+  "ixigo acquisition": "story tag, hype 0.0",
+  "oyo ipo review 2026": "tag on competitors' top Shorts this week (41,362 views)",
+  "oyo ipo review": "tag on competitors' top Shorts this week (41,362 views)",
+  "oyo ipo analysis": "tag on competitors' top Shorts this week (41,362 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#IxigoYatraDeal",
+  "#YatraOpenOffer",
+  "#OyoIpo",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "title": "ixigo Buys Yatra: 55.59% Stake Deal Explained ✈️ | StickBiz Brief | 15 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "15 DEC 2026 · 4 PM",
+ "ticker": [
+  "ixigo to buy 55.59% of Yatra for ₹959.55 crore",
+  "OYO parent PRISM's IPO fully subscribed on final day"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Where the mind is without fear and the head is held high.",
+  "by": "Rabindranath Tagore",
+  "hi": "जहाँ मन बिना डर के हो, और सिर ऊँचा हो।",
+  "by_hi": "रवीन्द्रनाथ टैगोर"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "ixigo to take over Yatra",
+   "broll": "hook",
+   "cap": "ixigo ne Yatra ka 55.59% stake kyun khareeda?",
+   "tts": "ixigo ने Yatra का fifty-five point five nine percent stake क्यों खरीदा?",
+   "beats": [
+    {
+     "head": [
+      "IXIGO BUYS",
+      "YATRA?"
+     ],
+     "kicker": "Today's big deal",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "55.59%",
+      "icon": "handshake",
+      "tone": "neutral",
+      "label": "IXIGO × YATRA",
+      "tape": "BIG DEAL · IXIGO × YATRA"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "ixigo",
+   "tag": "IXIGO × YATRA",
+   "headline": "ixigo to take over Yatra",
+   "broll": "stocks",
+   "cap": "ixigo Yatra ka 55.59% stake ₹959.55 crore mein lega. Phir 26% ka open offer aayega. Lekin Yatra ka revenue 39% gira hai.",
+   "tts": "ixigo Yatra का fifty-five point five nine percent stake nine hundred fifty-nine point five five crore rupees में लेगा. फिर छब्बीस percent का open offer आएगा. लेकिन Yatra का revenue उनतालीस percent गिरा है.",
+   "beats": [
+    {
+     "head": [
+      "IXIGO BUYS",
+      "55.59%"
+     ],
+     "kicker": "Deal leg one",
+     "tone": "neutral",
+     "note": "ixigo will pay about *₹959.55 crore* and make Yatra its subsidiary.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "IXIGO"
+      },
+      "to": {
+       "icon": "briefcase",
+       "label": "YATRA"
+      },
+      "chip": "₹959.55 CR"
+     }
+    },
+    {
+     "head": [
+      "THEN AN",
+      "OPEN OFFER"
+     ],
+     "kicker": "Deal leg two",
+     "tone": "neutral",
+     "note": "Public shareholders can then sell up to *26%* in an *open offer.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "26%",
+      "tone": "neutral",
+      "label": "OPEN OFFER"
+     },
+     "at": "Phir 26% ka"
+    },
+    {
+     "head": [
+      "BIG CLIENTS,",
+      "FALLING SALES"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "Yatra has *1,300+ corporate clients*, but its *revenue fell 39%.*",
+     "scene": {
+      "type": "compare",
+      "icon": "briefcase",
+      "left": {
+       "label": "CORPORATE CLIENTS",
+       "value": "1,300+",
+       "tone": "up"
+      },
+      "right": {
+       "label": "REVENUE",
+       "value": "-39%",
+       "tone": "down"
+      }
+     },
+     "at": "Lekin Yatra"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Inc42",
+     "title": "Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal",
+     "link": "https://inc42.com/buzz/yatra-shares-zoom-9-7-after-ixigo-signs-majority-acquisition-deal/"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Mint Explainer | What ixigo gets from its deal to take control of Yatra",
+     "link": "https://www.livemint.com/companies/news/what-ixigo-gets-from-its-rs-1408-crore-deal-11797310923175.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "oyo",
+   "tag": "OYO IPO",
+   "headline": "OYO IPO fully booked",
+   "broll": "stocks",
+   "cap": "OYO ki parent PRISM ka IPO aakhri din poora subscribe hua. Shares 18 December ko list honge.",
+   "tts": "OYO की parent PRISM का IPO आख़िरी दिन पूरा subscribe हुआ. Shares अठारह December को list होंगे.",
+   "beats": [
+    {
+     "head": [
+      "OYO IPO",
+      "FULLY BOOKED"
+     ],
+     "kicker": "Final day",
+     "tone": "up",
+     "note": "Investors bid for more shares than were on offer, so the issue was *fully subscribed* on its *last day.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "office_building",
+        "label": "PRISM IPO"
+       },
+       {
+        "icon": "check_mark_button",
+        "label": "FULLY SUBSCRIBED"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "LISTING ON",
+      "18 DECEMBER"
+     ],
+     "kicker": "What next",
+     "tone": "neutral",
+     "note": "Trading in the shares is expected to start on *18 December.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "18 DEC",
+      "tone": "neutral",
+      "label": "LISTING DATE"
+     },
+     "at": "Shares 18 December"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SoftBank-backed Indian hotel chain Oyo's $360 million IPO fully booked on final day",
+     "link": "https://www.thehindubusinessline.com/markets/softbank-backed-indian-hotel-chain-oyos-360-million-ipo-fully-booked-on-final-day/article71816754.ece"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "OYO IPO Day 3 Live Updates",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-live-updates-oravel-stays-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136715386.cms"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "PRISM IPO: Issue Subscribed 80% On Day 2",
+     "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. जहाँ मन बिना डर के हो, और सिर ऊँचा हो। रवीन्द्रनाथ टैगोर.",
+   "tts": "आज का Thought of the Day. जहाँ मन बिना डर के हो, और सिर ऊँचा हो। रवीन्द्रनाथ टैगोर.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. ixigo Yatra ka 55.59% stake lega. OYO IPO poora subscribe. Yeh sirf information ke liye hai, investment advice nahi. ixigo aur Yatra ka deal aapko kaisa laga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. ixigo Yatra का fifty-five point five nine percent stake लेगा. OYO IPO पूरा subscribe. यह सिर्फ़ information के लिए है, investment advice नहीं। ixigo और Yatra का deal आपको कैसा लगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "handshake",
+        "text": "ixigo to buy 55.59% of Yatra"
+       },
+       {
+        "icon": "check_mark_button",
+        "text": "OYO IPO fully booked, lists 18 Dec"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "What do you think of the ixigo–Yatra deal? Tell us below 👇✈️"
+}
