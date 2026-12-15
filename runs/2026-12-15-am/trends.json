@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "ബജറ്റ്",
+  "संविधान संशोधन",
+  "grizzlies vs warriors",
+  "த்ரிஷா",
+  "പലിശ",
+  "xauusd silver platinum market analysis",
+  "ബിഗ് ബോസ് മലയാളം",
+  "ಮಾನನಷ್ಟ",
+  "गया",
+  "முட்டை"
+ ],
+ "top_news": [
+  "Meta fixes WhatsApp Cloud API, Ads Manager issues after widespread outage",
+  "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+  "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+  "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931",
+  "India exports rise 10.2% in November, trade deficit widens to $33.54 billion",
+  "AI industry committing ‘treason against the human race’? Anthropic CEO Dario Amodei responds",
+  "Market Pulse: Key triggers to watch before the December 15 trading session",
+  "Volkswagen Loses $1.2-Billion Tax Bill Challenge in India",
+  "Carlsberg’s India Business Seeks $2.65 Billion Valuation in IPO",
+  "Stock Market Today: All You Need To Know Going Into Trade On Dec 14"
+ ],
+ "tags": [
+  "india us trade deal",
+  "trade deal today",
+  "tariff news",
+  "business news hindi",
+  "finance shorts",
+  "stock market news",
+  "share market news",
+  "indigo microsoft outage",
+  "india us trade agreement",
+  "economy news",
+  "indigo flights cancelled",
+  "g20 summit",
+  "stickbiz brief"
+ ],
+ "why": {
+  "india us trade deal": "lead story tag, hype 1.5",
+  "trade deal today": "lead story tag, hype 1.5",
+  "tariff news": "lead story tag, hype 0.0",
+  "business news hindi": "story tag, hype 10.5",
+  "finance shorts": "story tag, hype 6.0",
+  "stock market news": "story tag, hype 6.0",
+  "share market news": "story tag, hype 2.5",
+  "indigo microsoft outage": "story tag, hype 2.0",
+  "india us trade agreement": "story tag, hype 1.5",
+  "economy news": "story tag, hype 1.0",
+  "indigo flights cancelled": "story tag, hype 0.7",
+  "g20 summit": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#IndiaUsTradeDeal",
+  "#TradeDealToday",
+  "#TariffNews",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

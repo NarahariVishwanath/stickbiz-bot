@@ -1,0 +1,296 @@
+{
+ "title": "India-US Trade Deal Signed: Tariff 17% or 25%? 🤝 | StickBiz Brief | 15 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "15 DEC 2026 · 8 AM",
+ "ticker": [
+  "India and US sign interim trade pact at G20",
+  "IndiGo cancels 280+ flights after Azure outage"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Truth can be stated in a thousand different ways, yet each one can be true.",
+  "by": "Swami Vivekananda",
+  "hi": "सच को हज़ार तरीकों से कहा जा सकता है, और फिर भी हर तरीका सच हो सकता है।",
+  "by_hi": "स्वामी विवेकानंद"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "India-US interim pact",
+   "broll": "hook",
+   "cap": "India-US trade deal sign! Lekin tariff kitna lagega?",
+   "tts": "India-US trade deal sign! लेकिन tariff कितना लगेगा?",
+   "beats": [
+    {
+     "head": [
+      "TRADE DEAL SIGNED!",
+      "TARIFF HOW MUCH?"
+     ],
+     "kicker": "Big story this morning",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "17%",
+      "icon": "handshake",
+      "tone": "neutral",
+      "label": "INDIA × US TRADE PACT",
+      "tape": "BIG STORY · INDIA × US"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "ustrade",
+   "tag": "INDIA × US TRADE",
+   "headline": "India-US interim pact",
+   "broll": "stocks",
+   "cap": "India aur US ne interim trade pact sign kar diya. Tariff 17% rehne ka plan hai, lekin deal ke bina woh 25% tak ja sakta hai. Final signing mein 2-3 mahine lag sakte hain.",
+   "tts": "India और US ने interim trade pact sign कर दिया. Tariff सत्रह percent रहने का plan है, लेकिन deal के बिना वह पच्चीस percent तक जा सकता है. Final signing में दो- तीन महीने लग सकते हैं.",
+   "beats": [
+    {
+     "head": [
+      "PACT SIGNED",
+      "AT G20"
+     ],
+     "kicker": "India × US",
+     "tone": "up",
+     "note": "The two countries signed an *interim* trade pact at the *G20 summit* in Miami.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "classical_building",
+       "label": "INDIA"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "UNITED STATES"
+      },
+      "chip": "INTERIM PACT"
+     }
+    },
+    {
+     "head": [
+      "17% WITH DEAL",
+      "UP TO 25% WITHOUT"
+     ],
+     "kicker": "The tariff question",
+     "tone": "neutral",
+     "note": "A *17% tariff* was proposed with a deal, but it could be *up to 25%* without one.",
+     "scene": {
+      "type": "compare",
+      "icon": "receipt",
+      "left": {
+       "label": "WITH A DEAL",
+       "value": "17%",
+       "tone": "up"
+      },
+      "right": {
+       "label": "WITHOUT",
+       "value": "25%",
+       "tone": "down"
+      }
+     },
+     "at": "Tariff 17% rehne"
+    },
+    {
+     "head": [
+      "FINAL SIGNING",
+      "2-3 MONTHS"
+     ],
+     "kicker": "What happens next",
+     "tone": "neutral",
+     "note": "The *final text* waits for US trade probes, which can take *two to three months.*",
+     "scene": {
+      "type": "clip",
+      "video": "shipping_containers",
+      "label": "TRADE WAITS FOR FINAL TEXT",
+      "credit": "Video: Pexels"
+     },
+     "at": "Final signing mein"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Trump, Modi announce substantial conclusion of India-US interim trade pact negotiations",
+     "link": "https://www.thehindubusinessline.com/economy/trump-modi-announce-conclusion-of-india-us-interim-trade-pact-negotiations/article71815698.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "India, US 'very close' to first phase of trade deal, but signing to take time",
+     "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-very-close-to-first-phase-of-trade-deal-but-signing-to-take-time-says-commerce-secretary-rajesh-agarwal/articleshow/136729917.cms"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Donald Trump says US, India will sign trade deal at G20 Summit",
+     "link": "https://www.business-standard.com/economy/news/donald-trump-says-us-india-will-sign-trade-deal-at-g20-summit-126121500045_1.html"
+    }
+   ],
+   "bg": {
+    "video": "shipping_containers",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "indigo",
+   "tag": "INDIGO OUTAGE",
+   "headline": "IndiGo flights cancelled",
+   "broll": "stocks",
+   "cap": "Microsoft Azure outage se IndiGo ne 280 se zyada flights cancel kar di. Lagbhag 51,000 passengers affect hue, aur airline ne full refund ya free rebooking di.",
+   "tts": "Microsoft Azure outage से IndiGo ने दो सौ अस्सी से ज़्यादा flights cancel कर दीं. लगभग इक्यावन हज़ार passengers affect हुए, और airline ने full refund या free rebooking दी.",
+   "beats": [
+    {
+     "head": [
+      "280+ FLIGHTS",
+      "CANCELLED"
+     ],
+     "kicker": "IndiGo disruption",
+     "tone": "down",
+     "note": "A *Microsoft Azure* outage hit IndiGo's *check-in and booking* systems.",
+     "scene": {
+      "type": "bignum",
+      "icon": "airplane",
+      "value": "280+",
+      "tone": "down",
+      "label": "INDIGO FLIGHTS CANCELLED"
+     }
+    },
+    {
+     "head": [
+      "51,000 HIT",
+      "REFUNDS OFFERED"
+     ],
+     "kicker": "Passengers affected",
+     "tone": "neutral",
+     "note": "Affected passengers were offered a *full refund* or *free rebooking.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "OUTAGE"
+       },
+       {
+        "icon": "airplane",
+        "label": "FLIGHTS CANCELLED"
+       },
+       {
+        "icon": "money_with_wings",
+        "label": "REFUND OR REBOOK"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Lagbhag 51,000 passengers"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "IndiGo cancels 280 flights after Microsoft Azure outage; impacts 51,000 passengers",
+     "link": "https://www.thehindubusinessline.com/economy/logistics/indigo-cancels-280-flights-after-microsoft-azure-outage-impacts-51000-passengers/article71814854.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Why Microsoft outage hit nearly 300 IndiGo flights",
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-flight-disruptions-civil-aviation-minister-reveals-how-microsoft-azure-outage-cancelled-282-flights-affected-51000-passengers/articleshow/136721082.cms"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "InterGlobe Aviation shares edge lower as Microsoft Azure outage triggers mass IndiGo flight cancellations",
+     "link": "https://www.livemint.com/market/stock-market-news/interglobe-aviation-shares-edge-lower-as-microsoft-azure-outage-triggers-mass-indigo-flight-cancellations-11797242136488.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. सच को हज़ार तरीकों से कहा जा सकता है, और फिर भी हर तरीका सच हो सकता है। स्वामी विवेकानंद.",
+   "tts": "आज का Thought of the Day. सच को हज़ार तरीकों से कहा जा सकता है, और फिर भी हर तरीका सच हो सकता है। स्वामी विवेकानंद.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. India-US pact sign hua, tariff 17%. IndiGo ki 280 se zyada flights cancel. Yeh sirf information ke liye hai, investment advice nahi. India-US deal se kisko fayda hoga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. India-US pact sign हुआ, tariff सत्रह percent. IndiGo की दो सौ अस्सी से ज़्यादा flights cancel. यह सिर्फ़ information के लिए है, investment advice नहीं। India-US deal से किसको फ़ायदा होगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "handshake",
+        "text": "India-US interim pact signed, tariff 17%"
+       },
+       {
+        "icon": "airplane",
+        "text": "IndiGo cancels 280+ flights after outage"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "Who do you think benefits most from the India-US trade deal? 🤝 Tell us in the comments!"
+}
