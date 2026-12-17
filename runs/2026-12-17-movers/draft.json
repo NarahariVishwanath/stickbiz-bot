@@ -1,0 +1,76 @@
+{
+  "hook": {
+    "cap": "Nifty flat close hua, lekin IT mein badi girawat! Aakhir kyun?",
+    "voice": "Nifty flat close हुआ, लेकिन IT में बड़ी गिरावट! आख़िर क्यों?",
+    "head": ["NIFTY FLAT,", "IT STOCKS DOWN"],
+    "kicker": "Today's market close",
+    "scene": {"type": "hook", "value": "25,660.25", "icon": "chart_decreasing", "tone": "down", "label": "NIFTY CLOSE · IT DRAGS", "tape": "MOVERS · NIFTY 50 TODAY"}
+  },
+  "stories": [
+    {
+      "id": "movers",
+      "tag": "NIFTY 50 TODAY",
+      "headline": "Flat close, IT drags",
+      "cap": "Nifty 0.03% neeche, 25,660.25 par flat close hua. Trent aur Max Healthcare upar rahe, lekin Infosys, TCS aur BSE neeche. IT sabse bada drag raha, aur pharma aage.",
+      "voice": "Nifty 0.03% नीचे, 25,660.25 पर flat close हुआ. Trent और Max Healthcare ऊपर रहे, लेकिन Infosys, TCS और BSE नीचे. IT सबसे बड़ा drag रहा, और pharma आगे.",
+      "beats": [
+        {"at": null, "head": ["NIFTY ENDS", "NEARLY FLAT"], "kicker": "Nifty close", "tone": "neutral",
+         "note": "Nifty closed *slightly lower*, a very quiet day for the index.",
+         "scene": {"type": "bignum", "icon": "bar_chart", "value": "25,660.25", "tone": "neutral", "label": "NIFTY CLOSE · −0.03%"}},
+        {"at": "Trent aur Max", "head": ["WHO LED,", "WHO LAGGED?"], "kicker": "Nifty 50 movers", "tone": "neutral",
+         "note": "Trent and Max Healthcare were among the *top gainers*, while Infosys, TCS and BSE were among the *top losers*.",
+         "scene": {"type": "compare", "icon": "bar_chart", "left": {"label": "TRENT, MAX HEALTH", "value": "GAINERS", "tone": "up"}, "right": {"label": "INFOSYS, TCS, BSE", "value": "LOSERS", "tone": "down"}}},
+        {"at": "IT sabse bada", "head": ["IT FALLS MOST,", "PHARMA LEADS"], "kicker": "Sector view", "tone": "down",
+         "note": "Nifty IT was the *biggest drag* among sectors, while *pharma* was among the strongest.",
+         "scene": {"type": "icons", "items": [{"icon": "laptop", "label": "NIFTY IT DOWN"}, {"icon": "pill", "label": "PHARMA UP"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Moneycontrol", "title": "Sensex, Nifty Stage Smart Recovery; Pharma, PSU Banks Shine, IT Drags | Market Wrap | Closing Bell", "link": "https://www.moneycontrol.com/news/videos/business/earnings/sensex-nifty-stage-smart-recovery-pharma-psu-banks-shine-it-drags-market-wrap-closing-bell-14106140.html"},
+        {"publisher": "Business Standard", "title": "Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"},
+        {"publisher": "The Times of India", "title": "Stock Market Today Live Updates: Markets see slight recovery in afternoon trade; Sensex up 39 points, Nifty marginally lower", "link": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-17-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136808008.cms"}
+      ],
+      "summary": {"emoji": "📊", "line": "Nifty slipped 0.03% to 25,660.25, with IT the biggest drag and pharma strong."}
+    },
+    {
+      "id": "indigo",
+      "tag": "INDIGO",
+      "headline": "IndiGo falls on crude",
+      "cap": "IndiGo ke shares 2% se zyada gire aur Nifty ke top losers mein rahe. Wajah crude oil hai, kyunki tanker attacks ke baad prices badh gaye. Matlab fuel cost badhne ka darr hai.",
+      "voice": "IndiGo के shares 2% से ज़्यादा गिरे और Nifty के top losers में रहे. वजह crude oil है, क्योंकि tanker attacks के बाद prices बढ़ गए. मतलब fuel cost बढ़ने का डर है.",
+      "beats": [
+        {"at": null, "head": ["INDIGO", "SLIPS 2%+"], "kicker": "Top Nifty loser", "tone": "down",
+         "note": "IndiGo was among the *top Nifty losers*, falling more than 2%.",
+         "scene": {"type": "bignum", "icon": "airplane", "value": "2%+", "tone": "down", "label": "INDIGO FALL"}},
+        {"at": "Wajah crude oil", "head": ["CRUDE JUMPS", "AFTER ATTACKS"], "kicker": "Why it fell", "tone": "down",
+         "note": "*Crude oil prices rose* after tanker attacks, raising supply worries.",
+         "scene": {"type": "icons", "items": [{"icon": "ship", "label": "TANKER ATTACKS"}, {"icon": "oil_drum", "label": "CRUDE UP"}], "arrows": true}},
+        {"at": "Matlab fuel cost", "head": ["FUEL COST", "WORRY"], "kicker": "What it means", "tone": "down",
+         "note": "Higher crude raises *fuel costs*, which airlines worry can hurt *profitability.*",
+         "scene": {"type": "icons", "items": [{"icon": "oil_drum", "label": "COSTLIER FUEL"}, {"icon": "airplane", "label": "AIRLINE COSTS"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Moneycontrol", "title": "IndiGo shares fall 2% to emerge as top Nifty loser as crude oil prices extend gains", "link": "https://www.moneycontrol.com/news/business/markets/indigo-shares-fall-2-to-emerge-as-top-nifty-loser-as-crude-oil-prices-extend-gains-14105941.html"},
+        {"publisher": "Upstox", "title": "Stock market today: NIFTY50 and SENSEX open in red; oil and rate sensitive stocks suffer losses; IndiGo, Nestle, Eicher Motors top losers", "link": "https://upstox.com/news/market-news/trading/stock-market-today-nifty-50-and-sensex-open-in-red-oil-and-rate-sensitive-stocks-suffer-losses-indi-go-nestle-eicher-motors-top-losers/article-205187/"}
+      ],
+      "summary": {"emoji": "✈️", "line": "IndiGo fell more than 2% as crude oil rose after tanker attacks, raising fuel cost worries."}
+    }
+  ],
+  "recap": {
+    "cap": "Quick recap. Nifty 25,660.25 par flat, IT neeche. IndiGo crude ki wajah se 2% se zyada gira.",
+    "voice": "Quick recap. Nifty 25,660.25 पर flat, IT नीचे. IndiGo crude की वजह से 2% से ज़्यादा गिरा.",
+    "items": [
+      {"icon": "bar_chart", "text": "Nifty flat at 25,660.25, IT drags"},
+      {"icon": "airplane", "text": "IndiGo falls 2%+ as crude rises"}
+    ]
+  },
+  "ask": {
+    "cap": "Aapke portfolio mein IT stocks hain? Comment mein batao!",
+    "voice": "आपके portfolio में IT stocks हैं? Comment में बताओ!"
+  },
+  "ticker": ["Nifty ends flat at 25,660.25; IT the biggest drag", "Trent, Max Healthcare lead Nifty; Infosys, TCS, BSE lag", "IndiGo falls 2%+ as crude oil rises after tanker attacks"],
+  "titles": ["Top Gainers & Losers Today: Trent Up, Infosys Down 📊", "Nifty 50 Today: Flat Close, IT Stocks Drag 📉", "Stock Market Close Today: Nifty 25,660, IT Falls 📊"],
+  "thumbnail_texts": ["NIFTY FLAT, IT DOWN", "TOP LOSERS TODAY", "GAINERS & LOSERS"],
+  "pinned_comment": "Do you hold any IT stocks in your portfolio? Tell us in the comments 👇📊",
+  "tags": "top gainers today,top losers today,nifty 50 today,stock market close,nifty it,infosys,tcs,trent,max healthcare,indigo share,closing bell,share market news,stickbiz brief",
+  "description_intro": "📊 Nifty ended almost flat, but IT stocks dragged while pharma shone. Here are today's top Nifty 50 movers!"
+}
