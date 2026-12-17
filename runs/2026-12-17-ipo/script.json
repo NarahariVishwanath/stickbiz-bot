@@ -1,0 +1,259 @@
+{
+ "title": "Lalbaba Engineering IPO Listing: 26% Premium on Debut 📈 | StickBiz Brief | 17 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "17 DEC 2026 · 12:30 PM",
+ "ticker": [
+  "Lalbaba Engineering lists at ~26% premium to ₹422 issue price",
+  "Carlsberg India ₹3,673 cr IPO opens, price band ₹404–425"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Knowledge is power.",
+  "by": "Francis Bacon",
+  "hi": "ज्ञान ही शक्ति है।",
+  "by_hi": "फ्रांसिस बेकन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Lalbaba lists at 26% up",
+   "broll": "hook",
+   "cap": "Lalbaba 26% premium par list hua! Subscription kitni mili thi?",
+   "tts": "Lalbaba छब्बीस percent premium पर list हुआ! Subscription कितनी मिली थी?",
+   "beats": [
+    {
+     "head": [
+      "26% PREMIUM",
+      "ON DEBUT!"
+     ],
+     "kicker": "Listing day",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "+26%",
+      "icon": "chart_increasing",
+      "tone": "up",
+      "label": "LALBABA ENGINEERING",
+      "tape": "BIG STORY · LALBABA"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "lalbaba",
+   "tag": "LALBABA LISTING",
+   "headline": "Lalbaba lists at 26% up",
+   "broll": "stocks",
+   "cap": "Lalbaba Engineering ke share NSE par ₹530.05 par list hue, issue price ₹422 se lagbhag 26% upar. Lekin kamaal ki baat yeh hai ki IPO 62.71 times subscribe hua tha.",
+   "tts": "Lalbaba Engineering के share NSE पर five hundred thirty point zero five rupees पर list हुए, issue price चार सौ बाईस रुपये से लगभग छब्बीस percent ऊपर. लेकिन कमाल की बात यह है कि IPO sixty-two point seven one times subscribe हुआ था.",
+   "beats": [
+    {
+     "head": [
+      "LISTED AT",
+      "₹530.05"
+     ],
+     "kicker": "Debut on NSE and BSE",
+     "tone": "up",
+     "note": "The shares began trading *₹530.05 on NSE*, about *26% above* the ₹422 issue price.",
+     "scene": {
+      "type": "clip",
+      "image": "bse",
+      "label": "LALBABA LISTS ON NSE, BSE",
+      "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+     }
+    },
+    {
+     "head": [
+      "62.71 TIMES",
+      "SUBSCRIBED"
+     ],
+     "kicker": "Before the listing",
+     "tone": "up",
+     "note": "The ₹967 crore issue drew *62.71 times* the shares on offer before bidding closed on 14 December.",
+     "scene": {
+      "type": "bignum",
+      "icon": "bar_chart",
+      "value": "62.71x",
+      "tone": "up",
+      "label": "IPO SUBSCRIPTION"
+     },
+     "at": "Lekin kamaal ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Economic Times",
+     "title": "Lalbaba Engineering shares list at 26% premium over IPO price",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/lalbaba-engineering-shares-list-at-25-6-premium-after-rs-967-crore-ipo/articleshow/136809365.cms"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Lalbaba Engineering shares list at a strong 26% premium over IPO price",
+     "link": "https://www.business-standard.com/markets/news/lalbaba-engineering-shares-list-at-a-strong-26-premium-over-ipo-price-126121700210_1.html"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "Lalbaba Engineering IPO listing: Shares debut at 26% premium after 63x subscription",
+     "link": "https://www.cnbctv18.com/market/lalbaba-engineering-ipo-listing-share-price-debuts-at-premium-nse-bse-subscription-status-20056138.htm"
+    },
+    {
+     "publisher": "ET Now",
+     "title": "Lalbaba Engineering IPO listing: Shares list at 26% premium on BSE, NSE",
+     "link": "https://www.etnownews.com/markets/ipo/lalbaba-engineering-ipo-listing-shares-list-at-26-premium-on-bse-nse-all-details-here-article-156686355"
+    },
+    {
+     "publisher": "Rediff Money",
+     "title": "Lalbaba Engineering Shares Jump 26% on Market Debut",
+     "link": "https://money.rediff.com/news/market/lalbaba-engineering-shares-jump-26-on-market-debut/60226520261217"
+    }
+   ]
+  },
+  {
+   "id": "carlsberg",
+   "tag": "CARLSBERG IPO",
+   "headline": "Carlsberg India IPO opens",
+   "broll": "stocks",
+   "cap": "Carlsberg India ka ₹3,673 crore ka IPO aaj khula, price band ₹404 se ₹425 hai. Yeh poora offer for sale hai, aur 21 December ko band hoga.",
+   "tts": "Carlsberg India का तीन हज़ार छह सौ तिहत्तर करोड़ रुपये का IPO आज खुला, price band चार सौ चार रुपये से चार सौ पच्चीस रुपये है. यह पूरा offer for sale है, और इक्कीस December को बंद होगा.",
+   "beats": [
+    {
+     "head": [
+      "CARLSBERG IPO",
+      "OPENS TODAY"
+     ],
+     "kicker": "Issue size",
+     "tone": "neutral",
+     "note": "The Indian arm of the Danish brewer is raising *₹3,673 crore* at a *₹404–₹425* price band.",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "₹3,673 CR",
+      "tone": "neutral",
+      "label": "CARLSBERG INDIA IPO"
+     }
+    },
+    {
+     "head": [
+      "OFFER FOR SALE",
+      "CLOSES 21 DEC"
+     ],
+     "kicker": "How it works",
+     "tone": "neutral",
+     "note": "It is *entirely an offer for sale*: existing owner *South Asian Breweries* sells, and bidding closes on *21 December*.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "SOUTH ASIAN BREWERIES"
+      },
+      "to": {
+       "icon": "briefcase",
+       "label": "NEW INVESTORS"
+      },
+      "chip": "OFFER FOR SALE"
+     },
+     "at": "Yeh poora offer"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "ET Now",
+     "title": "Carlsberg India IPO opens on Thursday, December 17: Price band, lot size and brokerage recommendations",
+     "link": "https://www.etnownews.com/markets/carlsberg-india-ipo-opens-thursday-december-17-price-band-lot-size-and-brokerage-recommendations-article-156684603"
+    },
+    {
+     "publisher": "India TV News",
+     "title": "Carlsberg India IPO opens for subscription today, check price band, latest GMP and other details",
+     "link": "https://www.indiatvnews.com/business/markets/carlsberg-india-ipo-opens-for-subscription-today-check-price-band-latest-gmp-and-other-details-2026-12-17-1062090"
+    },
+    {
+     "publisher": "Trade Brains",
+     "title": "Carlsberg India IPO Opens Today: Check Price Band, Allotment Date and Other Key Details",
+     "link": "https://tradebrains.in/indian-markets/carlsberg-india-ipo-opens-today-check-price-band-allotment-date-and-other-key-details-12915542"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. ज्ञान ही शक्ति है। फ्रांसिस बेकन.",
+   "tts": "आज का Thought of the Day. ज्ञान ही शक्ति है। फ्रांसिस बेकन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Lalbaba 26% premium par list hua. Carlsberg ka ₹3,673 crore ka IPO khula. Yeh sirf information ke liye hai, investment advice nahi. Kya aapne Lalbaba IPO mein apply kiya tha? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Lalbaba छब्बीस percent premium पर list हुआ. Carlsberg का तीन हज़ार छह सौ तिहत्तर करोड़ रुपये का IPO खुला. यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आपने Lalbaba IPO में apply किया था? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "chart_increasing",
+        "text": "Lalbaba lists ~26% above ₹422"
+       },
+       {
+        "icon": "money_bag",
+        "text": "Carlsberg IPO opens: ₹3,673 cr"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "ipo",
+ "ask_en": "Did you apply for the Lalbaba Engineering IPO? Tell us in the comments! 💬"
+}
