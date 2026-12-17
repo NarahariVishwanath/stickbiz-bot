@@ -292,7 +292,7 @@ def sub(fr, t, y):
     w, h = 520 * p, 108 * p
     d.rectangle([60, y, 60 + w, y + h], fill=RED)
     d.text((60 + w / 2, y + h / 2), "SUBSCRIBE", font=PXB(int(54 * p)), fill=WHITE, anchor="mm")
-    d.text((60, y + h + 30), "Daily · 8 · 12:30 · 4 · 4:30 · 5:30 · 7 · 9", font=PSB(36), fill=WHITE)
+    d.text((60, y + h + 30), "Daily · 8 AM · 4 PM · 9 PM", font=PSB(36), fill=WHITE)
 
 
 def recap_frame(t, si, seg):

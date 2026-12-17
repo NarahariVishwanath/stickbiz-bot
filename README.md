@@ -1,11 +1,17 @@
 # StickBiz Brief bot
 
-Daily market-news Shorts at **8 AM, 4 PM and 9 PM IST** (plus IPO 12:30, movers 4:30, commodity 5:30 and a one-question explainer at 7 PM), written by Claude from news double-verified
+**3 Shorts a day** (owner, 17 Dec 2026): market news at **8 AM and 4 PM IST** and a one-question **explainer at 9 PM IST**, written by Claude from news double-verified
 across 2+ publishers, approved by you on your phone, then posted to **YouTube** and **Instagram**.
 Runs entirely on GitHub Actions — your PC can stay off.
 
+**17 Dec 2026 (owner): fewer posts.** The 12:30 PM IPO, 4:30 PM movers, 5:30 PM commodity and 9 PM news Shorts are
+off, and the explainer moved from 7 PM to 9 PM. Their settings are kept in `config.json` → `retired_slots` and their
+sections below stay as reference; to bring one back, move it into `slots` and restore its 3 crons in `slot.yml`.
+A cron-job.org alarm that still names an old slot is picked by time (15:35 → a 2nd 4 PM try, 19:45 → the 9 PM
+explainer; 10:55, 16:25 and 18:05 stop by themselves).
+
 ## How a slot works
-| Step | Where | When (9 PM slot) |
+| Step | Where | When (9 PM slot; same for the explainer) |
 |---|---|---|
 | Wake up, wait for the news cut-off | `slot.yml` | 19:50 → 20:20 |
 | Trend Scout + open the full articles | `bot/research.py` | 20:20 |
@@ -91,10 +97,10 @@ research pack instead of Trend Scout:
 - **Mon–Fri only:** on Saturday and Sunday (MCX closed) the run stops quietly, like the 12:30 Short with nothing planned.
 - Try it: `python bot/commodities.py` prints today's movers and candidates.
 
-### Explainer Short, 7 PM (slot `explain`, 6 Dec 2026)
+### Explainer Short, 9 PM (slot `explain`, 6 Dec 2026; 7 PM until 17 Dec 2026)
 Owner's pick after studying a 347K-subscriber Hindi finance channel whose single-question explainers (50–62 s) get
 50–100× the views of its daily news: one **"why / how" money question** a day, every day (weekends too).
-- **Research:** the normal Trend Scout pack (cut-off 18:20), plus **"Past explainers"**: the explainer titles of the
+- **Research:** the normal Trend Scout pack (cut-off 20:20), plus **"Past explainers"**: the explainer titles of the
   last 30 days, read from the scripts saved on the `runs` branch (`research.past_explainers`) — no question twice.
 - **Writer rules** (`prompts/write_script.md`, "Explainer Short"): a top-level `question` ("Why is the rupee
   falling?"), the hook asks it, then exactly 1 story of 4–6 beats: the hard number → 2–3 reasons as a growing
@@ -105,8 +111,8 @@ Owner's pick after studying a 347K-subscriber Hindi finance channel whose single
   chain needs 2+ publishers like any fact; same SEBI and voice checks.
 - **Look:** Newsroom; the `chain` scene stacks the steps top to bottom with yellow arrows, the newest step outlined.
   Hashtags #Explained #StockMarket #Finance #MoneyMatters #Shorts #StickBizBrief. Titles = the searched question.
-- **Alarm:** cron-job.org **18:05 IST** with body `{"ref":"main","inputs":{"slot":"explain"}}`; GitHub backups at
-  17:40 / 17:55 / 18:10 IST (by time 17:36–19:05 = explain).
+- **Alarm:** cron-job.org **19:45 IST** with body `{"ref":"main","inputs":{"slot":"explain"}}` (the old `night` body also
+  works: it is picked by time); GitHub backups at 19:20 / 19:50 / 20:15 IST (by time 18:20–21:05 = explain).
 
 ### Planned Shorts: IPO stages, market holidays, F&O list (4 Dec 2026)
 The audit's best organic Short answered a searched question ("market closed tomorrow?": 1,536 views, 22 subscribers),
@@ -215,7 +221,7 @@ cron-job.org and the reply workflows start them by file name.
 
 | Actions name | File | Starts | What it does → next |
 |---|---|---|---|
-| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 10:55 (IPO) / 15:15 / 15:35 (movers) / 16:25 (commodity) / 18:05 (explain) / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
+| 1 · Daily Short — write script | `slot.yml` | cron-job.org 06:45 / 15:15 / 19:45 IST (+ GitHub timers as backup), or by hand | Research, Claude writes, checks → review issue + phone alert → **2** |
 | 2 · Daily Short — your reply | `review.yml` | your comment on a review issue | OK → **3** · SKIP · STOP · changes (Claude revises) |
 | 3 · Daily Short — make video & post | `produce.yml` | **2** after your OK | Voice, render on 4 machines, preview, post at slot time → result on the issue |
 | 4 · Competitor dashboard (nightly) | `competitors.yml` | daily 23:00 IST | Public YouTube stats of `data/competitors.json` channels → `stats` branch page + phone alert (see below) |
@@ -286,12 +292,12 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
 3. **YouTube audit** — until Google audits your API project, API uploads stay **private**. Request the audit:
    https://support.google.com/youtube/contact/yt_api_form . Until then, switch each Short to public in Studio.
 4. **Alarm clock (required)** — GitHub's own schedules start hours late (often 3–8 h), so each slot is started by
-   **cron-job.org** (time zone Asia/Kolkata): 7 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
+   **cron-job.org** (time zone Asia/Kolkata): 3 jobs that `POST https://api.github.com/repos/<owner>/stickbiz-bot/actions/workflows/slot.yml/dispatches`
    with header `Authorization: Bearer <fine-grained token with Actions: read and write>` and body
-   `{"ref":"main","inputs":{"slot":"am"}}` (`ipo`, `pm`, `movers`, `commodity`, `explain`, `night`) at **06:45, 10:55, 15:15, 15:35, 16:25, 18:05 and 19:45** — use 24-hour times
+   `{"ref":"main","inputs":{"slot":"am"}}` (`pm`, `explain`) at **06:45, 15:15 and 19:45** — use 24-hour times
    (15:15, not 3:15). A second job per slot ~10 minutes later is a safe backup: a slot that is already written stops
    itself. The GitHub schedules in `slot.yml` stay as a last-resort backup.
-5. **Test** — Actions → "1 · Daily Short — write script" → Run workflow → slot `night`, tick "Start now".
+5. **Test** — Actions → "1 · Daily Short — write script" → Run workflow → slot `pm`, tick "Start now".
    You get the ntfy review message; reply `SKIP` the first time, then try a real `OK`.
 
 ## Changing things

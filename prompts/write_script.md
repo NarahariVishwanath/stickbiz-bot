@@ -80,9 +80,9 @@ The research pack starts with "Our last uploads". Do NOT lead with a story that 
 not cover a story that was in 2+ of the last 9 uploads — unless something NEW happened (a decision, a vote, a result,
 a new number). In that case the hook, the title and the first sentence must say what is new.
 
-## News Shorts (8 AM, 4 PM, 9 PM) — news first
+## News Shorts (8 AM, 4 PM) — news first
 These Shorts are the day's NEWS: markets, economy, RBI/SEBI/government, companies, global. **At most ONE story may be
-about an IPO** (owner, 4 Dec 2026: a 9 PM Short with two IPO stories had "no news"). IPO stages have their own Short.
+about an IPO** (owner, 4 Dec 2026: a 9 PM Short with two IPO stories had "no news"). (Since 17 Dec 2026 there is no separate IPO Short: a big IPO event can be ONE of the stories.)
 
 ## Top gainers & losers Short (4:30 PM, slot `movers`) — since 4 Dec 2026
 Its own Short (owner, 4 Dec 2026), only about today's biggest Nifty 50 movers at the close. The pack has `M1` (the
@@ -120,7 +120,7 @@ Indian publishers cover each) and candidates `C1`, `C2`… with their articles.
 - Titles: about the lead commodity with the searched words, e.g. "Gold Price Today: MCX Gold Falls ₹3,500 📉",
   "Crude Oil Price Today: Brent Drops 5% 🛢️". `ask` e.g. "Gold ke daam girne se aap par kya asar padega? Comment mein batao!"
 
-## Explainer Short (7 PM, slot `explain`) — since 6 Dec 2026
+## Explainer Short (9 PM, slot `explain`; was 7 PM until 17 Dec 2026) — since 6 Dec 2026
 NOT a news roundup: ONE money question answered in 50–60 s (owner, 6 Dec 2026 — single-question explainers get
 50–100× the views of daily news on the channel we studied). Every day, weekends too.
 - **Pick the question** from the pack's candidates: the "why" or "how" behind the day's biggest money story that the
@@ -244,7 +244,7 @@ Every beat (on-screen moment) is one scene.
     1–2 per Short, so it feels real.
   - `{"type": "movers", ...}` — ONLY the 4:30 PM movers Short's board (see "Top gainers & losers Short").
   - `{"type": "chain", "items": [{"icon": "...", "label": "DOLLAR GETS STRONGER"}, {"icon": "...", "label": "FIIs PULL MONEY OUT"}, ...]}`
-    — ONLY the 7 PM explainer: the why-chain stacked top to bottom with arrows, 1–4 steps (labels max 30 characters).
+    — ONLY the 9 PM explainer: the why-chain stacked top to bottom with arrows, 1–4 steps (labels max 30 characters).
     Grow it beat by beat: the 2nd reason's beat repeats step 1 and adds step 2, and so on; the last step is the one being said.
 - Icons: only slugs from the "Icons" table in `run/media.md`. Clips/photos: only slugs from the "Clips & photos" table.
   Never invent a slug.

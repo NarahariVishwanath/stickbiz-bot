@@ -6,12 +6,10 @@
 #                (facts in 2+ publishers, own words, SEBI, length, titles, repeats) and builds the publishing kit.
 # Starts when  : cron-job.org alarm clock at 06:45 / 15:15 / 19:45 IST (main trigger), GitHub's own timers as a
 #                backup (3 tries per slot; extra tries stop by themselves), or by hand (Run workflow).
-#                The 12:30 PM "ipo" Short (IPO stages, market holiday, F&O list) runs on GitHub's timers (+ an
-#                optional 10:55 IST cron-job.org alarm) and stops quietly, with no issue, on days with nothing planned.
-#                The 4:30 PM "movers" Short (top Nifty 50 gainers & losers at the close + why): cron-job.org 15:35 IST.
-#                The 5:30 PM "commodity" Short (biggest MCX movers, why, other commodity news): cron-job.org 16:25 IST.
-#                The 7 PM "explain" Short (one why/how money question, 50-60 s, every day): cron-job.org 18:05 IST.
-# Inputs       : slot      - am | ipo | pm | movers | commodity | explain | night; blank = picked from the current time
+#                17 Dec 2026 (owner): 3 Shorts a day - 8 AM news, 4 PM news, 9 PM explainer (one why/how money
+#                question, 50-60 s). The 12:30 ipo, 4:30 movers, 5:30 commodity and 9 PM night news Shorts are off
+#                (config.json retired_slots). An alarm naming an old slot is picked by time instead.
+# Inputs       : slot      - am | pm | explain; blank = picked from the current time
 #                skip_wait - start now instead of waiting for the news cut-off
 #                post_now  - manual Short, posted as soon as you approve (not tied to a slot time)
 # Output       : a "[date-slot] Short for review" GitHub issue with the script + checks, the slot's files saved on
@@ -29,27 +27,15 @@ on:
     - cron: "50 0 * * *"    # 06:20 IST  \
     - cron: "15 1 * * *"    # 06:45 IST   > 8 AM Short (cut-off 07:20)
     - cron: "40 1 * * *"    # 07:10 IST  /
-    - cron: "50 4 * * *"    # 10:20 IST  \
-    - cron: "25 5 * * *"    # 10:55 IST   > 12:30 PM IPO & calendar Short (cut-off 11:50; only when something is planned)
-    - cron: "55 5 * * *"    # 11:25 IST  /
     - cron: "50 8 * * *"    # 14:20 IST  \
     - cron: "25 9 * * *"    # 14:55 IST   > 4 PM Short (cut-off 15:40)
     - cron: "55 9 * * *"    # 15:25 IST  /
-    - cron: "38 10 * * *"   # 16:08 IST  \
-    - cron: "45 10 * * *"   # 16:15 IST   > 4:30 PM Top gainers & losers Short (cut-off 16:05; by time 16:06-16:35 = movers)
-    - cron: "52 10 * * *"   # 16:22 IST  /
-    - cron: "10 11 * * *"   # 16:40 IST  \
-    - cron: "20 11 * * *"   # 16:50 IST   > 5:30 PM Commodity Short (cut-off 16:50; by time from 16:36 = commodity)
-    - cron: "30 11 * * *"   # 17:00 IST  /
-    - cron: "10 12 * * *"   # 17:40 IST  \
-    - cron: "25 12 * * *"   # 17:55 IST   > 7 PM Explainer Short (cut-off 18:20; by time 17:36-19:05 = explain)
-    - cron: "40 12 * * *"   # 18:10 IST  /
     - cron: "50 13 * * *"   # 19:20 IST  \
-    - cron: "20 14 * * *"   # 19:50 IST   > 9 PM Short (cut-off 20:20)
+    - cron: "20 14 * * *"   # 19:50 IST   > 9 PM Explainer Short (cut-off 20:20)
     - cron: "45 14 * * *"   # 20:15 IST  /
   workflow_dispatch:
     inputs:
-      slot: {description: "Which Short: am (8 AM) · ipo (12:30 PM IPO & calendar) · pm (4 PM) · movers (4:30 PM gainers & losers) · commodity (5:30 PM) · explain (7 PM one-question explainer) · night (9 PM). Leave blank to pick by the current time", required: false, default: ""}
+      slot: {description: "Which Short: am (8 AM news) · pm (4 PM news) · explain (9 PM explainer). Leave blank to pick by the current time", required: false, default: ""}
       skip_wait: {description: "Start now — don't wait for the news cut-off", type: boolean, default: false}
       post_now: {description: "Post as soon as I approve (extra Short, not tied to a slot time)", type: boolean, default: false}
 

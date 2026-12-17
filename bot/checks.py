@@ -312,7 +312,7 @@ def main():
             if sc.get("type") == "chain":
                 its = sc.get("items") or []
                 if res.get("slot") != "explain":
-                    block.append(f"[{sid}] beat {k + 1}: the 'chain' scene is only for the 7 PM explainer.")
+                    block.append(f"[{sid}] beat {k + 1}: the 'chain' scene is only for the 9 PM explainer.")
                 if not 1 <= len(its) <= 4 or any(len(str(it.get("label", ""))) > 30 for it in its):
                     block.append(f"[{sid}] beat {k + 1}: a chain needs 1-4 steps (it grows beat by beat), each label max 30 characters.")
             for ic in scene_icons(sc):

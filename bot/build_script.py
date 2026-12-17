@@ -218,7 +218,7 @@ def build(slot):
                  "beats": [{"head": ["IN ONE", "LINE"] if slot == "explain" else ["THAT'S", "THE NEWS"],
                             "kicker": "The takeaway" if slot == "explain" else "In 15 seconds", "tone": "neutral",
                             "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []})
-    slot_time = {"am": "8 AM", "ipo": "12:30 PM", "pm": "4 PM", "movers": "4:30 PM", "commodity": "5:30 PM", "explain": "7 PM", "night": "9 PM"}[slot]
+    slot_time = {"am": "8 AM", "ipo": "12:30 PM", "pm": "4 PM", "movers": "4:30 PM", "commodity": "5:30 PM", "explain": "9 PM", "night": "9 PM"}[slot]
     # renderer: the Story Map fusion look from config "look_from" on (produce.yml runs bot/<look>.py)
     look = CONFIG.get("look", "explainer") if now.date().isoformat() >= CONFIG.get("look_from", "0000") else "explainer"
     # 4 Dec 2026: a look per slot (owner's pick: newsroom for the news Shorts, cards for IPO + movers + commodity)

@@ -9,7 +9,7 @@ timing (render2.py segments, beats, caption chunks, mouth sync) and only change 
   own clip beat first, else keyword map `BG_KEYS`, never the same one twice in a Short; credited in the description).
 - Top: red tag (BREAKING · NIGHT NEWS / STORY 1/2 · tag) + "STICKBIZ BRIEF · 9 PM", yellow per-story progress bar.
 - Headline: Bebas Neue, line 1 white, line 2 yellow. Data: compare → big bars, bignum → yellow chip, icons/flow →
-  dark tiles with arrows, movers → green/red rows, chain (7 PM explainer) → 2–4 stacked steps with yellow down-arrows, newest outlined, clip → the photo becomes the background + red label.
+  dark tiles with arrows, movers → green/red rows, chain (9 PM explainer) → 2–4 stacked steps with yellow down-arrows, newest outlined, clip → the photo becomes the background + red label.
 - Captions: Poppins ExtraBold, white with black outline, the word being said in yellow. "NEXT >" teaser before each
   story change. Footer: photo credit (hook) or the story's sources.
 - Thought of the day: blurred photo, quote in white, author in yellow, SUBSCRIBE, mascot.
@@ -61,7 +61,9 @@ it reads each part's `voice` text (Hindi in Devanagari, names/terms in English);
   board (2–3 green gainers, 2–3 red losers, adaptive row height) + why the top gainer/loser moved; #TopGainers #TopLosers.
 - Since 4 Dec 2026 (night): a 5:30 PM commodity Short (slot `commodity`, Mon–Fri): the biggest MCX movers (gold, silver,
   crude, gas, metals), by how much in ₹, why, and other commodity news; hashtags #Commodities #MCX #GoldPrice #CrudeOil.
-- Since 6 Dec 2026: a 7 PM explainer Short (slot `explain`, every day): one "why/how" money question, 50–60 s, 1 story
+- Since 17 Dec 2026 (owner): 3 Shorts a day - 8 AM and 4 PM news (Newsroom) and the explainer at 9 PM. The ipo,
+  movers, commodity and night slots are off (config.json retired_slots), so the Cards look is not used for now.
+- Since 6 Dec 2026: a 7 PM explainer Short (moved to 9 PM on 17 Dec 2026; slot `explain`, every day): one "why/how" money question, 50–60 s, 1 story
   (number → growing why-chain → twist → what it means), no quote card, recap "Ek line mein", #Explained; newsroom tags read EXPLAINED / EXPLAINED · <tag> / IN ONE LINE, hook line "THE ANSWER IN 60 SECONDS".
 - Since 4 Dec 2026 (night): the 4 PM Short's Sensex/Nifty close story can have a "movers" board beat (flatdata.py
   movers_board): TOP GAINERS (green, ▲) and TOP LOSERS (red, ▼), 2–3 rows each with the closing %, on the flat cream

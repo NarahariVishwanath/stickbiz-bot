@@ -28,7 +28,7 @@ NEWS_RSS = "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-I
 CORE = ["StockMarket", "Nifty", "Sensex", "MarketNews", "Shorts", "StickBizBrief"]
 CORE_COMMODITY = ["Commodities", "MCX", "GoldPrice", "CrudeOil", "Shorts", "StickBizBrief"]   # 5:30 PM commodity Short
 CORE_MOVERS = ["TopGainers", "TopLosers", "Nifty50", "StockMarket", "Shorts", "StickBizBrief"]   # 4:30 PM movers Short
-CORE_EXPLAIN = ["Explained", "StockMarket", "Finance", "MoneyMatters", "Shorts", "StickBizBrief"]   # 7 PM explainer Short
+CORE_EXPLAIN = ["Explained", "StockMarket", "Finance", "MoneyMatters", "Shorts", "StickBizBrief"]   # 9 PM explainer Short
 SLOT = ""               # set by apply() from run/kit.json
 FINANCE = {"sensex", "nifty", "stock", "stocks", "share", "shares", "market", "markets", "ipo", "rbi", "sebi", "gst", "rupee",
            "gold", "silver", "crude", "oil", "bank", "banks", "banking", "budget", "tax", "income", "inflation", "repo",

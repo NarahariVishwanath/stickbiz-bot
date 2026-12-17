@@ -1,13 +1,16 @@
 {
  "_note": "Bot settings. holdings: company names you own shares in (a disclosure line is added when a story mentions one).",
  "slots": {
-  "am":    {"post": "08:00", "news_cutoff": "07:20"},
-  "ipo":   {"post": "12:30", "news_cutoff": "11:50", "_note": "4 Dec 2026: IPO & market-calendar Short - planned stories only; no Short on days with nothing planned"},
-  "pm":    {"post": "16:00", "news_cutoff": "15:40"},
-  "movers": {"post": "16:30", "news_cutoff": "16:05", "_note": "4 Dec 2026: own Short for the day's top Nifty 50 gainers & losers at the close + why the biggest moved (before: a board in the 4 PM Short)"},
-  "commodity": {"post": "17:30", "news_cutoff": "16:50", "_note": "4 Dec 2026: commodity Short - biggest MCX movers, the reason, other commodity news"},
-  "explain": {"post": "19:00", "news_cutoff": "18:20", "_note": "6 Dec 2026: daily single-question explainer (why/how behind the day's biggest story), 50-60 s, every day incl. weekends"},
-  "night": {"post": "21:00", "news_cutoff": "20:20"}
+  "am":      {"post": "08:00", "news_cutoff": "07:20"},
+  "pm":      {"post": "16:00", "news_cutoff": "15:40"},
+  "explain": {"post": "21:00", "news_cutoff": "20:20", "_note": "6 Dec 2026: daily single-question explainer (why/how behind the day's biggest story), 50-60 s, every day incl. weekends. 17 Dec 2026 (owner): moved from 7 PM to 9 PM, replacing the 9 PM news Short"}
+ },
+ "_slots_note": "17 Dec 2026 (owner): 3 Shorts a day (8 AM, 4 PM, 9 PM explainer). The 12:30 ipo, 4:30 movers, 5:30 commodity and 9 PM night news slots are off; to bring one back, move it from retired_slots into slots and restore its crons in slot.yml.",
+ "retired_slots": {
+  "ipo":       {"post": "12:30", "news_cutoff": "11:50"},
+  "movers":    {"post": "16:30", "news_cutoff": "16:05"},
+  "commodity": {"post": "17:30", "news_cutoff": "16:50"},
+  "night":     {"post": "21:00", "news_cutoff": "20:20"}
  },
  "max_late_minutes": 30,
  "approve_by_minutes_before": -20,

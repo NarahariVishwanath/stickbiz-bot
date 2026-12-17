@@ -25,7 +25,7 @@ SLOT_FOCUS = {
     "pm": "Afternoon (4 PM IST): today's Sensex/Nifty close (always lead with it), sector moves, rupee, the day's biggest India company and policy news.",
     "movers": "Top gainers & losers (4:30 PM IST): today's top Nifty 50 gainers and losers at the close (the board, from M1) and WHY the biggest ones moved (R1..R4, only reasons 2+ publishers give). Only these stocks - no other news.",
     "commodity": "Commodities (5:30 PM IST): the day's biggest commodity moves in India (MCX: gold, silver, crude oil, natural gas, base metals; agri if big) - which moved most, by how much in ₹, WHY (dollar, Fed, OPEC, supply, demand, duties - as the articles say) and any other big commodity news. No stock-market stories.",
-    "explain": "Explainer (7 PM IST): ONE 'why' or 'how' question behind the day's biggest money story (rupee, gold, crude, a rate move, a SEBI/RBI rule, a big company event) - answered as a cause-and-effect chain, every link from 2+ publishers. Not a news roundup. See 'Past explainers' - never repeat a question from the last 30 days.",
+    "explain": "Explainer (9 PM IST): ONE 'why' or 'how' question behind the day's biggest money story (rupee, gold, crude, a rate move, a SEBI/RBI rule, a big company event) - answered as a cause-and-effect chain, every link from 2+ publishers. Not a news roundup. See 'Past explainers' - never repeat a question from the last 30 days.",
     "night": "Night (9 PM IST): evening wrap - policy, regulator (SEBI/RBI), corporate deals, results after hours, and any big global news of the day.",
 }
 
