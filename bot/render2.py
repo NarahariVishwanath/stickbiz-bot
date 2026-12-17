@@ -55,7 +55,7 @@ SEMI = lambda s: font("seguisb.ttf", s)
 SCRIPT_PATH = Path(os.environ.get("STICKBIZ_SCRIPT", HERE / "script.json"))
 SCRIPT = json.loads(SCRIPT_PATH.read_text(encoding="utf-8"))
 SEGS = SCRIPT["segments"]
-STORIES = [s["id"] for s in SEGS if s["id"] not in ("hook", "outro")]
+STORIES = [s["id"] for s in SEGS if s["id"] not in ("hook", "outro", "brief", "close")]
 
 PANEL_H = 880
 TICK_Y0, TICK_Y1 = 880, 940

@@ -305,14 +305,15 @@ def subscribe(fr, t, y):
     d.text((64, y + 104 + 30), "Daily · 8 AM · 4 PM · 9 PM", font=PSB(32), fill=GREY)
 
 
-def recap_frame(t, si, seg):
+def recap_frame(t, si, seg, mode="recap"):
+    """mode "brief" = the opening recap rows (17 Dec 2026), "close" = question card + SUBSCRIBE, "recap" = both."""
     lt = L.seg_lt(si, t)
     fr = base(t)
     d = ImageDraw.Draw(fr, "RGBA")
-    d.text((70, 190), "Quick recap", font=PXB(70), fill=NAVY)
-    items = L.recap_items()[:3]
+    d.text((70, 190), "Your turn" if mode == "close" else "In 10 seconds" if mode == "brief" else "Quick recap", font=PXB(70), fill=NAVY)
+    items = L.recap_items()[:3] if mode != "close" else []
     a, b = L.seg_times(seg)
-    dur = max(2.0, (b - a) * 0.55)
+    dur = max(2.0, (b - a) * (0.75 if mode == "brief" else 0.55))
     y = 310
     for i, it in enumerate(items):
         k = pop(lt, 0.3 + i * dur / max(1, len(items)))
@@ -325,8 +326,8 @@ def recap_frame(t, si, seg):
             if rest.strip():
                 d.text((250, y + 112), rest.strip(), font=L.fit(d, rest.strip(), PM, 38, 730, 24), fill=GREY)
         y += 215
-    if lt > dur * 0.8:
-        k = ease((lt - dur * 0.8) / 0.4)
+    if mode != "brief" and lt > (0.1 if mode == "close" else dur * 0.8):
+        k = ease((lt - (0.1 if mode == "close" else dur * 0.8)) / 0.4)
         ask = L.ask_text()
         lines = L.wrap(d, ask, PXB(52), 840)[:3]
         top = y + 10
@@ -345,8 +346,8 @@ def recap_frame(t, si, seg):
 
 def frame(t):
     si, seg, bi, beat, bstart, lt = L.story_info(t)
-    if seg["id"] == "recap":
-        fr = recap_frame(t, si, seg)
+    if seg["id"] in ("recap", "brief", "close"):
+        fr = recap_frame(t, si, seg, seg["id"])
     elif seg["id"] == "outro":
         fr = quote_frame(t, si, seg)
     elif seg["id"] == "hook":

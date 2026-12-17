@@ -502,10 +502,11 @@ def card_sfx(fx, s, t, k):
             place(fx, chime() * (1.3 if s["id"] == "outro" else 1.0), t - 0.3)
         return
     if s["id"] == "hook":
-        if SCRIPT.get("look") in ("storymap", "newsroom", "cards"):            # the number slams in at 0.82 s of the video
+        if SCRIPT.get("look") in ("storymap", "newsroom", "cards"):            # the number slams in ~0.55 s into the hook
             r = pack_sfx("riser")
-            place(fx, r[-int(0.8 * SR):] * 0.4, 0.0)      # softer: the voice now starts at 0.25 s
-            place(fx, pack_sfx("impact", 0), 0.80)
+            t0 = 0.0 if t < 1.0 else t - 0.25            # 17 Dec 2026: the hook follows the opening recap
+            place(fx, r[-int(0.8 * SR):] * 0.4, t0)      # softer: the voice now starts at 0.25 s
+            place(fx, pack_sfx("impact", 0), t0 + 0.80)
         else:
             place(fx, pack_sfx("riser") * 0.8, t - 1.35)
             place(fx, pack_sfx("impact", 0), t - 0.35)
@@ -539,16 +540,17 @@ def story_sfx(fx, segs):
     k = 0
     for sg in segs:
         sc = by_id.get(sg["id"], {})
-        if sg["id"] in ("hook", "outro"):
+        if sg["id"] in ("hook", "outro", "close"):
             continue
-        if sg["id"] == "recap":                         # one tick per row as it pops in, then "map complete"
+        if sg["id"] in ("recap", "brief"):                         # one tick per row as it pops in, then "map complete"
             items = ((sc.get("beats") or [{}])[0].get("scene") or {}).get("items", [])
             dur = max(2.0, (sg["end"] - sg["start"]) - 1.0)
             last = sg["start"]
             for i in range(len(items)):
                 last = sg["start"] + 0.6 + i * dur / max(1, len(items)) + 0.5
                 place(fx, pack_sfx("tick") * 0.8, last)
-            place(fx, pack_sfx("finish") * 0.9, last + 0.6)
+            if sg["id"] == "recap":
+                place(fx, pack_sfx("finish") * 0.9, last + 0.6)
             continue
         place(fx, pack_sfx("stamp") * 0.7, sg["start"] + 0.02)     # chapter stamp
         for bt in beat_times(sc, sg):                                # page wipe between beats

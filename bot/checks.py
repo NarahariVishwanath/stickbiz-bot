@@ -219,8 +219,8 @@ def main():
             block.append("Explainer: recap.cap must start with 'Ek line mein:' (the takeaway).")
         if not 1 <= len(rc.get("items") or []) <= 3:
             block.append(f"Explainer: recap needs 1-3 items, got {len(rc.get('items') or [])}.")
-    elif not rc.get("cap", "").lower().startswith("quick recap"):
-        block.append("recap.cap must start with 'Quick recap.'")
+    elif not rc.get("cap", "").lower().startswith("aaj ki khabrein"):      # 17 Dec 2026: the recap opens the Short
+        block.append("recap.cap must start with 'Aaj ki khabrein, ek nazar mein.' (it opens the Short).")
     if not EXPLAIN and len(rc.get("items") or []) != len(d.get("stories", [])):
         block.append(f"recap needs one item per story ({len(rc.get('items') or [])} items, {len(d.get('stories', []))} stories).")
     for it in rc.get("items") or []:
@@ -441,7 +441,8 @@ def main():
     from hindi_numbers import speak_numbers
     parts = [hk, rc, ask] + d.get("stories", [])
     # the explainer has no quote card: only the disclaimer + the "follow" line are added (~130 chars)
-    spoken_chars = sum(len(speak_numbers(p.get("voice") or p.get("cap", ""), lang="hi")) for p in parts) + (130 if EXPLAIN else 220)
+    # 17 Dec 2026: no quote card in any Short - only the disclaimer + the "follow" line are added (~130 chars)
+    spoken_chars = sum(len(speak_numbers(p.get("voice") or p.get("cap", ""), lang="hi")) for p in parts) + 130
     # 6 Dec 2026 (measured): Shyam at speed 1.2 says ~14.8 chars/s on typical scripts (16+ on short punchy lines);
     # +220 chars = quote + disclaimer + the "follow" line; +2.4 s = 0.25 s lead-in, 0.2 s gaps, tail
     est = spoken_chars / 14.8 + 2.4

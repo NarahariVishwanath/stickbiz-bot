@@ -2,7 +2,7 @@
 
 A real photo or clip fills every frame (darkened, slow pan), with a red tag + brand line at the top, a huge two-line
 headline (white + yellow), the beat's numbers as big bars / chips, and bold word-by-word captions (said word yellow).
-The quote of the day and the recap become dark photo cards with the closing question and SUBSCRIBE.
+Since 17 Dec 2026 the recap opens the Short (rows only) and the end card has the closing question and SUBSCRIBE.
 Backgrounds come from the script: segment["bg"] = {"image"|"video": slug} (picked by build_script.py, credited in
 the description). Run:  python newsroom.py preview 1 8 20 | part k n | full
 """
@@ -295,15 +295,19 @@ def sub(fr, t, y):
     d.text((60, y + h + 30), "Daily · 8 AM · 4 PM · 9 PM", font=PSB(36), fill=WHITE)
 
 
-def recap_frame(t, si, seg):
+def recap_frame(t, si, seg, mode="recap"):
+    """mode "brief" (17 Dec 2026: the recap OPENS the Short) = the rows only; "close" = the question card + SUBSCRIBE
+    (the end card); "recap" = both (the old end recap)."""
     lt = L.seg_lt(si, t)
-    fr = base(L.NEWS and L.NEWS[-1].get("bg"), lt, 0.6)
-    tag_bar(fr, "IN ONE LINE" if L.slot() == "explain" else "IN 10 SECONDS")
+    fr = base(L.NEWS and (L.NEWS[0] if mode == "brief" else L.NEWS[-1]).get("bg"), lt, 0.6)
+    tag_bar(fr, "YOUR TURN" if mode == "close" else "IN ONE LINE" if L.slot() == "explain" else "IN 10 SECONDS")
     progress(fr, t)
     d = ImageDraw.Draw(fr, "RGBA")
-    items = L.recap_items()
+    items = L.recap_items() if mode != "close" else []
     a, b = L.seg_times(seg)
-    dur = max(2.0, (b - a) * 0.55)
+    dur = max(2.0, (b - a) * (0.75 if mode == "brief" else 0.55))
+    if mode == "brief" and lt < 0.22:                              # opens the video: flash in like the old cold open
+        fr.alpha_composite(Image.new("RGBA", (FW, FH), (255, 255, 255, int(220 * (1 - lt / 0.22)))))
     y = 230
     for i, it in enumerate(items[:3]):
         k = pop(lt, 0.3 + i * dur / max(1, len(items)))
@@ -316,19 +320,20 @@ def recap_frame(t, si, seg):
         if rest.strip():
             d.text((64, y + f.size * 0.95), rest.strip(), font=PSB(44), fill=YEL)
         y += 250
-    if lt > dur * 0.8:
-        k = ease((lt - dur * 0.8) / 0.4)
+    start, y0 = (0.1, 400) if mode == "close" else (dur * 0.8, 860)
+    if mode != "brief" and lt > start:
+        k = ease((lt - start) / 0.4)
         ask = L.ask_text()
         f = PXB(52)
         lines = L.wrap(d, ask, f, FW - 200)[:3]
         extra = "comment" not in ask.lower()
         h = 50 + 70 * len(lines) + (56 if extra else 0) + 30
-        d.rectangle([60, 860, FW - 60, 860 + h], fill=YEL + (int(255 * k),))
+        d.rectangle([60, y0, FW - 60, y0 + h], fill=YEL + (int(255 * k),))
         for li, ln in enumerate(lines):
-            d.text((100, 905 + li * 70), ln, font=f, fill=INK + (int(255 * k),))
+            d.text((100, y0 + 45 + li * 70), ln, font=f, fill=INK + (int(255 * k),))
         if extra:
-            d.text((100, 905 + 70 * len(lines) + 6), "Tell us in the comments", font=PM(40), fill=INK + (int(255 * k),))
-        yb = 860 + h + 50
+            d.text((100, y0 + 45 + 70 * len(lines) + 6), "Tell us in the comments", font=PM(40), fill=INK + (int(255 * k),))
+        yb = y0 + h + 50
         sub(fr, t, yb)
         m = L.mascot(t, 0.5, 0.3)
         fr.alpha_composite(m, (FW - m.width - 60, yb - 40))
@@ -339,8 +344,8 @@ def recap_frame(t, si, seg):
 
 def frame(t):
     si, seg, bi, beat, bstart, lt = L.story_info(t)
-    if seg["id"] == "recap":
-        fr = recap_frame(t, si, seg)
+    if seg["id"] in ("recap", "brief", "close"):
+        fr = recap_frame(t, si, seg, seg["id"])
     elif seg["id"] == "outro":
         fr = quote_frame(t, si, seg)
     elif seg["id"] == "hook":

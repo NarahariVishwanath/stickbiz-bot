@@ -10,6 +10,14 @@ sections below stay as reference; to bring one back, move it into `slots` and re
 A cron-job.org alarm that still names an old slot is picked by time (15:35 → a 2nd 4 PM try, 19:45 → the 9 PM
 explainer; 10:55, 16:25 and 18:05 stop by themselves).
 
+**17 Dec 2026 (owner): new order in every Short — recap → hook → stories → close.** The video OPENS with the recap
+("Aaj ki khabrein, ek nazar mein…": one line + one row per story; the explainer opens with its "Ek line mein…"
+answer), then the hook with the number slam, then the stories. There is **no recap and no Thought of the Day at the
+end** any more: the last segment (`close`) is the disclaimer + the question to viewers + the follow line on the
+"YOUR TURN" card with SUBSCRIBE. `build_script.py` makes the segments `brief`, `hook`, stories, `close`; newsroom
+and cards draw `brief` as the recap rows and `close` as the end card. The quote jobs (5 and 6) are kept for a
+possible comeback, but the 2-monthly schedule is off.
+
 ## How a slot works
 | Step | Where | When (9 PM slot; same for the explainer) |
 |---|---|---|
@@ -49,7 +57,7 @@ presence lift, light compression) and music that steps further back under speech
 - **Length: ~45 s, 2 stories (3 at most)** since 4 Dec 2026 (was ~90 s with 4 stories: the 28–50 s Shorts were
   watched 74–77% of the way, the 80–110 s ones 40–55%). The prompt budgets the `voice` texts (hook 60–85 characters,
   stories 280–420 together, recap 50–90, question 30–60); `bot/checks.py` estimates the finished length from the spoken
-  text (~14.8 characters/second at speed 1.2, + quote, disclaimer and follow line): over 52 s warns, over 56 s (or under 30 s) sends the draft back to Claude.
+  text (~14.8 characters/second at speed 1.2, + disclaimer and follow line): over 52 s warns, over 56 s (or under 30 s) sends the draft back to Claude.
 
 ### Growth rules (4 Dec 2026, from the channel audit)
 - **Titles are about the lead story only**, starting with the words people search ("RBI Policy Today: …",
@@ -225,7 +233,7 @@ cron-job.org and the reply workflows start them by file name.
 | 2 · Daily Short — your reply | `review.yml` | your comment on a review issue | OK → **3** · SKIP · STOP · changes (Claude revises) |
 | 3 · Daily Short — make video & post | `produce.yml` | **2** after your OK | Voice, render on 4 machines, preview, post at slot time → result on the issue |
 | 4 · Competitor dashboard (nightly) | `competitors.yml` | daily 23:00 IST | Public YouTube stats of `data/competitors.json` channels → `stats` branch page + phone alert (see below) |
-| 5 · Quotes — find new (every 2 months) | `quotes_refresh.yml` | 1st of every 2nd month, 10:00 IST | Claude proposes 20 verified Quote-of-the-Day lines (with Hindi) → review issue → **6** |
+| 5 · Quotes — find new (every 2 months) | `quotes_refresh.yml` | by hand only (schedule off since 17 Dec 2026: no Quote of the Day) | Claude proposes 20 verified Quote-of-the-Day lines (with Hindi) → review issue → **6** |
 | 6 · Quotes — your reply | `quotes_reply.yml` | your comment on a quotes issue | `OK` / `drop 3 7` / `SKIP` → `quotes.json` |
 | 7 · Style ideas (weekly) | `style_scout.yml` | Sundays 10:30 IST | Studies finance reels + your links on the pinned "📌 Style references" issue → 1–3 look ideas (nothing changes) |
 | 8 · Instagram login renewal (weekly) | `instagram_refresh.yml` | Mondays 10:00 IST | Renews the Instagram token; alerts you only if you must act |

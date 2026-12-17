@@ -12,8 +12,9 @@ timing (render2.py segments, beats, caption chunks, mouth sync) and only change 
   dark tiles with arrows, movers → green/red rows, chain (9 PM explainer) → 2–4 stacked steps with yellow down-arrows, newest outlined, clip → the photo becomes the background + red label.
 - Captions: Poppins ExtraBold, white with black outline, the word being said in yellow. "NEXT >" teaser before each
   story change. Footer: photo credit (hook) or the story's sources.
-- Thought of the day: blurred photo, quote in white, author in yellow, SUBSCRIBE, mascot.
-- Recap "IN 10 SECONDS": one line per story, yellow box with the pinned-comment question, SUBSCRIBE, mascot, disclaimer.
+- Order since 17 Dec 2026: recap → hook → stories → close. Opening recap "IN 10 SECONDS" (explainer: "IN ONE LINE"):
+  white flash, then one big line per story popping in. Close "YOUR TURN": yellow box with the pinned-comment
+  question, SUBSCRIBE, mascot, disclaimer. No Thought of the Day (removed 17 Dec 2026).
 
 **Cards** (`bot/cards.py`, slots ipo / movers / commodity)
 - Light blue-grey page, navy brand pill with the slot pill (IPO WATCH · 12:30 PM), story dots.

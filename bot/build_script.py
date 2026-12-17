@@ -181,7 +181,16 @@ def build(slot):
 
     h = d["hook"]
     hsc = scene(h.get("scene"))
-    segs = [{"id": "hook", "tag": "BIG STORY", "headline": d["stories"][0]["headline"][:60],
+    rc = d["recap"]
+    # 17 Dec 2026 (owner): every Short OPENS with the recap (the stories in 10 seconds / the explainer's one-line
+    # answer), then the hook, then the stories. No recap and no Thought of the Day at the end any more.
+    segs = [{"id": "brief", "tag": "IN ONE LINE" if slot == "explain" else "IN 10 SECONDS",
+             "headline": "In one line" if slot == "explain" else "Today in 10 seconds", "broll": "outro",
+             "cap": rc["cap"], "tts": say(rc),
+             "beats": [{"head": ["IN ONE", "LINE"] if slot == "explain" else ["TODAY IN", "10 SECONDS"],
+                        "kicker": "The takeaway" if slot == "explain" else "Quick recap", "tone": "neutral",
+                        "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []}]
+    segs += [{"id": "hook", "tag": "BIG STORY", "headline": d["stories"][0]["headline"][:60],
              "broll": "hook", "cap": h["cap"], "tts": say(h),
              "beats": [{"head": (h.get("head") or ["TODAY'S", "BIG STORY"])[:2], "kicker": h.get("kicker", ""),
                         "tone": hsc.get("tone", "neutral"), "scene": hsc}], "refs": []}]
@@ -197,27 +206,16 @@ def build(slot):
             beats.append(bb)
         segs.append({"id": s["id"], "tag": s["tag"][:24], "headline": s["headline"][:30], "broll": "stocks",
                      "cap": s["cap"], "tts": say(s), "beats": beats, "refs": s["sources"]})
-    # quote of the day, read in Hindi, while SUBSCRIBE / FOLLOW glow; then the host's quick recap + disclaimer
-    quote = quote_of_the_day(now, slot)
-    # 6 Dec 2026: the 7 PM explainer has no quote card - one question answered in 50-60 s, straight to the takeaway
-    qcap = f"Aaj ka thought of the day. {quote.get('hi') or quote['text']} {quote.get('by_hi') or quote['by']}."
-    if slot != "explain":
-      segs.append({"id": "outro", "tag": "STICKBIZ BRIEF", "headline": "Thought of the day", "broll": "outro",
-                 "cap": qcap, "tts": ("[excited] " + qcap) if not quote.get("hi") else
-                 f"आज का Thought of the Day. {quote['hi']} {quote.get('by_hi') or quote['by']}.",
-                 "beats": [{"head": ["THOUGHT OF", "THE DAY"], "kicker": "StickBiz Brief", "tone": "neutral"}], "refs": []})
-    rc = d["recap"]
     ask = d.get("ask") or {}              # 4 Dec 2026: end on a question to viewers (comments help the next Short travel)
     ask_cap, ask_voice = (ask.get("cap") or "").strip(), (ask.get("voice") or ask.get("cap") or "").strip()
     fl_cap, fl_voice = CONFIG.get("follow_line", ""), CONFIG.get("follow_line_voice", "")   # "follow for more" close
     if fl_cap and fl_voice:
         ask_cap, ask_voice = (ask_cap + " " + fl_cap).strip(), (ask_voice + " " + fl_voice).strip()
-    rcap = (rc["cap"].rstrip() + " " + DISCLAIMER + " " + ask_cap).strip()
-    segs.append({"id": "recap", "tag": "QUICK RECAP", "headline": "Quick recap", "broll": "outro", "cap": rcap,
-                 "tts": say(rc, (DISCLAIMER + " " + ask_cap).strip(), (DISCLAIMER_VOICE + " " + ask_voice).strip()),
-                 "beats": [{"head": ["IN ONE", "LINE"] if slot == "explain" else ["THAT'S", "THE NEWS"],
-                            "kicker": "The takeaway" if slot == "explain" else "In 15 seconds", "tone": "neutral",
-                            "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []})
+    # the close: disclaimer + the question to viewers + the follow line, on the end card with SUBSCRIBE
+    segs.append({"id": "close", "tag": "YOUR TURN", "headline": "Your turn", "broll": "outro",
+                 "cap": (DISCLAIMER + " " + ask_cap).strip(),
+                 "tts": say({"cap": DISCLAIMER, "voice": DISCLAIMER_VOICE}, ask_cap, ask_voice),
+                 "beats": [{"head": ["YOUR", "TURN"], "kicker": "Comment below", "tone": "neutral"}], "refs": []})
     slot_time = {"am": "8 AM", "ipo": "12:30 PM", "pm": "4 PM", "movers": "4:30 PM", "commodity": "5:30 PM", "explain": "9 PM", "night": "9 PM"}[slot]
     # renderer: the Story Map fusion look from config "look_from" on (produce.yml runs bot/<look>.py)
     look = CONFIG.get("look", "explainer") if now.date().isoformat() >= CONFIG.get("look_from", "0000") else "explainer"
@@ -227,7 +225,7 @@ def build(slot):
     bg_used = []
     if look == "newsroom":
         for g in segs:
-            if g["id"] in ("outro", "recap"):
+            if g["id"] in ("outro", "recap", "brief", "close"):
                 continue
             text = " ".join([g.get("tag", ""), g.get("headline", ""), g.get("cap", "")] +
                             [" ".join(b.get("head", [])) for b in g.get("beats", [])])
@@ -236,7 +234,7 @@ def build(slot):
               "elevenlabs": CONFIG["elevenlabs"], "date_label": f"{now:%d %b %Y}".upper() + f" · {slot_time}",
               "ticker": d.get("ticker", [])[:8], "captions": False, "gap": 0.2, "lead_in": 0.25,   # 6 Dec: first word at ~0.25 s, tight gaps
                "music": CONFIG["music"],
-              "quote": quote if slot != "explain" else {}, "cold_open": True, "segments": segs, "slot": slot,
+              "quote": {}, "cold_open": False, "segments": segs, "slot": slot,
               "ask_en": d.get("pinned_comment", "")}
     (RUN / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
 

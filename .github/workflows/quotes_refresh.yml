@@ -11,8 +11,7 @@
 name: "5 · Quotes — find new (every 2 months)"
 run-name: "Find new quotes · ${{ github.event_name == 'schedule' && 'scheduled' || 'manual' }}"
 on:
-  schedule:
-    - cron: "30 4 1 1,3,5,7,9,11 *"     # 1st of Jan, Mar, May, Jul, Sep, Nov at 10:00 IST
+  # schedule off since 17 Dec 2026 (owner removed the Thought of the Day); was 1st of every 2nd month, 10:00 IST
   workflow_dispatch:
 
 permissions: {contents: write, issues: write}

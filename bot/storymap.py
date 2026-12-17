@@ -77,7 +77,7 @@ E._BG["light"] = paper()
 
 
 # ---------------------------------------------------------------- stories, progress
-NEWS = [s for s in R.SEGS if s["id"] not in ("hook", "outro", "recap")]
+NEWS = [s for s in R.SEGS if s["id"] not in ("hook", "outro", "recap", "brief", "close")]
 NEWS_IDX = {s["id"]: i for i, s in enumerate(NEWS)}
 
 

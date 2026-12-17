@@ -51,7 +51,10 @@ def story_info(t):
     si = R.seg_at(t)
     seg = R.SEGS[si]
     bi, beat, bstart = R.beat_at(si, t)
-    lt = t if seg["id"] == "hook" else t - bstart
+    if seg["id"] == "hook":   # counts from the video start when it opens the Short; since 17 Dec it follows the recap
+        lt = t if si == 0 else t - R.TL["segments"][si]["start"] + float(R.SCRIPT.get("lead_in", 0.25))
+    else:
+        lt = t - bstart
     return si, seg, bi, beat, bstart, lt
 
 
@@ -250,7 +253,7 @@ def stars(note):
 
 
 def recap_items():
-    rc = next((s for s in R.SEGS if s["id"] == "recap"), None)
+    rc = next((s for s in R.SEGS if s["id"] in ("brief", "recap")), None)    # 17 Dec 2026: the recap opens the Short
     if not rc:
         return []
     items = ((rc.get("beats") or [{}])[0].get("scene") or {}).get("items", [])
@@ -262,7 +265,7 @@ def ask_text():
     """The closing question in English for the end card (script 'ask_en' = the pinned comment), else the spoken ask."""
     a = (R.SCRIPT.get("ask_en") or "").strip()
     if a:
-        return re.sub(r"[\U0001F300-\U0001FAFF☀-➿]", "", a).strip()
-    rc = next((s for s in R.SEGS if s["id"] == "recap"), {})
+        return re.sub(r"[\U0001F300-\U0001FAFF☀-➿\uFE0F\u200D]", "", a).strip()
+    rc = next((s for s in R.SEGS if s["id"] in ("close", "recap")), {})
     qs = re.findall(r"[^.!?]*\?", rc.get("cap", ""))
     return qs[-1].strip() if qs else "What do you think? Tell us in the comments."

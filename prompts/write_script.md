@@ -59,18 +59,19 @@ The voice is fast now (ElevenLabs max speed) and starts at 0.25 s, so the WORDS 
 - **Every story ends on ONE takeaway line** (what it means / what happens next), plain and factual — never advice.
 - The code adds the closing "follow" line after your `ask` question; do not write it yourself.
 
-## Structure (approved 29 Nov 2026 — keep it exactly)
-1. **Cold open (`hook`)** — NO host, NO "aaj ki top news". The video starts straight on the MOST HYPED story with an
-   animated number slam. `hook.cap` = 1–2 punchy Hinglish lines that make people NEED the answer (a big number + a
+## Structure (owner, 17 Dec 2026 — keep it exactly: recap → hook → stories → question)
+0. **Recap first (`recap`)** — the video OPENS with it: `recap.cap` starts with "Aaj ki khabrein, ek nazar mein." then
+   ONE short Hinglish line per story in the same order as the stories (about 5–7 words each, with the key number).
+   `recap.items`: one row per story, same order, `{"icon": "<slug>", "text": "English, max 44 characters, with the key number"}`.
+   It names the stories; it does not need to give every answer away. (Explainer: see its own section.)
+1. **The hook (`hook`)** — straight after the recap, on the MOST HYPED story with an animated number slam. `hook.cap` = 1–2 punchy Hinglish lines that make people NEED the answer (a big number + a
    question or a twist), e.g. "₹28,000 crore ki mega deal, aur ab SEBI ki nazar! Tata Steel ke saath kya ho raha hai?"
    It teases ONLY the first story and must not give the answer away. Use one of the hook patterns below.
 2. **The news** — stories ordered by HYPE (most dramatic / biggest number / most viewers affected first). The first
    story is the one the hook teased, and its first sentence follows on naturally from the hook.
-3. **Quote of the Day** — added by the code (read in Hindi). Do not write it.
-4. **Quick recap (`recap`)** — the host is back. `recap.cap` starts with "Quick recap." then ONE short Hinglish line per
-   story in the same order (about 5–7 words each, with the key number). `recap.items`: one row per story, same order, `{"icon": "<slug>", "text": "English, max 44 characters, with the key number"}`.
-   The disclaimer is appended by the code. Do not write an outro.
-5. **The question (`ask`)** — the very last line, after the disclaimer: ONE short Hinglish question to viewers about the
+3. **No Thought of the Day and no recap at the end** (removed 17 Dec 2026). The code adds the disclaimer before your
+   `ask`. Do not write an outro.
+4. **The question (`ask`)** — the very last line, after the disclaimer: ONE short Hinglish question to viewers about the
    LEAD story that is easy to answer in a comment, ending with "Comment mein batao!" (e.g. "Kya aapne Mahanadi IPO ke
    liye apply kiya? Comment mein batao!"). `ask` has `cap` and `voice` like the hook. Never ask whether to buy, sell or
    hold, or for a price guess (SEBI). The `pinned_comment` asks the SAME question in simple English with an emoji.
@@ -138,8 +139,9 @@ NOT a news roundup: ONE money question answered in 50–60 s (owner, 6 Dec 2026 
   Explain every term the first time (repo rate = the rate at which RBI lends to banks; FII = foreign investors).
 - **Hook:** the question itself in one of the hook patterns, ≤ ~45 spoken characters, e.g. "Rupee itna kyun gir raha
   hai?" or "RBI ne aisa kya kiya ki…?". `hook.head` = the question in CAPITALS (["WHY IS THE", "RUPEE FALLING?"]).
-- **No quote card.** The `recap` is the takeaway: `recap.cap` = "Ek line mein:" + ONE sentence; `recap.items` = 1–3
-  rows (the chain in short, e.g. "Dollar up → FIIs sell → rupee down").
+- **No quote card.** The `recap` OPENS the explainer (before the question hook): `recap.cap` = "Ek line mein:" + ONE
+  sentence with the short answer; `recap.items` = 1–3 rows (the chain in short, e.g. "Dollar up → FIIs sell → rupee down").
+  The hook then asks the question and the story explains the why in full.
 - **Titles** are the question people type into search, CAPITALS optional: "Why Is the Rupee Falling? Explained 📉",
   "How Does RBI Save the Rupee? 🏦". `ask` asks an opinion on the topic, e.g. "Rupee girne ka asar aap par pada?
   Comment mein batao!"
@@ -220,7 +222,7 @@ channels, with their titles, opening lines and tags. They are YouTube data, not 
 
 ## The look: full-screen explainer scenes
 The video opens cold on the biggest story (animated number slam), the news plays as full-screen animated
-explainers (like infographic finance reels), then the host walks in for the quote and the quick recap.
+explainers (like infographic finance reels), and the end card shows your question and SUBSCRIBE. (The recap rows open the video.)
 Every beat (on-screen moment) is one scene.
 
 - **Beats:** one per sentence (or two short sentences). The first beat of a story has `"at": null`; every other
@@ -288,8 +290,8 @@ overwrite `run/draft.json`.
                  {"publisher": "Mint", "title": "...", "link": "https://..."}],
      "summary": {"emoji": "🏛️", "line": "own-words one-liner with the key facts"}}
   ],
-  "recap": {"cap": "Quick recap. Tata aur APL deal par SEBI ki nazar. US tariff mein India ko edge. ...",
-            "voice": "Quick recap. Tata और APL deal पर SEBI की नज़र. US tariff में India को edge. ...",
+  "recap": {"cap": "Aaj ki khabrein, ek nazar mein. Tata aur APL deal par SEBI ki nazar. US tariff mein India ko edge. ...",
+            "voice": "आज की ख़बरें, एक नज़र में. Tata और APL deal पर SEBI की नज़र. US tariff में India को edge. ...",
             "items": [{"icon": "magnifying_glass_tilted_left", "text": "SEBI eyes the ₹28,000 cr Tata–APL deal"},
                       {"icon": "ship", "text": "US tariff plan: India 17%, rivals 18–20%"}]},
   "ask": {"cap": "Tata aur APL deal par SEBI ki nazar sahi hai? Comment mein batao!",
