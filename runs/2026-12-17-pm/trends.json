@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "ipl auction 2027 auction players",
+  "gurinder sandhu",
+  "സഞ്ജയ് നിഷാദ്",
+  "arosa sc vs atlético madrid",
+  "anrich nortje",
+  "udin",
+  "marnus labuschagne",
+  "திருட்டு",
+  "actress poojitha",
+  "द्रौपदी मुर्मू"
+ ],
+ "top_news": [
+  "Vikas Bansal resigns as Amazon Pay CEO to pursue opportunity outside",
+  "Gold Rate Today, December 17: Check 24K, 22K And 18K Gold Prices In Mumbai, Delhi, Chennai, Bengaluru And Hyderabad",
+  "Carlsberg India IPO Subscription Status Day 1: 0.37x; Silverton, APPL IPOs Fully Subscribed",
+  "Sensex Today Tanks 923 Points | Nifty Below 25,700 | 4 Reasons Why Indian Share Markets Are Falling",
+  "India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela",
+  "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
+  "TVS family feud: Here is why Venu Srinivasan says his joint family ceased to exist in 2017",
+  "Honasa Consumer shares surge 8% after Rs 1,636-crore block deal; stock doubles in 2026",
+  "How much can you save on US trip as the Indian rupee rises? | Someone spending $5,000 could save ₹20,000 | Inshorts",
+  "Nvidia CEO Jensen Huang acknowledges more affairs with foreigners"
+ ],
+ "tags": [
+  "reliance venezuela oil deal",
+  "business news india",
+  "stock market news today",
+  "stock market shorts",
+  "share market news",
+  "carabobo oil block",
+  "reliance share news",
+  "repsol",
+  "sensex today",
+  "nifty today",
+  "ongc videsh",
+  "stickbiz brief"
+ ],
+ "why": {
+  "reliance venezuela oil deal": "lead story tag, hype 1.8",
+  "business news india": "story tag, hype 14.0",
+  "stock market news today": "story tag, hype 7.0",
+  "stock market shorts": "story tag, hype 7.0",
+  "share market news": "story tag, hype 3.5",
+  "carabobo oil block": "story tag, hype 1.7",
+  "reliance share news": "story tag, hype 1.5",
+  "repsol": "story tag, hype 1.0",
+  "sensex today": "story tag, hype 1.0",
+  "nifty today": "story tag, hype 1.0",
+  "ongc videsh": "story tag, hype 0.5",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#BusinessNewsIndia",
+  "#StockMarketShorts",
+  "#CaraboboOilBlock",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

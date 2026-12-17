@@ -1,0 +1,327 @@
+{
+ "title": "Reliance Venezuela Oil Deal: 210,000 Barrel Target 🛢️ | StickBiz Brief | 17 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "17 DEC 2026 · 4 PM",
+ "ticker": [
+  "Reliance, ONGC Videsh, Repsol sign Venezuela oil block pact",
+  "Sensex ends 103 points higher; Nifty near flat"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Well done is better than well said.",
+  "by": "Benjamin Franklin",
+  "hi": "अच्छा कहने से बेहतर है, अच्छा करना।",
+  "by_hi": "बेंजामिन फ्रैंकलिन"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Reliance enters Venezuela",
+   "broll": "hook",
+   "cap": "Reliance ab Venezuela ka tel nikalega! Target 210,000 barrel per day.",
+   "tts": "Reliance अब Venezuela का तेल निकालेगा! Target दो लाख दस हज़ार barrel per day।",
+   "beats": [
+    {
+     "head": [
+      "RELIANCE GOES",
+      "TO VENEZUELA"
+     ],
+     "kicker": "Today's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "210,000",
+      "icon": "oil_drum",
+      "tone": "up",
+      "label": "RELIANCE × VENEZUELA OIL",
+      "tape": "BIG STORY · RELIANCE OIL"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reliance",
+   "tag": "RELIANCE × VENEZUELA",
+   "headline": "Reliance enters Venezuela",
+   "broll": "stocks",
+   "cap": "Reliance ne ONGC Videsh aur Repsol ke saath Venezuela ka oil block sign kiya. Teeno ka one-third stake hai. Target hai output 7,000 se 210,000 barrel per day.",
+   "tts": "Reliance ने ONGC Videsh और Repsol के साथ Venezuela का oil block sign किया। तीनों का one-third stake है। Target है output सात हज़ार से दो लाख दस हज़ार barrel per day।",
+   "beats": [
+    {
+     "head": [
+      "THREE-WAY",
+      "OIL PACT"
+     ],
+     "kicker": "Venezuela oil block",
+     "tone": "up",
+     "note": "Reliance joined *ONGC Videsh* and *Repsol* to sign a contract with Venezuela's state oil firm PDVSA.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "handshake",
+       "label": "RELIANCE + OVL + REPSOL"
+      },
+      "to": {
+       "icon": "oil_drum",
+       "label": "CARABOBO BLOCK"
+      },
+      "chip": "1/3 EACH"
+     }
+    },
+    {
+     "head": [
+      "ONE-THIRD",
+      "EACH"
+     ],
+     "kicker": "Who owns what",
+     "tone": "neutral",
+     "note": "Each of the three partners holds a *one-third participating interest* in the Carabobo 1 Centro Norte block.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "office_building",
+        "label": "RELIANCE"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "ONGC VIDESH"
+       },
+       {
+        "icon": "factory",
+        "label": "REPSOL"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Teeno ka"
+    },
+    {
+     "head": [
+      "7,000 TO",
+      "210,000 BPD"
+     ],
+     "kicker": "Output target",
+     "tone": "up",
+     "note": "The partners want to raise heavy crude output in *phases*, from *7,000 to 210,000 barrels a day.*",
+     "scene": {
+      "type": "compare",
+      "icon": "oil_drum",
+      "left": {
+       "label": "NOW (BPD)",
+       "value": "7,000",
+       "tone": "down"
+      },
+      "right": {
+       "label": "TARGET (BPD)",
+       "value": "210,000",
+       "tone": "up"
+      }
+     },
+     "at": "Target hai"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Reliance enters Venezuela oil production with ONGC, Repsol in new pact",
+     "link": "https://www.business-standard.com/companies/news/reliance-enters-venezuela-oil-production-with-ongc-repsol-in-new-pact-126121700232_1.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Reliance taps into Venezuela, with OVL and Repsol as partners",
+     "link": "https://www.livemint.com/companies/news/reliance-industries-ongc-videsh-repsol-venezuela-oil-gas-deal-11797478549561.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Reliance, ONGC, Repsol ink deal for Venezuela oil",
+     "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-ongc-repsol-ink-pact-for-venezuelan-crude-oil/articleshow/136807477.cms"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "SENSEX · NIFTY",
+   "headline": "Market ends flat-ish",
+   "broll": "stocks",
+   "cap": "Sensex aaj 103 points upar close hua, lekin Nifty lagbhag flat raha. Banks aur pharma ne sahara diya. Rising crude prices se market ka mood kamzor tha.",
+   "tts": "Sensex आज एक सौ तीन points ऊपर close हुआ, लेकिन Nifty लगभग flat रहा। Banks और pharma ने सहारा दिया। Rising crude prices से market का mood कमज़ोर था।",
+   "beats": [
+    {
+     "head": [
+      "SENSEX +103",
+      "NIFTY FLAT"
+     ],
+     "kicker": "Today's close",
+     "tone": "neutral",
+     "note": "Indices *pared early losses*; the Sensex ended *103 points higher* while the Nifty was almost unchanged.",
+     "scene": {
+      "type": "clip",
+      "image": "bse",
+      "label": "SENSEX +103 PTS",
+      "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+     }
+    },
+    {
+     "head": [
+      "BANKS, PHARMA",
+      "HELD IT UP"
+     ],
+     "kicker": "What helped",
+     "tone": "up",
+     "note": "*Banking and pharma shares* supported the benchmarks after a weak morning.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "BANKS"
+       },
+       {
+        "icon": "pill",
+        "label": "PHARMA"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Banks aur"
+    },
+    {
+     "head": [
+      "CRUDE UP,",
+      "MOOD DOWN"
+     ],
+     "kicker": "What worried",
+     "tone": "down",
+     "note": "*Rising crude prices* and weak market breadth kept investors cautious.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "CRUDE RISES"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "WEAK MOOD"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Rising crude"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Stock Market LIVE: Sensex gains 103 pts, Nifty at 25,663 in closing auction session",
+     "link": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Stock Market Live Updates: Sensex ends 103 pts higher, Nifty near 25,650",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex, Nifty trim losses on banking support",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-17-december-2026/article71825402.ece"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. अच्छा कहने से बेहतर है, अच्छा करना। बेंजामिन फ्रैंकलिन.",
+   "tts": "आज का Thought of the Day. अच्छा कहने से बेहतर है, अच्छा करना। बेंजामिन फ्रैंकलिन.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Reliance ka Venezuela block, 210,000 barrel target. Sensex 103 points upar. Yeh sirf information ke liye hai, investment advice nahi. Reliance ke Venezuela oil deal ko aap kaise dekhte ho? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Reliance का Venezuela block, दो लाख दस हज़ार barrel target। Sensex एक सौ तीन points ऊपर। यह सिर्फ़ information के लिए है, investment advice नहीं। Reliance के Venezuela oil deal को आप कैसे देखते हो? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "text": "Reliance joins Venezuela block, 210,000 bpd"
+       },
+       {
+        "icon": "bar_chart",
+        "text": "Sensex ends 103 points higher"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "How do you see Reliance's Venezuela oil deal? Tell us in the comments 🛢️👇"
+}
