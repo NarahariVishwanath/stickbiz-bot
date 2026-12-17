@@ -1,0 +1,273 @@
+{
+ "title": "Why Is Reliance Going to Venezuela for Oil? 🛢️ | StickBiz Brief | 17 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "17 DEC 2026 · 7 PM",
+ "ticker": [
+  "Reliance, ONGC Videsh, Repsol sign Venezuela oil block deal",
+  "Target: 210,000 barrels a day from 7,000"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Reliance's Venezuela oil bet",
+   "broll": "hook",
+   "cap": "Reliance Venezuela mein tel kyun nikalega? Target hai roz 210,000 barrel!",
+   "tts": "Reliance Venezuela में तेल क्यों निकालेगा? Target है रोज़ दो लाख दस हज़ार barrel!",
+   "beats": [
+    {
+     "head": [
+      "WHY IS RELIANCE",
+      "IN VENEZUELA?"
+     ],
+     "kicker": "Today's big question",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "210,000",
+      "icon": "oil_drum",
+      "tone": "neutral",
+      "label": "RELIANCE × VENEZUELA OIL",
+      "tape": "BIG STORY · RELIANCE OIL"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reliance",
+   "tag": "RELIANCE × VENEZUELA",
+   "headline": "Reliance's Venezuela oil bet",
+   "broll": "stocks",
+   "cap": "Is block ka target hai roz 210,000 barrel, jabki abhi sirf 7,000 barrel nikalta hai. Pehli wajah yeh hai ki Reliance lambe time se Venezuela ka heavy crude khareed rahi hai. Dusri wajah, Jamnagar jaisi refineries heavy crude process kar sakti hain. Isliye ab Reliance ne ONGC Videsh aur Repsol ke saath deal sign ki. Lekin kamaal ki baat to yeh hai ki ONGC Videsh pehle se is block mein hissedaar hai. Iska matlab Reliance ab sirf kharidar nahi, hissedaar bhi hai.",
+   "tts": "इस block का target है रोज़ दो लाख दस हज़ार barrel, जबकि अभी सिर्फ़ सात हज़ार barrel निकलता है. पहली वजह यह है कि Reliance लंबे time से Venezuela का heavy crude ख़रीद रही है. दूसरी वजह, Jamnagar जैसी refineries heavy crude process कर सकती हैं. इसलिए अब Reliance ने ONGC Videsh और Repsol के साथ deal sign की. लेकिन कमाल की बात तो यह है कि ONGC Videsh पहले से इस block में हिस्सेदार है. इसका मतलब Reliance अब सिर्फ़ ख़रीदार नहीं, हिस्सेदार भी है.",
+   "beats": [
+    {
+     "head": [
+      "7,000 TO 210,000",
+      "BARRELS A DAY"
+     ],
+     "kicker": "The big number",
+     "tone": "up",
+     "note": "The Carabobo 1 Centro Norte block makes about *7,000 barrels a day* now; the target is *210,000.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "210,000",
+      "tone": "up",
+      "label": "BARRELS A DAY TARGET"
+     }
+    },
+    {
+     "head": [
+      "A BUYER",
+      "FOR YEARS"
+     ],
+     "kicker": "Reason 1",
+     "tone": "neutral",
+     "note": "Reliance has long been a *buyer of Venezuelan heavy crude* for its Indian refineries.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "BUYS VENEZUELAN CRUDE"
+       }
+      ]
+     },
+     "at": "Pehli wajah yeh"
+    },
+    {
+     "head": [
+      "HEAVY CRUDE,",
+      "BIG REFINERY"
+     ],
+     "kicker": "Reason 2",
+     "tone": "neutral",
+     "note": "Heavy crude is *dense* and needs *specialised refining*, which Reliance's Jamnagar complex can do.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "BUYS VENEZUELAN CRUDE"
+       },
+       {
+        "icon": "factory",
+        "label": "JAMNAGAR REFINES HEAVY OIL"
+       }
+      ]
+     },
+     "at": "Dusri wajah"
+    },
+    {
+     "head": [
+      "DEAL SIGNED",
+      "WITH OVL, REPSOL"
+     ],
+     "kicker": "So…",
+     "tone": "up",
+     "note": "Reliance, ONGC Videsh and Repsol *each hold one-third* of the block after the deal with PDVSA.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "BUYS VENEZUELAN CRUDE"
+       },
+       {
+        "icon": "factory",
+        "label": "JAMNAGAR REFINES HEAVY OIL"
+       },
+       {
+        "icon": "handshake",
+        "label": "ONE-THIRD STAKE IN BLOCK"
+       }
+      ]
+     },
+     "at": "Isliye ab Reliance"
+    },
+    {
+     "head": [
+      "OVL WAS",
+      "ALREADY THERE"
+     ],
+     "kicker": "The twist",
+     "tone": "neutral",
+     "note": "ONGC Videsh *already had an interest* in the block, with *Indian Oil and Oil India.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "ONGC VIDESH"
+       },
+       {
+        "icon": "handshake",
+        "label": "RELIANCE JOINS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "FROM BUYER",
+      "TO PARTNER"
+     ],
+     "kicker": "What it means",
+     "tone": "up",
+     "note": "Reliance now has a *direct upstream stake*, and output is planned to rise in *phases.*",
+     "scene": {
+      "type": "compare",
+      "icon": "oil_drum",
+      "left": {
+       "label": "BEFORE",
+       "value": "BUYER",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "NOW",
+       "value": "PARTNER",
+       "tone": "up"
+      }
+     },
+     "at": "Iska matlab Reliance"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Reliance enters Venezuela oil production with ONGC, Repsol in new pact",
+     "link": "https://www.business-standard.com/companies/news/reliance-enters-venezuela-oil-production-with-ongc-repsol-in-new-pact-126121700232_1.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Reliance taps into Venezuela, with OVL and Repsol as partners",
+     "link": "https://www.livemint.com/companies/news/reliance-industries-ongc-videsh-repsol-venezuela-oil-gas-deal-11797478549561.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Reliance, ONGC, Repsol ink deal for Venezuela oil",
+     "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-ongc-repsol-ink-pact-for-venezuelan-crude-oil/articleshow/136807477.cms"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Ek line mein: Reliance ab Venezuela ke tel block mein hissedaar hai. Yeh sirf information ke liye hai, investment advice nahi. Reliance ka Venezuela deal aapko kaisa laga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "एक line में: Reliance अब Venezuela के तेल block में हिस्सेदार है. यह सिर्फ़ information के लिए है, investment advice नहीं। Reliance का Venezuela deal आपको कैसा लगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "text": "Long-time buyer of Venezuelan heavy crude"
+       },
+       {
+        "icon": "handshake",
+        "text": "Now one-third in the Carabobo 1 block"
+       },
+       {
+        "icon": "up_arrow",
+        "text": "Target: 7,000 → 210,000 barrels a day"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "What do you think of Reliance's Venezuela oil deal? Tell us below! 🛢️"
+}
