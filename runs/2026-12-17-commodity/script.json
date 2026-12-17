@@ -1,0 +1,290 @@
+{
+ "title": "Silver Price Today: MCX Silver Jumps 2.5% 🥈 | StickBiz Brief | 17 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "cards",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "17 DEC 2026 · 5:30 PM",
+ "ticker": [
+  "MCX silver up about 2.5% near ₹1.51 lakh per kg",
+  "MCX gold gains over 1% to ₹1.26 lakh per 10 grams",
+  "MCX crude oil rises over 2% on Gulf tanker attacks"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {
+  "text": "Small opportunities are often the beginning of great enterprises.",
+  "by": "Demosthenes",
+  "hi": "छोटे अवसर ही अक्सर बड़े कामों की शुरुआत होते हैं।",
+  "by_hi": "डेमोस्थनीज़"
+ },
+ "cold_open": true,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Silver, gold bounce back",
+   "broll": "hook",
+   "cap": "Silver lagbhag 2.5% uchhla! Gold bhi chadha, lekin kyun?",
+   "tts": "Silver लगभग two point five percent उछला! Gold भी चढ़ा, लेकिन क्यों?",
+   "beats": [
+    {
+     "head": [
+      "SILVER JUMPS",
+      "2.5% TODAY"
+     ],
+     "kicker": "Commodity big mover",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "+2.5%",
+      "icon": "gem_stone",
+      "tone": "up",
+      "label": "MCX SILVER TODAY",
+      "tape": "BIG MOVE · MCX SILVER"
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "bullion",
+   "tag": "SILVER & GOLD",
+   "headline": "Silver, gold bounce back",
+   "broll": "stocks",
+   "cap": "MCX par silver lagbhag 2.5% upar gaya, ₹1.51 lakh per kg ke paas. Gold bhi 1% se zyada chadha, ₹1.26 lakh per 10 gram par. Wajah hai bargain buying aur Gulf mein tanker attacks.",
+   "tts": "MCX पर silver लगभग two point five percent ऊपर गया, one point five one lakh rupees per kg के पास। Gold भी एक percent से ज़्यादा चढ़ा, one point two six lakh rupees per दस gram पर। वजह है bargain buying और Gulf में tanker attacks।",
+   "beats": [
+    {
+     "head": [
+      "SILVER",
+      "UP 2.5%"
+     ],
+     "kicker": "MCX silver",
+     "tone": "up",
+     "note": "MCX silver futures rose to about *₹1.51 lakh per kg*, a bounce after a *sharp fall* the day before.",
+     "scene": {
+      "type": "bignum",
+      "icon": "gem_stone",
+      "value": "+2.5%",
+      "tone": "up",
+      "label": "MCX SILVER ₹1.51 LAKH/KG"
+     }
+    },
+    {
+     "head": [
+      "GOLD ALSO",
+      "CLIMBS"
+     ],
+     "kicker": "MCX gold",
+     "tone": "up",
+     "note": "February gold futures gained *over 1%* to about *₹1.26 lakh per 10 grams.*",
+     "scene": {
+      "type": "clip",
+      "image": "gold",
+      "label": "GOLD ₹1.26 LAKH / 10 G",
+      "credit": "Photo: Public domain"
+     },
+     "at": "Gold bhi"
+    },
+    {
+     "head": [
+      "WHY THE",
+      "BOUNCE?"
+     ],
+     "kicker": "Why it rose",
+     "tone": "neutral",
+     "note": "Buyers stepped in after the *recent drop*, and Gulf tanker attacks lifted *safe-haven demand.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "ship",
+        "label": "GULF TANKER ATTACKS"
+       },
+       {
+        "icon": "shield",
+        "label": "SAFE-HAVEN DEMAND"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Wajah hai"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Moneycontrol",
+     "title": "Gold, Silver Prices Today (December 17) - Live Updates",
+     "link": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14105761.html"
+    },
+    {
+     "publisher": "CNBCTV18",
+     "title": "Gold, silver rebound on MCX after two-week low: Can the recovery sustain",
+     "link": "https://www.cnbctv18.com/market/commodities/gold-silver-rebound-on-mcx-after-two-week-low-can-the-recovery-sustain-20056367.htm"
+    },
+    {
+     "publisher": "Goodreturns",
+     "title": "Gold, Silver Rate Today Live, December 17, 2026",
+     "link": "https://www.goodreturns.in/news/gold-silver-rate-today-live-december-17-2026-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-prices-1554637.html"
+    },
+    {
+     "publisher": "Zee Business",
+     "title": "Silver gains by over Rs 1,000 per kg, gold also gets costlier",
+     "link": "https://www.zeebiz.com/markets/commodities/news-silver-gains-over-rs-1000-per-kg-gold-also-gets-costlier-check-rates-in-your-city-407222"
+    }
+   ]
+  },
+  {
+   "id": "crude",
+   "tag": "CRUDE OIL",
+   "headline": "Crude jumps on tanker hits",
+   "broll": "stocks",
+   "cap": "Crude oil bhi MCX par 2% se zyada chadha. Gulf mein tanker attacks se supply ka darr hai, aur Brent lagbhag $88 par aaya.",
+   "tts": "Crude oil भी MCX पर दो percent से ज़्यादा चढ़ा। Gulf में tanker attacks से supply का डर है, और Brent लगभग अट्ठासी डॉलर पर आया।",
+   "beats": [
+    {
+     "head": [
+      "CRUDE OIL",
+      "UP 2%+"
+     ],
+     "kicker": "MCX crude",
+     "tone": "up",
+     "note": "MCX crude futures gained *over 2%*, one of the *top movers* on the exchange today.",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "+2%",
+      "tone": "up",
+      "label": "MCX CRUDE OIL"
+     }
+    },
+    {
+     "head": [
+      "TANKER HITS,",
+      "SUPPLY FEAR"
+     ],
+     "kicker": "Why it rose",
+     "tone": "down",
+     "note": "Attacks on tankers near the Persian Gulf raised fears of *supply disruption*; Brent is near *$88 a barrel.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "ship",
+        "label": "TANKER ATTACKS"
+       },
+       {
+        "icon": "warning",
+        "label": "SUPPLY FEAR"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "BRENT ~$88"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Gulf mein"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Hindu BusinessLine",
+     "title": "Crude oil price today: Tanker attack reports lift futures",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-tanker-attack-reports-lift-futures/article71825594.ece"
+    },
+    {
+     "publisher": "Zee Business",
+     "title": "Crude Oil Above $87: More upside ahead?",
+     "link": "https://www.zeebiz.com/market-news/news-crude-oil-above-87-more-upside-ahead-anil-singhvi-predicts-90-short-term-target-70-80-long-term-407207"
+    },
+    {
+     "publisher": "Goodreturns",
+     "title": "Gold, Silver Rate Today Live, December 17, 2026",
+     "link": "https://www.goodreturns.in/news/gold-silver-rate-today-live-december-17-2026-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-prices-1554637.html"
+    },
+    {
+     "publisher": "Moneycontrol",
+     "title": "IndiGo shares fall 2% as crude oil prices extend gains",
+     "link": "https://www.moneycontrol.com/news/business/markets/indigo-shares-fall-2-to-emerge-as-top-nifty-loser-as-crude-oil-prices-extend-gains-14105941.html"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "tag": "STICKBIZ BRIEF",
+   "headline": "Thought of the day",
+   "broll": "outro",
+   "cap": "Aaj ka thought of the day. छोटे अवसर ही अक्सर बड़े कामों की शुरुआत होते हैं। डेमोस्थनीज़.",
+   "tts": "आज का Thought of the Day. छोटे अवसर ही अक्सर बड़े कामों की शुरुआत होते हैं। डेमोस्थनीज़.",
+   "beats": [
+    {
+     "head": [
+      "THOUGHT OF",
+      "THE DAY"
+     ],
+     "kicker": "StickBiz Brief",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "recap",
+   "tag": "QUICK RECAP",
+   "headline": "Quick recap",
+   "broll": "outro",
+   "cap": "Quick recap. Silver lagbhag 2.5% upar, gold ₹1.26 lakh par. Crude 2% se zyada chadha. Yeh sirf information ke liye hai, investment advice nahi. Silver aur gold ke daam badalne ka aap par kya asar padta hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "Quick recap. Silver लगभग two point five percent ऊपर, gold one point two six lakh rupees पर। Crude दो percent से ज़्यादा चढ़ा। यह सिर्फ़ information के लिए है, investment advice नहीं। Silver और gold के दाम बदलने का आप पर क्या असर पड़ता है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "THAT'S",
+      "THE NEWS"
+     ],
+     "kicker": "In 15 seconds",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "gem_stone",
+        "text": "Silver +2.5%, gold ₹1.26 lakh/10 g"
+       },
+       {
+        "icon": "oil_drum",
+        "text": "MCX crude up 2%+, Brent near $88"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "commodity",
+ "ask_en": "How do changing silver and gold prices affect you? Tell us in the comments 👇🥈"
+}
