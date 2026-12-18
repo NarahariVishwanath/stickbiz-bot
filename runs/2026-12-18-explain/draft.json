@@ -1,0 +1,68 @@
+{
+  "question": "Why does ICICI Direct see Sensex at 100,000?",
+  "hook": {
+    "cap": "Sensex 100,000 tak, ICICI Direct ko kya dikha? Yeh abhi se 17% upar hai.",
+    "voice": "Sensex 100,000 तक, ICICI Direct को क्या दिखा? यह अभी से 17% ऊपर है.",
+    "head": ["WHY SENSEX AT", "100,000?"],
+    "kicker": "Tonight's big question",
+    "scene": {"type": "hook", "value": "100,000", "icon": "magnifying_glass_tilted_left", "tone": "up",
+              "label": "SENSEX TARGET DEC 2027", "tape": "ICICI DIRECT OUTLOOK"}
+  },
+  "stories": [
+    {
+      "id": "sensex",
+      "tag": "SENSEX 100,000?",
+      "headline": "Why Sensex 100,000?",
+      "cap": "ICICI Direct ka target Sensex 100,000, yaani abhi se 17% upar. Pehli wajah, Nifty ka EPS ₹1,040 se ₹1,600 hone ka andaza hai. Doosri wajah, Nifty 16x earnings par hai, 10 saal ke average se 16% sasta. Teesri wajah, trade deals aur naram crude se headwinds kam ho rahe hain. Lekin kamaal ki baat to yeh hai ki SIP flows FII ke utar-chadhav se bachate hain. Dhyan rahe, yeh sirf ek brokerage ka andaza hai.",
+      "voice": "ICICI Direct का target Sensex 100,000, यानी अभी से 17% ऊपर. पहली वजह, Nifty का EPS ₹1,040 से ₹1,600 होने का अंदाज़ा है. दूसरी वजह, Nifty 16x earnings पर है, 10 साल के average से 16% सस्ता. तीसरी वजह, trade deals और नरम crude से headwinds कम हो रहे हैं. लेकिन कमाल की बात तो यह है कि SIP flows FII के उतार-चढ़ाव से बचाते हैं. ध्यान रहे, यह सिर्फ़ एक brokerage का अंदाज़ा है.",
+      "beats": [
+        {"at": null, "head": ["SENSEX TARGET", "100,000"], "kicker": "ICICI Direct outlook", "tone": "up",
+         "note": "The brokerage sees Nifty at *30,000* and Sensex at *100,000* by December 2027, about *17% above* today.",
+         "scene": {"type": "bignum", "icon": "bar_chart", "value": "100,000", "tone": "up", "label": "SENSEX TARGET, DEC 2027"}},
+        {"at": "Pehli wajah", "head": ["REASON 1:", "EARNINGS"], "kicker": "Reason 1", "tone": "up",
+         "note": "EPS is profit per share. It is expected to climb from *₹1,040 to ₹1,600*, a *15% yearly* growth rate.",
+         "scene": {"type": "chain", "items": [{"icon": "chart_increasing", "label": "EPS ₹1,040 → ₹1,600"}]}},
+        {"at": "Doosri wajah", "head": ["REASON 2:", "CHEAP VALUE"], "kicker": "Reason 2", "tone": "up",
+         "note": "Nifty trades at *16x* earnings, a *16% discount* to its 10-year average.",
+         "scene": {"type": "chain", "items": [{"icon": "chart_increasing", "label": "EPS ₹1,040 → ₹1,600"}, {"icon": "balance_scale", "label": "16x, 16% BELOW AVERAGE"}]}},
+        {"at": "Teesri wajah", "head": ["REASON 3:", "HEADWINDS EASE"], "kicker": "So…", "tone": "up",
+         "note": "*Trade deals* with the US, UK and EU, softer *crude* and the end of *rate hikes* all help.",
+         "scene": {"type": "chain", "items": [{"icon": "chart_increasing", "label": "EPS ₹1,040 → ₹1,600"}, {"icon": "balance_scale", "label": "16x, 16% BELOW AVERAGE"}, {"icon": "handshake", "label": "TRADE DEALS, CRUDE EASES"}]}},
+        {"at": "Lekin kamaal ki", "head": ["SIPs ARE", "THE CUSHION"], "kicker": "The twist", "tone": "neutral",
+         "note": "Steady *SIP flows* from domestic investors give a *cushion* if foreign investors turn volatile.",
+         "scene": {"type": "icons", "items": [{"icon": "money_bag", "label": "SIP FLOWS"}, {"icon": "shield", "label": "CUSHION VS FII"}], "arrows": true}},
+        {"at": "Dhyan rahe", "head": ["IT IS A", "FORECAST"], "kicker": "Risks", "tone": "down",
+         "note": "This is *one brokerage's forecast*; key risks named are *crude near $100* and a *reversal in FII flows.*",
+         "scene": {"type": "icons", "items": [{"icon": "oil_drum", "label": "CRUDE $100"}, {"icon": "warning", "label": "FII FLOWS REVERSE"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Sensex at 100,000; Nifty at 30,000 in 2027? Possible, says ICICI Direct", "link": "https://www.business-standard.com/markets/news/sensex-at-100-000-nifty-at-30-000-in-2027-possible-says-icici-direct-126121800241_1.html"},
+        {"publisher": "Mint Markets", "title": "Sensex prediction: 1,00,000 by 2027? ICICI Direct sees earnings recovery driving next leg of rally", "link": "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html"}
+      ],
+      "summary": {"emoji": "📈", "line": "ICICI Direct's outlook has Sensex at 100,000 by Dec 2027, backed by earnings growth, softer valuations and easing headwinds, with crude and FII flows as risks."}
+    }
+  ],
+  "recap": {
+    "cap": "Ek line mein, earnings, sasti valuation aur kam headwinds se Sensex 100,000 ka andaza.",
+    "voice": "एक line में, earnings, सस्ती valuation और कम headwinds से Sensex 100,000 का अंदाज़ा.",
+    "items": [
+      {"icon": "chart_increasing", "text": "EPS ₹1,040 → ₹1,600"},
+      {"icon": "balance_scale", "text": "Nifty 16x, 16% below average"},
+      {"icon": "handshake", "text": "Trade deals, crude, rates ease"}
+    ]
+  },
+  "ask": {
+    "cap": "Market ka sabse bada driver kya hai? Comment mein batao!",
+    "voice": "Market का सबसे बड़ा driver क्या है? Comment में बताओ!"
+  },
+  "ticker": ["ICICI Direct sees Sensex at 100,000 by December 2027"],
+  "titles": [
+    "Why ICICI Direct Sees Sensex at 100,000 by 2027 📈",
+    "Sensex 100,000 Target: 3 Reasons Explained 🔍",
+    "Sensex Prediction 2027: ICICI Direct Outlook 📊"
+  ],
+  "thumbnail_texts": ["SENSEX 100,000?", "WHY 100,000?", "SENSEX 2027"],
+  "pinned_comment": "What do you think is the biggest driver for the market in 2027? Tell us below! 📈",
+  "tags": "sensex prediction,sensex 100000,nifty 30000,icici direct,sensex 2027,nifty target 2027,stock market outlook,nifty earnings,market explained,india stock market,finance shorts,share market news,stickbiz brief",
+  "description_intro": "📈 Why does ICICI Direct see the Sensex at 100,000 by December 2027? Three reasons, plus the risks, explained in under a minute! (Not investment advice.)"
+}
