@@ -1,0 +1,417 @@
+{
+ "title": "IndiGo Share News: Falls 6% as Adani Eyes Airlines ✈️ | StickBiz Brief | 18 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "18 DEC 2026 · 4 PM",
+ "ticker": [
+  "IndiGo shares fall nearly 6% in two sessions",
+  "Atomberg lists over 30% above IPO price; OYO up 3.85%",
+  "Sensex ends about 370 points higher, Nifty above 25,800"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN 10 SECONDS",
+   "headline": "Today in 10 seconds",
+   "broll": "outro",
+   "cap": "Aaj ki khabrein, ek nazar mein. IndiGo do din mein 6% gira. Atomberg 30% se zyada premium par list. Sensex 370 points upar.",
+   "tts": "आज की ख़बरें, एक नज़र में. IndiGo दो दिन में छह percent गिरा. Atomberg तीस percent से ज़्यादा premium पर list. Sensex तीन सौ सत्तर points ऊपर.",
+   "beats": [
+    {
+     "head": [
+      "TODAY IN",
+      "10 SECONDS"
+     ],
+     "kicker": "Quick recap",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "airplane",
+        "text": "IndiGo falls nearly 6% in two days"
+       },
+       {
+        "icon": "rocket",
+        "text": "Atomberg lists 30%+ above IPO price"
+       },
+       {
+        "icon": "chart_increasing",
+        "text": "Sensex ends about 370 points higher"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "IndiGo slips on two fears",
+   "broll": "hook",
+   "cap": "IndiGo ke shares do din mein 6% gire! Adani ki airline entry ka isse kya lena-dena?",
+   "tts": "IndiGo के shares दो दिन में छह percent गिरे! Adani की airline entry का इससे क्या लेना-देना?",
+   "beats": [
+    {
+     "head": [
+      "INDIGO DOWN 6%",
+      "ADANI FLYING IN?"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "6%",
+      "icon": "airplane",
+      "tone": "down",
+      "label": "INDIGO × ADANI BUZZ",
+      "tape": "BIG STORY · INDIGO"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "indigo",
+   "tag": "INDIGO × ADANI",
+   "headline": "IndiGo slips on two fears",
+   "broll": "stocks",
+   "cap": "IndiGo ke shares do din mein lagbhag 6% gire. Reuters ke mutabik Adani Group, Rakesh Gangwal ke saath airline plan par baat kar raha hai. Upar se crude oil bhi lagbhag $90 par hai.",
+   "tts": "IndiGo के shares दो दिन में लगभग छह percent गिरे. Reuters के मुताबिक Adani Group, Rakesh Gangwal के साथ airline plan पर बात कर रहा है. ऊपर से crude oil भी लगभग नब्बे डॉलर पर है.",
+   "beats": [
+    {
+     "head": [
+      "INDIGO FALLS",
+      "NEARLY 6%"
+     ],
+     "kicker": "Two sessions",
+     "tone": "down",
+     "note": "The *airline's shares* lost almost *6% in two sessions* on the NSE.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "6%",
+      "tone": "down",
+      "label": "INDIGO, 2 DAYS"
+     }
+    },
+    {
+     "head": [
+      "ADANI TALKS",
+      "TO GANGWAL?"
+     ],
+     "kicker": "Exploratory talks",
+     "tone": "neutral",
+     "note": "Talks are only *exploratory*, and Adani wants to keep a *majority stake* in the venture.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "ADANI GROUP"
+      },
+      "to": {
+       "icon": "airplane",
+       "label": "NEW AIRLINE"
+      },
+      "chip": "GANGWAL?"
+     },
+     "at": "Reuters ke mutabik"
+    },
+    {
+     "head": [
+      "CRUDE NEAR",
+      "$90 A BARREL"
+     ],
+     "kicker": "Fuel cost worry",
+     "tone": "down",
+     "note": "Fuel is a *major cost* for airlines, so *dearer crude* can squeeze their margins.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "CRUDE ~$90"
+       },
+       {
+        "icon": "airplane",
+        "label": "AIRLINE COSTS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Upar se crude"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "IndiGo shares fall 6% in two days on oil spike, Adani's airline foray buzz",
+     "link": "https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "IndiGo shares slide on oil spike, Adani airline buzz",
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-slide-on-oil-spike-adani-airline-buzz/article71830429.ece"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "IndiGo share price falls over 4% as crude oil tops $89 amid Adani-Gangwal airline talks",
+     "link": "https://www.livemint.com/market/stock-market-news/indigo-share-price-falls-over-4-as-crude-oil-tops-89-amid-gautam-adani-rahul-gangwal-airline-talks-whats-next-11797568904390.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "listings",
+   "tag": "ATOMBERG & OYO",
+   "headline": "Two IPO debuts, two stories",
+   "broll": "stocks",
+   "cap": "Atomberg ₹127 ke IPO price se 30% se zyada premium par list hua. OYO sirf 3.85% premium par ₹13.5 par list hua. Kamaal ki baat yeh hai ki Atomberg IPO 132.55 times subscribe hua, OYO sirf 1.74 times.",
+   "tts": "Atomberg एक सौ सत्ताईस रुपये के IPO price से तीस percent से ज़्यादा premium पर list हुआ. OYO सिर्फ़ three point eight five percent premium पर thirteen point five rupees पर list हुआ. कमाल की बात यह है कि Atomberg IPO one hundred thirty-two point five five times subscribe हुआ, OYO सिर्फ़ one point seven four times.",
+   "beats": [
+    {
+     "head": [
+      "ATOMBERG LISTS",
+      "30%+ HIGHER"
+     ],
+     "kicker": "Strong debut",
+     "tone": "up",
+     "note": "The appliance maker listed at *₹166 on NSE*, against an *IPO price of ₹127.*",
+     "scene": {
+      "type": "compare",
+      "icon": "rocket",
+      "left": {
+       "label": "IPO PRICE",
+       "value": "₹127",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "NSE LISTING",
+       "value": "₹166",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "OYO LISTS",
+      "JUST 3.85% UP"
+     ],
+     "kicker": "Steady start",
+     "tone": "neutral",
+     "note": "Oravel Stays, OYO's parent, opened at *₹13.5* against an *offer price of ₹13.*",
+     "scene": {
+      "type": "compare",
+      "icon": "office_building",
+      "left": {
+       "label": "IPO PRICE",
+       "value": "₹13",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "LISTING",
+       "value": "₹13.5",
+       "tone": "up"
+      }
+     },
+     "at": "OYO sirf 3.85%"
+    },
+    {
+     "head": [
+      "132X VS 1.7X",
+      "DEMAND GAP"
+     ],
+     "kicker": "Why the gap",
+     "tone": "neutral",
+     "note": "Atomberg's issue saw *huge demand*, while OYO's IPO was booked *only 1.74 times.*",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "ATOMBERG",
+       "value": "132.55X",
+       "tone": "up"
+      },
+      "right": {
+       "label": "OYO",
+       "value": "1.74X",
+       "tone": "down"
+      }
+     },
+     "at": "Kamaal ki baat"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Atomberg Technologies, OYO debut on NSE, BSE",
+     "link": "https://www.thehindubusinessline.com/markets/atomberg-technologies-oyo-debut-on-nse-bse/article71829861.ece"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
+     "link": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "OYO shares off to a steady start, list at nearly 4% premium over IPO price",
+     "link": "https://www.business-standard.com/markets/news/oyo-shares-off-to-a-steady-start-list-at-nearly-4-premium-over-ipo-price-126121800168_1.html"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "OYO shares hit 20% upper circuit on listing day",
+     "link": "https://www.livemint.com/market/stock-market-news/oyo-shares-hit-20-upper-circuit-on-listing-day-surges-24-from-ipo-price-should-you-buy-book-profits-or-hold-11797583039044.html"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "SENSEX · NIFTY",
+   "headline": "Market closes higher",
+   "broll": "stocks",
+   "cap": "Sensex aaj lagbhag 370 points upar close hua, aur Nifty 25,800 ke upar raha. PSU bank aur pharma shares mein tezi rahi. Sun Pharma lagbhag 4% badha.",
+   "tts": "Sensex आज लगभग तीन सौ सत्तर points ऊपर close हुआ, और Nifty पच्चीस हज़ार आठ सौ के ऊपर रहा. PSU bank और pharma shares में तेज़ी रही. Sun Pharma लगभग चार percent बढ़ा.",
+   "beats": [
+    {
+     "head": [
+      "SENSEX UP",
+      "ABOUT 370 PTS"
+     ],
+     "kicker": "Market close",
+     "tone": "up",
+     "note": "Nifty ended *above 25,800* after the indices *opened lower* in the morning.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "+370",
+      "tone": "up",
+      "label": "SENSEX POINTS"
+     }
+    },
+    {
+     "head": [
+      "PSU BANKS,",
+      "PHARMA LEAD"
+     ],
+     "kicker": "Sector moves",
+     "tone": "up",
+     "note": "*PSU bank* and *pharma stocks* led the recovery in the afternoon session.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "PSU BANKS"
+       },
+       {
+        "icon": "pill",
+        "label": "PHARMA"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "PSU bank aur"
+    },
+    {
+     "head": [
+      "SUN PHARMA",
+      "JUMPS ~4%"
+     ],
+     "kicker": "Top gainer",
+     "tone": "up",
+     "note": "Sun Pharma was among the *biggest gainers* on the Nifty, up *about 4%.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "pill",
+      "value": "~4%",
+      "tone": "up",
+      "label": "SUN PHARMA"
+     },
+     "at": "Sun Pharma lagbhag"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Stock Market LIVE: Sensex gains 370 points, Nifty at 25,809 in closing auction session",
+     "link": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Closing Bell: Sensex ends 370 pts higher, Nifty above 25,800; Sun Pharma jumps 4%",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-pv-adani-enterprises-share-price-18-december-2026/liveblog/136837045.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex up 360 pts, Nifty near 25,800; BSE shares jump 9%",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-18th-december-2026/article71829641.ece"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Adani ki airline entry ki khabar par aapki kya raay hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Adani की airline entry की ख़बर पर आपकी क्या राय है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "What do you think about Adani's reported plan to enter the airline business? ✈️ Tell us below!"
+}

@@ -1,0 +1,10 @@
+{
+ "blocking": [
+  "[listings] number “1.7” is in 0 publisher(s) (none) — needs 2+, or remove it.",
+  "[hook] spells a number in words (“do din”) — write digits (e.g. 5 lakh, 3 mahine).",
+  "[indigo] spells a number in words (“do din”) — write digits (e.g. 5 lakh, 3 mahine).",
+  "[recap] spells a number in words (“do din”) — write digits (e.g. 5 lakh, 3 mahine).",
+  "Too long: about 76 s (1087 spoken characters). Aim for ~45 s - 2 stories, 2-3 short sentences each (all story voice texts together 280-420 characters)."
+ ],
+ "warnings": []
+}
