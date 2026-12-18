@@ -1,0 +1,101 @@
+{
+  "hook": {
+    "cap": "Nasdaq 4% upar, Nvidia 12% uchhla! India par iska asar kya hoga?",
+    "voice": "Nasdaq 4% ऊपर, Nvidia 12% उछला! India पर इसका असर क्या होगा?",
+    "head": ["NASDAQ +4%", "IN ONE DAY?"],
+    "kicker": "Overnight big story",
+    "scene": {"type": "hook", "value": "+4%", "icon": "chart_increasing", "tone": "up", "label": "NASDAQ ONE-DAY JUMP", "tape": "BIG STORY · WALL ST"}
+  },
+  "stories": [
+    {
+      "id": "wallst",
+      "tag": "WALL STREET REBOUND",
+      "headline": "Chips lead Wall St rally",
+      "cap": "Wall Street mein S&P 500 3.2% aur Nasdaq 4% upar close hua. Nvidia lagbhag 12% uchhla, kyunki investors AI stocks mein lautey.",
+      "voice": "Wall Street में S&P 500 3.2% और Nasdaq 4% ऊपर close हुआ. Nvidia लगभग 12% उछला, क्योंकि investors AI stocks में लौटे.",
+      "beats": [
+        {"at": null, "head": ["NASDAQ +4%", "S&P 500 +3.2%"], "kicker": "Wall Street close", "tone": "up",
+         "note": "US stocks had a *second day of gains*, led by *technology and chip shares.*",
+         "scene": {"type": "compare", "icon": "chart_increasing", "left": {"label": "S&P 500", "value": "+3.2%", "tone": "up"}, "right": {"label": "NASDAQ", "value": "+4%", "tone": "up"}}},
+        {"at": "Nvidia lagbhag 12%", "head": ["NVIDIA", "JUMPS 12%"], "kicker": "Why it rallied", "tone": "up",
+         "note": "Investors came back to *beaten-down AI stocks*, though the S&P 500 is still *about 9% below its record.*",
+         "scene": {"type": "clip", "image": "nvidia_hq", "label": "NVIDIA +12%"}}
+      ],
+      "sources": [
+        {"publisher": "Mint Markets", "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day", "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"},
+        {"publisher": "Economic Times Markets", "title": "US Stock Market Highlights: Nasdaq rockets 4%, S&P 3% as tech leads market rebound", "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms"},
+        {"publisher": "Yahoo Finance", "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound", "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/"}
+      ],
+      "summary": {"emoji": "📈", "line": "Wall Street rebounded for a second day: S&P 500 up 3.2%, Nasdaq up 4%, Nvidia up about 12% on renewed AI optimism."}
+    },
+    {
+      "id": "eu",
+      "tag": "INDIA-EU FTA",
+      "headline": "India-EU trade deal signed",
+      "cap": "India aur EU ne free trade agreement sign kiya. India ke 99.5% exports ko EU mein preferential access milega.",
+      "voice": "India और EU ने free trade agreement sign किया. India के 99.5% exports को EU में preferential access मिलेगा.",
+      "beats": [
+        {"at": null, "head": ["INDIA × EU", "DEAL SIGNED"], "kicker": "Free trade agreement", "tone": "up",
+         "note": "India and the EU signed a *free trade agreement* in Brussels, a *big pact* for both sides.",
+         "scene": {"type": "flow", "from": {"icon": "handshake", "label": "INDIA"}, "to": {"icon": "classical_building", "label": "EUROPEAN UNION"}, "chip": "FTA SIGNED"}},
+        {"at": "India ke 99.5%", "head": ["99.5% OF", "EXPORTS"], "kicker": "Market access", "tone": "up",
+         "note": "Indian goods get *preferential access* to the EU, but gains depend on *firms using the deal.*",
+         "scene": {"type": "bignum", "icon": "ship", "value": "99.5%", "tone": "up", "label": "OF INDIA'S EXPORTS TO EU"}}
+      ],
+      "sources": [
+        {"publisher": "CNBC Top News", "title": "Modi's mega trade deals could turn India into a $2 trillion export powerhouse", "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"},
+        {"publisher": "Economic Times Markets", "title": "India-EU Trade Deal: 50+ Stocks That Could Win Big", "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-trade-deal-50-stocks-that-could-win-big/videoshow/136821802.cms"},
+        {"publisher": "Business Standard", "title": "Trade deals open doors; India must now help businesses fully use them", "link": "https://www.business-standard.com/opinion/editorial/trade-deals-open-doors-india-must-now-help-businesses-fully-use-them-126121701349_1.html"}
+      ],
+      "summary": {"emoji": "🤝", "line": "India and the EU signed a free trade agreement giving preferential access to 99.5% of India's exports to the bloc."}
+    },
+    {
+      "id": "winter",
+      "tag": "WINTER SESSION",
+      "headline": "Six bills for Winter session",
+      "cap": "Parliament ka Winter session 21 December se 30 December tak chalega. Sarkar ne 6 naye bills list kiye, jinmein 3 GST bills hain.",
+      "voice": "Parliament का Winter session 21 December से 30 December तक चलेगा. सरकार ने 6 नए bills list किए, जिनमें 3 GST bills हैं.",
+      "beats": [
+        {"at": null, "head": ["WINTER SESSION", "21–30 DEC"], "kicker": "Parliament", "tone": "neutral",
+         "note": "Parliament meets from *21 December* and is expected to end on *30 December.*",
+         "scene": {"type": "icons", "items": [{"icon": "calendar", "label": "21–30 DECEMBER"}, {"icon": "classical_building", "label": "PARLIAMENT"}], "arrows": true}},
+        {"at": "Sarkar ne 6", "head": ["6 NEW BILLS", "3 ON GST"], "kicker": "On the agenda", "tone": "neutral",
+         "note": "The list also has a *banking governance bill* for public sector banks and an *anti-doping bill.*",
+         "scene": {"type": "bignum", "icon": "scroll", "value": "6", "tone": "neutral", "label": "NEW BILLS LISTED"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Govt lists six bills for Winter session, including anti-doping measure", "link": "https://www.business-standard.com/india-news/govt-lists-six-bills-for-winter-session-including-anti-doping-measure-126121701294_1.html"},
+        {"publisher": "Economic Times", "title": "Six bills lined up for Parliament's Winter session", "link": "https://economictimes.indiatimes.com/news/politics-and-nation/anti-doping-gst-and-banking-reform-bills-on-government-agenda-for-winter-session/articleshow/136826575.cms"},
+        {"publisher": "Hindu BusinessLine", "title": "Banking Corporate Governance Bill, 5 new Bills to be introduced during winter session", "link": "https://www.thehindubusinessline.com/economy/banking-corporate-governance-bill-5-new-bills-to-be-introduced-during-winter-session/article71827968.ece"}
+      ],
+      "summary": {"emoji": "🏛️", "line": "Parliament's Winter session runs 21–30 December, with six new bills listed, including three on GST."}
+    }
+  ],
+  "recap": {
+    "cap": "Aaj ki khabrein, ek nazar mein. Nasdaq 4% upar. India-EU deal sign. Session 21 December se.",
+    "voice": "आज की ख़बरें, एक नज़र में. Nasdaq 4% ऊपर. India-EU deal sign. Session 21 December से.",
+    "items": [
+      {"icon": "chart_increasing", "text": "Nasdaq +4%, S&P 500 +3.2% overnight"},
+      {"icon": "handshake", "text": "India-EU FTA: 99.5% of exports covered"},
+      {"icon": "scroll", "text": "Winter session from 21 Dec: 6 new bills"}
+    ]
+  },
+  "ask": {
+    "cap": "Nasdaq ki is tezi par aapki kya raay hai? Comment mein batao!",
+    "voice": "Nasdaq की इस तेज़ी पर आपकी क्या राय है? Comment में बताओ!"
+  },
+  "ticker": [
+    "Nasdaq jumps 4% and S&P 500 gains 3.2% as chip stocks rebound",
+    "India and EU sign free trade agreement covering 99.5% of exports",
+    "Parliament's Winter session to run 21-30 December with six new bills"
+  ],
+  "titles": [
+    "Nasdaq Jumps 4% in a Day: Wall Street Rebound Explained 📈",
+    "US Stock Market Today: Nasdaq +4%, Nvidia +12% 📈",
+    "Wall Street Rally: What It Means for India Market 🇮🇳"
+  ],
+  "thumbnail_texts": ["NASDAQ +4%", "NVIDIA +12%", "WALL ST RALLY"],
+  "pinned_comment": "What do you think about Nasdaq's 4% jump? Tell us in the comments! 📈",
+  "tags": "nasdaq today,wall street rally,us stock market today,nvidia share news,s&p 500,india eu trade deal,india eu fta,winter session 2026,parliament bills,sensex nifty today,stock market news,share market news,stickbiz brief",
+  "description_intro": "📈 Nasdaq +4%, Nvidia +12%, India-EU trade deal signed and Parliament's Winter session ahead — today's market brief in under a minute! 🇮🇳"
+}
