@@ -1,0 +1,274 @@
+{
+ "title": "Kotak Mahindra Bank IndusInd Bank Stake: RBI Nod 9.99% 🏦 | StickBiz Brief | 19 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "19 DEC 2026 · 4 PM",
+ "ticker": [
+  "RBI clears Kotak Mahindra Bank to hold up to 9.99% of IndusInd Bank",
+  "Aurobindo Pharma buys 70% of US supplements firm for $115.5 million"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN 10 SECONDS",
+   "headline": "Today in 10 seconds",
+   "broll": "outro",
+   "cap": "Aaj ki khabrein, ek nazar mein. Kotak ko IndusInd mein 9.99% ki approval. Aurobindo ki $115.5 million US deal.",
+   "tts": "आज की ख़बरें, एक नज़र में. Kotak को IndusInd में nine point nine nine percent की approval. Aurobindo की one hundred fifteen point five million dollars US deal.",
+   "beats": [
+    {
+     "head": [
+      "TODAY IN",
+      "10 SECONDS"
+     ],
+     "kicker": "Quick recap",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "bank",
+        "text": "Kotak gets RBI nod: up to 9.99% of IndusInd"
+       },
+       {
+        "icon": "pill",
+        "text": "Aurobindo buys 70% of US firm, $115.5 mn"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Kotak gets RBI nod",
+   "broll": "hook",
+   "cap": "RBI ne Kotak ko IndusInd mein 9.99% ki manzoori di! Ab aage kya hoga?",
+   "tts": "RBI ने Kotak को IndusInd में nine point nine nine percent की मंज़ूरी दी! अब आगे क्या होगा?",
+   "beats": [
+    {
+     "head": [
+      "KOTAK × INDUSIND",
+      "RBI SAYS YES"
+     ],
+     "kicker": "Big bank news",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "9.99%",
+      "icon": "bank",
+      "tone": "up",
+      "label": "KOTAK × INDUSIND BANK",
+      "tape": "BIG STORY · KOTAK"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "kotak",
+   "tag": "KOTAK × INDUSIND",
+   "headline": "Kotak gets RBI nod",
+   "broll": "stocks",
+   "cap": "RBI ne Kotak Bank ko IndusInd Bank mein 9.99% stake ki approval di. Lekin 1 saal mein stake nahi li, to approval cancel.",
+   "tts": "RBI ने Kotak Bank को IndusInd Bank में nine point nine nine percent stake की approval दी. लेकिन एक साल में stake नहीं ली, तो approval cancel.",
+   "beats": [
+    {
+     "head": [
+      "RBI SAYS YES",
+      "UP TO 9.99%"
+     ],
+     "kicker": "Kotak × IndusInd",
+     "tone": "up",
+     "note": "RBI allowed Kotak Mahindra Bank to hold *up to 9.99%* of IndusInd Bank's *shares or voting rights.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "bank",
+       "label": "KOTAK BANK"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "INDUSIND BANK"
+      },
+      "chip": "UP TO 9.99%"
+     }
+    },
+    {
+     "head": [
+      "ONE YEAR",
+      "OR IT LAPSES"
+     ],
+     "kicker": "The condition",
+     "tone": "down",
+     "note": "Kotak must buy a *major stake within one year*, or the approval is *cancelled.* Holding can't go above 9.99%.",
+     "scene": {
+      "type": "bignum",
+      "icon": "hourglass_done",
+      "value": "1 YEAR",
+      "tone": "down",
+      "label": "DEADLINE TO BUY THE STAKE"
+     },
+     "at": "Lekin 1 saal"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+     "link": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Kotak Mahindra Bank gets RBI nod for up to 9.99% IndusInd Bank stake acquisition",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+     "link": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+    }
+   ],
+   "bg": {
+    "image": "rupee_notes",
+    "credit": "Photo: Monito - Money Transfer Comparison · CC BY 2.0"
+   }
+  },
+  {
+   "id": "aurobindo",
+   "tag": "AUROBINDO PHARMA",
+   "headline": "Aurobindo's US supplements dea",
+   "broll": "stocks",
+   "cap": "Aurobindo Pharma ne US company Lightning Intermediate mein 70% stake khareedi. Deal $115.5 million cash mein hui, aur enterprise value $165 million hai.",
+   "tts": "Aurobindo Pharma ने US company Lightning Intermediate में सत्तर percent stake खरीदी. Deal one hundred fifteen point five million dollars cash में हुई, और enterprise value एक सौ पैंसठ million डॉलर है.",
+   "beats": [
+    {
+     "head": [
+      "AUROBINDO BUYS",
+      "70% IN THE US"
+     ],
+     "kicker": "Supplements push",
+     "tone": "up",
+     "note": "The drugmaker enters *vitamins and supplements* by buying into a *Florida-based* direct-to-consumer firm.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "pill",
+       "label": "AUROBINDO PHARMA"
+      },
+      "to": {
+       "icon": "package",
+       "label": "LIGHTNING INTERMEDIATE"
+      },
+      "chip": "70% STAKE"
+     }
+    },
+    {
+     "head": [
+      "$115.5 MN CASH",
+      "$165 MN VALUE"
+     ],
+     "kicker": "Deal size",
+     "tone": "neutral",
+     "note": "It is paid in *cash from internal funds*, and the *combined revenue* of the platform is expected to top $120 million.",
+     "scene": {
+      "type": "compare",
+      "icon": "money_bag",
+      "left": {
+       "label": "CASH PAID",
+       "value": "$115.5 MN",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "ENTERPRISE VALUE",
+       "value": "$165 MN",
+       "tone": "up"
+      }
+     },
+     "at": "Deal $115.5 million"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
+     "link": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million",
+     "link": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Aurobindo Pharma buys 70% stake in US-based Lightning Intermediate for $115 mn",
+     "link": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-buys-70-stake-in-us-based-lightning-intermediate-for-115-mn/article71834124.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Aurobindo Pharma makes $165 million US health bet",
+     "link": "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-at-165-million-enterprise-value/articleshow/136869294.cms"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Kotak ka IndusInd mein stake lena aapko kaisa laga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Kotak का IndusInd में stake लेना आपको कैसा लगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "What do you think of Kotak getting RBI approval to hold up to 9.99% of IndusInd Bank? Tell us below! 🏦"
+}

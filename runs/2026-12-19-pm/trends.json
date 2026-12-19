@@ -1,0 +1,72 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "kusal mendis",
+  "washington sundar",
+  "mohammed siraj",
+  "विजय हजारे ट्रॉफी",
+  "कुशाल मेंडिस",
+  "भारतीय रिज़र्व बैंक",
+  "आयात",
+  "mayank agarwal",
+  "इरफान अंसारी",
+  "star sports"
+ ],
+ "top_news": [
+  "Govt. to bring Bill to raise FDI limit in public sector banks",
+  "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’",
+  "From Kitchen To Sky: Air India Uses Cooking Oil-Based Fuel On Delhi-London Flight",
+  "Foreign investors ditch old favourites for a very different 'new India' bet",
+  "Inflation At 6.1% Wasn't The Only Worry: RBI Minutes Flag A Deeper Problem After 75 Bps Rate Hike",
+  "WhatsApp rolls out SIM binding in India, warns of deactivation",
+  "'Explore Other Opportunities, Spend Time With Family': SpiceJet To Cabin Crew Amid Financial Crisis",
+  "Kotak Mahindra Bank gets RBI approval to acquire up to 9.99% stake in IndusInd Bank",
+  "Gold Rate Today December 18: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Gold and Silver Price Forecast: Rebound Fades as Fed Hike Bets Persist"
+ ],
+ "tags": [
+  "business news india",
+  "aurobindo pharma",
+  "finance shorts",
+  "aurobindo pharma acquisition",
+  "bank news today",
+  "kotak mahindra bank",
+  "indusind bank",
+  "rbi approval",
+  "indusind bank news",
+  "share market news",
+  "kotak indusind stake",
+  "stickbiz brief"
+ ],
+ "why": {
+  "business news india": "story tag, hype 7.0",
+  "aurobindo pharma": "story tag, hype 6.5",
+  "finance shorts": "story tag, hype 5.0",
+  "aurobindo pharma acquisition": "story tag, hype 4.3",
+  "bank news today": "story tag, hype 4.0",
+  "kotak mahindra bank": "story tag, hype 2.7",
+  "indusind bank": "story tag, hype 2.5",
+  "rbi approval": "story tag, hype 2.5",
+  "indusind bank news": "story tag, hype 2.5",
+  "share market news": "story tag, hype 2.0",
+  "kotak indusind stake": "story tag, hype 1.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#BusinessNewsIndia",
+  "#AurobindoPharma",
+  "#FinanceShorts",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
