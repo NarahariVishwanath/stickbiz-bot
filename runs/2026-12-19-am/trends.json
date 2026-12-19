@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "travis head",
+  "விருச்சிகம்",
+  "ప్రధాన మంత్రి కిసాన్ సమ్మాన్ నిధి",
+  "बैंक",
+  "होंडा",
+  "ಗೌತಮ್ ಗಂಭೀರ್",
+  "timberwolves vs lakers",
+  "ఆధార్",
+  "दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम",
+  "चीनी"
+ ],
+ "top_news": [
+  "Adani Group in talks with IndiGo co-founder for airline venture - Team-BHP",
+  "Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors",
+  "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry",
+  "WhatsApp rolls out SIM binding in India, warns of deactivation",
+  "Inflation At 6.1% Wasn't The Only Worry: RBI Minutes Flag A Deeper Problem After 75 Bps Rate Hike",
+  "JSW Motors hints at upcoming 2027 line-up for India - Team-BHP",
+  "Stock Market Close: Sensex ends flat, up 68 pts; Nifty at 25,729; Nifty PSU bank top sectoral gainer",
+  "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
+  "Atomberg shares extend listing gains to 49%; should you buy, sell or hold?",
+  "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment"
+ ],
+ "tags": [
+  "business news india",
+  "hindi finance news",
+  "stock market news",
+  "adani airline",
+  "new airlines india",
+  "payments company",
+  "airport slots",
+  "cashfree",
+  "cashfree news",
+  "cashfree paytm",
+  "fintech india",
+  "civil aviation ministry",
+  "stickbiz brief"
+ ],
+ "why": {
+  "business news india": "story tag, hype 8.0",
+  "hindi finance news": "story tag, hype 6.0",
+  "stock market news": "story tag, hype 4.5",
+  "adani airline": "story tag, hype 2.0",
+  "new airlines india": "story tag, hype 1.0",
+  "payments company": "story tag, hype 0.5",
+  "airport slots": "story tag, hype 0.5",
+  "cashfree": "story tag, hype 0.0",
+  "cashfree news": "story tag, hype 0.0",
+  "cashfree paytm": "story tag, hype 0.0",
+  "fintech india": "story tag, hype 0.0",
+  "civil aviation ministry": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#BusinessNewsIndia",
+  "#HindiFinanceNews",
+  "#AdaniAirline",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

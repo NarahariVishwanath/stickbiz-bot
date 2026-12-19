@@ -1,0 +1,259 @@
+{
+ "title": "Cashfree Not For Sale: CEO Denies Paytm Deal Talks 💳 | StickBiz Brief | 19 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "19 DEC 2026 · 8 AM",
+ "ticker": [
+  "Cashfree says it is not for sale, no term sheet signed",
+  "Govt proposes up to 5% airport slots for new airlines"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN 10 SECONDS",
+   "headline": "Today in 10 seconds",
+   "broll": "outro",
+   "cap": "Aaj ki khabrein, ek nazar mein. Cashfree bikau nahi. Naye airlines ko 5% slots.",
+   "tts": "आज की ख़बरें, एक नज़र में. Cashfree बिकाऊ नहीं. नए airlines को पाँच percent slots.",
+   "beats": [
+    {
+     "head": [
+      "TODAY IN",
+      "10 SECONDS"
+     ],
+     "kicker": "Quick recap",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "credit_card",
+        "text": "Cashfree: not for sale, valued $700 mn"
+       },
+       {
+        "icon": "airplane",
+        "text": "New airlines may get 5% of airport slots"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Cashfree: Not For Sale",
+   "broll": "hook",
+   "cap": "Cashfree ka saaf jawab: company bikau nahi hai! Valuation thi $700 million.",
+   "tts": "Cashfree का साफ़ जवाब: company बिकाऊ नहीं है! Valuation थी सात सौ million डॉलर.",
+   "beats": [
+    {
+     "head": [
+      "NOT FOR SALE?",
+      "CASHFREE SAYS NO"
+     ],
+     "kicker": "Today's big story",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "$700 MN",
+      "icon": "magnifying_glass_tilted_left",
+      "tone": "neutral",
+      "label": "CASHFREE SALE DENIAL",
+      "tape": "BIG STORY · CASHFREE"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cashfree",
+   "tag": "CASHFREE",
+   "headline": "Cashfree: Not For Sale",
+   "broll": "stocks",
+   "cap": "Cashfree ne company bechne ki reports ko galat bataya. Koi term sheet ya exclusivity agreement sign nahi hua, aur last valuation $700 million thi.",
+   "tts": "Cashfree ने company बेचने की reports को ग़लत बताया. कोई term sheet या exclusivity agreement sign नहीं हुआ, और last valuation सात सौ million डॉलर थी.",
+   "beats": [
+    {
+     "head": [
+      "SALE TALKS?",
+      "COMPANY SAYS NO"
+     ],
+     "kicker": "The denial",
+     "tone": "neutral",
+     "note": "The payments firm says it is *not in talks* with anyone to be *acquired.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "credit_card",
+        "label": "CASHFREE"
+       },
+       {
+        "icon": "cross_mark",
+        "label": "NOT FOR SALE"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "NOTHING",
+      "SIGNED"
+     ],
+     "kicker": "No term sheet",
+     "tone": "neutral",
+     "note": "No *term sheet* or *exclusivity agreement* has been signed; it was last valued at about *$700 million.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "scroll",
+      "value": "$700 MN",
+      "tone": "neutral",
+      "label": "LAST VALUATION"
+     },
+     "at": "Koi term sheet"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Cashfree denies acquisition talks, says it is focused on raising capital",
+     "link": "https://www.business-standard.com/companies/news/cashfree-denies-acquisition-talks-says-it-is-focused-on-raising-capital-126121801071_1.html"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "'Not For Sale': Cashfree Rejects Reports Of Paytm Acquisition Talks",
+     "link": "https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Cashfree holds talks with Paytm, investors for stake sale at $250 million valuation",
+     "link": "https://www.livemint.com/companies/news/cashfree-holds-talks-with-paytm-investors-for-stake-sale-at-250-million-valuation-11797511343665.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "slots",
+   "tag": "AIRPORT SLOTS",
+   "headline": "5% Slots For New Airlines",
+   "broll": "stocks",
+   "cap": "Sarkar ka proposal hai ki naye airlines ko airport slots ka 5% tak mile. Zaroorat padi to purani airlines ke peak-hour slots kam ho sakte hain.",
+   "tts": "सरकार का proposal है कि नए airlines को airport slots का पाँच percent तक मिले. ज़रूरत पड़ी तो पुरानी airlines के peak-hour slots कम हो सकते हैं.",
+   "beats": [
+    {
+     "head": [
+      "5% SLOTS FOR",
+      "NEW AIRLINES"
+     ],
+     "kicker": "Govt proposal",
+     "tone": "up",
+     "note": "The civil aviation ministry wants *new airlines* to get up to *5%* of an airport's slots.",
+     "scene": {
+      "type": "bignum",
+      "icon": "airplane",
+      "value": "5%",
+      "tone": "up",
+      "label": "SLOTS FOR NEW AIRLINES"
+     }
+    },
+    {
+     "head": [
+      "OLD AIRLINES",
+      "MAY GIVE UP"
+     ],
+     "kicker": "Peak hours",
+     "tone": "down",
+     "note": "Existing airlines may have to *give up some peak-hour slots* to make room.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "airplane",
+       "label": "EXISTING AIRLINES"
+      },
+      "to": {
+       "icon": "airplane",
+       "label": "NEW AIRLINES"
+      },
+      "chip": "PEAK SLOTS"
+     },
+     "at": "Zaroorat padi to"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Govt may clear runway for new airlines with 5% airport slot quota",
+     "link": "https://www.business-standard.com/industry/aviation/govt-proposes-airport-slot-shake-up-to-help-new-airlines-as-adani-plans-bid-126121801041_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Airport slot rules may be relaxed for new airlines",
+     "link": "https://www.thehindubusinessline.com/economy/logistics/airport-slot-rules-may-be-relaxed-for-new-airlines/article71830929.ece"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Cashfree ke bikau na hone ke bayan par aapka kya kehna hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Cashfree के बिकाऊ न होने के बयान पर आपका क्या कहना है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "What do you think about Cashfree saying it is not for sale? Tell us below! 💳"
+}
