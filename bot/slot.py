@@ -12,6 +12,8 @@ from pathlib import Path
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 CONFIG = json.loads((Path(__file__).parent.parent / "config.json").read_text(encoding="utf-8"))
 SLOTS = CONFIG["slots"]
+# the 5 PM market-wrap video (19 Dec 2026) has its own timers (wrap.yml), so it is NOT a Shorts slot: never picked by time
+TIMES = {**SLOTS, **({"wrap": CONFIG["wrap"]} if "wrap" in CONFIG else {})}
 
 
 def at(date, hhmm):
@@ -53,15 +55,15 @@ if __name__ == "__main__":
         else:
             print(f"slot={s}\ndate={now().date().isoformat()}\npost={SLOTS[s]['post']}\nskip=false")
     elif cmd == "wait-cutoff":
-        sleep_until(at(now().date().isoformat(), SLOTS[sys.argv[2]]["news_cutoff"]))
+        sleep_until(at(now().date().isoformat(), TIMES[sys.argv[2]]["news_cutoff"]))
     elif cmd == "too-early":   # exit 0 (= too early) when the slot's news cut-off is more than 100 minutes away
-        cut = at(now().date().isoformat(), SLOTS[sys.argv[2]]["news_cutoff"])
+        cut = at(now().date().isoformat(), TIMES[sys.argv[2]]["news_cutoff"])
         sys.exit(0 if (cut - now()).total_seconds() > 100 * 60 else 1)
     elif cmd == "minutes-to-post":
-        print(int((at(sys.argv[3], SLOTS[sys.argv[2]]["post"]) - now()).total_seconds() // 60))
+        print(int((at(sys.argv[3], TIMES[sys.argv[2]]["post"]) - now()).total_seconds() // 60))
     elif cmd in ("wait-post", "window"):
         slot, date = sys.argv[2], sys.argv[3]
-        post = at(date, SLOTS[slot]["post"])
+        post = at(date, TIMES[slot]["post"])
         late = post + dt.timedelta(minutes=CONFIG["max_late_minutes"])
         if now() > late:
             print(f"too late: the {slot} slot closed at {late:%H:%M} IST")

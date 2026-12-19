@@ -4,6 +4,9 @@
 across 2+ publishers, approved by you on your phone, then posted to **YouTube** and **Instagram**.
 Runs entirely on GitHub Actions — your PC can stay off.
 
+**19 Dec 2026 (owner): plus a daily 5 PM market-wrap VIDEO** (16:9, about 4–5 min) on trading days. See
+"Daily 5 PM market wrap (video)" below.
+
 **17 Dec 2026 (owner): fewer posts.** The 12:30 PM IPO, 4:30 PM movers, 5:30 PM commodity and 9 PM news Shorts are
 off, and the explainer moved from 7 PM to 9 PM. Their settings are kept in `config.json` → `retired_slots` and their
 sections below stay as reference; to bring one back, move it into `slots` and restore its 3 crons in `slot.yml`.
@@ -228,6 +231,64 @@ title) are about the story the title is about (4 Dec 2026: an RBI title had 3 IP
 Since 4 Dec 2026 a 4th source: the tags on the **tracked competitors' best Shorts of the week** (`run/competitors.json`,
 see below) — same 60% rule and the same cap of 3 added terms, so only their tags that describe our own stories get in. Advice-style tags ("apply or avoid", "buy", "target", "listing gain", "prediction", "tips") are never added from any source (SEBI).
 
+## Daily 5 PM market wrap (video)
+Owner, 19 Dec 2026. This is a normal 16:9 YouTube video, not a Short, on every NSE trading day after the 3:30–3:40
+closing auction.
+- **When:** timers Mon–Fri at 15:55 / 16:10 / 16:25 IST (`wrap.yml`). It posts at **5:00 PM** (`config.json` → `wrap`).
+  Holidays come from `data/market_holidays.json`; **add each new year's NSE list there**. With no closing reports from
+  2+ publishers, there is no video.
+- **Research:** `bot/wrap_research.py` finds today's closing-bell reports (Bing News RSS, one article per publisher, only
+  reports about today's close). NSE/BSE sites are not scraped.
+- **Writing:** Claude writes `run/wrap_draft.json` from `prompts/write_wrap.md`: hook, intro, a 5-row rundown, 6–9
+  sections with graphics (board, bars, movers, bignum, compare, doc, chain, dates, title, stamp), outro and a question.
+- **News first, the close last** (owner, 20 Dec 2026): the hook and the sections cover the day's news first. The LAST
+  section is always the closing board. Its line says both closes in one go with the right colour, e.g. "Nifty fifty
+  25,728 par aur Sensex 83,654 par, hare nishaan mein band hue" ("laal" on a falling day). The checks block a board
+  anywhere else, a missing colour word, and a colour that contradicts the % moves. The rundown's last row is THE CLOSE.
+- **Straight to the matter** (owner, 20 Dec 2026): the intro is only the greeting ("Namaskar, aap dekh rahe hain StickBiz
+  Brief…"), played over the on-screen rundown. The first fact follows 0.7 s later. There is no "aaj ki 5 baatein" teaser
+  and there are no "pehle… / ab baat karte hain…" lead-ins; the checks send them back.
+- **Checks** (`bot/wrap_checks.py`):
+  - every number and name in every caption and graphic must be in 2+ publishers' reports;
+  - SEBI: no advice, targets, levels or "kitne din chalegi" predictions;
+  - no single-stock rupee prices (only % moves, index levels and ₹ crore flows);
+  - own words: no 7-word run copied from a source article or headline;
+  - voice text matches the caption;
+  - length about 4–5 min (a slow news day only warns down to 2 min; under 2 min is sent back).
+- **Test:** run "10 · Market wrap — write script" by hand with a past date. An OK on that issue makes a preview only.
+- **Approval:** the review issue `[date-wrap] Market wrap for review` uses the same OK / SKIP / STOP / changes replies
+  as the Shorts (`review.yml` routes `slot=wrap`).
+- **Video** (`wrap_produce.yml` → `bot/wrap/`):
+  1. `build.py voice`: ElevenLabs Shyam, speed 1.12, cached per line, long pauses cut to 0.3 s.
+     - **Owner, 20 Dec 2026:** index names are said as people say them, never translated ("Nifty fifty", "Nifty
+       Midcap hundred", "Sensex thirty"). Closing levels and point moves are rounded DOWN when spoken (25,728.55 →
+       25,728; 68.30 points → 68 points) so they are said in one go. Captions and boards keep the exact figures.
+       This is `hindi_numbers.spoken_names`, so it applies to the Shorts too.
+  2. `build.py show`: the timeline in `run/wrap/show.json`.
+  3. `build.py kit`: titles, tags and a description with chapters.
+  4. `mix.py`: music that is **fully silent while the voice speaks**, plus foley.
+  5. `render.mjs`: headless Chrome draws `page.html`/`page.js` at 24 fps; ffmpeg encodes at −14 LUFS.
+  6. A preview release, a wait until 5 PM, a STOP check, then `upload_youtube.py` (`kit.long` = no #Shorts, watch URL).
+     It is not posted to Instagram.
+- **Look:** a bright TV news package. A sting becomes the corner bug, then today's rundown (ticked off at the end), a
+  lower-third strap, white chart panels and blurred photo backdrops (no readable tickers). A **SUBSCRIBE · COMMENT
+  crawl** runs along the bottom edge from the sting to the end card (owner, 20 Dec 2026), with a red button and
+  today's question scrolling. The disclaimer card and an
+  end card with the question, SUBSCRIBE and the mascot close the video.
+- **Code credits:** the package parts and `sfx.py` are adapted from Lemo-Opuscar's MIT-licensed code
+  (`bot/wrap/THIRD_PARTY.md`). No Lemo style docs are in this repo.
+- **Test locally:**
+
+  ```
+  STICKBIZ_RUN=run_wrap python bot/wrap_research.py --date YYYY-MM-DD
+  python bot/wrap_checks.py
+  python bot/wrap/build.py voice|show|kit
+  python bot/wrap/mix.py
+  node bot/wrap/render.mjs --still 5,30
+  ```
+
+  Rendering needs `npm i --no-save playwright` (or `CHROME_PATH` pointing to a headless Chrome).
+
 ## All workflows (as named in the Actions tab)
 Numbered in the order things happen, so the Actions sidebar reads like the bot's day. Every workflow file opens
 with a header: **what it does · when it starts · inputs · output · what runs next**. Each run is titled with what
@@ -245,6 +306,8 @@ cron-job.org and the reply workflows start them by file name.
 | 7 · Style ideas (weekly) | `style_scout.yml` | Sundays 10:30 IST | Studies finance reels + your links on the pinned "📌 Style references" issue → 1–3 look ideas (nothing changes) |
 | 8 · Instagram login renewal (weekly) | `instagram_refresh.yml` | Mondays 10:00 IST | Renews the Instagram token; alerts you only if you must act |
 | 9 · Cleanup (weekly) | `cleanup.yml` | Sundays 02:00 IST | Deletes old preview releases, old slot files on `runs`, run records older than 30 days |
+| 10 · Market wrap — write script | `wrap.yml` | Mon–Fri 15:55 / 16:10 / 16:25 IST, or by hand (optional date) | Closing reports, Claude writes the 4–5 min wrap, checks → review issue + phone alert → **2** |
+| 11 · Market wrap — make video & post | `wrap_produce.yml` | **2** after your OK on a `[date-wrap]` issue | Voice, mix, headless-Chrome render, preview, post at 5:00 PM (YouTube only) |
 | Setup · Instagram connection check | `instagram_check.yml` | by hand | Reads the account, posts nothing |
 | Setup · YouTube upload test | `youtube_test.yml` | by hand | Uploads a private 5-second clip |
 

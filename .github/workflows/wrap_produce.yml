@@ -1,0 +1,102 @@
+# ==================================================================================================================
+# 11 · Market wrap — make video & post                        (step 2 of 2 of the daily 5 PM market-wrap VIDEO)
+# ------------------------------------------------------------------------------------------------------------------
+# What it does : Voice (ElevenLabs Shyam, cached per line) -> timeline -> music + foley (music silent under the voice)
+#                -> renders the 16:9 page (bot/wrap/page.html) in headless Chrome -> preview (GitHub release) ->
+#                waits for 5:00 PM IST -> checks for STOP -> uploads to YouTube (normal video, not a Short).
+# Starts when  : "2 · Daily Short — your reply" when you reply OK on a "[date-wrap]" issue. Can be run by hand.
+# ==================================================================================================================
+name: "11 · Market wrap — make video & post"
+run-name: "Market wrap video · ${{ inputs.key }}${{ inputs.test == 'true' && ' · TEST (preview only)' || '' }}"
+on:
+  workflow_dispatch:
+    inputs:
+      issue: {description: "Review issue number", required: true}
+      key: {description: "e.g. 2026-12-21-wrap", required: true}
+      date: {description: "YYYY-MM-DD", required: true}
+      test: {description: "true = make the video + preview only, post nothing", required: false, default: "false"}
+
+permissions: {contents: write, issues: write}
+env:
+  PYTHONIOENCODING: utf-8
+  GH_TOKEN: ${{ github.token }}
+  NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+
+jobs:
+  make:
+    name: Voice, render, preview, post at 5 PM
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      ISSUE: ${{ inputs.issue }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - name: Install Python packages and headless Chrome
+        run: |
+          pip install -q -r requirements.txt
+          npm install --no-save -s playwright
+          npx playwright install --with-deps --only-shell chromium
+      - name: Load the approved script from the runs branch
+        run: bash bot/state.sh pull "${{ inputs.key }}"
+      - name: Voice (ElevenLabs) + timeline + kit + mix
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          python bot/wrap/build.py voice
+          python bot/wrap/build.py show
+          python bot/wrap/build.py kit
+          python bot/wrap/mix.py
+      - name: Render the 16:9 video
+        run: |
+          export FFMPEG=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
+          node bot/wrap/render.mjs --fps 24 --workers 3
+          cp run/wrap/final.mp4 run/final.mp4; ls -la run/final.mp4
+      - name: Public preview link (GitHub release) + phone alert
+        id: rel
+        run: |
+          TAG="wrap-${{ inputs.key }}-${{ github.run_id }}"
+          gh release create "$TAG" run/final.mp4 run/description.txt --title "Market wrap ${{ inputs.key }}" --notes "Preview for issue #$ISSUE" --latest=false
+          URL="${{ github.server_url }}/${{ github.repository }}/releases/download/$TAG/final.mp4"
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          if [ "${{ inputs.test }}" = "true" ]; then NOTE="Test mode: preview only, nothing will be posted."; else NOTE="Posting at 5:00 PM. Reply STOP on the review page to cancel."; fi
+          gh issue comment "$ISSUE" -b "🎬 Preview: $URL — $NOTE"
+          python bot/notify.py "StickBiz market wrap ready" "$NOTE" --click "$URL" --action "Watch preview|$URL" --action "Review page|${{ github.server_url }}/${{ github.repository }}/issues/$ISSUE" --tags movie_camera
+      - name: Wait for 5:00 PM
+        id: wait
+        if: inputs.test != 'true'
+        run: if python bot/slot.py wait-post wrap ${{ inputs.date }}; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Go / no-go (test mode, STOP, or too late?)
+        id: gate
+        run: |
+          if [ "${{ inputs.test }}" = "true" ]; then echo "go=false" >> "$GITHUB_OUTPUT"; echo "why=test mode - preview only" >> "$GITHUB_OUTPUT";
+          elif gh issue view "$ISSUE" --json labels -q '.labels[].name' | grep -qx stop; then echo "go=false" >> "$GITHUB_OUTPUT"; echo "why=STOP" >> "$GITHUB_OUTPUT";
+          elif [ "${{ steps.wait.outputs.go }}" != "true" ]; then echo "go=false" >> "$GITHUB_OUTPUT"; echo "why=too late" >> "$GITHUB_OUTPUT";
+          else echo "go=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Post to YouTube
+        if: steps.gate.outputs.go == 'true'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python bot/upload_youtube.py run/final.mp4
+      - name: Report the result on the issue + phone, close the issue
+        if: always()
+        run: |
+          python - <<'EOF' > report.md
+          import json
+          from pathlib import Path
+          yt = json.loads(Path("run/youtube.json").read_text()) if Path("run/youtube.json").exists() else {}
+          if "${{ steps.gate.outputs.go }}" != "true":
+              print("Not posted (${{ steps.gate.outputs.why }}).")
+          else:
+              print(f"YouTube: {yt.get('url', 'FAILED - see the run log')}" + (" (PRIVATE until the API audit: make it public in Studio)" if yt.get("privacy") == "private" else ""))
+          EOF
+          cat report.md
+          gh issue comment "$ISSUE" -F report.md
+          gh issue close "$ISSUE"
+          python bot/notify.py "StickBiz: ${{ inputs.key }} result" report.md --click "${{ github.server_url }}/${{ github.repository }}/issues/$ISSUE" --tags white_check_mark

@@ -1,3 +1,22 @@
+# Daily 5 PM market-wrap video (from 19 Dec 2026, 16:9)
+- **Style:** a bright TV news package, with the Lemo-Opuscar "Broadcast News Package" grammar made brighter.
+  - Light gradient background with soft yellow light bands.
+  - Each section's photo sits behind the frame, washed and blurred.
+  - Charts are drawn on white panels.
+- **Order:**
+  1. Hook graphic.
+  2. Sting: the STICKBIZ plate slams in, then flies to the corner as the bug.
+  3. Today's rundown: a date block and 5 rows, under the greeting only; then straight into the first fact (no teaser).
+  4. 6–9 sections, news first; the LAST one is the split-flap closing board ("…hare/laal nishaan mein band hue"). Each is opened by a yellow band wipe, with its own lower-third strap (tab + English headline + Hinglish line) and source line.
+  5. Recap: the rundown is ticked off.
+  6. Disclaimer card.
+  7. End card: YOUR TURN question, SUBSCRIBE, mascot.
+- **Graphics:** split-flap closing board; sector bars; gainer/loser bars; big number; two-value compare; paper document (reports, company news); cause → effect chain; dated cards; statement card; verdict stamp.
+- **Sound:** a synth news theme (major key, 120 BPM) only in the breaks, silent under the voice; flaps, whooshes, stamps, paper.
+- **Crawl:** a SUBSCRIBE · COMMENT strip along the bottom edge for the whole video (owner, 20 Dec 2026).
+- **Voice:** index names said as-is ("Nifty fifty"); levels and points rounded down when spoken.
+- **Fonts:** Bebas Neue, Poppins, Space Mono.
+
 # Current look of StickBiz Brief Shorts (from 5 Dec 2026: Newsroom for news, Cards for IPO + movers + commodity)
 
 Owner's pick on 4 Dec 2026 ("B news + C IPO") from the samples in the content folder

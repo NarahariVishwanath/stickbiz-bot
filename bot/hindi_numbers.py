@@ -72,8 +72,24 @@ def _is_dec(s):
     return "." in s and s.split(".", 1)[1].strip("0") != ""
 
 
+# Owner, 20 Dec 2026: index names are said the way people say them, never translated: "Nifty 50" -> "Nifty fifty"
+# (not "Nifty pachaas"), "Nifty Midcap 100" -> "Nifty Midcap hundred", "Sensex 30" -> "Sensex thirty".
+NAME_RE = re.compile(r"\b((?:Nifty|NIFTY|BSE|Sensex|SENSEX)(?:\s+(?:Midcap|Smallcap|Microcap|Next|LargeMidcap|MidSmallcap|Total Market|MIDCAP|SMALLCAP|NEXT))?)\s?(30|50|100|150|200|250|400|500)(?!\d|[,.]\d)(?!\s?(?:%|per ?cent|points?|pts|अंक|पॉइंट))", re.I)
+# Owner, 20 Dec 2026: closing levels and point moves are said in one go, rounded DOWN: 25,728.55 -> 25,728; 68.30 points -> 68 points.
+LEVEL_RE = re.compile(r"(?<![\d.,])(\d{1,3}(?:,\d{2,3})+)\.\d+(?!\s?%)")
+POINTS_RE = re.compile(r"(?<![\d.,])(\d+)\.\d+(\s?(?:points?|pts|अंक|पॉइंट))", re.I)
+
+
+def spoken_names(text):
+    text = NAME_RE.sub(lambda m: f"{m.group(1)} {to_english_words(int(m.group(2))).replace('one hundred', 'hundred')}", text)
+    text = LEVEL_RE.sub(lambda m: m.group(1), text)
+    return POINTS_RE.sub(lambda m: m.group(1) + m.group(2), text)
+
+
 def speak_numbers(text, lang=None):
-    """Replace digits in voice text with spoken words (English by default, Hindi with lang="hi")."""
+    """Replace digits in voice text with spoken words (English by default, Hindi with lang="hi").
+    Index names stay as said ("Nifty fifty") and levels/points are rounded down first (spoken_names)."""
+    text = spoken_names(text)
     if (lang or NUMBER_LANG) == "en":
         return speak_numbers_en(text)
     def cur(m):

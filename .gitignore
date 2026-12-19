@@ -25,3 +25,5 @@ run_raunak/
 run_*/
 .stats/
 stats/
+node_modules/
+__pycache__/

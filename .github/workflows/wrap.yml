@@ -1,0 +1,82 @@
+# ==================================================================================================================
+# 10 · Market wrap — write the script                         (step 1 of 2 of the daily 5 PM market-wrap VIDEO)
+# ------------------------------------------------------------------------------------------------------------------
+# What it does : On trading days after the 3:30-3:40 closing auction, collects today's closing-bell reports
+#                (2+ publishers), has Claude write the 4-5 min Hinglish wrap (prompts/write_wrap.md), runs the code
+#                checks (every figure in 2+ publishers, SEBI, voice, length) and opens a review issue.
+# Starts when  : GitHub timers Mon-Fri 15:55 / 16:10 / 16:25 IST (3 tries; extra tries stop by themselves), or by hand.
+#                Holidays come from data/market_holidays.json; no closing reports = no video.
+# Output       : a "[date-wrap] Market wrap for review" issue (label short-review) + an ntfy alert.
+# Next         : reply OK on the issue -> "2 · Daily Short — your reply" starts "11 · Market wrap — make video & post".
+# ==================================================================================================================
+name: "10 · Market wrap — write script"
+on:
+  schedule:
+    - cron: "25 10 * * 1-5"   # 15:55 IST
+    - cron: "40 10 * * 1-5"   # 16:10 IST
+    - cron: "55 10 * * 1-5"   # 16:25 IST
+  workflow_dispatch:
+    inputs:
+      date: {description: "Closing date to cover (YYYY-MM-DD). Blank = today", required: false, default: ""}
+
+permissions: {contents: write, issues: write}
+concurrency:
+  group: wrap-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  script:
+    name: Closing reports, write and check the wrap
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONIOENCODING: utf-8
+      GH_TOKEN: ${{ github.token }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Should this run go ahead? (not written yet today, not too late)
+        id: go
+        run: |
+          DATE="${{ inputs.date }}"; [ -n "$DATE" ] || DATE=$(TZ=Asia/Kolkata date +%F)
+          KEY="$DATE-wrap"; echo "date=$DATE" >> "$GITHUB_OUTPUT"; echo "key=$KEY" >> "$GITHUB_OUTPUT"
+          if [ -z "${{ inputs.date }}" ] && gh issue list --state all --search "[$KEY] in:title" --json title -q '.[].title' | grep -qF "[$KEY]"; then
+            echo "The $KEY wrap is already written - this extra try stops here."; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -z "${{ inputs.date }}" ] && ! python bot/slot.py window wrap "$DATE"; then
+            echo "Too late for today's wrap."; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "go=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.go.outputs.go == 'true'
+        with: {node-version: "22"}
+      - name: Install Python packages and the Claude CLI
+        if: steps.go.outputs.go == 'true'
+        run: |
+          pip install -q -r requirements.txt
+          npm install -g -s @anthropic-ai/claude-code
+      - name: Today's closing reports (2+ publishers)
+        id: r
+        if: steps.go.outputs.go == 'true'
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then python bot/wrap_research.py --date "${{ inputs.date }}"; else python bot/wrap_research.py; fi
+          if [ -f run/nothing_planned.txt ]; then echo "No wrap today:"; cat run/nothing_planned.txt; echo "go=false" >> "$GITHUB_OUTPUT"; else echo "go=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Claude writes the wrap, code checks it
+        if: steps.go.outputs.go == 'true' && steps.r.outputs.go == 'true'
+        run: |
+          python bot/build_script.py media
+          python bot/wrap_write.py || true
+      - name: Save the files, open the review issue, alert my phone
+        if: steps.go.outputs.go == 'true' && steps.r.outputs.go == 'true'
+        run: |
+          KEY="${{ steps.go.outputs.key }}"
+          KEY="$KEY" python bot/wrap_review.py "${{ steps.go.outputs.date }}"
+          bash bot/state.sh push "$KEY"
+          gh label create short-review --color FF5722 --force >/dev/null
+          URL=$(gh issue create --label short-review --title "[$KEY] Market wrap for review" --body-file run/review.md)
+          echo "Review: $URL"
+          python bot/notify.py "StickBiz 5 PM market wrap: please review" run/notify.md --click "$URL" --action "Review & reply|$URL" --tags chart_with_upwards_trend --priority 4
+      - name: Alert my phone if something broke
+        if: failure()
+        run: python bot/notify.py "StickBiz bot FAILED (market wrap script)" "Open ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" --priority 5 --tags warning

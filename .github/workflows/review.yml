@@ -65,6 +65,18 @@ jobs:
             gh label create approved --color 0E8A16 --force >/dev/null; gh issue edit "$ISSUE" --add-label approved
             gh workflow run produce.yml -f issue="$ISSUE" -f key="$KEY" -f slot="$SLOT" -f date="$DATE" -f test=false -f now=true
             gh issue comment "$ISSUE" -b "⚡ Approved — voicing, rendering and posting as soon as it is ready."; exit 0; fi
+          if [ "$SLOT" = "wrap" ]; then     # the 5 PM market-wrap video (19 Dec 2026)
+            if [ "$DATE" != "$(TZ=Asia/Kolkata date +%F)" ]; then   # a manual test for a past day: preview only
+              gh label create approved --color 0E8A16 --force >/dev/null; gh issue edit "$ISSUE" --add-label approved
+              gh workflow run wrap_produce.yml -f issue="$ISSUE" -f key="$KEY" -f date="$DATE" -f test=true
+              gh issue comment "$ISSUE" -b "🧪 Test for a past day ($DATE): making the video and the preview only — nothing will be posted."; exit 0; fi
+            if ! python bot/slot.py window wrap $DATE; then gh issue comment "$ISSUE" -b "⏰ Too late for today's 5 PM wrap — skipped."; gh issue close "$ISSUE"; exit 0; fi
+            gh label create approved --color 0E8A16 --force >/dev/null; gh issue edit "$ISSUE" --add-label approved
+            MIN=$(python bot/slot.py minutes-to-post wrap $DATE)
+            if [ "$MIN" -gt 150 ]; then TEST=true; MSG="🧪 Test mode (5 PM is $MIN min away): making the video and the preview only — nothing will be posted."
+            else TEST=false; MSG="✅ Approved — voicing, rendering (about 20–30 min) and posting at 5:00 PM."; fi
+            gh workflow run wrap_produce.yml -f issue="$ISSUE" -f key="$KEY" -f date="$DATE" -f test="$TEST"
+            gh issue comment "$ISSUE" -b "$MSG"; exit 0; fi
           if ! python bot/slot.py window $SLOT $DATE; then
             gh issue comment "$ISSUE" -b "⏰ Too late for this slot — skipped."; gh issue close "$ISSUE"; exit 0; fi
           gh label create approved --color 0E8A16 --force >/dev/null
@@ -96,9 +108,14 @@ jobs:
           npm install -g -s @anthropic-ai/claude-code
           gh issue comment "$ISSUE" -b "✍️ Working on your changes…"
           bash bot/state.sh pull "$KEY"
-          python bot/write.py ${{ steps.r.outputs.slot }} --feedback "$COMMENT" || true
-          python bot/build_script.py build ${{ steps.r.outputs.slot }} || true
-          KEY="$KEY" POST_NOW=$([ "${{ steps.r.outputs.now }}" = "1" ] && echo true || echo false) python bot/review.py ${{ steps.r.outputs.slot }} ${{ steps.r.outputs.date }}
+          if [ "${{ steps.r.outputs.slot }}" = "wrap" ]; then
+            python bot/wrap_write.py --feedback "$COMMENT" || true
+            KEY="$KEY" python bot/wrap_review.py ${{ steps.r.outputs.date }}
+          else
+            python bot/write.py ${{ steps.r.outputs.slot }} --feedback "$COMMENT" || true
+            python bot/build_script.py build ${{ steps.r.outputs.slot }} || true
+            KEY="$KEY" POST_NOW=$([ "${{ steps.r.outputs.now }}" = "1" ] && echo true || echo false) python bot/review.py ${{ steps.r.outputs.slot }} ${{ steps.r.outputs.date }}
+          fi
           bash bot/state.sh push "$KEY"
           gh issue edit "$ISSUE" --body-file run/review.md
           gh issue comment "$ISSUE" -b "🔁 Updated script is in the issue description above. Reply OK, SKIP or more changes."
