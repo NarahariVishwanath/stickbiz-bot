@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "india women's national cricket team vs south africa women's national cricket team",
+  "icc",
+  "suv",
+  "आईसीसी",
+  "who is the winner of bigg boss season 10 telugu",
+  "norwich city vs wolves",
+  "amit shah",
+  "अमृत भारत",
+  "radar",
+  "google play arena"
+ ],
+ "top_news": [
+  "Second Google engineer resigns publicly amid AI concerns",
+  "Bank Of Maharashtra Hit By Cyber Security Incident; Denies Material Impact On Operations",
+  "Essar Ports wins Rs 8,000-crore contract to develop multi-modal logistics hub in Greater Noida",
+  "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+  "Adani Group in talks with IndiGo co-founder for airline venture - Team-BHP",
+  "India rate panel favoured forceful hike to anchor inflation expectations, minutes show",
+  "Foreign investors ditch old favourites for a very different 'new India' bet",
+  "Bhavesh Gupta, Former President & COO of Paytm, Appointed President of Rishihood University’s Innovation Council",
+  "Madras High Court questions basis of Lakshmi Venu’s claim to one-third of TVS family assets",
+  "Taking Stock: Nifty ends above 25,700, Sensex gains, led by PSU banks, pharma and IT stocks"
+ ],
+ "tags": [
+  "gold price today",
+  "gold price news",
+  "silver price",
+  "finance shorts",
+  "gold rate",
+  "us fed rate hike",
+  "why is gold falling",
+  "spot gold",
+  "gold weekly fall",
+  "dollar index",
+  "treasury yields",
+  "money explained",
+  "stickbiz brief"
+ ],
+ "why": {
+  "gold price today": "story tag, hype 7.5",
+  "gold price news": "story tag, hype 7.5",
+  "silver price": "story tag, hype 6.5",
+  "finance shorts": "story tag, hype 5.0",
+  "gold rate": "story tag, hype 2.5",
+  "us fed rate hike": "story tag, hype 1.7",
+  "why is gold falling": "story tag, hype 1.0",
+  "spot gold": "story tag, hype 1.0",
+  "gold weekly fall": "story tag, hype 0.7",
+  "dollar index": "story tag, hype 0.5",
+  "treasury yields": "story tag, hype 0.0",
+  "money explained": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#GoldPriceToday",
+  "#GoldPriceNews",
+  "#SilverPrice",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "title": "Why Is Gold Falling? Fed, Dollar Explained 📉 | StickBiz Brief | 19 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "19 DEC 2026 · 9 PM",
+ "ticker": [
+  "Gold heads for 2nd weekly fall as Fed hike fears lift the dollar"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN ONE LINE",
+   "headline": "In one line",
+   "broll": "outro",
+   "cap": "Ek line mein: Fed hike ke dar se dollar mazboot hua, isliye gold gir raha hai.",
+   "tts": "Ek line में: Fed hike के डर से dollar मज़बूत हुआ, इसलिए gold गिर रहा है.",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "bank",
+        "text": "Fed hike fear → dollar up"
+       },
+       {
+        "icon": "chart_decreasing",
+        "text": "Dollar up → gold down 2%+"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Why gold is falling",
+   "broll": "hook",
+   "cap": "Gold ka daam gir kyun raha hai? Is hafte 2% se zyada gira!",
+   "tts": "Gold का दाम गिर क्यों रहा है? इस हफ़्ते दो percent से ज़्यादा गिरा!",
+   "beats": [
+    {
+     "head": [
+      "WHY IS GOLD",
+      "FALLING?"
+     ],
+     "kicker": "Tonight's money question",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "-2%",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "GOLD WEEKLY FALL",
+      "tape": "GOLD · 2ND WEEKLY DROP"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "gold",
+    "credit": "Photo: Public domain"
+   }
+  },
+  {
+   "id": "gold",
+   "tag": "WHY GOLD FALLS",
+   "headline": "Why gold is falling",
+   "broll": "stocks",
+   "cap": "Gold $3,657 per ounce par aa gaya, aur is hafte 2% se zyada gira. Pehli wajah US Fed hai: January mein rate hike ka 85% chance dikh raha hai. Doosri wajah dollar hai, jo 3 saal ki sabse lambi winning streak par hai. Dollar mehnga ho to doosri currency walon ke liye gold aur mehnga ho jata hai. Lekin kamaal ki baat to yeh hai ki Fed officials ko khud nahi pata ki rate kitne badhenge. Iska matlab, gold ko Fed ki clarity ka intezaar hai.",
+   "tts": "Gold तीन हज़ार छह सौ सत्तावन डॉलर per ounce पर आ गया, और इस हफ़्ते दो percent से ज़्यादा गिरा. पहली वजह US Fed है: January में rate hike का पचासी percent chance दिख रहा है. दूसरी वजह dollar है, जो तीन साल की सबसे लंबी winning streak पर है. Dollar महंगा हो तो दूसरी currency वालों के लिए gold और महंगा हो जाता है. लेकिन कमाल की बात तो यह है कि Fed officials को ख़ुद नहीं पता कि rate कितने बढ़ेंगे. इसका मतलब, gold को Fed की clarity का इंतज़ार है.",
+   "beats": [
+    {
+     "head": [
+      "GOLD LOST",
+      "2% THIS WEEK"
+     ],
+     "kicker": "The big number",
+     "tone": "down",
+     "note": "Spot gold slipped about *1% on Friday* and is set for its *second weekly fall* in a row.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "2%+",
+      "tone": "down",
+      "label": "GOLD FALL THIS WEEK"
+     }
+    },
+    {
+     "head": [
+      "REASON 1:",
+      "FED HIKE FEAR"
+     ],
+     "kicker": "Reason 1",
+     "tone": "down",
+     "note": "Higher rates make *yield-paying assets* more attractive, and gold pays *no yield.*",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "FED HIKE ODDS: 85%"
+       }
+      ]
+     },
+     "at": "Pehli wajah US"
+    },
+    {
+     "head": [
+      "REASON 2:",
+      "STRONG DOLLAR"
+     ],
+     "kicker": "Reason 2",
+     "tone": "down",
+     "note": "The dollar is on its *longest winning streak* in over 3 years.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "FED HIKE ODDS: 85%"
+       },
+       {
+        "icon": "dollar_banknote",
+        "label": "DOLLAR KEEPS WINNING"
+       }
+      ]
+     },
+     "at": "Doosri wajah dollar"
+    },
+    {
+     "head": [
+      "SO GOLD",
+      "LOSES SHINE"
+     ],
+     "kicker": "So…",
+     "tone": "down",
+     "note": "Gold is priced in dollars, so it gets *costlier for buyers* using other currencies.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "FED HIKE ODDS: 85%"
+       },
+       {
+        "icon": "dollar_banknote",
+        "label": "DOLLAR KEEPS WINNING"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "GOLD FALLS"
+       }
+      ]
+     },
+     "at": "Dollar mehnga ho"
+    },
+    {
+     "head": [
+      "FED ITSELF",
+      "IS SPLIT"
+     ],
+     "kicker": "The twist",
+     "tone": "neutral",
+     "note": "Fed officials agree on *curbing inflation*, but not on *how much* rates must rise.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "balance_scale",
+        "label": "FED OFFICIALS"
+       },
+       {
+        "icon": "red_question_mark",
+        "label": "HOW MANY HIKES?"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "GOLD WAITS",
+      "FOR CLARITY"
+     ],
+     "kicker": "What it means",
+     "tone": "neutral",
+     "note": "An analyst says gold wants *clarity* on when the Fed's *last rate hike* will come.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "gem_stone",
+        "label": "GOLD"
+       },
+       {
+        "icon": "hourglass_done",
+        "label": "WAITS FOR FED"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Iska matlab, gold"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+     "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+     "link": "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html"
+    }
+   ],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Gold ke daam girne ka asar aap par pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Gold के दाम गिरने का असर आप पर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "Has the fall in gold prices affected you? Tell us in the comments! 🪙"
+}
