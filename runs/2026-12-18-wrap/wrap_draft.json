@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-18", "date_label": "FRI 18 DEC 2026",
+ "hook": [
+  {"id": "h1", "cap": "PSU Bank index aaj sabse tez chadha, FDI limit badhne ki reports par.", "voice": "PSU Bank index आज सबसे तेज़ चढ़ा, FDI limit बढ़ने की reports पर।", "shot": {"type": "doc", "head": "REPORTED · NOT FINAL", "lines": ["Govt may bring a Bill to", "raise FDI limit in", "state-owned banks"], "source": "Reports: Moneycontrol, CNBCTV18"}},
+  {"id": "h2", "cap": "Aur BSE Ltd ke shares 9% tak uchhal gaye.", "voice": "और BSE Ltd के shares 9% तक उछल गए।", "shot": {"type": "bignum", "kicker": "BSE LTD · DAY", "value": "+9%", "label": "TOP NIFTY 50 GAINER", "tone": "up"}}
+ ],
+ "intro": {"id": "i1", "cap": "Namaskar, aap dekh rahe hain StickBiz Brief, aur aaj hai Friday, 18 December ka market wrap.", "voice": "नमस्कार, आप देख रहे हैं StickBiz Brief, और आज है शुक्रवार, 18 दिसंबर का market wrap।"},
+ "rundown": [
+  {"title": "PSU BANKS LEAD", "sub": "Reports on a higher FDI limit", "tag": "BANKS"},
+  {"title": "BSE, PHARMA GAIN", "sub": "BSE jumps; IT up, realty drags", "tag": "MOVERS"},
+  {"title": "FIIS BUY, RUPEE WEAK", "sub": "Crude worries stay in focus", "tag": "FLOWS"},
+  {"title": "WEEK AND HOLIDAY", "sub": "Weekly dip; NSE shut on 25 Dec", "tag": "WEEK"},
+  {"title": "THE CLOSE", "sub": "Nifty 25,728 · Sensex 83,654", "tag": "INDICES"}
+ ],
+ "sections": [
+  {"id": "psu", "tab": "BANKS", "headline": "PSU banks lead the recovery", "sub": "FDI limit ki reports se khareedari", "src": "SOURCE: MONEYCONTROL · CNBCTV18", "photo": "rbi",
+   "lines": [
+    {"id": "s1l1", "cap": "Nifty PSU Bank aaj ka sabse bada sectoral gainer raha.", "voice": "Nifty PSU Bank आज का सबसे बड़ा sectoral gainer रहा।", "shot": {"type": "title", "kicker": "TOP SECTOR", "title": "PSU BANK LEADS THE DAY", "sub": "Nifty PSU Bank was the top sectoral gainer"}},
+    {"id": "s1l2", "cap": "Reports ke mutabik sarkar PSU banks mein FDI limit badhane wala Bill la sakti hai.", "voice": "Reports के मुताबिक सरकार PSU banks में FDI limit बढ़ाने वाला Bill ला सकती है।", "shot": {"type": "doc", "head": "REPORTED · NOT FINAL", "lines": ["Govt may bring a Bill to", "raise FDI limit in", "state-owned banks"], "source": "Reports: Moneycontrol, CNBCTV18"}},
+    {"id": "s1l3", "cap": "Yeh abhi final faisla nahi hai, sirf reports hain.", "voice": "यह अभी final फ़ैसला नहीं है, सिर्फ़ reports हैं।", "shot": {"type": "stamp", "text": "NOT FINAL", "tone": "neutral"}},
+    {"id": "s1l4", "cap": "Is khabar se PSU banks mein videshi poonji aane ki ummeed banti hai.", "voice": "इस ख़बर से PSU banks में विदेशी पूँजी आने की उम्मीद बनती है।", "shot": null},
+    {"id": "s1l5", "cap": "Reports ke hisaab se is Bill ka maksad PSU banks mein videshi nivesh ka raasta kholna hai.", "voice": "Reports के हिसाब से इस Bill का मक़सद PSU banks में विदेशी निवेश का रास्ता खोलना है।", "shot": null},
+    {"id": "s1l6", "cap": "Yeh badhat aise din aayi jab bazaar kamzor shuruaat ke baad sambhal gaya.", "voice": "यह बढ़त ऐसे दिन आई जब बाज़ार कमज़ोर शुरुआत के बाद संभल गया।", "shot": null}
+   ]},
+  {"id": "movers", "tab": "MOVERS", "headline": "BSE jumps on new transaction charges", "sub": "BSE Ltd Nifty 50 ka top gainer", "src": "SOURCE: CNBCTV18 · MONEYCONTROL", "photo": "bse",
+   "lines": [
+    {"id": "s2l1", "cap": "BSE Ltd Nifty 50 ka top gainer raha, shares 9% tak chadhe.", "voice": "BSE Ltd Nifty 50 का top gainer रहा, shares 9% तक चढ़े।", "shot": {"type": "bignum", "kicker": "BSE LTD · DAY", "value": "+9%", "label": "TOP NIFTY 50 GAINER", "tone": "up"}},
+    {"id": "s2l2", "cap": "Wajah yeh rahi ki exchange ne apne transaction charges mein badlav ka elaan kiya.", "voice": "वजह यह रही कि exchange ने अपने transaction charges में बदलाव का ऐलान किया।", "shot": {"type": "doc", "head": "COMPANY ANNOUNCEMENT", "lines": ["BSE revises options and", "cash transaction charges"], "source": "Reports: CNBCTV18, Moneycontrol"}},
+    {"id": "s2l3", "cap": "Sun Pharma aur Cipla bhi Nifty 50 ke top gainers mein shamil rahe.", "voice": "Sun Pharma और Cipla भी Nifty 50 के top gainers में शामिल रहे।", "shot": {"type": "title", "kicker": "PHARMA", "title": "SUN PHARMA AND CIPLA GAIN", "sub": "Both among the top Nifty 50 gainers"}},
+    {"id": "s2l4", "cap": "Reports ke mutabik index options se BSE ki kamai ka bada hissa aata hai.", "voice": "Reports के मुताबिक index options से BSE की कमाई का बड़ा हिस्सा आता है।", "shot": null},
+    {"id": "s2l5", "cap": "Isliye badhe hue charges se uski aamdani badhne ki ummeed ki ja rahi hai.", "voice": "इसलिए बढ़े हुए charges से उसकी आमदनी बढ़ने की उम्मीद की जा रही है।", "shot": null}
+   ]},
+  {"id": "sectors", "tab": "SECTORS", "headline": "Pharma and IT up, realty drags", "sub": "Pharma, IT badhe, realty sabse kamzor", "src": "SOURCE: BUSINESS STANDARD · MONEYCONTROL", "photo": "nse",
+   "lines": [
+    {"id": "s3l1", "cap": "Nifty Pharma aur Nifty IT dono aaj badhat ke saath band hue.", "voice": "Nifty Pharma और Nifty IT दोनों आज बढ़त के साथ बंद हुए।", "shot": {"type": "title", "kicker": "SECTORS", "title": "PHARMA AND IT ROSE", "sub": "Realty fell the most"}},
+    {"id": "s3l2", "cap": "Nifty Realty sabse zyada giravat wala sector raha.", "voice": "Nifty Realty सबसे ज़्यादा गिरावट वाला sector रहा।", "shot": {"type": "stamp", "text": "REALTY WEAKEST", "tone": "down"}},
+    {"id": "s3l3", "cap": "Shuruaat mein crude ke daam badhne ki chinta se bazaar kamzor khula tha.", "voice": "शुरुआत में crude के दाम बढ़ने की चिंता से बाज़ार कमज़ोर खुला था।", "shot": {"type": "chain", "items": ["CRUDE WORRY", "WEAK OPEN", "LATER RECOVERY"]}},
+    {"id": "s3l4", "cap": "Din chadhne ke saath buying aayi aur index hare nishaan mein pahunch gaye.", "voice": "दिन चढ़ने के साथ buying आई और index हरे निशान में पहुँच गए।", "shot": null},
+    {"id": "s3l5", "cap": "Pharma aur healthcare shares Nifty 50 ke top gainers ki list mein chhaye rahe.", "voice": "Pharma और healthcare shares Nifty 50 के top gainers की list में छाए रहे।", "shot": null}
+   ]},
+  {"id": "flows", "tab": "FLOWS", "headline": "FIIs keep buying; rupee stays weak", "sub": "FII khareedari jaari, rupee kamzor", "src": "SOURCE: ZEE BUSINESS · MONEYCONTROL", "photo": "rupee_notes",
+   "lines": [
+    {"id": "s4l1", "cap": "FII yani foreign investors lagatar kharidari kar rahe hain.", "voice": "FII यानी foreign investors लगातार ख़रीदारी कर रहे हैं।", "shot": {"type": "title", "kicker": "FII FLOWS", "title": "FIIS KEEP BUYING", "sub": "Net buyers in the cash market"}},
+    {"id": "s4l2", "cap": "Doosri taraf rupee dollar ke mukable aur kamzor hua.", "voice": "दूसरी तरफ़ rupee dollar के मुक़ाबले और कमज़ोर हुआ।", "shot": {"type": "title", "kicker": "RUPEE", "title": "RUPEE WEAKER VS DOLLAR", "sub": "Weakened for another session"}},
+    {"id": "s4l3", "cap": "Crude ke daam ki chinta ab bhi bazaar par bhaari hai.", "voice": "Crude के दाम की चिंता अब भी बाज़ार पर भारी है।", "shot": {"type": "chain", "items": ["CRUDE UP", "COSTS UP", "INFLATION PRESSURE"]}},
+    {"id": "s4l4", "cap": "Yeh mehngai aur currency par dabav ka khatra banaye rakhta hai.", "voice": "यह महँगाई और currency पर दबाव का ख़तरा बनाए रखता है।", "shot": null},
+    {"id": "s4l5", "cap": "FII ki yeh kharidari ab lagatar kai sessions se chal rahi hai.", "voice": "FII की यह ख़रीदारी अब लगातार कई sessions से चल रही है।", "shot": null}   ]},
+  {"id": "week", "tab": "WEEK", "headline": "Nifty and Sensex end the week lower", "sub": "Do hafte ki badhat ka silsila tuta", "src": "SOURCE: CNBCTV18 · MONEYCONTROL", "photo": "dalal",
+   "lines": [
+    {"id": "s5l1", "cap": "Is hafte Nifty aur Sensex kareeb 0.5% girkar band hue.", "voice": "इस हफ़्ते Nifty और Sensex क़रीब 0.5% गिरकर बंद हुए।", "shot": {"type": "compare", "title": "NIFTY 50", "left": {"label": "TODAY", "value": 0.27}, "right": {"label": "THIS WEEK", "value": -0.5}}},
+    {"id": "s5l2", "cap": "Do hafte ki badhat ka silsila is hafte toot gaya.", "voice": "दो हफ़्ते की बढ़त का सिलसिला इस हफ़्ते टूट गया।", "shot": null},
+    {"id": "s5l3", "cap": "Financial shares sabse bade bojh rahe, Nifty Bank lagbhag 1% phisla.", "voice": "Financial shares सबसे बड़े बोझ रहे, Nifty Bank लगभग 1% फिसला।", "shot": null},
+    {"id": "s5l4", "cap": "Hafte mein pharma sabse aage aur IT sabse peeche raha.", "voice": "हफ़्ते में pharma सबसे आगे और IT सबसे पीछे रहा।", "shot": {"type": "title", "kicker": "THIS WEEK", "title": "PHARMA UP, IT DOWN", "sub": "Pharma led and IT fell the most"}},
+    {"id": "s5l5", "cap": "Hafte ke dauran trading volumes patle rahe, yani karobar halka tha.", "voice": "हफ़्ते के दौरान trading volumes पतले रहे, यानी कारोबार हल्का था।", "shot": null},
+    {"id": "s5l6", "cap": "Midcap index hafte mein lagbhag sapaat raha, halki badhat ke saath.", "voice": "Midcap index हफ़्ते में लगभग सपाट रहा, हल्की बढ़त के साथ।", "shot": null}
+   ]},
+  {"id": "next", "tab": "NEXT WEEK", "headline": "Christmas holiday on 25 December", "sub": "25 December ko NSE band rahega", "src": "SOURCE: NSE HOLIDAY LIST", "photo": "nse",
+   "lines": [
+    {"id": "s6l1", "cap": "Agle Friday, 25 December ko Christmas ki wajah se share bazaar band rahega.", "voice": "अगले Friday, 25 दिसंबर को Christmas की वजह से share bazaar बंद रहेगा।", "shot": {"type": "dates", "items": [{"date": "FRI 25 DEC", "title": "NSE HOLIDAY", "sub": "Christmas · markets closed"}]}},
+    {"id": "s6l2", "cap": "Is din trading nahi hogi, isliye hafta thoda chhota rahega.", "voice": "इस दिन trading नहीं होगी, इसलिए हफ़्ता थोड़ा छोटा रहेगा।", "shot": null},
+    {"id": "s6l3", "cap": "Is se pehle Monday ko market phir khulega aur naya hafta shuru hoga.", "voice": "इससे पहले Monday को market फिर खुलेगा और नया हफ़्ता शुरू होगा।", "shot": null},
+    {"id": "s6l4", "cap": "Naye hafte mein investors crude ke daam aur videshi flows par nazar rakhenge.", "voice": "नए हफ़्ते में investors crude के दाम और विदेशी flows पर नज़र रखेंगे।", "shot": null}
+   ]},
+  {"id": "close", "tab": "THE CLOSE", "headline": "Nifty 25,728 · Sensex 83,654", "sub": "Dono index hare nishaan mein band", "src": "SOURCE: BUSINESS STANDARD · MONEYCONTROL", "photo": "nse",
+   "lines": [
+    {"id": "c1", "cap": "Nifty 50 aaj 0.27% chadhkar 25,728.55 par, aur Sensex 68 points upar 83,654.40 par, hare nishaan mein band hue.", "voice": "Nifty 50 आज 0.27% चढ़कर 25,728.55 पर, और Sensex 68 points ऊपर 83,654.40 पर, हरे निशान में बंद हुए।", "shot": {"type": "board", "rows": [{"name": "NIFTY 50", "level": "25,728.55", "pct": 0.27}, {"name": "SENSEX", "level": "83,654.40", "pct": 0.08}, {"name": "MIDCAP 100", "level": "", "pct": 0.57}, {"name": "SMALLCAP 100", "level": "", "pct": 0.83}]}},
+    {"id": "c2", "cap": "Nifty Midcap 100 mein 0.57% aur Smallcap 100 mein 0.83% ki badhat rahi.", "voice": "Nifty Midcap 100 में 0.57% और Smallcap 100 में 0.83% की बढ़त रही।", "shot": null},
+    {"id": "c3", "cap": "Broader markets ne frontline index se behtar pradarshan kiya.", "voice": "Broader markets ने frontline index से बेहतर प्रदर्शन किया।", "shot": null},
+    {"id": "c4", "cap": "Din ki kamzor shuruaat ke baad bazaar ne wapsi karke din ka ant kiya.", "voice": "दिन की कमज़ोर शुरुआत के बाद बाज़ार ने वापसी करके दिन का अंत किया।", "shot": null}
+   ]}
+ ],
+ "outro": {"id": "z1", "cap": "Aaj PSU banks aur pharma ne bazaar ko sahara diya, jabki realty kamzor rahi.", "voice": "आज PSU banks और pharma ने बाज़ार को सहारा दिया, जबकि realty कमज़ोर रही।"},
+ "ask": {"cap": "PSU banks mein FDI limit badhne ki khabar aapko kaisi lagi? Comment mein batao!", "voice": "PSU banks में FDI limit बढ़ने की ख़बर आपको कैसी लगी? Comment में बताओ!"},
+ "titles": ["Stock Market Today 18 Dec 2026: PSU Banks, BSE Surge 📈", "Share Market Closing 18 Dec 2026: Nifty 25,728, Sensex Flat 📊", "Sensex Nifty Today 18 Dec 2026: Pharma Up, Realty Down 💊"],
+ "thumbnail_texts": ["PSU BANKS ZOOM", "BSE UP 9%", "NIFTY 25,728"],
+ "pinned_comment": "What did you think of the news about a higher FDI limit in PSU banks? Tell us below! 💬",
+ "tags": "stock market today, sensex today, nifty today, share market closing, market wrap, closing bell, psu bank, bse share, pharma stocks, nifty 50, indian stock market, hindi stock market news, 18 december 2026, stickbiz brief",
+ "description_intro": "🔔 PSU banks surge, BSE jumps and the week ends lower: your 18 Dec closing-bell wrap! 📺",
+ "summary": ["🏦 PSU banks led the day on reports of a higher FDI limit", "📈 Nifty 25,728.55 (+0.27%), Sensex 83,654.40 (+0.08%)", "🏛️ BSE Ltd jumped on revised transaction charges", "💊 Pharma and IT rose while realty fell the most", "🗓️ Weekly dip, and NSE is shut on 25 Dec for Christmas"],
+ "sources": [
+  {"publisher": "Moneycontrol", "title": "Closing Bell: Nifty above 25,700, Sensex flat; PSU Bank, pharma gains, realty drags", "link": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-18-12-2026-liveblog-alpha-liveblog-14106582.html"},
+  {"publisher": "moneycontrol.com", "title": "FII SEBI | FII Regulations by SEBI", "link": "https://www.moneycontrol.com/markets/fii-dii-data/fii-sebi/"},
+  {"publisher": "Business Standard", "title": "Stock Market Close: Sensex ends flat, up 68 pts; Nifty at 25,729; Nifty PSU bank top sectoral gainer", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"},
+  {"publisher": "CNBCTV18", "title": "Sensex Today | Stock Market Highlights: Nifty reclaims 25,700; BSE surges 9%, PSU banks rally", "link": "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-bse-infosys-tcs-it-indigo-adani-ent-atomberg-oyo-banks-share-price-liveblog-20056749.htm"},
+  {"publisher": "Zee Business", "title": "Stock Market Today: Sensex slips 150 points, Nifty below 25,650; FMCG, auto stocks drag", "link": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-slips-150-points-nifty-below-25650-fmcg-auto-stocks-drag-407281"}
+ ]
+}
