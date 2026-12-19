@@ -10,7 +10,14 @@ sections below stay as reference; to bring one back, move it into `slots` and re
 A cron-job.org alarm that still names an old slot is picked by time (15:35 → a 2nd 4 PM try, 19:45 → the 9 PM
 explainer; 10:55, 16:25 and 18:05 stop by themselves).
 
-**17 Dec 2026 (owner): new order in every Short — recap → hook → stories → close.** The video OPENS with the recap
+**19 Dec 2026 (owner): the 8 AM and 4 PM news Shorts are ONE fast recap of the day.** Hook (one line + number
+slam) → **5–7 stories (6 is the aim), 1–2 short sentences and one beat each** → close. There is no separate opening
+recap card in news Shorts any more (the whole Short is the recap); the "STORY 3/6" tag, the progress bar and the
+"NEXT >" teaser carry the pace. ~50 s target; `checks.py` sends back fewer than 5 or more than 7 stories, a story
+with 3+ beats, a story voice over 150 characters, or over ~60 s. The 9 PM explainer is unchanged (it still opens
+with "Ek line mein…").
+
+**17 Dec 2026 (owner): new order in every Short — recap → hook → stories → close** (news Shorts: see 19 Dec above). The video OPENS with the recap
 ("Aaj ki khabrein, ek nazar mein…": one line + one row per story; the explainer opens with its "Ek line mein…"
 answer), then the hook with the number slam, then the stories. There is **no recap and no Thought of the Day at the
 end** any more: the last segment (`close`) is the disclaimer + the question to viewers + the follow line on the
@@ -54,10 +61,10 @@ presence lift, light compression) and music that steps further back under speech
   a comparison the sources make), the hard number by the 2nd sentence, 6–12-word sentences, spoken connectors
   ("lekin kamaal ki baat to yeh hai…") and one takeaway line per story. Every Short ends with the question and then
   `config.json` → `follow_line` ("… StickBiz Brief ko follow karo!").
-- **Length: ~45 s, 2 stories (3 at most)** since 4 Dec 2026 (was ~90 s with 4 stories: the 28–50 s Shorts were
+- **Length: ~50 s, 5–7 one-beat stories since 19 Dec 2026** (before that ~45 s, 2 stories, 3 at most, from 4 Dec 2026 (was ~90 s with 4 stories: the 28–50 s Shorts were
   watched 74–77% of the way, the 80–110 s ones 40–55%). The prompt budgets the `voice` texts (hook 60–85 characters,
-  stories 280–420 together, recap 50–90, question 30–60); `bot/checks.py` estimates the finished length from the spoken
-  text (~14.8 characters/second at speed 1.2, + disclaimer and follow line): over 52 s warns, over 56 s (or under 30 s) sends the draft back to Claude.
+  each story 60–110 and 380–560 together, question 30–60); `bot/checks.py` estimates the finished length from the spoken
+  text (~14.8 characters/second at speed 1.2, + disclaimer and follow line): over 56 s warns, over 60 s (or under 30 s) sends the draft back to Claude.
 
 ### Growth rules (4 Dec 2026, from the channel audit)
 - **Titles are about the lead story only**, starting with the words people search ("RBI Policy Today: …",

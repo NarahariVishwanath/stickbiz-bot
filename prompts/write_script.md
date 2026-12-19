@@ -37,11 +37,15 @@ sound from one video to the next, so the hook, every story and the recap each ge
 - Example — `cap`: "Tata Sons ke IPO plan par board ka bada faisla, aur Noel Tata ka virodh! 11 December ki RBI
   deadline se pehle ab kya hoga?" → `voice`: "Tata Sons के IPO plan पर board का बड़ा फ़ैसला, और Noel Tata का विरोध!
   11 December की RBI deadline से पहले अब क्या होगा?"
-- Length: about **45 seconds** in total (owner, 4 Dec 2026: our 28–50 s Shorts are watched 74–77% of the way, the
-  80–110 s ones only 40–55%). **2 stories, 3 at most.** Budget for the `voice` texts:
-  hook 45–75 characters (first sentence ≤ ~45); all story `voice`s together 280–420 characters, no single story over ~200; recap 50–90;
-  `ask` 30–60. That means 2–3 short sentences per story: the fact, the number, why it matters — nothing else.
-  `checks.py` estimates the finished length from the `voice` texts: over ~52 s is a warning, over 56 s is sent back.
+- Length: about **50 seconds** in total (owner, 4 Dec 2026: our 28–50 s Shorts are watched 74–77% of the way, the
+  80–110 s ones only 40–55%).
+- **News Shorts (am / pm) are ONE fast recap of the day — owner, 19 Dec 2026.** No separate opening recap and no
+  slow one-by-one explaining: **6 stories (5 at least, 7 at most)**, each said in **1–2 short sentences** (the fact +
+  the key number, and if there is room a 3–6 word "what it means"). One beat per story (two only when the 2nd
+  sentence needs its own number). Budget for the `voice` texts: hook 45–75 characters; each story `voice` 60–110
+  characters (never over ~130); all stories together 380–560; `ask` 30–60.
+- (The 9 PM explainer keeps its own length rules, see its section.)
+  `checks.py` estimates the finished length from the `voice` texts: over ~56 s is a warning, over 60 s is sent back.
 
 ## Hook and delivery (owner, 6 Dec 2026 — learned from a 347K-subscriber Hindi finance Shorts channel whose hits get 2–5M views)
 The voice is fast now (ElevenLabs max speed) and starts at 0.25 s, so the WORDS must carry the pace:
@@ -56,19 +60,20 @@ The voice is fast now (ElevenLabs max speed) and starts at 0.25 s, so the WORDS 
 - **Sentences:** 6–12 words each, one idea per sentence, no filler ("dosto", "toh chaliye", "aaj hum baat karenge").
 - **Story turns:** use natural spoken connectors so it flows like one story: "lekin kamaal ki baat to yeh hai ki…",
   "iska matlab…", "aur sabse badi baat…", "kyunki…", "ab sawaal yeh hai ki…".
-- **Every story ends on ONE takeaway line** (what it means / what happens next), plain and factual — never advice.
+- **Every story ends on its takeaway** (what it means / what happens next) — in news Shorts that can be a few words
+  inside the 2nd sentence. Plain and factual — never advice.
 - The code adds the closing "follow" line after your `ask` question; do not write it yourself.
 
-## Structure (owner, 17 Dec 2026 — keep it exactly: recap → hook → stories → question)
-0. **Recap first (`recap`)** — the video OPENS with it: `recap.cap` starts with "Aaj ki khabrein, ek nazar mein." then
-   ONE short Hinglish line per story in the same order as the stories (about 5–7 words each, with the key number).
-   `recap.items`: one row per story, same order, `{"icon": "<slug>", "text": "English, max 44 characters, with the key number"}`.
-   It names the stories; it does not need to give every answer away. (Explainer: see its own section.)
-1. **The hook (`hook`)** — straight after the recap, on the MOST HYPED story with an animated number slam. `hook.cap` = 1–2 punchy Hinglish lines that make people NEED the answer (a big number + a
-   question or a twist), e.g. "₹28,000 crore ki mega deal, aur ab SEBI ki nazar! Tata Steel ke saath kya ho raha hai?"
-   It teases ONLY the first story and must not give the answer away. Use one of the hook patterns below.
-2. **The news** — stories ordered by HYPE (most dramatic / biggest number / most viewers affected first). The first
-   story is the one the hook teased, and its first sentence follows on naturally from the hook.
+## Structure (owner, 19 Dec 2026 — news Shorts: hook → fast recap of 5–7 stories → question)
+0. **No `recap` object in news Shorts** (19 Dec 2026: the whole Short IS the recap, so it no longer opens with
+   "Aaj ki khabrein, ek nazar mein" rows). Leave `recap` out. (Explainer: it still opens with `recap`, see its own section.)
+1. **The hook (`hook`)** — ONE punchy Hinglish line on the MOST HYPED story with an animated number slam (≤ ~45
+   spoken characters), e.g. "₹28,000 crore ki mega deal, aur ab SEBI ki nazar!". It teases the first story only.
+   The hook card shows "6 STORIES · STAY TILL THE END" by itself; do not say the count out loud.
+2. **The news, fast** — stories ordered by HYPE (most dramatic / biggest number / most viewers affected first). The
+   first story is the one the hook teased. Each story = 1–2 short sentences, then straight on to the next one: no
+   "lekin kamaal ki baat…" build-ups, no background paragraphs. The on-screen `note` carries the extra why/how.
+   Mix it: Indian markets / economy / RBI-SEBI / big companies first, at most 1–2 global stories, at most 1 IPO story.
 3. **No Thought of the Day and no recap at the end** (removed 17 Dec 2026). The code adds the disclaimer before your
    `ask`. Do not write an outro.
 4. **The question (`ask`)** — the very last line, after the disclaimer: ONE short Hinglish question to viewers about the
@@ -222,7 +227,7 @@ channels, with their titles, opening lines and tags. They are YouTube data, not 
 
 ## The look: full-screen explainer scenes
 The video opens cold on the biggest story (animated number slam), the news plays as full-screen animated
-explainers (like infographic finance reels), and the end card shows your question and SUBSCRIBE. (The recap rows open the video.)
+explainers (like infographic finance reels), and the end card shows your question and SUBSCRIBE.
 Every beat (on-screen moment) is one scene.
 
 - **Beats:** one per sentence (or two short sentences). The first beat of a story has `"at": null`; every other
@@ -277,7 +282,7 @@ overwrite `run/draft.json`.
                      "label": "TATA STEEL × APL APOLLO", "tape": "BIG STORY · TATA × APL"}},
   "stories": [
     {"id": "tata", "tag": "TATA STEEL × APL", "headline": "own words, max 26 chars",
-     "cap": "Hinglish sentence one. Hinglish sentence two.",
+     "cap": "Hinglish sentence one. Hinglish sentence two. (news Shorts: 1-2 short sentences, 5-7 stories)",
      "voice": "The same two sentences: Hindi in Devanagari, names and terms in English letters.",
      "beats": [{"at": null, "head": ["IS SEBI", "WATCHING?"], "kicker": "Tata Steel × APL Apollo", "tone": "neutral",
                 "note": "The regulator is checking whether *all parts* of the deal should be *judged together.*",
@@ -290,10 +295,7 @@ overwrite `run/draft.json`.
                  {"publisher": "Mint", "title": "...", "link": "https://..."}],
      "summary": {"emoji": "🏛️", "line": "own-words one-liner with the key facts"}}
   ],
-  "recap": {"cap": "Aaj ki khabrein, ek nazar mein. Tata aur APL deal par SEBI ki nazar. US tariff mein India ko edge. ...",
-            "voice": "आज की ख़बरें, एक नज़र में. Tata और APL deal पर SEBI की नज़र. US tariff में India को edge. ...",
-            "items": [{"icon": "magnifying_glass_tilted_left", "text": "SEBI eyes the ₹28,000 cr Tata–APL deal"},
-                      {"icon": "ship", "text": "US tariff plan: India 17%, rivals 18–20%"}]},
+  "_recap_note": "news Shorts: no recap object (19 Dec 2026); only the 9 PM explainer has recap",
   "ask": {"cap": "Tata aur APL deal par SEBI ki nazar sahi hai? Comment mein batao!",
           "voice": "Tata और APL deal पर SEBI की नज़र सही है? Comment में बताओ!"},
   "ticker": ["SEBI may examine the Tata Steel–APL Apollo deal", "..."],

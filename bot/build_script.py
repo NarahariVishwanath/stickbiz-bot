@@ -181,15 +181,16 @@ def build(slot):
 
     h = d["hook"]
     hsc = scene(h.get("scene"))
-    rc = d["recap"]
-    # 17 Dec 2026 (owner): every Short OPENS with the recap (the stories in 10 seconds / the explainer's one-line
-    # answer), then the hook, then the stories. No recap and no Thought of the Day at the end any more.
-    segs = [{"id": "brief", "tag": "IN ONE LINE" if slot == "explain" else "IN 10 SECONDS",
-             "headline": "In one line" if slot == "explain" else "Today in 10 seconds", "broll": "outro",
-             "cap": rc["cap"], "tts": say(rc),
-             "beats": [{"head": ["IN ONE", "LINE"] if slot == "explain" else ["TODAY IN", "10 SECONDS"],
-                        "kicker": "The takeaway" if slot == "explain" else "Quick recap", "tone": "neutral",
-                        "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []}]
+    rc = d.get("recap") or {}
+    # 17 Dec 2026 (owner): every Short OPENS with the recap, then the hook, then the stories.
+    # 19 Dec 2026 (owner): news Shorts became ONE fast recap of 5-7 stories, so only the explainer keeps the opening
+    # "In one line" card; a news Short starts straight on the hook.
+    segs = []
+    if slot == "explain" and rc.get("cap"):
+        segs = [{"id": "brief", "tag": "IN ONE LINE", "headline": "In one line", "broll": "outro",
+                 "cap": rc["cap"], "tts": say(rc),
+                 "beats": [{"head": ["IN ONE", "LINE"], "kicker": "The takeaway", "tone": "neutral",
+                            "scene": scene({"type": "recap", "items": rc.get("items", [])[:5]})}], "refs": []}]
     segs += [{"id": "hook", "tag": "BIG STORY", "headline": d["stories"][0]["headline"][:60],
              "broll": "hook", "cap": h["cap"], "tts": say(h),
              "beats": [{"head": (h.get("head") or ["TODAY'S", "BIG STORY"])[:2], "kicker": h.get("kicker", ""),

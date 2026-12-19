@@ -194,8 +194,17 @@ def main():
             block.append(f"Explainer: 'question' must be one English question ending with '?', max 60 characters (got {q!r}).")
         if re.search(r"\b(should|will)\b.*\b(buy|sell|invest|rise|fall|go up|go down)\b", q, re.I):
             block.append(f"Explainer: {q!r} asks for a prediction or advice (SEBI) - explain why/how something happened.")
-    elif not 2 <= len(d.get("stories", [])) <= 3:
-        block.append(f"Need 2-3 stories (a ~45 s Short), got {len(d.get('stories', []))}.")
+    elif not 5 <= len(d.get("stories", [])) <= 7:          # 19 Dec 2026 (owner): the news Short is one fast recap
+        block.append(f"Need 5-7 stories (one fast ~50 s recap, 1-2 sentences each), got {len(d.get('stories', []))}.")
+    else:
+        for s in d.get("stories", []):
+            if len(s.get("beats") or []) > 2:
+                block.append(f"[{s.get('id', '?')}] has {len(s['beats'])} beats - news stories get 1-2 (one fast recap).")
+            vl = len(s.get("voice") or s.get("cap", ""))
+            if vl > 150:
+                block.append(f"[{s.get('id', '?')}] voice is {vl} characters - keep each story to 1-2 short sentences (60-110).")
+            elif vl > 125:
+                warn.append(f"[{s.get('id', '?')}] voice is long ({vl} characters) - aim for 60-110.")
     ipo_stories = [s.get("id", "?") for s in d.get("stories", [])
                    if re.search(r"\bIPOs?\b", " ".join([s.get("tag", ""), s.get("headline", "")]), re.I)]
     if res.get("slot") in ("am", "pm", "night") and len(ipo_stories) > 1:      # IPO stages have their own 12:30 Short
@@ -219,10 +228,8 @@ def main():
             block.append("Explainer: recap.cap must start with 'Ek line mein:' (the takeaway).")
         if not 1 <= len(rc.get("items") or []) <= 3:
             block.append(f"Explainer: recap needs 1-3 items, got {len(rc.get('items') or [])}.")
-    elif not rc.get("cap", "").lower().startswith("aaj ki khabrein"):      # 17 Dec 2026: the recap opens the Short
-        block.append("recap.cap must start with 'Aaj ki khabrein, ek nazar mein.' (it opens the Short).")
-    if not EXPLAIN and len(rc.get("items") or []) != len(d.get("stories", [])):
-        block.append(f"recap needs one item per story ({len(rc.get('items') or [])} items, {len(d.get('stories', []))} stories).")
+    elif rc:                                          # 19 Dec 2026: news Shorts have no opening recap any more
+        warn.append("News Short: 'recap' is ignored (the whole Short is the recap since 19 Dec 2026) - leave it out.")
     for it in rc.get("items") or []:
         if it.get("icon") not in icons:
             block.append(f"[recap] unknown icon {it.get('icon')!r}.")
@@ -286,7 +293,7 @@ def main():
             warn.append("[hook/title] GMP in the hook/title/thumbnail: keep it a search word, never a promise of listing gains.")
     # the spoken `voice` text (since 1 Dec 2026): same sentences and numbers as the caption, Hindi in Devanagari
     for label, part in [("hook", hk), ("recap", rc), ("ask", ask)] + [(s.get("id", "?"), s) for s in d.get("stories", [])]:
-        if label == "ask" and not ask.get("cap"):
+        if label in ("ask", "recap") and not part.get("cap"):
             continue
         for msg in voice_problems(part.get("cap", ""), part.get("voice", "")):
             block.append(f"[{label}] voice: {msg}")
@@ -439,7 +446,7 @@ def main():
     # (was ~90 s). Shyam at speed 1.12 says ~15.5 characters a second; + ~115 chars for the quote and disclaimer,
     # + ~4.5 s of gaps.
     from hindi_numbers import speak_numbers
-    parts = [hk, rc, ask] + d.get("stories", [])
+    parts = [hk, rc if EXPLAIN else {}, ask] + d.get("stories", [])
     # the explainer has no quote card: only the disclaimer + the "follow" line are added (~130 chars)
     # 17 Dec 2026: no quote card in any Short - only the disclaimer + the "follow" line are added (~130 chars)
     spoken_chars = sum(len(speak_numbers(p.get("voice") or p.get("cap", ""), lang="hi")) for p in parts) + 130
@@ -454,11 +461,11 @@ def main():
             warn.append(f"A bit long: about {est:.0f} s - aim for 50-60 s.")
         elif est < 40:
             block.append(f"Too short: about {est:.0f} s ({spoken_chars} spoken characters) - explain the why chain fully.")
+    elif est > 60:
+        block.append(f"Too long: about {est:.0f} s ({spoken_chars} spoken characters). Aim for ~50 s - 5-7 stories, "
+                     f"1-2 short sentences each (all story voice texts together 380-560 characters).")
     elif est > 56:
-        block.append(f"Too long: about {est:.0f} s ({spoken_chars} spoken characters). Aim for ~45 s - 2 stories, "
-                     f"2-3 short sentences each (all story voice texts together 280-420 characters).")
-    elif est > 52:
-        warn.append(f"A bit long: about {est:.0f} s - aim for ~45 s.")
+        warn.append(f"A bit long: about {est:.0f} s - aim for ~50 s.")
     elif est < 30:
         block.append(f"Too short: about {est:.0f} s ({spoken_chars} spoken characters).")
     notes.append(f"Estimated length: about {est:.0f} s")

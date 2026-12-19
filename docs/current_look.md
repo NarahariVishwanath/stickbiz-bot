@@ -12,6 +12,8 @@ timing (render2.py segments, beats, caption chunks, mouth sync) and only change 
   dark tiles with arrows, movers → green/red rows, chain (9 PM explainer) → 2–4 stacked steps with yellow down-arrows, newest outlined, clip → the photo becomes the background + red label.
 - Captions: Poppins ExtraBold, white with black outline, the word being said in yellow. "NEXT >" teaser before each
   story change. Footer: photo credit (hook) or the story's sources.
+- Since 19 Dec 2026 the news Shorts (8 AM, 4 PM) are one fast recap: hook → 5–7 one-beat stories ("STORY 3/6",
+  progress bar, NEXT >) → close, with no opening recap card. The explainer keeps the order below.
 - Order since 17 Dec 2026: recap → hook → stories → close. Opening recap "IN 10 SECONDS" (explainer: "IN ONE LINE"):
   white flash, then one big line per story popping in. Close "YOUR TURN": yellow box with the pinned-comment
   question, SUBSCRIBE, mascot, disclaimer. No Thought of the Day (removed 17 Dec 2026).
@@ -54,7 +56,7 @@ it reads each part's `voice` text (Hindi in Devanagari, names/terms in English);
   at the finish flag, "FOLLOW · 8 AM · 4 PM · 9 PM".
 - Fonts (OFL): Anton, Poppins, Great Vibes, Space Mono, Bebas Neue. Sprites: Fluent Emoji 3D (MIT), Quaternius
   "Animated Human" (CC0) run/idle/fall frames in media/toons/runner3d.
-- Since 4 Dec 2026: ~45 s with 2 stories (3 at most), titles about the lead story only, and the last spoken line is a
+- Since 4 Dec 2026: ~45 s with 2 stories (3 at most; since 19 Dec: 5–7 one-beat stories, ~50 s), titles about the lead story only, and the last spoken line is a
   question to viewers ("… Comment mein batao!") after the disclaimer; the pinned comment asks the same.
 - Since 4 Dec 2026 (evening): planned stories have their own 12:30 PM "IPO & market calendar" Short (slot `ipo`, only on
   days with something planned); the 8 AM / 4 PM / 9 PM Shorts are news only, at most 1 IPO story.

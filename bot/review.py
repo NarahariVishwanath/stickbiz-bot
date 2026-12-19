@@ -25,7 +25,7 @@ def main(slot, date):
           ("⚡ Manual run: posts as soon as it is ready after your OK (about 5 minutes)." if now else
            f"⏰ Posts at {CONFIG['slots'][slot]['post']} IST after your OK (up to {CONFIG['max_late_minutes']} min late is allowed)."), "",
           "### 🎬 Script (voice)", "",
-          f"**🔁 Opening recap:** {(d.get('recap') or {}).get('cap', '')}", ""] + \
+          *([f"**🔁 Opening recap:** {(d.get('recap') or {}).get('cap', '')}", ""] if (d.get("recap") or {}).get("cap") else [])] + \
          [f"- {it.get('text', '')}" for it in (d.get("recap") or {}).get("items") or []] + ["",
           f"**⚡ Hook:** {d['hook']['cap']}  ·  slam: **{(d['hook'].get('scene') or {}).get('value', '')}**", ""]
     for s in d["stories"]:
