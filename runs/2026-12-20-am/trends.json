@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "bhagwant mann",
+  "जनवरी 14",
+  "साइबर आक्रमण",
+  "kohli beats viv richards tally",
+  "yesterday cricket match",
+  "ಗೌತಮ್ ಗಂಭೀರ್",
+  "google deepmind neel nanda",
+  "ವಾಟಾಳ್ ನಾಗರಾಜ್",
+  "किसान क्रेडिट कार्ड",
+  "चीनी"
+ ],
+ "top_news": [
+  "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,...",
+  "OYO listing: CEO Ritesh Agarwal announces stadium-style shareholder meet in May 2027; all 4 lakh investors to be invited",
+  "LIVE! WhatsApp rolls out SIM binding in India, warns of deactivation",
+  "Laxmi Prasad Palaypu-led Cow Group submits acquisition offer for SpiceJet to govt, DGCA",
+  "Maharashtra Government Funds, Cricket Board's Bank Account Hit In Rs 92-Crore Cyber Fraud",
+  "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+  "Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Semicon 2.0",
+  "UPSC Mains Current Affairs for 19 December 2026",
+  "US AI crackdown: Red lines for China, green light for India",
+  "‘AI is going too fast’: Google researcher quits, warns safety research is falling behind"
+ ],
+ "tags": [
+  "dadri logistics hub",
+  "essar ports",
+  "essar ports news",
+  "aurobindo pharma",
+  "stock market news hindi",
+  "air india fir",
+  "share market news",
+  "anthropic market cap",
+  "greater noida logistics hub",
+  "patanjali foods buyback",
+  "physicswallah",
+  "college vidya",
+  "business news today",
+  "stickbiz brief"
+ ],
+ "why": {
+  "dadri logistics hub": "lead story tag, hype 1.3",
+  "essar ports": "lead story tag, hype 1.0",
+  "essar ports news": "lead story tag, hype 1.0",
+  "aurobindo pharma": "story tag, hype 6.5",
+  "stock market news hindi": "story tag, hype 4.7",
+  "air india fir": "story tag, hype 3.0",
+  "share market news": "story tag, hype 1.5",
+  "anthropic market cap": "story tag, hype 1.0",
+  "greater noida logistics hub": "story tag, hype 0.8",
+  "patanjali foods buyback": "story tag, hype 0.0",
+  "physicswallah": "story tag, hype 0.0",
+  "college vidya": "story tag, hype 0.0",
+  "business news today": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#DadriLogisticsHub",
+  "#EssarPorts",
+  "#EssarPortsNews",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

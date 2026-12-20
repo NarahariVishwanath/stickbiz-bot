@@ -1,0 +1,422 @@
+{
+ "title": "Essar Ports Bags Dadri Logistics Hub Worth ₹8,000 Cr 🚛 | StickBiz Brief | 20 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "20 DEC 2026 · 8 AM",
+ "ticker": [
+  "Essar Ports wins ₹8,000 crore Dadri logistics hub",
+  "Air India files FIR over alleged ₹2.5 crore parts theft",
+  "Aurobindo buys 70% of US supplements firm in all-cash deal",
+  "Patanjali Foods pauses ₹965 crore buyback",
+  "PhysicsWallah takes 30% of College Vidya for ₹60 crore",
+  "Anthropic closes above $2 trillion market cap"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Essar wins logistics hub",
+   "broll": "hook",
+   "cap": "Essar Ports ko mila ₹8,000 crore ka mega project!",
+   "tts": "Essar Ports को मिला आठ हज़ार करोड़ रुपये का mega project!",
+   "beats": [
+    {
+     "head": [
+      "₹8,000 CR HUB",
+      "WON BY ESSAR"
+     ],
+     "kicker": "Today's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "₹8,000 CR",
+      "icon": "delivery_truck",
+      "tone": "up",
+      "label": "ESSAR PORTS × GREATER NOIDA",
+      "tape": "BIG STORY · ESSAR PORTS"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "essar",
+   "tag": "ESSAR PORTS",
+   "headline": "Essar wins logistics hub",
+   "broll": "stocks",
+   "cap": "Essar Ports ne Dadri mein ₹8,000 crore ka logistics hub jeet liya. Yeh 769 acre ka hub hai.",
+   "tts": "Essar Ports ने Dadri में आठ हज़ार करोड़ रुपये का logistics hub जीत लिया. यह सात सौ उनहत्तर acre का hub है.",
+   "beats": [
+    {
+     "head": [
+      "₹8,000 CR",
+      "LOGISTICS HUB"
+     ],
+     "kicker": "Greater Noida win",
+     "tone": "up",
+     "note": "Essar got the *letter of award* to build, run and maintain a *greenfield hub* at Dadri.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "classical_building",
+       "label": "DMIC IITGNL"
+      },
+      "to": {
+       "icon": "ship",
+       "label": "ESSAR PORTS"
+      },
+      "chip": "₹8,000 CR"
+     }
+    },
+    {
+     "head": [
+      "769 ACRES",
+      "MEGA HUB"
+     ],
+     "kicker": "How big it is",
+     "tone": "neutral",
+     "note": "The hub sits where the *two freight corridors* meet and adds *warehousing* and cold storage.",
+     "scene": {
+      "type": "clip",
+      "video": "shipping_containers",
+      "label": "DADRI LOGISTICS HUB",
+      "credit": "Video: Pexels"
+     },
+     "at": "Yeh 769 acre"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Essar Ports wins ₹8,000 cr bid for 769-acre logistics hub in Greater Noida",
+     "link": "https://www.thehindubusinessline.com/economy/logistics/essar-ports-wins-8000-cr-bid-for-769-acre-logistics-hub-in-greater-noida/article71834857.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Essar Ports wins bid to develop ₹8,000 crore multi-modal logistics hub in Greater Noida",
+     "link": "https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Essar Ports' ₹8,000-cr bet on Greater Noida logistics",
+     "link": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/essar-ports-wins-bid-for-rs-8000-crore-largest-ever-logistics-hub-in-greater-noida/articleshow/136876662.cms"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Essar Ports wins ₹8,000 crore multimodal logistics hub project in Dadri",
+     "link": "https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html"
+    }
+   ],
+   "bg": {
+    "video": "shipping_containers",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "airindia",
+   "tag": "AIR INDIA",
+   "headline": "Air India parts FIR",
+   "broll": "stocks",
+   "cap": "Air India ne ₹2.5 crore ke aircraft parts ki chori par FIR darj ki. Isme 15 log aur 2 companies ke naam hain.",
+   "tts": "Air India ने two point five crore rupees के aircraft parts की चोरी पर FIR दर्ज की. इसमें पंद्रह लोग और दो companies के नाम हैं.",
+   "beats": [
+    {
+     "head": [
+      "₹2.5 CR PARTS",
+      "ALLEGED THEFT"
+     ],
+     "kicker": "Air India FIR",
+     "tone": "down",
+     "note": "Spare parts were allegedly *sold to outside dealers* from the airline's *Delhi airport stores.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "airplane",
+      "value": "₹2.5 CR",
+      "tone": "down",
+      "label": "AIRCRAFT PARTS"
+     }
+    },
+    {
+     "head": [
+      "15 PEOPLE",
+      "2 COMPANIES"
+     ],
+     "kicker": "Who is named",
+     "tone": "down",
+     "note": "The FIR names employees facing *termination*, contract staff and *two vendors.*",
+     "scene": {
+      "type": "compare",
+      "icon": "magnifying_glass_tilted_left",
+      "left": {
+       "label": "PEOPLE",
+       "value": "15",
+       "tone": "down"
+      },
+      "right": {
+       "label": "COMPANIES",
+       "value": "2",
+       "tone": "down"
+      }
+     },
+     "at": "Isme 15 log"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Air India files FIR over alleged theft of aircraft parts worth ₹2.5 crore",
+     "link": "https://www.business-standard.com/industry/aviation/air-india-files-fir-over-alleged-theft-of-aircraft-parts-worth-2-5-crore-126121900721_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Air India files police complaint over alleged ₹2.5-crore theft of aircraft parts",
+     "link": "https://www.thehindubusinessline.com/economy/logistics/air-india-files-police-complaint-over-alleged-25-crore-theft-of-aircraft-parts/article71835511.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Air India files police complaint over alleged theft of aircraft parts worth Rs 2.5 crore",
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-files-police-complaint-over-alleged-theft-of-aircraft-parts-worth-rs-2-5-crore-fir-names-15-people-2-firms/articleshow/136879894.cms"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "aurobindo",
+   "tag": "AUROBINDO PHARMA",
+   "headline": "Aurobindo buys US firm",
+   "broll": "stocks",
+   "cap": "Aurobindo Pharma ne US supplements company mein 70% stake khareed li.",
+   "tts": "Aurobindo Pharma ने US supplements company में सत्तर percent stake खरीद ली.",
+   "beats": [
+    {
+     "head": [
+      "70% STAKE",
+      "IN US FIRM"
+     ],
+     "kicker": "Aurobindo deal",
+     "tone": "up",
+     "note": "The target, Lightning Intermediate, sells *vitamins and supplements* directly to *consumers.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "pill",
+       "label": "AUROBINDO PHARMA"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "LIGHTNING INTERMEDIATE"
+      },
+      "chip": "70% STAKE"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Aurobindo Pharma acquires 70% stake in US supplements firm for $115.5 million",
+     "link": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate",
+     "link": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
+     "link": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "patanjali",
+   "tag": "PATANJALI FOODS",
+   "headline": "Patanjali buyback paused",
+   "broll": "stocks",
+   "cap": "Patanjali Foods ne ₹965 crore ka share buyback rok diya.",
+   "tts": "Patanjali Foods ने नौ सौ पैंसठ करोड़ रुपये का share buyback रोक दिया.",
+   "beats": [
+    {
+     "head": [
+      "₹965 CR",
+      "BUYBACK ON HOLD"
+     ],
+     "kicker": "Board U-turn",
+     "tone": "down",
+     "note": "Because of *sudden volatility* and the *minimum spending rule*, the board will *revisit the terms.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "₹965 CR",
+      "tone": "down",
+      "label": "BUYBACK PAUSED"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Patanjali Foods to revisit ₹965 cr share buyback terms after stock decline",
+     "link": "https://www.business-standard.com/markets/news/patanjali-foods-to-revisit-965-cr-share-buyback-terms-after-stock-decline-126121801504_1.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Patanjali Foods buyback shock: ₹965-crore share repurchase put on hold",
+     "link": "https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "pw",
+   "tag": "PHYSICSWALLAH",
+   "headline": "PW buys College Vidya stake",
+   "broll": "stocks",
+   "cap": "PhysicsWallah ne College Vidya mein 30% stake ₹60 crore mein le liya.",
+   "tts": "PhysicsWallah ने College Vidya में तीस percent stake साठ करोड़ रुपये में ले लिया.",
+   "beats": [
+    {
+     "head": [
+      "30% STAKE",
+      "FOR ₹60 CR"
+     ],
+     "kicker": "Edtech deal",
+     "tone": "up",
+     "note": "College Vidya helps students pick *online degrees*; PW plans to go up to *70% by FY32.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "laptop",
+       "label": "PHYSICSWALLAH"
+      },
+      "to": {
+       "icon": "briefcase",
+       "label": "COLLEGE VIDYA"
+      },
+      "chip": "₹60 CR"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Inc42",
+     "title": "PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
+     "link": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "PhysicsWallah acquires 30% stake in College Vidya for Rs 60 crore",
+     "link": "https://economictimes.indiatimes.com/industry/services/education/physicswallah-acquires-30-stake-in-college-vidya-for-rs-60-crore/articleshow/136876054.cms"
+    }
+   ],
+   "bg": {
+    "video": "order_book",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "anthropic",
+   "tag": "ANTHROPIC",
+   "headline": "Anthropic tops $2 trillion",
+   "broll": "stocks",
+   "cap": "Anthropic ke share Friday ko 12% uchhle. Market cap pehli baar $2 trillion ke upar close hua.",
+   "tts": "Anthropic के share Friday को बारह percent उछले. Market cap पहली बार दो trillion डॉलर के ऊपर close हुआ.",
+   "beats": [
+    {
+     "head": [
+      "ANTHROPIC",
+      "+12% IN A DAY"
+     ],
+     "kicker": "Wall Street Friday",
+     "tone": "up",
+     "note": "Confidence in the *AI trade* is back, and a *Nasdaq-100 entry* is expected on Monday.",
+     "scene": {
+      "type": "clip",
+      "image": "nasdaq",
+      "label": "ANTHROPIC $2 TRILLION",
+      "credit": "Photo: Luca Marfè at Italia all'ONU · CC BY 2.0"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC Top News",
+     "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Anthropic shares jump 12%, market cap tops $2 trillion ahead of Nasdaq 100 inclusion",
+     "link": "https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html"
+    }
+   ],
+   "bg": {
+    "image": "nasdaq",
+    "credit": "Photo: Luca Marfè at Italia all'ONU · CC BY 2.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Essar Ports ke logistics hub se kya aapke area ko fayda hoga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Essar Ports के logistics hub से क्या आपके area को फ़ायदा होगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "Will Essar Ports' new logistics hub help your area? Tell us in the comments 🚛"
+}
