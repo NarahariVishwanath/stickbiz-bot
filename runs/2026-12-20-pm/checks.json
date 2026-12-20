@@ -1,0 +1,10 @@
+{
+ "blocking": [
+  "[psubanks] number “₹2 LAKH” is in 1 publisher(s) (Hindu BusinessLine) — needs 2+, or remove it.",
+  "[psubanks] number “₹1.10” is in 0 publisher(s) (none) — needs 2+, or remove it.",
+  "Too long: about 81 s (1169 spoken characters). Aim for ~50 s - 5-7 stories, 1-2 short sentences each (all story voice texts together 380-560 characters)."
+ ],
+ "warnings": [
+  "[disinvest] voice is long (131 characters) - aim for 60-110."
+ ]
+}

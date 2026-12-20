@@ -1,0 +1,125 @@
+{
+  "hook": {
+    "cap": "PSU stake sale ne 8 saal ka record toda! Sarkar ne ₹60,262 crore jutaye.",
+    "voice": "PSU stake sale ने 8 साल का record तोड़ा! सरकार ने ₹60,262 crore जुटाए।",
+    "head": ["8-YEAR RECORD", "₹60,262 CR"],
+    "kicker": "Sunday's big story",
+    "scene": {"type": "hook", "value": "₹60,262 CR", "icon": "money_bag", "tone": "up", "label": "PSU STAKE SALES 2026", "tape": "BIG STORY · 8-YEAR HIGH"}
+  },
+  "stories": [
+    {
+      "id": "disinvest", "tag": "PSU STAKE SALES", "headline": "Stake sales hit 8-yr high",
+      "cap": "Sarkar ne is saal PSU stake sales se ₹60,262 crore jutaye, jo 8 saal mein sabse zyada hai. Sabse bada hissa LIC ke ₹31,515 crore ka raha.",
+      "voice": "सरकार ने इस साल PSU stake sales से ₹60,262 crore जुटाए, जो 8 साल में सबसे ज़्यादा है। सबसे बड़ा हिस्सा LIC के ₹31,515 crore का रहा।",
+      "beats": [
+        {"at": null, "head": ["8-YEAR HIGH", "₹60,262 CR"], "kicker": "Government stake sales", "tone": "up",
+         "note": "The Centre has raised the *most in eight years* by selling *minority stakes* in listed PSUs.",
+         "scene": {"type": "bignum", "icon": "money_bag", "value": "₹60,262 CR", "tone": "up", "label": "RAISED SO FAR IN 2026"}},
+        {"at": "Sabse bada hissa", "head": ["LIC LEADS", "₹31,515 CR"], "kicker": "Biggest single sale", "tone": "up",
+         "note": "The *LIC stake sale* alone was *more than half* of the total raised.",
+         "scene": {"type": "flow", "from": {"icon": "bank", "label": "LIC"}, "to": {"icon": "classical_building", "label": "GOVERNMENT"}, "chip": "₹31,515 CR"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "PSU disinvestment hits 8-year high at ₹60,262 crore, IDBI Bank sale leads", "link": "https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "PSU disinvestment hits 8-year high at ₹60,262 crore; IDBI privatisation looms large", "link": "https://www.thehindubusinessline.com/money-and-banking/psu-disinvestment-hits-8-year-high-at-60262-crore-idbi-privatisation-looms-large/article71837464.ece"}
+      ],
+      "summary": {"emoji": "💰", "line": "Government stake sales in PSUs have raised ₹60,262 crore in 2026, an eight-year high, with LIC's ₹31,515 crore the biggest part."}
+    },
+    {
+      "id": "psubanks", "tag": "PSU BANK PROFIT", "headline": "PSU banks eye record profit",
+      "cap": "PSU banks ka profit FY27 mein ₹2 lakh crore paar kar sakta hai. Pehle 6 mahine mein hi ₹1.10 lakh crore aaya, yaani 17% zyada.",
+      "voice": "PSU banks का profit FY27 में ₹2 lakh crore पार कर सकता है। पहले 6 महीने में ही ₹1.10 lakh crore आया, यानी 17% ज़्यादा।",
+      "beats": [
+        {"at": null, "head": ["PSU BANKS", "₹2 LAKH CR?"], "kicker": "FY27 profit outlook", "tone": "up",
+         "note": "Low bad loans, *double-digit credit growth* and strong capital may push profit *past ₹2 lakh crore.*",
+         "scene": {"type": "compare", "icon": "bank", "left": {"label": "H1 FY26", "value": "₹93,700 CR", "tone": "neutral"}, "right": {"label": "H1 FY27", "value": "₹1.10 L CR", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "PSU banks' profit set to top ₹2 trillion in FY27 on record earnings", "link": "https://www.business-standard.com/companies/news/psu-banks-profit-set-to-top-2-trillion-in-fy27-on-record-earnings-126122000339_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "PSBs' profit set to top ₹2 lakh crore in FY27 on record earnings, cleaner balance sheets", "link": "https://www.thehindubusinessline.com/money-and-banking/psbs-profit-set-to-top-2-lakh-crore-in-fy27-on-record-earnings-cleaner-balance-sheets/article71837635.ece"}
+      ],
+      "summary": {"emoji": "🏦", "line": "The 12 PSU banks earned ₹1.10 lakh crore in H1 FY27, up 17%, and may cross ₹2 lakh crore for the year."}
+    },
+    {
+      "id": "week", "tag": "MARKET WEEK", "headline": "Sensex ends week lower",
+      "cap": "Sensex is hafte 1.12% gira, lekin FPI ne ₹10,393 crore ke share khareede. Friday ko Christmas par market band rahega.",
+      "voice": "Sensex इस हफ़्ते 1.12% गिरा, लेकिन FPI ने ₹10,393 crore के share खरीदे। Friday को Christmas पर market बंद रहेगा।",
+      "beats": [
+        {"at": null, "head": ["SENSEX -1.12%", "FPIs BUY"], "kicker": "Week in review", "tone": "neutral",
+         "note": "Markets fell for the week, but *foreign investors* were *net buyers* of ₹10,393 crore.",
+         "scene": {"type": "compare", "icon": "chart_decreasing", "left": {"label": "SENSEX WEEK", "value": "-1.12%", "tone": "down"}, "right": {"label": "FPI NET BUY", "value": "₹10,393 CR", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Oil, FII trading, US GDP, inflation data likely to drive market this week", "link": "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts", "link": "https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece"}
+      ],
+      "summary": {"emoji": "📊", "line": "Sensex fell 1.12% last week while FPIs bought ₹10,393 crore; markets stay shut on Friday for Christmas."}
+    },
+    {
+      "id": "gold", "tag": "GOLD", "headline": "Gold falls 2nd week",
+      "cap": "Gold lagatar doosre hafte gira, US futures $3,677.9 per ounce par. Wajah: mazboot dollar aur US Fed ke rate hike ka dar.",
+      "voice": "Gold लगातार दूसरे हफ़्ते गिरा, US futures $3,677.9 per ounce पर। वजह: मज़बूत dollar और US Fed के rate hike का डर।",
+      "beats": [
+        {"at": null, "head": ["GOLD SLIPS", "2ND WEEK"], "kicker": "Why gold fell", "tone": "down",
+         "note": "A *stronger dollar* and *higher US yields* make non-yielding gold less attractive.",
+         "scene": {"type": "icons", "items": [{"icon": "dollar_banknote", "label": "STRONGER DOLLAR"}, {"icon": "chart_decreasing", "label": "GOLD FALLS"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Economic Times Markets", "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary", "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms"},
+        {"publisher": "Mint Markets", "title": "Gold price forecast: Yellow metal rates log 2nd weekly fall", "link": "https://www.livemint.com/market/commodities/gold-price-forecast-yellow-metal-rates-log-2nd-weekly-fall-what-investors-can-expect-in-new-year-2027-experts-views-11797753415185.html"}
+      ],
+      "summary": {"emoji": "🥇", "line": "Gold fell for a second straight week to $3,677.9 per ounce on a stronger dollar and hawkish Fed expectations."}
+    },
+    {
+      "id": "msedcl", "tag": "MSEDCL IPO", "headline": "MSEDCL plans ₹10,000 CR IPO",
+      "cap": "MSEDCL March 2027 tak ₹10,000 crore ka IPO la sakti hai. Paisa ₹52,000 crore ke karz ko kam karne mein lagega.",
+      "voice": "MSEDCL March 2027 तक ₹10,000 crore का IPO ला सकती है। पैसा ₹52,000 crore के कर्ज़ को कम करने में लगेगा।",
+      "beats": [
+        {"at": null, "head": ["₹10,000 CR IPO", "BY MARCH"], "kicker": "Maharashtra power utility", "tone": "neutral",
+         "note": "It is a *fresh issue* with no stake sale by the state, and the timeline is *only indicative.*",
+         "scene": {"type": "flow", "from": {"icon": "high_voltage", "label": "MSEDCL"}, "to": {"icon": "money_bag", "label": "DEBT REDUCTION"}, "chip": "₹10,000 CR"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "MSEDCL plans ₹10,000 crore IPO by March-end; proceeds to be used for debt reduction", "link": "https://www.thehindubusinessline.com/markets/msedcl-plans-10000-crore-ipo-by-march-end-proceeds-to-be-used-for-debt-reduction/article71837544.ece"},
+        {"publisher": "Business Standard", "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt", "link": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"}
+      ],
+      "summary": {"emoji": "⚡", "line": "MSEDCL targets a ₹10,000 crore IPO by March 2027 to cut its roughly ₹52,000 crore debt."}
+    },
+    {
+      "id": "wallst", "tag": "WALL STREET", "headline": "US stocks eye inflation data",
+      "cap": "US mein S&P 500 ne hafte mein achhi badhat li, lekin record se 6% se zyada neeche hai. Wednesday ko US inflation data aayega.",
+      "voice": "US में S&P 500 ने हफ़्ते में अच्छी बढ़त ली, लेकिन record से 6% से ज़्यादा नीचे है। Wednesday को US inflation data आएगा।",
+      "beats": [
+        {"at": null, "head": ["S&P 500 UP", "STILL -6%"], "kicker": "Wall Street week", "tone": "neutral",
+         "note": "The *PCE inflation reading* on Wednesday may *shape the Fed's* rate outlook for 2027.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": ">6%", "tone": "down", "label": "S&P 500 BELOW OCT RECORD"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Wall Street eyes US inflation data, hopes for a year-end Santa rally", "link": "https://www.business-standard.com/world-news/wall-street-eyes-us-inflation-data-hopes-for-a-year-end-santa-rally-126122000116_1.html"},
+        {"publisher": "Economic Times Markets", "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally", "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms"}
+      ],
+      "summary": {"emoji": "🇺🇸", "line": "The S&P 500 gained for the week but is still more than 6% below its October high; US PCE inflation is due Wednesday."}
+    }
+  ],
+  "ask": {
+    "cap": "Sarkar ke PSU stake sales ka yeh record aapko kaisa laga? Comment mein batao!",
+    "voice": "सरकार के PSU stake sales का यह record आपको कैसा लगा? Comment में बताओ!"
+  },
+  "ticker": [
+    "PSU stake sales raise ₹60,262 crore, an 8-year high",
+    "PSU banks may cross ₹2 lakh crore profit in FY27",
+    "Sensex down 1.12% for the week; FPIs buy ₹10,393 crore",
+    "Gold slips for a second weekly fall on strong dollar",
+    "MSEDCL eyes ₹10,000 crore IPO by March 2027",
+    "S&P 500 gains for the week; US PCE data due Wednesday"
+  ],
+  "titles": [
+    "PSU Disinvestment 2026: ₹60,262 Cr, 8-Year High 💰",
+    "Govt Stake Sale Record: ₹60,262 Crore Raised 🏛️",
+    "PSU Stake Sale News: 8-Year High, LIC Leads 📈"
+  ],
+  "thumbnail_texts": ["₹60,262 CR RECORD", "8-YEAR HIGH", "PSU STAKE SALES"],
+  "pinned_comment": "What do you think of the government's record PSU stake sales this year? Tell us below 👇",
+  "tags": "psu disinvestment,stake sale,lic stake sale,idbi bank,psu banks profit,sensex weekly,fpi buying,gold price today,msedcl ipo,wall street,share market news,india business news,stickbiz brief",
+  "description_intro": "💰 PSU stake sales hit an 8-year high at ₹60,262 crore — plus PSU bank profits, the weekly market wrap, gold, MSEDCL IPO and Wall Street! 🚀"
+}

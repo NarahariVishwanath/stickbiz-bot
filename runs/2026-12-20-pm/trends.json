@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "उत्तर प्रदेश",
+  "सोने",
+  "lhuan-dre pretorius",
+  "rishad hossain",
+  "प्रधानमंत्री किसान सन्मान निधी योजना",
+  "பங்குச்சந்தை",
+  "श्रीलंका महिला राष्ट्रीय क्रिकेट टीम",
+  "मृणाल ठाकूर",
+  "weather warning",
+  "cm kamal yojana registration link"
+ ],
+ "top_news": [
+  "Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks",
+  "Gold Rate Today: Check 22K, 24K Gold prices in Delhi, Mumbai & Chennai",
+  "MSEDCL plans Rs 10,000-cr IPO by March-end; proceeds to be used for debt reduction",
+  "Why are foreign investors coming back to India?",
+  "'Explore Other Opportunities, Spend Time With Family': SpiceJet To Cabin Crew Amid Financial Crisis",
+  "IRDAI Act rule may prompt another round of consultation on insurance distribution norms",
+  "Australia’s home affairs department reports cyberattack, several major firms targeted",
+  "US blacklists 51 companies and individuals over national security and foreign policy interests",
+  "PSU disinvestment hits 8-year high at Rs 60,262 crore; IDBI Bank sale emerges marquee deal",
+  "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week"
+ ],
+ "tags": [
+  "lic stake sale",
+  "msedcl ipo",
+  "gold price today",
+  "psu banks profit",
+  "idbi bank",
+  "share market news",
+  "psu disinvestment",
+  "wall street",
+  "stake sale",
+  "sensex weekly",
+  "fpi buying",
+  "india business news",
+  "ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "lic stake sale": "lead story tag, hype 0.7",
+  "msedcl ipo": "story tag, hype 92.5",
+  "gold price today": "story tag, hype 8.5",
+  "psu banks profit": "story tag, hype 2.7",
+  "idbi bank": "story tag, hype 2.5",
+  "share market news": "story tag, hype 2.0",
+  "psu disinvestment": "story tag, hype 1.5",
+  "wall street": "story tag, hype 1.5",
+  "stake sale": "story tag, hype 0.5",
+  "sensex weekly": "story tag, hype 0.0",
+  "fpi buying": "story tag, hype 0.0",
+  "india business news": "story tag, hype 0.0",
+  "ipo": "tag on competitors' top Shorts this week (4,008 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#LicStakeSale",
+  "#MsedclIpo",
+  "#GoldPriceToday",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
