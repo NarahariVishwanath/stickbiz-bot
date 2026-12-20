@@ -1,0 +1,63 @@
+{
+  "question": "Why is MSEDCL going for an IPO?",
+  "recap": {
+    "cap": "Ek line mein: MSEDCL apna karz kam karne ke liye ₹10,000 crore ka IPO la rahi hai.",
+    "voice": "एक line में: MSEDCL अपना क़र्ज़ कम करने के लिए ₹10,000 crore का IPO ला रही है।",
+    "items": [
+      {"icon": "gear", "text": "Farm power split off"},
+      {"icon": "money_bag", "text": "IPO ₹10,000 cr"},
+      {"icon": "down_arrow", "text": "Debt goes down"}
+    ]
+  },
+  "hook": {
+    "cap": "MSEDCL ₹10,000 crore ka IPO kyun la rahi hai?",
+    "voice": "MSEDCL ₹10,000 crore का IPO क्यों ला रही है?",
+    "head": ["WHY AN IPO", "FOR MSEDCL?"],
+    "kicker": "Tonight's question",
+    "scene": {"type": "hook", "value": "₹10,000 CR", "icon": "high_voltage", "tone": "neutral", "label": "MSEDCL POWER IPO", "tape": "WHY · MSEDCL IPO"}
+  },
+  "stories": [
+    {
+      "id": "msedcl",
+      "tag": "MSEDCL IPO",
+      "headline": "Why MSEDCL wants an IPO",
+      "cap": "MSEDCL, yaani Maharashtra ki bijli distribution company, ₹10,000 crore ka IPO la rahi hai. Pehle company ne apna kheti wala bijli business alag kar diya, taaki subsidy ka bojh balance sheet par na pade. Ab IPO ke ₹10,000 crore mein se ₹9,500 crore tak karz chukane mein jayenge. Lekin kamaal ki baat to yeh hai ki yeh poora fresh issue hai, aur Maharashtra sarkar apna stake nahi bech rahi. Iska matlab, paisa seedha company mein aayega, aur Assam, Gujarat, Tamil Nadu jaise states bhi yeh model samajhne aa chuke hain. Listing ka plan March 2027 tak hai, regulators ki approval ke baad.",
+      "voice": "MSEDCL, यानी Maharashtra की बिजली distribution company, ₹10,000 crore का IPO ला रही है। पहले company ने अपना खेती वाला बिजली business अलग कर दिया, ताकि subsidy का बोझ balance sheet पर न पड़े। अब IPO के ₹10,000 crore में से ₹9,500 crore तक क़र्ज़ चुकाने में जाएँगे। लेकिन कमाल की बात तो यह है कि यह पूरा fresh issue है, और Maharashtra सरकार अपना stake नहीं बेच रही। इसका मतलब, पैसा सीधा company में आएगा, और Assam, Gujarat, Tamil Nadu जैसे states भी यह model समझने आ चुके हैं। Listing का plan March 2027 तक है, regulators की approval के बाद।",
+      "beats": [
+        {"at": null, "head": ["₹10,000 CR", "IPO PLAN"], "kicker": "The question", "tone": "neutral",
+         "note": "MSEDCL, Maharashtra's *power distribution company*, plans a *₹10,000 crore* IPO.",
+         "scene": {"type": "bignum", "icon": "high_voltage", "value": "₹10,000 CR", "tone": "neutral", "label": "MSEDCL IPO SIZE"}},
+        {"at": "Pehle company ne", "head": ["FARM POWER", "SPLIT OFF"], "kicker": "Reason 1", "tone": "neutral",
+         "note": "The *farm power supply* business was separated to keep *subsidy dues* off the balance sheet.",
+         "scene": {"type": "chain", "items": [{"icon": "seedling", "label": "FARM POWER SPLIT OFF"}]}},
+        {"at": "Ab IPO ke", "head": ["IPO MONEY", "CUTS DEBT"], "kicker": "Reason 2", "tone": "up",
+         "note": "Up to *₹9,500 crore* of the proceeds will go to *repay borrowings*.",
+         "scene": {"type": "chain", "items": [{"icon": "seedling", "label": "FARM POWER SPLIT OFF"}, {"icon": "money_bag", "label": "₹9,500 CR TO REPAY DEBT"}]}},
+        {"at": "Lekin kamaal ki", "head": ["NO STAKE", "SALE"], "kicker": "The twist", "tone": "up",
+         "note": "It is a *fresh issue only*, with *no offer for sale*, so the state keeps its stake.",
+         "scene": {"type": "compare", "icon": "balance_scale", "left": {"label": "FRESH ISSUE", "value": "₹10,000 CR", "tone": "up"}, "right": {"label": "OFFER FOR SALE", "value": "NONE", "tone": "down"}}},
+        {"at": "Iska matlab, paisa", "head": ["MONEY GOES", "TO COMPANY"], "kicker": "So…", "tone": "neutral",
+         "note": "Several states, including *Assam, Gujarat and Tamil Nadu*, have asked *how the model works.*",
+         "scene": {"type": "icons", "items": [{"icon": "money_bag", "label": "IPO MONEY"}, {"icon": "office_building", "label": "MSEDCL"}, {"icon": "classical_building", "label": "OTHER STATES WATCH"}], "arrows": true}},
+        {"at": "Listing ka plan", "head": ["LISTING BY", "MARCH 2027"], "kicker": "What next", "tone": "neutral",
+         "note": "The timeline is only *indicative* and needs *regulatory approvals.*",
+         "scene": {"type": "bignum", "icon": "calendar", "value": "MARCH 2027", "tone": "neutral", "label": "TARGET LISTING"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March", "link": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "MSEDCL plans ₹10,000 crore IPO by March-end; proceeds to be used for debt reduction", "link": "https://www.thehindubusinessline.com/markets/msedcl-plans-10000-crore-ipo-by-march-end-proceeds-to-be-used-for-debt-reduction/article71837544.ece"}
+      ],
+      "summary": {"emoji": "⚡", "line": "MSEDCL plans a ₹10,000 crore fresh-issue IPO, with up to ₹9,500 crore to repay debt, targeting a listing by March 2027."}
+    }
+  ],
+  "ask": {
+    "cap": "Bijli company ka IPO aane se kya sarkari companies ki listing badhegi? Comment mein batao!",
+    "voice": "बिजली company का IPO आने से क्या सरकारी companies की listing बढ़ेगी? Comment में बताओ!"
+  },
+  "ticker": ["MSEDCL plans ₹10,000 crore fresh-issue IPO by March 2027", "Up to ₹9,500 crore of MSEDCL IPO to repay debt"],
+  "titles": ["Why Is MSEDCL Launching a ₹10,000 Cr IPO? Explained ⚡", "MSEDCL IPO Explained: Where Will the Money Go? 💡", "MSEDCL IPO News: Debt, Farm Power and March 2027 📅"],
+  "thumbnail_texts": ["MSEDCL IPO WHY?", "₹10,000 CR IPO", "DEBT CUT PLAN"],
+  "pinned_comment": "Do you think more state power utilities should list on the stock market? Tell us below 👇⚡",
+  "tags": "msedcl ipo,msedcl ipo explained,maharashtra power ipo,msedcl ipo date,power discom ipo,ipo news today,ipo explained,upcoming ipo 2027,finance shorts,share market news,business news india,stickbiz brief",
+  "description_intro": "⚡ Why is Maharashtra's power utility MSEDCL going for a ₹10,000 crore IPO? The debt story in 50 seconds! 📊"
+}
