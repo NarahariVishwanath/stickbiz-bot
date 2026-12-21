@@ -1,0 +1,394 @@
+{
+ "title": "SEBI Board Meeting Tomorrow: ₹1 Lakh SME IPO Limit? 🏛️ | StickBiz Brief | 21 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "21 DEC 2026 · 8 AM",
+ "ticker": [
+  "SEBI board meets 22 Dec: FPI disclosures, ₹1 lakh SME IPO minimum",
+  "IndiGo board clears 1,000+ LEAP-1A engine deal with CFM",
+  "Vedanta's Agarwal plans a big manufacturing plant in Bihar",
+  "US PCE inflation data due Wednesday; S&P 500 still 6%+ below high",
+  "Brent crude above $90 on Middle East tanker attacks",
+  "Pernod Ricard India confidentially files for IPO"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "SEBI board meet tomorrow",
+   "broll": "hook",
+   "cap": "SEBI board kal SME IPO ka minimum ₹1 lakh kar sakta hai!",
+   "tts": "SEBI board कल SME IPO का minimum एक लाख रुपये कर सकता है!",
+   "beats": [
+    {
+     "head": [
+      "SME IPO MINIMUM",
+      "₹1 LAKH?"
+     ],
+     "kicker": "SEBI board meet tomorrow",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "₹1 LAKH",
+      "icon": "classical_building",
+      "tone": "neutral",
+      "label": "SEBI BOARD MEET",
+      "tape": "BIG STORY · SEBI"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sebi",
+   "tag": "SEBI BOARD",
+   "headline": "SEBI board meet tomorrow",
+   "broll": "stocks",
+   "cap": "SEBI board kal FPI ke extra disclosure hatane par charcha karega. SME IPO ka minimum ₹1 lakh ho sakta hai.",
+   "tts": "SEBI board कल FPI के extra disclosure हटाने पर चर्चा करेगा. SME IPO का minimum एक लाख रुपये हो सकता है.",
+   "beats": [
+    {
+     "head": [
+      "FPI RULES",
+      "TO EASE?"
+     ],
+     "kicker": "SEBI board, 22 December",
+     "tone": "neutral",
+     "note": "SEBI may *withdraw extra disclosures* that some foreign funds have had to give since *August 2023.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "SEBI"
+       },
+       {
+        "icon": "scroll",
+        "label": "FEWER DISCLOSURES"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "SME IPO",
+      "ENTRY: ₹1 LAKH"
+     ],
+     "kicker": "Smaller entry size",
+     "tone": "up",
+     "note": "A *lower minimum application* is meant to bring in *more investors* to SME issues.",
+     "scene": {
+      "type": "bignum",
+      "icon": "coin",
+      "value": "₹1 LAKH",
+      "tone": "up",
+      "label": "MIN SME IPO APPLICATION"
+     },
+     "at": "SME IPO ka"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SEBI board may scrap additional FPI disclosures, halve SME IPO entry size",
+     "link": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
+     "link": "https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "indigo",
+   "tag": "INDIGO × CFM",
+   "headline": "IndiGo's engine order",
+   "broll": "stocks",
+   "cap": "IndiGo board ne CFM se 1,000 se zyada engines kharidne ka deal approve kiya.",
+   "tts": "IndiGo board ने CFM से एक हज़ार से ज़्यादा engines खरीदने का deal approve किया.",
+   "beats": [
+    {
+     "head": [
+      "1,000+ ENGINES",
+      "APPROVED"
+     ],
+     "kicker": "IndiGo board nod",
+     "tone": "up",
+     "note": "The deal also covers *maintenance support* and a *dedicated MRO facility* in Bengaluru.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "CFM INTERNATIONAL"
+      },
+      "to": {
+       "icon": "airplane",
+       "label": "INDIGO"
+      },
+      "chip": "1,000+ ENGINES"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "IndiGo board approves execution of pacts for buying over 1,000 LEAP engines",
+     "link": "https://www.business-standard.com/industry/aviation/indigo-board-approves-execution-of-pacts-for-buying-over-1-000-leap-engines-126122000270_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "IndiGo's board clears deal for 1,000 engines",
+     "link": "https://www.thehindubusinessline.com/economy/logistics/indigos-board-clears-deal-for-1000-engines/article71838124.ece"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "vedanta",
+   "tag": "VEDANTA BIHAR",
+   "headline": "Vedanta eyes Bihar",
+   "broll": "stocks",
+   "cap": "Anil Agarwal Bihar mein bada manufacturing plant lagane ka plan bata rahe hain.",
+   "tts": "Anil Agarwal Bihar में बड़ा manufacturing plant लगाने का plan बता रहे हैं.",
+   "beats": [
+    {
+     "head": [
+      "BIG PLANT",
+      "FOR BIHAR?"
+     ],
+     "kicker": "Vedanta plan",
+     "tone": "up",
+     "note": "The plant would be in the *Bhagalpur-Buxar* region, but *no detailed timeline* has been shared yet.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "VEDANTA GROUP"
+      },
+      "to": {
+       "icon": "building_construction",
+       "label": "BIHAR PLANT"
+      },
+      "chip": "BIHAR PLANT"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Vedanta's Anil Agarwal plans ₹1 lakh crore investment in Bihar, pitches for state's own IPL team",
+     "link": "https://www.livemint.com/companies/news/vedanta-plans-rs-1-lakh-crore-investment-in-bihar-eyes-manufacturing-facility-and-critical-mineral-reserves-11797778553636.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Anil Agarwal bets big on Bihar, from minerals to IPL",
+     "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedantas-anil-agarwal-plans-rs-1-lakh-crore-bihar-investment-eyes-ipl-team-for-the-state-and-critical-mineral-mining/articleshow/136895477.cms"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "wallstreet",
+   "tag": "WALL STREET",
+   "headline": "Wall Street eyes PCE",
+   "broll": "stocks",
+   "cap": "Wall Street ki nazar ab Wednesday ke US PCE inflation data par hai.",
+   "tts": "Wall Street की नज़र अब Wednesday के US PCE inflation data पर है.",
+   "beats": [
+    {
+     "head": [
+      "US INFLATION",
+      "DATA NEXT"
+     ],
+     "kicker": "PCE on Wednesday",
+     "tone": "neutral",
+     "note": "The *PCE reading* may sway expectations for the *Fed's interest-rate path* in 2027.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "WEDNESDAY PCE"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "US INFLATION"
+       }
+      ],
+      "arrows": false
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Wall Street eyes US inflation data, hopes for a year-end Santa rally",
+     "link": "https://www.business-standard.com/world-news/wall-street-eyes-us-inflation-data-hopes-for-a-year-end-santa-rally-126122000116_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms"
+    }
+   ],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "crude",
+   "tag": "CRUDE OIL",
+   "headline": "Crude above $90",
+   "broll": "stocks",
+   "cap": "Brent crude $90 ke upar gaya, Middle East mein tanker attacks ki wajah se.",
+   "tts": "Brent crude नब्बे डॉलर के ऊपर गया, Middle East में tanker attacks की वजह से.",
+   "beats": [
+    {
+     "head": [
+      "BRENT",
+      "ABOVE $90"
+     ],
+     "kicker": "Supply worries",
+     "tone": "down",
+     "note": "Attacks on *oil tankers* in the Middle East raised fears of *supply disruptions.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "$90+",
+      "tone": "down",
+      "label": "BRENT CRUDE PER BARREL"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Crude oil prices rise above $90 on supply worries stoked by Middle East attacks",
+     "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-above-90-on-supply-worries-stoked-by-middle-east-attacks/article71839950.ece"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "Stock market outlook for upcoming week Dec 21-25",
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
+    }
+   ],
+   "bg": {
+    "video": "order_book",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "pernod",
+   "tag": "PERNOD RICARD IPO",
+   "headline": "Pernod India files IPO",
+   "broll": "stocks",
+   "cap": "Pernod Ricard India ne IPO ke liye confidentially draft papers file kiye.",
+   "tts": "Pernod Ricard India ने IPO के लिए confidentially draft papers file किए.",
+   "beats": [
+    {
+     "head": [
+      "PERNOD INDIA",
+      "FILES FOR IPO"
+     ],
+     "kicker": "Confidential filing",
+     "tone": "neutral",
+     "note": "A *confidential filing* lets a company seek *SEBI feedback* without making its papers public.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "PERNOD INDIA"
+      },
+      "to": {
+       "icon": "classical_building",
+       "label": "SEBI"
+      },
+      "chip": "UP TO $1 BN"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
+     "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Pernod Ricard India confidentially files draft papers for proposed IPO",
+     "link": "https://www.thehindubusinessline.com/markets/pernod-ricard-india-confidentially-files-draft-papers-for-proposed-ipo/article71839936.ece"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. SEBI ke SME IPO plan par aapki kya raay hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। SEBI के SME IPO plan पर आपकी क्या राय है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "What do you think of SEBI's proposed ₹1 lakh minimum for SME IPOs? Tell us below! 👇"
+}

@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "सूर्यकुमार यादव",
+  "बीबीसी",
+  "பாகிஸ்தான் சூப்பர் லீக்",
+  "இலங்கை தேசிய கிரிக்கெட் அணி",
+  "എല് നിനോ",
+  "प्रधानमंत्री किसान सन्मान निधी योजना",
+  "സഞ്ജു സാംസണ്",
+  "छत्तीसगढ़",
+  "സെക്രട്ടറി",
+  "बांग्लादेश महिला बनाम न्यूजीलैंड महिला"
+ ],
+ "top_news": [
+  "Stocks to Watch Today: Alembic Pharma, Aurobindo, IndusInd Bank, RailTel, LCC Projects, Diamond Power,...",
+  "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week",
+  "Why is the world fighting over AI chips?",
+  "FIR lodged in Bank of Maharashtra cyber fraud, ill-gotten money was routed through 11,000 accounts",
+  "Ahead of Market: 10 things that will decide stock market action on Monday",
+  "5 Smallcap Stocks with a Strong Competitive Advantage to Watch in 2027",
+  "Australia’s home affairs department reports cyberattack, several major firms targeted",
+  "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
+  "US blacklists 51 companies and individuals over national security and foreign policy interests",
+  "Crude oil prices face volatility as Iran conflict and shipping risks weigh on markets: Analysts"
+ ],
+ "tags": [
+  "sme ipo",
+  "sebi board meeting",
+  "sebi news today",
+  "fpi rules",
+  "pernod ricard ipo",
+  "finance shorts",
+  "stock market news today",
+  "share market news",
+  "indigo engines",
+  "brent crude",
+  "wall street",
+  "vedanta bihar",
+  "ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "sme ipo": "lead story tag, hype 93.0",
+  "sebi board meeting": "lead story tag, hype 0.0",
+  "sebi news today": "lead story tag, hype 0.0",
+  "fpi rules": "lead story tag, hype 0.0",
+  "pernod ricard ipo": "story tag, hype 61.3",
+  "finance shorts": "story tag, hype 6.0",
+  "stock market news today": "story tag, hype 5.5",
+  "share market news": "story tag, hype 3.5",
+  "indigo engines": "story tag, hype 0.5",
+  "brent crude": "story tag, hype 0.5",
+  "wall street": "story tag, hype 0.5",
+  "vedanta bihar": "story tag, hype 0.0",
+  "ipo": "tag on competitors' top Shorts this week (4,033 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#SmeIpo",
+  "#SebiBoardMeeting",
+  "#SebiNewsToday",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
