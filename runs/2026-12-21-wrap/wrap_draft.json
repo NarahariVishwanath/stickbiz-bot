@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-21",
+ "date_label": "MON 21 DEC 2026",
+ "hook": [
+  {"id": "h1", "cap": "PSU Bank index aaj kareeb 4% toota, sirf Defence index hare mein raha.", "voice": "PSU Bank index आज करीब 4% टूटा, सिर्फ Defence index हरे में रहा।", "shot": {"type": "bignum", "kicker": "PSU BANK INDEX", "value": "-4%", "label": "WORST SECTOR TODAY", "tone": "down"}},
+  {"id": "h2", "cap": "Bank of Maharashtra ke cyber fraud ki khabar bhi PSU banks par bhaari padi.", "voice": "Bank of Maharashtra के cyber fraud की खबर भी PSU banks पर भारी पड़ी।", "shot": null}
+ ],
+ "intro": {"id": "i1", "cap": "Namaskar, aap dekh rahe hain StickBiz Brief, aur aaj hai Monday, 21 December ka market wrap.", "voice": "नमस्कार, आप देख रहे हैं StickBiz Brief, और आज है Monday, 21 दिसंबर का market wrap।"},
+ "rundown": [
+  {"title": "PSU BANKS SLIDE", "sub": "Index down about 4%", "tag": "BANKS"},
+  {"title": "CRUDE AND FII FLOWS", "sub": "Brent near $90, FII buying", "tag": "FLOWS"},
+  {"title": "STOCKS IN FOCUS", "sub": "Adani Ent falls, HAL at record", "tag": "MOVERS"},
+  {"title": "WEEK AHEAD", "sub": "US data, Christmas holiday", "tag": "NEXT"},
+  {"title": "THE CLOSE", "sub": "Nifty 25,563 · Sensex 83,278", "tag": "INDICES"}
+ ],
+ "sections": [
+  {"id": "s1", "tab": "BANKS", "headline": "PSU BANKS TAKE THE BIGGEST HIT", "sub": "PSU Bank index kareeb 4% neeche", "src": "SOURCE: MONEYCONTROL · CNBCTV18", "photo": "rbi", "lines": [
+   {"id": "s1l1", "cap": "PSU Bank index aaj kareeb 4% gira, aur ye sabse kamzor sector raha.", "voice": "PSU Bank index आज करीब 4% गिरा, और ये सबसे कमज़ोर sector रहा।", "shot": {"type": "bignum", "kicker": "PSU BANK INDEX", "value": "-4%", "label": "DAY CHANGE", "tone": "down"}},
+   {"id": "s1l2", "cap": "Bank of Maharashtra mein cyber fraud ki khabar aayi, jisse PSU banks par dabaav badha.", "voice": "Bank of Maharashtra में cyber fraud की खबर आई, जिससे PSU banks पर दबाव बढ़ा।", "shot": {"type": "doc", "head": "REPORTED · NOT FINAL", "lines": ["Bank of Maharashtra", "cyber fraud reported"], "source": "Reports: Moneycontrol, CNBCTV18"}},
+   {"id": "s1l3", "cap": "Is bank ka share bhi aaj kaafi neeche band hua.", "voice": "इस बैंक का share भी आज काफ़ी नीचे बंद हुआ।", "shot": null},
+   {"id": "s1l4", "cap": "Nifty Bank, Pharma aur FMCG index bhi aaj kamzor rahe.", "voice": "Nifty Bank, Pharma और FMCG index भी आज कमज़ोर रहे।", "shot": {"type": "title", "kicker": "ALSO WEAK", "title": "BANK, PHARMA, FMCG", "sub": "Kai sector laal nishaan mein"}},
+   {"id": "s1l5", "cap": "Defence ko chhodkar baaki sab sector index aaj neeche band hue.", "voice": "Defence को छोड़कर बाकी सब sector index आज नीचे बंद हुए।", "shot": null}
+  ]},
+  {"id": "s2", "tab": "CRUDE", "headline": "CRUDE, YIELDS AND FII FLOWS", "sub": "Brent 90 dollar ke aaspaas", "src": "SOURCE: MONEYCONTROL · BUSINESS STANDARD", "photo": null, "lines": [
+   {"id": "s2l1", "cap": "Brent crude aaj phir 90 dollar prati barrel ke aaspaas raha.", "voice": "Brent crude आज फिर 90 डॉलर प्रति बैरल के आसपास रहा।", "shot": {"type": "chain", "items": ["BRENT NEAR $90", "INFLATION WORRY", "CAUTIOUS MOOD"]}},
+   {"id": "s2l2", "cap": "US 10 saal ki yield 5% ke kareeb hai, aur dollar index 106 ke upar.", "voice": "US 10 साल की yield 5% के करीब है, और dollar index 106 के ऊपर।", "shot": null},
+   {"id": "s2l3", "cap": "Reports ke mutabik crude, yield aur dollar teeno ne bazaar ki chinta badhai.", "voice": "Reports के मुताबिक crude, yield और dollar तीनों ने बाज़ार की चिंता बढ़ाई।", "shot": {"type": "title", "kicker": "WHY IT MATTERS", "title": "CRUDE, YIELD, DOLLAR", "sub": "Teeno par bazaar ki nazar"}},
+   {"id": "s2l4", "cap": "Reports ke mutabik FII ki kharidari lagatar kai din se jaari hai.", "voice": "Reports के मुताबिक FII की खरीदारी लगातार कई दिन से जारी है।", "shot": {"type": "title", "kicker": "FII FLOWS", "title": "FII BUYING CONTINUES", "sub": "Kai din se lagatar kharidari"}},
+   {"id": "s2l5", "cap": "Reports ke mutabik FII kharidari ne bazaar ko thoda sahara diya.", "voice": "Reports के मुताबिक FII खरीदारी ने बाज़ार को थोड़ा सहारा दिया।", "shot": null},
+   {"id": "s2l6", "cap": "Saath hi global inflation aur interest rate ki chinta bhi bani hui hai.", "voice": "साथ ही global inflation और interest rate की चिंता भी बनी हुई है।", "shot": null}
+  ]},
+  {"id": "s3", "tab": "MOVERS", "headline": "ADANI ENT FALLS, HAL AT RECORD HIGH", "sub": "Bade stocks mein alag chaal", "src": "SOURCE: MONEYCONTROL · CNBCTV18", "photo": "bse", "lines": [
+   {"id": "s3l1", "cap": "Adani Enterprises kareeb 5% gira, jabki HAL kareeb 4% chadha.", "voice": "Adani Enterprises करीब 5% गिरा, जबकि HAL करीब 4% चढ़ा।", "shot": {"type": "movers", "title": "NOTABLE MOVERS", "gainers": [{"name": "HAL", "pct": 4}], "losers": [{"name": "ADANI ENT", "pct": -5}]}},
+   {"id": "s3l2", "cap": "Reports ke mutabik Adani Enterprises ki kareeb 3.5% hissedari block deal mein badli, aur GQG ke bechne ki ashanka hai.", "voice": "Reports के मुताबिक Adani Enterprises की करीब 3.5% हिस्सेदारी block deal में बदली, और GQG के बेचने की आशंका है।", "shot": {"type": "doc", "head": "REPORTED · NOT CONFIRMED", "lines": ["About 3.5% equity changed hands", "GQG may have been a seller"], "source": "Reports: Moneycontrol, CNBCTV18"}},
+   {"id": "s3l3", "cap": "Abhi iski pushti nahi hui hai.", "voice": "अभी इसकी पुष्टि नहीं हुई है।", "shot": {"type": "stamp", "text": "NOT CONFIRMED", "tone": "neutral"}},
+   {"id": "s3l4", "cap": "Dr Reddy's bhi Nifty 50 ke sabse zyada girne wale stocks mein raha.", "voice": "Dr Reddy's भी Nifty 50 के सबसे ज़्यादा गिरने वाले stocks में रहा।", "shot": null}
+  ]},
+  {"id": "s4", "tab": "DEFENCE", "headline": "HAL HITS RECORD HIGH ON TEJAS NEWS", "sub": "Defence akela sector hare mein", "src": "SOURCE: MONEYCONTROL · CNBCTV18", "photo": null, "lines": [
+   {"id": "s4l1", "cap": "Reports ke mutabik Air Force ne Tejas Mk1A ko induction ke liye hari jhandi di, aur HAL record high par pahunchaa.", "voice": "Reports के मुताबिक Air Force ने Tejas Mk1A को induction के लिए हरी झंडी दी, और HAL record high पर पहुँचा।", "shot": {"type": "doc", "head": "REPORTED · NOT FINAL", "lines": ["IAF clears Tejas Mk1A", "for induction, say reports"], "source": "Reports: Moneycontrol, CNBCTV18"}},
+   {"id": "s4l2", "cap": "HAL aaj kareeb 4% upar band hua.", "voice": "HAL आज करीब 4% ऊपर बंद हुआ।", "shot": null},
+   {"id": "s4l3", "cap": "Defence index aaj ka akela sector index raha jo hare mein band hua.", "voice": "Defence index आज का अकेला sector index रहा जो हरे में बंद हुआ।", "shot": {"type": "title", "kicker": "ONLY SECTOR IN GREEN", "title": "DEFENCE INDEX", "sub": "Baaki sab sector gire"}}
+  ]},
+  {"id": "s5", "tab": "AHEAD", "headline": "HOLIDAY-SHORTENED WEEK AHEAD", "sub": "US data aur Christmas chhutti", "src": "SOURCE: BUSINESS STANDARD · BUSINESSLINE", "photo": "nse", "lines": [
+   {"id": "s5l1", "cap": "Is hafte US ke GDP aur inflation data aane hain, jin par global nazar rahegi.", "voice": "इस हफ़्ते US के GDP और inflation data आने हैं, जिन पर global नज़र रहेगी।", "shot": {"type": "dates", "items": [{"date": "THIS WEEK", "title": "US GDP, INFLATION DATA", "sub": "Global rate outlook in focus"}, {"date": "FRI 25 DEC", "title": "NSE HOLIDAY", "sub": "Christmas"}]}},
+   {"id": "s5l2", "cap": "25 December ko Christmas ki holiday par NSE band rahega.", "voice": "25 दिसंबर को Christmas की holiday पर NSE बंद रहेगा।", "shot": null},
+   {"id": "s5l3", "cap": "Holiday wale hafte mein volume kam rehne ki baat bhi reports mein kahi gayi hai.", "voice": "Holiday वाले हफ़्ते में volume कम रहने की बात भी reports में कही गई है।", "shot": null}
+  ]},
+  {"id": "close", "tab": "THE CLOSE", "headline": "NIFTY, SENSEX END IN THE RED", "sub": "Midcap aur smallcap bhi gire", "src": "SOURCE: BUSINESS STANDARD · MONEYCONTROL", "photo": "dalal", "lines": [
+   {"id": "c1", "cap": "Nifty 50 aaj 0.65% girkar 25,562.55 par, aur Sensex 0.45% girkar 83,277.82 par, laal nishaan mein band hue.", "voice": "Nifty 50 आज 0.65% गिरकर 25,562.55 पर, और Sensex 0.45% गिरकर 83,277.82 पर, लाल निशान में बंद हुए।", "shot": {"type": "board", "rows": [{"name": "NIFTY 50", "level": "25,562.55", "pct": -0.65}, {"name": "SENSEX", "level": "83,277.82", "pct": -0.45}]}},
+   {"id": "c2", "cap": "Nifty 166 points aur Sensex kareeb 377 points neeche rahe.", "voice": "Nifty 166 points और Sensex करीब 377 points नीचे रहे।", "shot": null},
+   {"id": "c3", "cap": "Midcap 100 aur Smallcap 100 dono 1% ke aaspaas girkar band hue.", "voice": "Midcap 100 और Smallcap 100 दोनों 1% के आसपास गिरकर बंद हुए।", "shot": {"type": "title", "kicker": "BROADER MARKET", "title": "MIDCAP, SMALLCAP FELL", "sub": "Dono 1% ke aaspaas neeche"}}
+  ]}
+ ],
+ "outro": {"id": "z1", "cap": "Aaj PSU banks ki giravat aur crude ki chinta ne bazaar ko laal nishaan mein band karwaya.", "voice": "आज PSU banks की गिरावट और crude की चिंता ने बाज़ार को लाल निशान में बंद करवाया।"},
+ "ask": {"cap": "Aaj PSU Bank index ki giravat mein kaunsi khabar aapko sabse badi lagi? Comment mein batao!", "voice": "आज PSU Bank index की गिरावट में कौन सी खबर आपको सबसे बड़ी लगी? Comment में बताओ!"},
+ "titles": ["Stock Market Today: Nifty, Sensex Fall, PSU Banks -4% 📉 21 Dec 2026", "Share Market Closing 21 Dec 2026: Only Defence Stayed Green 🔴", "Sensex Nifty Today: HAL Record High, Adani Ent Falls 📊 21 Dec"],
+ "thumbnail_texts": ["PSU BANKS -4%", "NIFTY, SENSEX DOWN", "ONLY DEFENCE GREEN"],
+ "pinned_comment": "Which news from today's PSU Bank fall stood out most to you? Tell us below! 👇",
+ "tags": "stock market today, share market closing, sensex today, nifty today, nifty 50, sensex, psu bank, hal share, adani enterprises, bank of maharashtra, market wrap, closing bell, stock market hindi, stickbiz brief",
+ "description_intro": "📉 PSU banks ne bazaar ko neeche khincha, par Defence index hare mein raha! 🔴",
+ "summary": ["📉 Nifty 50 0.65% neeche 25,562.55 par, Sensex 0.45% neeche 83,277.82 par.", "🏦 PSU Bank index kareeb 4% gira, Bank of Maharashtra cyber fraud ki khabar mein.", "🛢️ Brent crude 90 dollar ke aaspaas, US yield aur dollar ki chinta bani rahi.", "✈️ HAL record high par, Defence akela sector hare mein.", "📅 Is hafte US data, aur 25 December ko NSE band."],
+ "sources": [
+  {"publisher": "Moneycontrol", "title": "Closing Bell: Nifty below 25,600, Sensex slips 377 pts; PSU Banks worst hit", "link": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-21-12-2026-alpha-liveblog-14108044.html"},
+  {"publisher": "Business Standard", "title": "Stock Market Close: Sensex drops 377 pts, Nifty settles at 25,563; PSU Bank index plunges 4%", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"},
+  {"publisher": "The Hindu BusinessLine", "title": "Sensex falls 318 points, Nifty slips below 25,650", "link": "https://www.thehindubusinessline.com/markets/sensex-falls-318-points-nifty-slips-below-25650/article71840044.ece"},
+  {"publisher": "CNBCTV18", "title": "Stock Market Highlights: Nifty Slips Below 25,600, Sensex Falls 483 Points; PSU Bank Stocks Lead Losses", "link": "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-bank-of-maharashtra-patanjali-drl-aurobindo-oil-belrise-lupin-share-price-liveblog-20057804.htm"}
+ ]
+}
