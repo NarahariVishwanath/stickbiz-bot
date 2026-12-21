@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "न्यूज़ीलैंड क्रिकेट टीम",
+  "nehal wadhera",
+  "sangam vihar news",
+  "ഇന്ത്യ",
+  "ஆஸ்திரேலியா தேசிய கிரிக்கெட் அணி",
+  "vht",
+  "जोनाथन गेमिंग",
+  "ലയണല് മെസ്സി",
+  "virat kohli cricket",
+  "punjab vs chhattisgarh"
+ ],
+ "top_news": [
+  "Indian shares fall tracking higher crude; state banks, pharma drag",
+  "Microsoft CEO Satya Nadella understands why JPMorgan CEO Jamie Dimon compared paying AI labs for cyber de",
+  "Tata Sons may appoint Chandrasekaran as Additional Director amid uncertainty over AGM as December 31 deadline looms",
+  "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
+  "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
+  "India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
+  "Gold Rate Today December 20: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Explained - Why Narayana Hrudayalaya shares fell 12% on Monday and what lies ahead",
+  "Adani Enterprises shares fall 4.5% after about Rs 11,000-crore block deals; 3.5% equity changes hands",
+  "Cow Group plans ₹540-crore initial equity infusion in SpiceJet by Jan 11; targets zero-debt turnaround in 90 days"
+ ],
+ "tags": [
+  "bank of maharashtra",
+  "bank of maharashtra cyber fraud",
+  "psu bank index",
+  "pernod ricard ipo",
+  "stock market today",
+  "finance shorts",
+  "share market news",
+  "nifty today",
+  "adani enterprises block deal",
+  "sensex today",
+  "openai eim1",
+  "supplementary demands",
+  "ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "bank of maharashtra": "lead story tag, hype 2.0",
+  "bank of maharashtra cyber fraud": "lead story tag, hype 1.8",
+  "psu bank index": "lead story tag, hype 1.0",
+  "pernod ricard ipo": "story tag, hype 61.3",
+  "stock market today": "story tag, hype 8.5",
+  "finance shorts": "story tag, hype 7.0",
+  "share market news": "story tag, hype 4.5",
+  "nifty today": "story tag, hype 2.0",
+  "adani enterprises block deal": "story tag, hype 1.2",
+  "sensex today": "story tag, hype 1.0",
+  "openai eim1": "story tag, hype 0.5",
+  "supplementary demands": "story tag, hype 0.0",
+  "ipo": "tag on competitors' top Shorts this week (4,070 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#BankOfMaharashtra",
+  "#PsuBankIndex",
+  "#PernodRicardIpo",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
