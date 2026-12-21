@@ -145,7 +145,8 @@ NOT a news roundup: ONE money question answered in 50–60 s (owner, 6 Dec 2026 
 - **Hook:** the question itself in one of the hook patterns, ≤ ~45 spoken characters, e.g. "Rupee itna kyun gir raha
   hai?" or "RBI ne aisa kya kiya ki…?". `hook.head` = the question in CAPITALS (["WHY IS THE", "RUPEE FALLING?"]).
 - **No quote card.** The `recap` OPENS the explainer (before the question hook): `recap.cap` = "Ek line mein:" + ONE
-  sentence with the short answer; `recap.items` = 1–3 rows (the chain in short, e.g. "Dollar up → FIIs sell → rupee down").
+  sentence with the short answer; `recap.items` = 1–3 rows (the chain in short, e.g. "Dollar up → FIIs sell → rupee down"). Each row is an
+  OBJECT, never a plain string: `"items": [{"icon": "money_bag", "text": "Dollar goes up"}, …]` (`icon` from media.md).
   The hook then asks the question and the story explains the why in full.
 - **Titles** are the question people type into search, CAPITALS optional: "Why Is the Rupee Falling? Explained 📉",
   "How Does RBI Save the Rupee? 🏦". `ask` asks an opinion on the topic, e.g. "Rupee girne ka asar aap par pada?

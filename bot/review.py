@@ -12,6 +12,9 @@ LABEL = {"am": "8 AM", "ipo": "12:30 PM IPO & calendar", "pm": "4 PM", "movers":
 
 def main(slot, date):
     d = json.loads((RUN / "draft.json").read_text(encoding="utf-8"))
+    script = RUN / "script.json"      # no (or an old) script = the build crashed: fail here, so the phone alert goes out
+    if not script.exists() or script.stat().st_mtime < (RUN / "draft.json").stat().st_mtime:     # and no OK is asked for
+        sys.exit("script.json was not built from this draft - see the build error above (21 Dec 2026, 4 PM Short)")
     kit = json.loads((RUN / "kit.json").read_text(encoding="utf-8")) if (RUN / "kit.json").exists() else {}
     checks = (RUN / "checks.md").read_text(encoding="utf-8") if (RUN / "checks.md").exists() else ""
     ok = "✅ PASSED" in checks

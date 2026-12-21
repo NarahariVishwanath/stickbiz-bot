@@ -188,3 +188,12 @@ jobs:
           gh issue comment "$ISSUE" -F report.md
           gh issue close "$ISSUE"
           python bot/notify.py "StickBiz: ${{ inputs.key }} result" report.md --click "${{ github.server_url }}/${{ github.repository }}/issues/$ISSUE" --tags white_check_mark
+
+  alert:
+    name: Alert my phone if something broke
+    needs: [voice, render, publish]
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 bot/notify.py "StickBiz bot FAILED (video step)" "${{ inputs.key }} was not made or posted. Open ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" --priority 5 --tags warning
