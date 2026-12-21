@@ -1,0 +1,126 @@
+{
+  "hook": {
+    "cap": "Adani Enterprises 9% tak gira, ek bade block deal ke baad!",
+    "voice": "Adani Enterprises 9% तक गिरा, एक बड़े block deal के बाद!",
+    "head": ["ADANI ENT. DIPS", "UP TO 9%"],
+    "kicker": "Today's big move",
+    "scene": {"type": "hook", "value": "-9%", "icon": "chart_decreasing", "tone": "down", "label": "ADANI ENTERPRISES", "tape": "BIG MOVE · BLOCK DEAL"}
+  },
+  "stories": [
+    {
+      "id": "adani", "tag": "ADANI ENTERPRISES", "headline": "Adani block deal rattles",
+      "cap": "Adani Enterprises mein 4.94 crore shares ka block deal hua. Stock 9% tak gira.",
+      "voice": "Adani Enterprises में 4.94 crore shares का block deal हुआ। Stock 9% तक गिरा।",
+      "beats": [
+        {"at": null, "head": ["BIG BLOCK DEAL", "STOCK SLIDES"], "kicker": "Adani Enterprises", "tone": "down",
+         "note": "About *3.5% of the equity* changed hands at ₹2,250, and analysts say *GQG Partners* may have sold.",
+         "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "4.94 CR", "tone": "down", "label": "SHARES CHANGED HANDS"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Adani Enterprises slides after large block deal", "link": "https://www.thehindubusinessline.com/markets/stock-markets/adani-enterprises-slides-after-large-block-deal/article71840475.ece"},
+        {"publisher": "Mint Markets", "title": "Adani Enterprises shares tanks up to 9% after large block deal", "link": "https://www.livemint.com/market/stock-market-news/adani-enterprises-shares-tanks-up-to-9-after-large-block-deal-did-gqg-partners-pare-stake-buy-sell-or-hold-advice-11797827798742.html"},
+        {"publisher": "Economic Times", "title": "Adani shares slide 9% as ₹10,682 cr deal hits market", "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-shares-tank-9-after-rs-10682-crore-block-deal-as-nearly-5-crore-shares-change-hands/articleshow/136910342.cms"}
+      ],
+      "summary": {"emoji": "📉", "line": "Adani Enterprises fell up to 9% after 4.94 crore shares (about 3.5% equity) changed hands in a block deal; buyers and sellers are not officially named."}
+    },
+    {
+      "id": "bom", "tag": "BANK OF MAHARASHTRA", "headline": "₹92 crore cyber fraud",
+      "cap": "Bank of Maharashtra mein ₹92.54 crore ka cyber fraud hua, shares 6% gire. Police ne 6 log detain kiye.",
+      "voice": "Bank of Maharashtra में ₹92.54 crore का cyber fraud हुआ, shares 6% गिरे। Police ने 6 लोग detain किए।",
+      "beats": [
+        {"at": null, "head": ["CYBER HEIST", "AT A PSU BANK"], "kicker": "Bank of Maharashtra", "tone": "down",
+         "note": "Hackers made *1,113 transactions* to *57 banks* between 14 and 17 December; the bank sees no *material impact*.",
+         "scene": {"type": "flow", "from": {"icon": "bank", "label": "BANK OF MAHARASHTRA"}, "to": {"icon": "warning", "label": "57 BANKS"}, "chip": "₹92.54 CR"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Bank of Maharashtra tanks 6% on ₹92-cr cyber fraud; sees no material impact", "link": "https://www.business-standard.com/markets/news/bank-of-maharashtra-share-tanks-6-on-92-cr-cyber-fraud-sees-no-material-impact-126122100386_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "₹92 crore cyber fraud at Bank of Maharashtra: Pune Police detain six persons", "link": "https://www.thehindubusinessline.com/money-and-banking/92-crore-cyber-fraud-at-bank-of-maharashtra-pune-police-detain-six-persons/article71840609.ece"},
+        {"publisher": "Mint Markets", "title": "Bank of Maharashtra shares fall 6% after cyber attack, ₹92.54 crore fraud", "link": "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-fall-6-after-cyber-attack-92-54-crore-fraud-should-you-buy-sell-or-hold-11797835354470.html"}
+      ],
+      "summary": {"emoji": "🚨", "line": "A ₹92.54 crore cyber fraud hit Bank of Maharashtra (1,113 transactions, 57 banks); shares fell about 6% and Pune Police detained 6 people."}
+    },
+    {
+      "id": "patanjali", "tag": "PATANJALI FOODS", "headline": "Buyback put on hold",
+      "cap": "Patanjali Foods ne ₹965 crore ka buyback hold kar diya. Board 4 January ko naye terms dekhega.",
+      "voice": "Patanjali Foods ने ₹965 crore का buyback hold कर दिया। Board 4 January को नए terms देखेगा।",
+      "beats": [
+        {"at": null, "head": ["BUYBACK", "ON HOLD"], "kicker": "Patanjali Foods", "tone": "down",
+         "note": "The company cited *sudden volatility* and a *price fall*; the stock hit a fresh *52-week low* today.",
+         "scene": {"type": "bignum", "icon": "hourglass_done", "value": "₹965 CR", "tone": "down", "label": "BUYBACK PAUSED"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Patanjali Foods shares fall 5% as company revisits ₹965 crore buyback terms", "link": "https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html"},
+        {"publisher": "Mint Markets", "title": "Patanjali Foods shares hit fresh 52-week low as ₹965 crore buyback put on hold", "link": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-hit-fresh-52-week-low-as-rs-965-crore-buyback-put-on-hold-check-next-board-meeting-date-11797830091507.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Stocks to watch, Dec 21", "link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece"}
+      ],
+      "summary": {"emoji": "⏸️", "line": "Patanjali Foods put its ₹965 crore buyback on hold; the board meets on 4 January to consider revised terms."}
+    },
+    {
+      "id": "pernod", "tag": "PERNOD RICARD INDIA", "headline": "Pernod India files IPO",
+      "cap": "Pernod Ricard India ne IPO ke liye confidentially draft papers file kiye. Reports ke mutabiq $1 billion tak raise ho sakte hain.",
+      "voice": "Pernod Ricard India ने IPO के लिए confidentially draft papers file किए। Reports के मुताबिक $1 billion तक raise हो सकते हैं।",
+      "beats": [
+        {"at": null, "head": ["SECRET IPO", "FILING"], "kicker": "Pernod Ricard India", "tone": "neutral",
+         "note": "Confidential filing lets a company *share draft papers with SEBI* without making *financial details public.*",
+         "scene": {"type": "clip", "image": "scotch_stills", "label": "PERNOD RICARD INDIA · IPO"}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO with Sebi", "link": "https://www.business-standard.com/companies/news/pernod-ricard-s-indian-subsidiary-confidentially-files-for-ipo-with-sebi-126122100043_1.html"},
+        {"publisher": "Economic Times Markets", "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports", "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms"}
+      ],
+      "summary": {"emoji": "🥃", "line": "Pernod Ricard's Indian arm has confidentially filed draft IPO papers; Bloomberg reported it could raise up to $1 billion."}
+    },
+    {
+      "id": "rupee", "tag": "RUPEE", "headline": "Rupee edges up",
+      "cap": "Rupee early trade mein 14 paise badhkar 92.24 par aaya. FII inflows ne support diya.",
+      "voice": "Rupee early trade में 14 paise बढ़कर 92.24 पर आया। FII inflows ने support दिया।",
+      "beats": [
+        {"at": null, "head": ["RUPEE GAINS", "14 PAISE"], "kicker": "Early trade", "tone": "up",
+         "note": "Foreign inflows helped, but traders warn *rising crude* and a *stronger dollar* may weigh on the rupee.",
+         "scene": {"type": "compare", "icon": "dollar_banknote", "left": {"label": "FRIDAY CLOSE", "value": "92.38", "tone": "down"}, "right": {"label": "EARLY TRADE", "value": "92.24", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "Rupee rises 14 paise to 92.24 against US dollar during early trade", "link": "https://www.business-standard.com/finance/news/rupee-rises-14-paise-to-92-24-against-us-dollar-during-early-trade-126122100146_1.html"},
+        {"publisher": "Economic Times Markets", "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms"},
+        {"publisher": "Hindu BusinessLine", "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade", "link": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-14-paise-to-9224-against-us-dollar-in-early-trade/article71840072.ece"}
+      ],
+      "summary": {"emoji": "💵", "line": "The rupee gained 14 paise to 92.24 per dollar in early trade, helped by foreign fund inflows."}
+    },
+    {
+      "id": "spicejet", "tag": "SPICEJET", "headline": "SpiceJet staff protest",
+      "cap": "SpiceJet ke employees ne Gurugram office par salary aur PF dues ko lekar protest kiya. Unke mutabiq 1,500-2,000 staff affected hain.",
+      "voice": "SpiceJet के employees ने Gurugram office पर salary और PF dues को लेकर protest किया। उनके मुताबिक 1,500-2,000 staff affected हैं।",
+      "beats": [
+        {"at": null, "head": ["SPICEJET STAFF", "PROTEST"], "kicker": "Unpaid dues", "tone": "down",
+         "note": "Staff want *unpaid salaries* and *PF dues* cleared; the airline says a *loan-scheme release* hasn't come through.",
+         "scene": {"type": "icons", "items": [{"icon": "airplane", "label": "SPICEJET"}, {"icon": "money_with_wings", "label": "DELAYED DUES"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "SpiceJet employees protest at Gurugram office over unpaid salaries, PF dues", "link": "https://www.business-standard.com/industry/aviation/spicejet-employees-protest-at-gurugram-office-over-unpaid-salaries-pf-dues-126122100546_1.html"},
+        {"publisher": "Mint Companies", "title": "Employees of cash-trapped SpiceJet to protest in Gurugram today", "link": "https://www.livemint.com/companies/news/employees-of-cash-trapped-spicejet-to-protest-in-gurugram-today-issue-not-limited-to-delayed-salaries-11797822583777.html"}
+      ],
+      "summary": {"emoji": "✈️", "line": "SpiceJet employees protested in Gurugram over delayed salaries and PF dues; they estimate 1,500-2,000 staff are affected."}
+    }
+  ],
+  "ask": {
+    "cap": "Adani Enterprises ke block deal ne aapko chauka diya? Comment mein batao!",
+    "voice": "Adani Enterprises के block deal ने आपको चौंका दिया? Comment में बताओ!"
+  },
+  "ticker": [
+    "Adani Enterprises falls up to 9% after 4.94 crore-share block deal",
+    "Bank of Maharashtra hit by ₹92.54 crore cyber fraud",
+    "Patanjali Foods pauses ₹965 crore buyback",
+    "Pernod Ricard India confidentially files for IPO",
+    "Rupee gains 14 paise to 92.24 in early trade",
+    "SpiceJet staff protest over salary and PF dues"
+  ],
+  "titles": [
+    "Adani Enterprises Share News: Block Deal, Stock Falls 9% 📉",
+    "Adani Enterprises Block Deal Today: What Happened? 🔍",
+    "Why Adani Enterprises Fell Today: 4.94 Cr Shares Deal ⚡"
+  ],
+  "thumbnail_texts": ["ADANI -9%", "BLOCK DEAL SHOCK", "ADANI ENT. FALLS"],
+  "pinned_comment": "Did the Adani Enterprises block deal surprise you? Tell us in the comments! 👇",
+  "tags": "adani enterprises share news,adani enterprises block deal,gqg partners,stock market today,sensex nifty,bank of maharashtra cyber fraud,patanjali foods buyback,pernod ricard india ipo,rupee today,spicejet,share market news hindi,finance shorts,stickbiz brief",
+  "description_intro": "📉 Adani Enterprises slides after a big block deal, plus a bank cyber fraud, a paused buyback and more — today's fast market wrap! ⚡"
+}
