@@ -1,0 +1,68 @@
+{
+  "question": "Why are gold loans getting margin calls?",
+  "hook": {
+    "cap": "Gold loan par margin call kyun aa rahe hain?",
+    "voice": "Gold loan पर margin call क्यों आ रहे हैं?",
+    "head": ["WHY GOLD LOANS", "GET MARGIN CALLS?"],
+    "kicker": "Tonight's question",
+    "scene": {"type": "hook", "value": "85% LTV", "icon": "coin", "tone": "down", "label": "GOLD LOAN MARGIN CALLS", "tape": "GOLD LOAN · RBI WATCH"}
+  },
+  "recap": {
+    "cap": "Ek line mein: Gold ke daam gire, isliye lenders extra gold ya paisa maang rahe hain.",
+    "voice": "एक line में: Gold के दाम गिरे, इसलिए lenders extra gold या पैसा माँग रहे हैं.",
+    "items": [
+      {"icon": "chart_decreasing", "text": "Gold price falls"},
+      {"icon": "balance_scale", "text": "Loan too big for gold"},
+      {"icon": "bell", "text": "Margin call"}
+    ]
+  },
+  "stories": [
+    {
+      "id": "goldloan",
+      "tag": "GOLD LOAN",
+      "headline": "Why gold loans get calls",
+      "cap": "Gold loan mein RBI ki LTV limit hoti hai, yaani gold ki value ka kitna hissa loan mil sakta hai. ₹2.5 lakh tak ke loan par yeh limit 85% hai. Gold ke daam gire, to pledge kiye gold ki value kam ho gayi. Loan wahi raha, isliye LTV limit se upar chala gaya. Toh lender margin call bhejta hai: extra gold do ya loan chukao. Lekin kamaal ki baat to yeh hai ki auction aakhri raasta hai. Iska matlab, RBI ne lenders ko borrowers ko time dene ko kaha hai. Abhi gold loan norms badalne ka koi proposal nahi hai.",
+      "voice": "Gold loan में RBI की LTV limit होती है, यानी gold की value का कितना हिस्सा loan मिल सकता है. ₹2.5 lakh तक के loan पर यह limit 85% है. Gold के दाम गिरे, तो pledge किए gold की value कम हो गई. Loan वही रहा, इसलिए LTV limit से ऊपर चला गया. तो lender margin call भेजता है: extra gold दो या loan चुकाओ. लेकिन कमाल की बात तो यह है कि auction आख़िरी रास्ता है. इसका मतलब, RBI ने lenders को borrowers को time देने को कहा है. अभी gold loan norms बदलने का कोई proposal नहीं है.",
+      "beats": [
+        {"at": null, "head": ["LOAN LIMIT", "85% OF GOLD"], "kicker": "What is LTV?", "tone": "neutral",
+         "note": "LTV means *loan-to-value*: the share of your gold's worth that a lender may give as a *loan.*",
+         "scene": {"type": "bignum", "icon": "coin", "value": "85%", "tone": "neutral", "label": "MAX LTV, LOANS UP TO ₹2.5 LAKH"}},
+        {"at": "Gold ke daam", "head": ["GOLD PRICE", "FALLS"], "kicker": "Reason 1", "tone": "down",
+         "note": "When gold gets cheaper, the *pledged jewellery* is worth *less* than before.",
+         "scene": {"type": "chain", "items": [{"icon": "chart_decreasing", "label": "GOLD PRICE FALLS"}]}},
+        {"at": "Loan wahi raha", "head": ["LOAN SAME,", "GOLD WORTH LESS"], "kicker": "Reason 2", "tone": "down",
+         "note": "The loan amount stays the same, so the *LTV ratio rises* above the *allowed limit.*",
+         "scene": {"type": "chain", "items": [{"icon": "chart_decreasing", "label": "GOLD PRICE FALLS"}, {"icon": "balance_scale", "label": "LTV GOES ABOVE LIMIT"}]}},
+        {"at": "Toh lender", "head": ["SO THE LENDER", "CALLS YOU"], "kicker": "So…", "tone": "down",
+         "note": "Lenders must keep LTV in limit for the *whole loan,* so they ask for *more gold* or *repayment.*",
+         "scene": {"type": "chain", "items": [{"icon": "chart_decreasing", "label": "GOLD PRICE FALLS"}, {"icon": "balance_scale", "label": "LTV GOES ABOVE LIMIT"}, {"icon": "bell", "label": "MARGIN CALL TO BORROWER"}]}},
+        {"at": "Lekin kamaal ki", "head": ["AUCTION IS", "THE LAST STEP"], "kicker": "The twist", "tone": "up",
+         "note": "Under RBI rules an auction needs *prior notice,* and it is the *last option* after other steps.",
+         "scene": {"type": "icons", "items": [{"icon": "shield", "label": "AUCTION: LAST OPTION"}], "arrows": false}},
+        {"at": "Iska matlab", "head": ["RBI SAYS:", "GIVE TIME"], "kicker": "What it means", "tone": "neutral",
+         "note": "RBI is *watching* lenders and has advised them to give *time* and treat auctions as a *last option.*",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "RBI WATCHING"}, {"icon": "handshake", "label": "TIME FOR BORROWERS"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Business Standard", "title": "RBI monitoring NBFCs' gold loan portfolios amid surge in margin calls: FM", "link": "https://www.business-standard.com/finance/news/rbi-monitoring-nbfcs-gold-loan-portfolios-amid-surge-in-margin-calls-fm-126122100866_1.html"},
+        {"publisher": "Hindu BusinessLine", "title": "RBI monitoring NBFC gold loans; no proposal to change existing norms, says Sitharaman", "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-monitoring-nbfc-gold-loans-no-proposal-to-change-existing-norms-says-sitharaman/article71840988.ece"},
+        {"publisher": "Economic Times", "title": "No change in gold loan norms on RBI's radar: FM", "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-to-keep-gold-loan-rules-unchanged-monitors-nbfcs-amid-gold-price-decline-sitharaman/articleshow/136921842.cms"}
+      ],
+      "summary": {"emoji": "🪙", "line": "Gold prices fell, so gold loans crossed the LTV limit and lenders are sending margin calls; RBI says auctions must be the last option."}
+    }
+  ],
+  "ask": {
+    "cap": "Gold loan margin call ka asar aap ya aapke parivar par pada? Comment mein batao!",
+    "voice": "Gold loan margin call का असर आप या आपके परिवार पर पड़ा? Comment में बताओ!"
+  },
+  "ticker": ["Gold price fall pushes gold loans past LTV limits", "RBI tells lenders: auction only as a last option", "No change planned in gold loan norms, FM says"],
+  "titles": [
+    "Gold Loan Margin Call Explained: Why Lenders Are Calling 🪙",
+    "Why Are Gold Loans Getting Margin Calls? RBI Rules 🏦",
+    "Gold Loan LTV Rule: Margin Call, Auction, RBI Explained ⚠️"
+  ],
+  "thumbnail_texts": ["GOLD LOAN CALLS", "MARGIN CALL?", "GOLD LOAN RULES"],
+  "pinned_comment": "Has a gold loan margin call affected you or your family? Tell us in the comments 🪙",
+  "tags": "gold loan,gold loan margin call,gold loan ltv,rbi gold loan rules,gold loan auction,gold price fall,nbfc gold loan,loan to value ratio,rbi,sitharaman,gold loan news,finance shorts,stock market shorts,stickbiz brief",
+  "description_intro": "🪙 Gold got cheaper, and gold loan borrowers feel it! Here is why lenders send margin calls and what RBI rules say 🏦"
+}
