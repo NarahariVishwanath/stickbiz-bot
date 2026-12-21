@@ -64,7 +64,7 @@ if __name__ == "__main__":
     elif cmd in ("wait-post", "window"):
         slot, date = sys.argv[2], sys.argv[3]
         post = at(date, TIMES[slot]["post"])
-        late = post + dt.timedelta(minutes=CONFIG["max_late_minutes"])
+        late = post + dt.timedelta(minutes=TIMES[slot].get("max_late_minutes", CONFIG["max_late_minutes"]))   # the wrap has its own, longer limit
         if now() > late:
             print(f"too late: the {slot} slot closed at {late:%H:%M} IST")
             sys.exit(3)

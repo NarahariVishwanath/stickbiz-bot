@@ -12,7 +12,7 @@
   "commodity": {"post": "17:30", "news_cutoff": "16:50"},
   "night":     {"post": "21:00", "news_cutoff": "20:20"}
  },
- "wrap": {"post": "17:00", "news_cutoff": "15:50", "_note": "19 Dec 2026 (owner): daily 16:9 market-wrap video after the close, trading days only (data/market_holidays.json), own timers in .github/workflows/wrap.yml; approve on the review issue like the Shorts"},
+ "wrap": {"post": "17:00", "news_cutoff": "15:50", "max_late_minutes": 240, "_note": "19 Dec 2026 (owner): daily 16:9 market-wrap video after the close, trading days only (data/market_holidays.json), own timers in .github/workflows/wrap.yml; approve on the review issue like the Shorts"},
  "max_late_minutes": 30,
  "approve_by_minutes_before": -20,
  "elevenlabs": {"voice_id": "ZuwDzHyjerDGOsNEDssb", "voice_name": "Shyam - Strong and Authoritative", "model": "eleven_multilingual_v2", "keep_model": true,

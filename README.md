@@ -258,6 +258,8 @@ closing auction.
 - **Test:** run "10 · Market wrap — write script" by hand with a past date. An OK on that issue makes a preview only.
 - **Approval:** the review issue `[date-wrap] Market wrap for review` uses the same OK / SKIP / STOP / changes replies
   as the Shorts (`review.yml` routes `slot=wrap`).
+- **Late days** (21 Dec 2026): the wrap can still be written, approved and posted until 21:00 (`wrap.max_late_minutes` in
+  `config.json`); after 17:00 it posts as soon as the video is ready. The Shorts keep the 30-minute limit.
 - **Video** (`wrap_produce.yml` → `bot/wrap/`):
   1. `build.py voice`: ElevenLabs Shyam, speed 1.12, cached per line, long pauses cut to 0.3 s.
      - **Owner, 20 Dec 2026:** index names are said as people say them, never translated ("Nifty fifty", "Nifty
