@@ -104,7 +104,7 @@ def speak_numbers(text, lang=None):
         return f"{decimal_words(m.group(1))} percent"
 
     def plain(m):
-        if len(m.group(1).replace(",", "").split(".")[0]) == 4 and 1900 <= int(float(m.group(1).replace(",", ""))) <= 2100 and not m.group(2):
+        if re.fullmatch(r"\d{4}", m.group(1)) and 1900 <= int(m.group(1)) <= 2100 and not m.group(2):   # not "2,000" (crashed the 21 Dec 4 PM Short)
             y = int(m.group(1))                          # a year: "do hazaar chhabbees"
             return to_hindi_words(y)
         unit = (m.group(2) or "").strip().lower()

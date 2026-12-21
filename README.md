@@ -264,6 +264,8 @@ closing auction.
        Midcap hundred", "Sensex thirty"). Closing levels and point moves are rounded DOWN when spoken (25,728.55 →
        25,728; 68.30 points → 68 points) so they are said in one go. Captions and boards keep the exact figures.
        This is `hindi_numbers.spoken_names`, so it applies to the Shorts too.
+     - **Fix, 21 Dec 2026:** only a bare 4-digit number (`2026`) is read as a year. `2,000` with a comma used to crash
+       the script step (the 21 Dec 4 PM Short was lost to it).
   2. `build.py show`: the timeline in `run/wrap/show.json`.
   3. `build.py kit`: titles, tags and a description with chapters.
   4. `mix.py`: music that is **fully silent while the voice speaks**, plus foley.
