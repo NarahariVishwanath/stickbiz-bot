@@ -1,0 +1,417 @@
+{
+ "title": "Adani Enterprises Share News: GQG Sells ₹6,700 Cr Stake 📉 | StickBiz Brief | 22 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "22 DEC 2026 · 8 AM",
+ "ticker": [
+  "GQG funds sell 2.27% of Adani Enterprises",
+  "Three trade deals link India to $60 trillion+ markets",
+  "Tata Sons faces a 31 December AGM deadline",
+  "Wall Street rises; Anthropic slips about 4%",
+  "US Congress passes AI chip export curbs",
+  "BharatPe gets final RBI nod for offline payments"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "GQG sells 2.27% stake",
+   "broll": "hook",
+   "cap": "Adani share mein ₹6,700 crore ki bikri!",
+   "tts": "Adani share में छह हज़ार सात सौ करोड़ रुपये की बिक्री!",
+   "beats": [
+    {
+     "head": [
+      "₹6,700 CR SALE",
+      "ADANI STOCK DOWN"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "₹6,700 CR",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "ADANI ENTERPRISES",
+      "tape": "BIG SALE · ADANI"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "adani",
+   "tag": "ADANI ENTERPRISES",
+   "headline": "GQG sells 2.27% stake",
+   "broll": "stocks",
+   "cap": "GQG funds ne Adani Enterprises ke ₹6,700 crore se zyada ke shares beche. Share 5% gira.",
+   "tts": "GQG funds ने Adani Enterprises के छह हज़ार सात सौ करोड़ रुपये से ज़्यादा के shares बेचे। Share पाँच percent गिरा।",
+   "beats": [
+    {
+     "head": [
+      "WHO SOLD",
+      "ADANI SHARES?"
+     ],
+     "kicker": "Monday's big deal",
+     "tone": "down",
+     "note": "The shares were sold in *open market deals* on NSE by *two GQG-linked funds.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "briefcase",
+       "label": "GQG FUNDS"
+      },
+      "to": {
+       "icon": "bank",
+       "label": "MARKET BUYERS"
+      },
+      "chip": "2.27% STAKE"
+     }
+    },
+    {
+     "head": [
+      "STOCK ENDS",
+      "5% LOWER"
+     ],
+     "kicker": "Market reaction",
+     "tone": "down",
+     "note": "Adani Enterprises *closed about 5% lower* on Monday, the day of these *large share sales.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "-5%",
+      "tone": "down",
+      "label": "ADANI ENTERPRISES"
+     },
+     "at": "Share 5% gira"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Two big foreign funds sell Adani Enterprises shares worth ₹6,703 crore",
+     "link": "https://www.livemint.com/companies/news/two-big-foreign-funds-sell-adani-enterprises-shares-worth-6-703-crore-11797863340384.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "GQG Partners sells 2.27% stake in Adani Enterprises for ₹6,702 crore",
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "trade",
+   "tag": "TRADE DEALS",
+   "headline": "A $60 trillion opening",
+   "broll": "stocks",
+   "cap": "US, EU aur Canada deals se India ke liye $60 trillion ke markets khulenge.",
+   "tts": "US, EU और Canada deals से India के लिए साठ trillion डॉलर के markets खुलेंगे।",
+   "beats": [
+    {
+     "head": [
+      "3 TRADE DEALS",
+      "$60 TRILLION"
+     ],
+     "kicker": "Goyal in Parliament",
+     "tone": "up",
+     "note": "That is *nearly half of global GDP*. The *EU deal is signed*; US and Canada talks are *largely done.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "handshake",
+      "value": "$60 TN+",
+      "tone": "up",
+      "label": "MARKETS CONNECTED"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Trade deals with US, Canada, EU open access to $60 trn market: Piyush Goyal",
+     "link": "https://www.business-standard.com/economy/news/trade-deals-with-us-canada-eu-open-access-to-60-trn-market-piyush-goyal-126122100906_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Three trade deals open up markets worth over $1 trillion in labour-intensive sectors: Goyal",
+     "link": "https://www.thehindubusinessline.com/economy/three-trade-deals-open-up-markets-worth-over-1-trillion-in-labour-intensive-sectors-goyal/article71841873.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Goyal flags $60 tn opportunity from trade deals",
+     "link": "https://economictimes.indiatimes.com/news/india/piyush-goyal-flags-60-trillion-opportunity-from-indias-hat-trick-trade-deals-us-eu-canada/articleshow/136918993.cms"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "tata",
+   "tag": "TATA SONS",
+   "headline": "The AGM deadline",
+   "broll": "stocks",
+   "cap": "Tata Sons ki AGM deadline 31 December hai. Chandrasekaran ke role par nazar.",
+   "tts": "Tata Sons की AGM deadline इकतीस December है। Chandrasekaran के role पर नज़र।",
+   "beats": [
+    {
+     "head": [
+      "AGM DEADLINE",
+      "31 DECEMBER"
+     ],
+     "kicker": "Tata Sons",
+     "tone": "neutral",
+     "note": "The August AGM (annual shareholder meeting) *lacked quorum* after *curbs on Sir Ratan Tata Trust.*",
+     "scene": {
+      "type": "clip",
+      "image": "bombay_house",
+      "label": "TATA SONS AGM",
+      "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Chandrasekaran's directorship: Tata Sons AGM delay may not pose tenure risk",
+     "link": "https://www.business-standard.com/companies/news/chandrasekaran-s-directorship-tata-sons-agm-delay-may-not-pose-tenure-risk-126122101323_1.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Tata Sons may appoint Chandrasekaran as Additional Director amid uncertainty over AGM as December 31 deadline looms",
+     "link": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html"
+    }
+   ],
+   "bg": {
+    "image": "bombay_house",
+    "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "wallstreet",
+   "tag": "WALL STREET",
+   "headline": "US stocks move higher",
+   "broll": "stocks",
+   "cap": "Wall Street upar raha, lekin Anthropic ka share 4% se zyada gira.",
+   "tts": "Wall Street ऊपर रहा, लेकिन Anthropic का share चार percent से ज़्यादा गिरा।",
+   "beats": [
+    {
+     "head": [
+      "WALL STREET UP",
+      "ANTHROPIC DOWN"
+     ],
+     "kicker": "Overnight in the US",
+     "tone": "neutral",
+     "note": "US indexes *gained on Monday*, but AI company *Anthropic fell* after its strong *recent run.*",
+     "scene": {
+      "type": "compare",
+      "icon": "bar_chart",
+      "left": {
+       "label": "WALL STREET",
+       "value": "UP",
+       "tone": "up"
+      },
+      "right": {
+       "label": "ANTHROPIC",
+       "value": "DOWN",
+       "tone": "down"
+      }
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Wall Street higher as investors eye AI, inflation risks",
+     "link": "https://www.livemint.com/market/wall-street-higher-as-investors-eye-ai-inflation-risks-11797879079746.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+     "link": "https://www.livemint.com/market/anthropic-sinks-as-investors-sell-nasdaq-100-inclusion-rally-11797890203246.html"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "Tuesday's big stock stories: What's likely to move the market in the next trading session",
+     "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "Update: Wall Street Stretches Rally as Holiday-Shortened Week Begins",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-stretches-rally-holiday-214512633.html"
+    }
+   ],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "chips",
+   "tag": "US CHIP BILL",
+   "headline": "AI chip curbs passed",
+   "broll": "stocks",
+   "cap": "US Congress ka China par AI chip sakhti wala bill ab Trump ke paas.",
+   "tts": "US Congress का China पर AI chip सख़्ती वाला bill अब Trump के पास।",
+   "beats": [
+    {
+     "head": [
+      "AI CHIP CURBS",
+      "NEXT: TRUMP"
+     ],
+     "kicker": "US versus China",
+     "tone": "down",
+     "note": "The bill adds *chip tracking* to stop smuggling and pushes *allies* to tighten sales to China.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "classical_building",
+       "label": "US CONGRESS"
+      },
+      "to": {
+       "icon": "scroll",
+       "label": "TRUMP'S DESK"
+      },
+      "chip": "AI CHIP BILL"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "BBC",
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+     "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+     "publisher": "SCMP",
+     "title": "US Congress passes sweeping chip export controls targeting China, pending Trump's signature",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+    }
+   ],
+   "bg": {
+    "image": "nvidia_hq",
+    "credit": "Photo: Coolcaesar · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "bharatpe",
+   "tag": "BHARATPE × RBI",
+   "headline": "Final nod from RBI",
+   "broll": "stocks",
+   "cap": "BharatPe ki parent company ko RBI se offline payments ka final approval mila.",
+   "tts": "BharatPe की parent company को RBI से offline payments का final approval मिला।",
+   "beats": [
+    {
+     "head": [
+      "BHARATPE GETS",
+      "RBI APPROVAL"
+     ],
+     "kicker": "Payments licence",
+     "tone": "up",
+     "note": "As a *payment aggregator*, it can *add merchants*, process payments and *settle money* with them.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "RBI APPROVAL"
+       },
+       {
+        "icon": "mobile_phone",
+        "label": "QR PAYMENTS"
+       },
+       {
+        "icon": "credit_card",
+        "label": "CARD MACHINES"
+       }
+      ],
+      "arrows": false
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "BharatPe gets final RBI approval for its payment aggregator business",
+     "link": "https://www.business-standard.com/finance/news/bharatpe-gets-final-rbi-approval-for-offline-payment-aggregator-business-126122100597_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "BharatPe secures RBI's final approval for Payment Aggregator Licences",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/bharatpe-secures-rbis-final-approval-for-payment-aggregator-licences/article71840622.ece"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "BharatPe Secures RBI Approval For In-Store And Online Payment Aggregation",
+     "link": "https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/"
+    }
+   ],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Adani ki is badi bikri par aapki kya raay hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Adani की इस बड़ी बिक्री पर आपकी क्या राय है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "What do you think about this big share sale in Adani Enterprises? 🤔"
+}

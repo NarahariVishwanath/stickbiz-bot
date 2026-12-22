@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "ज्योतिष",
+  "22 december",
+  "రాశి",
+  "రుణగ్రహీత",
+  "ప్రభాస్",
+  "दुर्घटना",
+  "సీనియర్",
+  "foreign national",
+  "ബോക്സ് ഓഫീസ്",
+  "गौतम अदाणी"
+ ],
+ "top_news": [
+  "Wall Street and oil gain as investors eye AI, inflation risks",
+  "Watch: SpiceJet employees protest outside Gurugram headquarters over salary delays, pending PF dues",
+  "US Senate passes chip export controls amid Nvidia scandal",
+  "India's core sector growth falls to six-month low of 4.5% in November",
+  "Falling gold prices trigger over 50,000 notices from banks to borrowers",
+  "Anthropic's we will 'demote Claude for you' message to researchers upsets many; Dario Amodei's company to",
+  "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag",
+  "Jaipur customer orders 340 samosas for breakfast, while a Bengaluru foodie buys 98 burgers, 78 Choco Lava",
+  "Stocks to Watch for December 22: IIFL Finance, BEML, GE Shipping and more",
+  "Two PSU Banks, One Day: Bank Of India Reports Cyber Incident Hours After Bank Of Maharashtra"
+ ],
+ "tags": [
+  "adani enterprises share",
+  "adani enterprises",
+  "stock market news",
+  "market news today",
+  "adani share news",
+  "tata sons",
+  "chandrasekaran",
+  "wall street",
+  "india trade deals",
+  "gqg partners",
+  "piyush goyal",
+  "bharatpe",
+  "rbi",
+  "stickbiz brief"
+ ],
+ "why": {
+  "adani enterprises share": "lead story tag, hype 2.3",
+  "adani enterprises": "lead story tag, hype 1.5",
+  "stock market news": "story tag, hype 5.5",
+  "market news today": "story tag, hype 4.0",
+  "adani share news": "story tag, hype 3.0",
+  "tata sons": "story tag, hype 1.0",
+  "chandrasekaran": "story tag, hype 1.0",
+  "wall street": "story tag, hype 1.0",
+  "india trade deals": "story tag, hype 0.5",
+  "gqg partners": "story tag, hype 0.0",
+  "piyush goyal": "story tag, hype 0.0",
+  "bharatpe": "story tag, hype 0.0",
+  "rbi": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#AdaniEnterprisesShare",
+  "#AdaniEnterprises",
+  "#AdaniShareNews",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
