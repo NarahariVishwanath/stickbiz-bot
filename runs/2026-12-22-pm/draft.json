@@ -1,0 +1,85 @@
+{
+ "hook": {"cap": "Market gira, aur rupee 92.54 tak fisla!", "voice": "Market गिरा, और rupee 92.54 तक फिसला!",
+  "head": ["MARKET FALLS", "RUPEE SLIPS"], "kicker": "Today's close",
+  "scene": {"type": "hook", "value": "92.54", "icon": "chart_decreasing", "tone": "down", "label": "SENSEX, NIFTY END LOWER", "tape": "MARKET CLOSE · TODAY"}},
+ "stories": [
+  {"id": "market", "tag": "SENSEX × NIFTY", "headline": "Sensex, Nifty close lower",
+   "cap": "Sensex aur Nifty aaj girkar close hue. Monday ko foreign investors ne bhari selling ki thi.",
+   "voice": "Sensex और Nifty आज गिरकर close हुए। Monday को foreign investors ने भारी selling की थी।",
+   "beats": [
+    {"at": null, "head": ["SENSEX, NIFTY", "END IN RED"], "kicker": "Today's close", "tone": "down",
+     "note": "*SBI Life and Asian Paints* were among the drags, each down about *2% or more*.",
+     "scene": {"type": "clip", "image": "bse", "label": "DALAL STREET"}},
+    {"at": "Monday ko foreign", "head": ["FOREIGN MONEY", "MOVES OUT"], "kicker": "Monday's data", "tone": "down",
+     "note": "FIIs are *foreign investors*. Exchange data showed they were *net sellers* on Monday.",
+     "scene": {"type": "icons", "items": [{"icon": "money_with_wings", "label": "FOREIGN MONEY"}, {"icon": "chart_decreasing", "label": "HEAVY SELLING"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Economic Times", "title": "Sensex Today | Nifty 50 | Stock Market Live Updates", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms"},
+    {"publisher": "Hindu BusinessLine", "title": "Sensex today | Stock Market Live", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-22nd-december-2026/article71842764.ece"},
+    {"publisher": "Economic Times", "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms"},
+    {"publisher": "Mint", "title": "Two big foreign funds sell Adani Enterprises shares worth ₹6,703 crore", "link": "https://www.livemint.com/companies/news/two-big-foreign-funds-sell-adani-enterprises-shares-worth-6-703-crore-11797863340384.html"}
+   ],
+   "summary": {"emoji": "📉", "line": "Sensex and Nifty closed lower, after heavy selling by foreign investors on Monday."}},
+  {"id": "rupee", "tag": "RUPEE", "headline": "Rupee slips to 92.54",
+   "cap": "Rupee early trade mein 92.54 per dollar tak gira. Wajah, mazboot dollar aur mehenga crude.",
+   "voice": "Rupee early trade में 92.54 per dollar तक गिरा। वजह, मज़बूत dollar और महँगा crude।",
+   "beats": [
+    {"at": null, "head": ["RUPEE SLIPS", "TO 92.54"], "kicker": "Early trade", "tone": "down",
+     "note": "A *strong US dollar*, *costly crude oil* and a *weak stock market* weighed on the rupee.",
+     "scene": {"type": "compare", "icon": "dollar_banknote", "left": {"label": "MONDAY CLOSE", "value": "92.40", "tone": "neutral"}, "right": {"label": "TODAY EARLY", "value": "92.54", "tone": "down"}}}
+   ],
+   "sources": [
+    {"publisher": "Economic Times", "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms"},
+    {"publisher": "Hindu BusinessLine", "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade", "link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-14-paise-to-9254-against-us-dollar-in-early-trade/article71843823.ece"}
+   ],
+   "summary": {"emoji": "💵", "line": "The rupee fell 14 paise to 92.54 per dollar in early trade."}},
+  {"id": "gold", "tag": "GOLD", "headline": "Gold near 3-week low",
+   "cap": "Gold lagbhag teen hafte ke low par hai. US mein rate hike ki umeed se dabav hai.",
+   "voice": "Gold लगभग तीन हफ़्ते के low पर है। US में rate hike की उम्मीद से दबाव है।",
+   "beats": [
+    {"at": null, "head": ["GOLD NEAR", "3-WEEK LOW"], "kicker": "Global prices", "tone": "down",
+     "note": "Gold pays *no interest*, so *higher rates* make it less attractive. It is down *over 16%* this year.",
+     "scene": {"type": "clip", "image": "gold", "label": "GLOBAL GOLD"}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "Gold hits near three-week low as US rate hike bets weigh", "link": "https://www.thehindubusinessline.com/markets/gold/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh/article71843820.ece"},
+    {"publisher": "Economic Times", "title": "Gold hits near three-week low; US inflation data in focus", "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms"}
+   ],
+   "summary": {"emoji": "🪙", "line": "Global gold hit a near three-week low as markets expect another US rate hike."}},
+  {"id": "acko", "tag": "ACKO IPO", "headline": "Acko files IPO papers",
+   "cap": "Insurance company Acko ne IPO papers file kiye. ₹1,250 crore ke naye shares bechne ka plan hai.",
+   "voice": "Insurance company Acko ने IPO papers file किए। ₹1,250 crore के नए shares बेचने का plan है।",
+   "beats": [
+    {"at": null, "head": ["ACKO FILES", "FOR IPO"], "kicker": "Insurance IPO", "tone": "neutral",
+     "note": "Existing investors also plan to sell *up to 1.9 crore shares* in an *offer for sale.*",
+     "scene": {"type": "flow", "from": {"icon": "shield", "label": "ACKO"}, "to": {"icon": "classical_building", "label": "SEBI"}, "chip": "₹1,250 CR"}}
+   ],
+   "sources": [
+    {"publisher": "Inc42", "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue", "link": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/"},
+    {"publisher": "Economic Times", "title": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue", "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms"}
+   ],
+   "summary": {"emoji": "🛡️", "line": "Insurer Acko filed IPO papers with a fresh issue of up to ₹1,250 crore."}},
+  {"id": "chips", "tag": "US CHIP BILL", "headline": "US tightens AI chip rules",
+   "cap": "US Congress ne AI chip export par sakht bill pass kiya. Pre-market mein Nvidia karib 4% gira.",
+   "voice": "US Congress ने AI chip export पर सख्त bill pass किया। Pre-market में Nvidia करीब 4% गिरा।",
+   "beats": [
+    {"at": null, "head": ["US TIGHTENS", "CHIP EXPORTS"], "kicker": "Global tech", "tone": "down",
+     "note": "The bill now goes to *President Trump*. It aims to *limit China's access* to advanced AI chips.",
+     "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "US CONGRESS"}, {"icon": "locked", "label": "CHIP CURBS"}, {"icon": "chart_decreasing", "label": "NVIDIA DOWN"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "BBC", "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal", "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"},
+    {"publisher": "CNBC", "title": "Chip stocks fall after House passes bill tightening AI export controls", "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"},
+    {"publisher": "Yahoo Finance", "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses", "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"}
+   ],
+   "summary": {"emoji": "🔒", "line": "US Congress passed tighter AI chip export controls, and Nvidia slipped about 4%."}}
+ ],
+ "ask": {"cap": "Aaj aapka portfolio gira? Comment mein batao!", "voice": "आज आपका portfolio गिरा? Comment में बताओ!"},
+ "ticker": ["Sensex and Nifty close lower on Tuesday", "Rupee touches 92.54 per dollar in early trade", "Global gold near a three-week low", "Acko files IPO papers with ₹1,250 crore fresh issue", "US Congress passes AI chip export curbs"],
+ "titles": ["Stock Market Today: Sensex, Nifty Fall Again 📉", "Why Market Down Today? Sensex, Nifty Close Lower 📉", "Sensex, Nifty Today: Red Close on 22 Dec 🔻"],
+ "thumbnail_texts": ["MARKET FALLS", "RUPEE AT 92.54", "SENSEX DOWN"],
+ "pinned_comment": "Did your portfolio fall today? Tell us in the comments 👇",
+ "tags": "stock market today,sensex today,nifty today,market close,why market down today,fii selling,rupee today,gold price,acko ipo,nvidia,business news,share market news,stock market shorts,stickbiz brief",
+ "description_intro": "Sensex and Nifty end lower, the rupee slips and gold hits a near three-week low 📉🔥"
+}

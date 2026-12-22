@@ -1,0 +1,82 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "నటుడు",
+  "कुशाल मेंडिस",
+  "தமிழ் நாடு",
+  "അറസ്റ്റ്",
+  "காந்திபுரம்",
+  "பயிர்",
+  "నసీరుద్దీన్ షా",
+  "મોરબી",
+  "अजमेर",
+  "pink line"
+ ],
+ "top_news": [
+  "Stock Market Crash LIVE: Sensex drops 500 pts, Nifty near 25,400; SmallCaps underperform",
+  "Gold Rate Today December 22: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+  "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars",
+  "Acko's IPO to include Rs 1,250 crore fresh issue; Lightspeed, Amazon among sellers",
+  "Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow",
+  "How the Hormuz Crisis Is Redrawing India's Energy Map",
+  "Gold loan stress: NBFCs go slow on auctions, give borrowers more time",
+  "\"I've Learned Hard Lessons\": Jensen Huang's Holiday Note To Nvidia Staff",
+  "Watch: SpiceJet employees protest outside Gurugram headquarters over salary delays, pending PF dues",
+  "India ChatGPT's Largest Market By Weekly Users: OpenAI"
+ ],
+ "tags": [
+  "nifty today",
+  "market close",
+  "sensex today",
+  "rupee today",
+  "acko ipo",
+  "gold price",
+  "stock market today",
+  "stock market shorts",
+  "why market down today",
+  "share market news",
+  "nvidia",
+  "fii selling",
+  "business news",
+  "diamond export ipo",
+  "export container ipo",
+  "fresh issue ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "nifty today": "lead story tag, hype 3.0",
+  "market close": "lead story tag, hype 2.5",
+  "sensex today": "lead story tag, hype 2.0",
+  "rupee today": "lead story tag, hype 0.0",
+  "acko ipo": "story tag, hype 93.0",
+  "gold price": "story tag, hype 7.5",
+  "stock market today": "story tag, hype 5.5",
+  "stock market shorts": "story tag, hype 5.5",
+  "why market down today": "story tag, hype 3.0",
+  "share market news": "story tag, hype 3.0",
+  "nvidia": "story tag, hype 2.0",
+  "fii selling": "story tag, hype 1.5",
+  "business news": "story tag, hype 1.0",
+  "diamond export ipo": "tag on competitors' top Shorts this week (40,976 views)",
+  "export container ipo": "tag on competitors' top Shorts this week (40,332 views)",
+  "fresh issue ipo": "tag on competitors' top Shorts this week (10,586 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#NiftyToday",
+  "#MarketClose",
+  "#SensexToday",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
