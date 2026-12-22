@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "janith liyanage",
+  "uidai my aadhaar",
+  "स्टॉक",
+  "சீமான்",
+  "गीत",
+  "motilal oswal buy stock picks",
+  "বাংলাদেশ সরকার",
+  "ஜீவா",
+  "mahindra beacon car",
+  "श्रीनगर - लेह हाईवे"
+ ],
+ "top_news": [
+  "Stock Market Today, Dec 22: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens",
+  "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain",
+  "JSW Group to invest Rs 45,000 crore in Singur; plans EV plant, industrial park and township: Suvendu Adhik",
+  "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
+  "SEBI board clears proposal to scrap additional disclosure norms for foreign portfolio investors",
+  "Centre Summons Meta Officials After 5.44 Million Posts Blocked In 6 Months",
+  "GIFT City's Top 10 Global Capability Centres See 5X Jump In Workforce",
+  "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars",
+  "No plans to privatise or merge public sector banks, Centre tells Rajya Sabha",
+  "European shares up, US stocks set to fall on US chip curbs"
+ ],
+ "tags": [
+  "crude oil price",
+  "finance shorts",
+  "hinglish finance news",
+  "rupee fall explained",
+  "fii selling",
+  "rupee vs dollar",
+  "dollar to rupee",
+  "dollar index",
+  "us fed rate hike",
+  "why is rupee falling",
+  "rupee today",
+  "indian rupee",
+  "forex news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "crude oil price": "story tag, hype 4.7",
+  "finance shorts": "story tag, hype 4.0",
+  "hinglish finance news": "story tag, hype 2.0",
+  "rupee fall explained": "story tag, hype 1.7",
+  "fii selling": "story tag, hype 1.5",
+  "rupee vs dollar": "story tag, hype 1.0",
+  "dollar to rupee": "story tag, hype 1.0",
+  "dollar index": "story tag, hype 1.0",
+  "us fed rate hike": "story tag, hype 0.7",
+  "why is rupee falling": "story tag, hype 0.0",
+  "rupee today": "story tag, hype 0.0",
+  "indian rupee": "story tag, hype 0.0",
+  "forex news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#CrudeOilPrice",
+  "#FinanceShorts",
+  "#HinglishFinanceNews",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

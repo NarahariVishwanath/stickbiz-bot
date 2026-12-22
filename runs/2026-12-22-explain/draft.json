@@ -1,0 +1,71 @@
+{
+  "question": "Why is the rupee falling?",
+  "recap": {
+    "cap": "Ek line mein: mehenge crude, strong dollar aur foreign selling ne rupee ko dabaya hai.",
+    "voice": "एक line में: महंगे crude, strong dollar और foreign selling ने rupee को दबाया है।",
+    "items": [
+      {"icon": "oil_drum", "text": "Crude oil turns costly"},
+      {"icon": "dollar_banknote", "text": "Dollar stays strong"},
+      {"icon": "money_with_wings", "text": "Foreign investors sell"}
+    ]
+  },
+  "hook": {
+    "cap": "Rupee kyun gir raha hai? 5 din mein 80 paise!",
+    "voice": "Rupee क्यों गिर रहा है? 5 दिन में 80 paise!",
+    "head": ["WHY IS THE", "RUPEE FALLING?"],
+    "kicker": "Tonight's question",
+    "scene": {"type": "hook", "value": "₹92.79", "icon": "chart_decreasing", "tone": "down", "label": "RUPEE VS US DOLLAR", "tape": "5TH DAY OF FALL"}
+  },
+  "stories": [
+    {
+      "id": "rupee",
+      "tag": "RUPEE VS DOLLAR",
+      "headline": "Why the rupee is falling",
+      "cap": "Aaj rupee 39 paise gir kar 92.79 per dollar par close hua. West Asia ke tension se crude oil $91 ke paar pahunch gaya. Isse inflation ki chinta badhi, US Fed ke rate hike ki ummeed bhi, aur dollar ko taakat mili. Upar se FIIs, yaani foreign investors, ne Monday ko ₹9,429.67 crore ke shares beche. Lekin kamaal ki baat to yeh hai ki 80 paise ki girawat mein 39 paise sirf aaj aaye. Iska matlab, dollar wala kharcha ab mehenga pad sakta hai. Ab nazar Wednesday ke US inflation data par hai.",
+      "voice": "आज rupee 39 paise गिर कर 92.79 per dollar पर close हुआ। West Asia के tension से crude oil $91 के पार पहुँच गया। इससे inflation की चिंता बढ़ी, US Fed के rate hike की उम्मीद भी, और dollar को ताक़त मिली। ऊपर से FIIs, यानी foreign investors, ने Monday को ₹9,429.67 crore के shares बेचे। लेकिन कमाल की बात तो यह है कि 80 paise की गिरावट में 39 paise सिर्फ़ आज आए। इसका मतलब, dollar वाला खर्चा अब महंगा पड़ सकता है। अब नज़र Wednesday के US inflation data पर है।",
+      "beats": [
+        {"at": null, "head": ["5TH DAY", "IN THE RED"], "kicker": "Tuesday's close", "tone": "down",
+         "note": "The rupee has lost *80 paise* in *five sessions* against the US dollar.",
+         "scene": {"type": "compare", "icon": "dollar_banknote", "left": {"label": "MONDAY", "value": "92.40", "tone": "neutral"}, "right": {"label": "TUESDAY", "value": "92.79", "tone": "down"}}},
+        {"at": "West Asia ke", "head": ["CRUDE OIL", "ABOVE $91"], "kicker": "Reason 1", "tone": "down",
+         "note": "Tensions in *West Asia* have pushed up *oil prices*, adding pressure on the rupee.",
+         "scene": {"type": "chain", "items": [{"icon": "warning", "label": "WEST ASIA TENSION"}, {"icon": "oil_drum", "label": "CRUDE OIL GETS COSTLY"}]}},
+        {"at": "Isse inflation ki", "head": ["DOLLAR GETS", "STRONGER"], "kicker": "Reason 2", "tone": "down",
+         "note": "Traders expect the *US central bank* to *raise rates* again, which supports the *dollar.*",
+         "scene": {"type": "chain", "items": [{"icon": "oil_drum", "label": "CRUDE OIL GETS COSTLY"}, {"icon": "fire", "label": "INFLATION WORRY"}, {"icon": "bank", "label": "US RATE HIKE EXPECTED"}, {"icon": "dollar_banknote", "label": "DOLLAR STAYS STRONG"}]}},
+        {"at": "Upar se FIIs", "head": ["FOREIGN MONEY", "MOVES OUT"], "kicker": "Reason 3", "tone": "down",
+         "note": "*Foreign fund selling* and *weak Indian markets* added to the pressure.",
+         "scene": {"type": "flow", "from": {"icon": "bar_chart", "label": "INDIAN SHARES"}, "to": {"icon": "briefcase", "label": "FIIs SELL"}, "chip": "₹9,429.67 CR"}},
+        {"at": "Lekin kamaal ki", "head": ["HALF THE FALL", "IN ONE DAY?"], "kicker": "The twist", "tone": "down",
+         "note": "Today's *39 paise* drop is almost *half* of the five-day loss. On Monday it was just *2 paise.*",
+         "scene": {"type": "compare", "icon": "stopwatch", "left": {"label": "5 DAYS", "value": "80 P", "tone": "neutral"}, "right": {"label": "TODAY", "value": "39 P", "tone": "down"}}},
+        {"at": "Iska matlab, dollar", "head": ["DOLLAR COSTS", "MORE NOW"], "kicker": "What it means", "tone": "neutral",
+         "note": "Each dollar now needs *more rupees.* The *US inflation reading* on Wednesday is the next cue.",
+         "scene": {"type": "icons", "items": [{"icon": "dollar_banknote", "label": "DOLLAR BILLS"}, {"icon": "money_with_wings", "label": "MORE RUPEES"}, {"icon": "calendar", "label": "US DATA WEDNESDAY"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Rupee falls 39 paise to 92.79 against US dollar, extends losing streak to fifth session", "link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-39-paise-to-9279-against-us-dollar-extends-losing-streak-to-fifth-session/article71845128.ece"},
+        {"publisher": "Economic Times", "title": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"},
+        {"publisher": "Hindu BusinessLine", "title": "Silver crashes ₹5,000 to over 14-month low of ₹1.49 lakh; gold falls ₹1,200", "link": "https://www.thehindubusinessline.com/markets/gold/silver-crashes-5000-to-over-14-month-low-of-149-lakh-gold-falls-1200/article71845133.ece"},
+        {"publisher": "Economic Times", "title": "Gold, silver prices slide as US Treasury yields top 5%", "link": "https://economictimes.indiatimes.com/world/business/gold-usually-shines-when-markets-are-nervous-so-why-is-it-falling-how-high-interest-rates-work-against-gold-owners-explained-simply/articleshow/136950528.cms"},
+        {"publisher": "CNBC", "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge", "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"},
+        {"publisher": "Mint", "title": "Two big foreign funds sell Adani Enterprises shares worth ₹6,703 crore", "link": "https://www.livemint.com/companies/news/two-big-foreign-funds-sell-adani-enterprises-shares-worth-6-703-crore-11797863340384.html"}
+      ],
+      "summary": {"emoji": "💱", "line": "The rupee closed at 92.79 per dollar, down for a fifth session, as costly crude, a firm dollar and foreign fund selling weighed on it."}
+    }
+  ],
+  "ask": {
+    "cap": "Rupee girne ka asar aap par pada? Comment mein batao!",
+    "voice": "Rupee गिरने का असर आप पर पड़ा? Comment में बताओ!"
+  },
+  "ticker": ["Rupee closes at 92.79 per dollar, falls for a fifth straight session"],
+  "titles": [
+    "Why Is the Rupee Falling? Explained 📉",
+    "Rupee vs Dollar Today: Why ₹ Hit 92.79 💱",
+    "Rupee Falls 5 Days in a Row: What's Behind It? 🤔"
+  ],
+  "thumbnail_texts": ["RUPEE FALLING?", "₹92.79 PER $", "5 DAYS DOWN"],
+  "pinned_comment": "Has the falling rupee affected you? Tell us in the comments 👇",
+  "tags": "why is rupee falling,rupee vs dollar,rupee today,dollar to rupee,rupee fall explained,indian rupee,crude oil price,us fed rate hike,fii selling,dollar index,forex news,finance shorts,hinglish finance news,stickbiz brief",
+  "description_intro": "Rupee down for a fifth straight day 📉 Here is the chain behind it: crude oil, the US dollar and foreign selling 💱"
+}
