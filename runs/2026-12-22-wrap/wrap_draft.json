@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-22",
+ "date_label": "TUE 22 DEC 2026",
+ "hook": [
+  {"id": "h1", "cap": "Share market lagatar doosre din gira, lekin din ke low se achhi recovery aayi.", "voice": "Share market लगातार दूसरे दिन गिरा, लेकिन दिन के low से अच्छी recovery आई।", "shot": {"type": "title", "kicker": "TODAY ON DALAL STREET", "title": "SECOND DAY OF SELLING", "sub": "Low se recovery, phir bhi laal nishaan"}},
+  {"id": "h2", "cap": "Reports ke mutabik mehenge crude aur oonchi US bond yields ne dabav banaya.", "voice": "Reports के मुताबिक महंगे crude और ऊँची US bond yields ने दबाव बनाया।", "shot": {"type": "chain", "items": ["COSTLY CRUDE", "HIGH US YIELDS", "MARKET PRESSURE"]}}
+ ],
+ "intro": {"id": "i1", "cap": "Namaskar, aap dekh rahe hain StickBiz Brief, aur aaj hai Tuesday, 22 December ka market wrap.", "voice": "नमस्कार, आप देख रहे हैं StickBiz Brief, और आज है Tuesday, 22 December का market wrap।"},
+ "rundown": [
+  {"title": "SELLING, THEN REBOUND", "sub": "Second straight fall, off the day's low", "tag": "MARKETS"},
+  {"title": "CRUDE AND US YIELDS", "sub": "The pressure points reports point to", "tag": "WHY"},
+  {"title": "PHARMA STANDS OUT", "sub": "Media and chemicals among the big drags", "tag": "SECTORS"},
+  {"title": "STOCKS AND FLOWS", "sub": "Titan up, Asian Paints down, FII selling", "tag": "MOVERS"},
+  {"title": "THE CLOSE", "sub": "Nifty 25,465 · Sensex 82,831", "tag": "INDICES"}
+ ],
+ "sections": [
+  {"id": "story", "tab": "MARKETS", "headline": "Selling runs into a second day", "sub": "Din ke low se sambhla bazaar", "src": "SOURCE: CNBCTV18 · BUSINESS TODAY", "photo": "dalal",
+   "lines": [
+    {"id": "s1l1", "cap": "Aaj bikvali ka lagatar doosra session raha.", "voice": "आज बिकवाली का लगातार दूसरा session रहा।", "shot": {"type": "title", "kicker": "SESSION TWO", "title": "SELLING CONTINUES", "sub": "Benchmarks fall again on Tuesday"}},
+    {"id": "s1l6", "cap": "Aaj kai sectors ke shares par bikvali ka dabav dikha.", "voice": "आज कई sectors के shares पर बिकवाली का दबाव दिखा।", "shot": null},
+    {"id": "s1l2", "cap": "Din ke dauraan Nifty 25,247.85 tak fisal gaya tha.", "voice": "दिन के दौरान Nifty 25,247.85 तक फिसल गया था।", "shot": {"type": "bignum", "kicker": "NIFTY 50 · DAY LOW", "value": "25,247.85", "label": "INTRADAY", "tone": "down"}},
+    {"id": "s1l3", "cap": "Wahan se bazaar sambhla aur kaafi nuksaan ghata liya.", "voice": "वहाँ से बाज़ार सँभला और काफ़ी नुकसान घटा लिया।", "shot": null},
+    {"id": "s1l7", "cap": "Matlab din ki shuruaati ghabrahat baad mein kuch kam hui.", "voice": "मतलब दिन की शुरुआती घबराहट बाद में कुछ कम हुई।", "shot": null},
+    {"id": "s1l4", "cap": "Aaj weekly derivatives expiry bhi thi.", "voice": "आज weekly derivatives expiry भी थी।", "shot": {"type": "stamp", "text": "EXPIRY DAY", "tone": "neutral"}},
+    {"id": "s1l5", "cap": "Din bhar bazaar mein tez utaar-chadhav raha.", "voice": "दिन भर बाज़ार में तेज़ उतार-चढ़ाव रहा।", "shot": null}
+   ]},
+  {"id": "why", "tab": "WHY", "headline": "Crude and US yields weigh on mood", "sub": "Reports ke mutabik dabav ki wajah", "src": "SOURCE: INDIA TODAY · CNBCTV18", "photo": "fed_eccles",
+   "lines": [
+    {"id": "s2l1", "cap": "Reports ke mutabik Brent crude $90 ke upar rehna badi chinta hai.", "voice": "Reports के मुताबिक Brent crude $90 के ऊपर रहना बड़ी चिंता है।", "shot": {"type": "bignum", "kicker": "BRENT CRUDE", "value": "$90+", "label": "PER BARREL", "tone": "up"}},
+    {"id": "s2l6", "cap": "Reports Middle East mein supply ki chinta bhi batate hain.", "voice": "Reports Middle East में supply की चिंता भी बताते हैं।", "shot": null},
+    {"id": "s2l2", "cap": "India tel import karta hai, isliye mehenga crude import bill badha sakta hai.", "voice": "India तेल import करता है, इसलिए महंगा crude import bill बढ़ा सकता है।", "shot": {"type": "chain", "items": ["CRUDE UP", "IMPORT BILL UP", "INFLATION RISK"]}},
+    {"id": "s2l3", "cap": "Aur isse mehengai aur rupee par bhi dabav aa sakta hai.", "voice": "और इससे महँगाई और rupee पर भी दबाव आ सकता है।", "shot": null},
+    {"id": "s2l4", "cap": "Doosri chinta US ki oonchi bond yields hain.", "voice": "दूसरी चिंता US की ऊँची bond yields हैं।", "shot": {"type": "doc", "head": "REPORTED PRESSURE", "lines": ["US bond yields stay high", "Riskier assets feel the heat"], "source": "Reports: India Today, CNBCTV18"}},
+    {"id": "s2l5", "cap": "Yields oonchi hon, toh equity jaise risky assets par dabav badhta hai.", "voice": "Yields ऊँची हों, तो equity जैसे risky assets पर दबाव बढ़ता है।", "shot": null},
+    {"id": "s2l7", "cap": "Aur global interest rates badhne ki aashanka ne bhi savdhani badhai.", "voice": "और global interest rates बढ़ने की आशंका ने भी सावधानी बढ़ाई।", "shot": null},
+    {"id": "s2l8", "cap": "Yaani aaj ke dabav mein global factors ka bada haath dikha.", "voice": "यानी आज के दबाव में global factors का बड़ा हाथ दिखा।", "shot": null}
+   ]},
+  {"id": "sectors", "tab": "SECTORS", "headline": "Pharma holds up as most sectors slip", "sub": "Pharma aur healthcare hare nishaan mein", "src": "SOURCE: BUSINESS STANDARD · INDIA TODAY", "photo": "nse",
+   "lines": [
+    {"id": "s3l1", "cap": "Pharma aur healthcare index girte bazaar mein bhi upar rahe.", "voice": "Pharma और healthcare index गिरते बाज़ार में भी ऊपर रहे।", "shot": {"type": "title", "kicker": "BUCKING THE TREND", "title": "PHARMA AND HEALTHCARE UP", "sub": "Consumer Durables bhi upar"}},
+    {"id": "s3l2", "cap": "Consumer Durables index bhi badhat ke saath band hua.", "voice": "Consumer Durables index भी बढ़त के साथ बंद हुआ।", "shot": null},
+    {"id": "s3l3", "cap": "Doosri taraf, media aur chemical index sabse zyada girne walon mein rahe.", "voice": "दूसरी तरफ़, media और chemical index सबसे ज़्यादा गिरने वालों में रहे।", "shot": {"type": "doc", "head": "SECTOR DRAGS", "lines": ["Media and Chemicals", "FMCG, Realty and Auto", "Banking stocks"], "source": "Reports: Business Today, India Today"}},
+    {"id": "s3l4", "cap": "FMCG, realty aur auto mein bhi kamzori dikhi.", "voice": "FMCG, realty और auto में भी कमज़ोरी दिखी।", "shot": null},
+    {"id": "s3l5", "cap": "Banking shares ne bhi bazaar ko neeche kheencha.", "voice": "Banking shares ने भी बाज़ार को नीचे खींचा।", "shot": null},
+    {"id": "s3l6", "cap": "Financial shares ne bhi girawat mein bada hissa daala.", "voice": "Financial shares ने भी गिरावट में बड़ा हिस्सा डाला।", "shot": null},
+    {"id": "s3l7", "cap": "Yaani kamzori sirf ek-do sectors tak seemit nahin rahi.", "voice": "यानी कमज़ोरी सिर्फ़ एक-दो sectors तक सीमित नहीं रही।", "shot": null},
+    {"id": "s3l8", "cap": "Aur pharma ne aaj baaki bazaar se bilkul alag raah pakdi.", "voice": "और pharma ने आज बाकी बाज़ार से बिल्कुल अलग राह पकड़ी।", "shot": null}
+   ]},
+  {"id": "movers", "tab": "MOVERS", "headline": "Titan gains, Asian Paints among losers", "sub": "Nifty ke bade movers", "src": "SOURCE: MONEYCONTROL · INDIA TODAY", "photo": "bse",
+   "lines": [
+    {"id": "s4l1", "cap": "Titan aaj girte bazaar mein top gainers mein raha.", "voice": "Titan आज गिरते बाज़ार में top gainers में रहा।", "shot": {"type": "title", "kicker": "TOP GAINER", "title": "TITAN BUCKS THE FALL", "sub": "Girte bazaar mein bhi badhat"}},
+    {"id": "s4l2", "cap": "Asian Paints aur Shriram Finance bade losers mein rahe.", "voice": "Asian Paints और Shriram Finance बड़े losers में रहे।", "shot": {"type": "doc", "head": "AMONG THE LOSERS", "lines": ["Asian Paints", "Shriram Finance", "SBI Life"], "source": "Reports: Business Standard, Moneycontrol"}},
+    {"id": "s4l3", "cap": "SBI Life bhi top losers ki list mein shamil raha.", "voice": "SBI Life भी top losers की list में शामिल रहा।", "shot": null},
+    {"id": "s4l4", "cap": "IndiGo aur Bharti Airtel par bhi bikvali ka dabav raha.", "voice": "IndiGo और Bharti Airtel पर भी बिकवाली का दबाव रहा।", "shot": {"type": "title", "kicker": "UNDER PRESSURE", "title": "INDIGO AND BHARTI AIRTEL", "sub": "Dono shares mein bikvali"}},
+    {"id": "s4l5", "cap": "Yaani kuch bade naam bhi aaj ki girawat se nahin bach paaye.", "voice": "यानी कुछ बड़े नाम भी आज की गिरावट से नहीं बच पाए।", "shot": null},
+    {"id": "s4l6", "cap": "Aur Titan jaise gainers bhi index ko girne se nahin rok paaye.", "voice": "और Titan जैसे gainers भी index को गिरने से नहीं रोक पाए।", "shot": null}
+   ]},
+  {"id": "broader", "tab": "BROADER", "headline": "Smallcaps fall harder than the Nifty", "sub": "Midcap aur smallcap par zyada maar", "src": "SOURCE: BUSINESS STANDARD · CNBCTV18", "photo": "nse",
+   "lines": [
+    {"id": "s5l1", "cap": "Nifty Midcap 100 index 0.63% gira.", "voice": "Nifty Midcap 100 index 0.63% गिरा।", "shot": {"type": "bars", "title": "INDICES · DAY", "rows": [{"name": "NIFTY 50", "value": -0.38}, {"name": "SENSEX", "value": -0.54}, {"name": "MIDCAP 100", "value": -0.63, "hl": true}, {"name": "SMALLCAP 100", "value": -1.15, "hl": true}]}},
+    {"id": "s5l2", "cap": "Nifty Smallcap 100 mein 1.15% ki badi giraavat aayi.", "voice": "Nifty Smallcap 100 में 1.15% की बड़ी गिरावट आई।", "shot": null},
+    {"id": "s5l5", "cap": "Matlab chhoti companies ke shares mein giraavat zyada gehri rahi.", "voice": "मतलब छोटी companies के shares में गिरावट ज़्यादा गहरी रही।", "shot": null},
+    {"id": "s5l3", "cap": "Advance-decline ratio 1:3 raha.", "voice": "Advance-decline ratio 1:3 रहा।", "shot": {"type": "bignum", "kicker": "ADVANCE : DECLINE", "value": "1:3", "label": "WEAK BREADTH", "tone": "down"}},
+    {"id": "s5l4", "cap": "Matlab chadhne wale har share ke saamne kareeb 3 share gire.", "voice": "मतलब चढ़ने वाले हर share के सामने करीब 3 share गिरे।", "shot": null}
+   ]},
+  {"id": "flows", "tab": "FLOWS", "headline": "FIIs were net sellers on Monday", "sub": "Videshi nivesh aur rupee par nazar", "src": "SOURCE: BUSINESS STANDARD · BUSINESSLINE", "photo": "rupee_notes",
+   "lines": [
+    {"id": "s6l1", "cap": "FII Monday ko net sellers rahe the.", "voice": "FII Monday को net sellers रहे थे।", "shot": {"type": "title", "kicker": "FII · MONDAY", "title": "FIIs WERE NET SELLERS", "sub": "Monday ko net bikvali"}},
+    {"id": "s6l4", "cap": "Matlab FII ne jitna kharida, usse zyada value ke shares beche.", "voice": "मतलब FII ने जितना खरीदा, उससे ज़्यादा value के shares बेचे।", "shot": null},
+    {"id": "s6l2", "cap": "Yeh aankda pichhle session ka hai, aaj ka nahin.", "voice": "यह आँकड़ा पिछले session का है, आज का नहीं।", "shot": {"type": "stamp", "text": "MONDAY DATA", "tone": "neutral"}},
+    {"id": "s6l3", "cap": "Reports ke mutabik kamzor rupee ne bhi chinta badhai hai.", "voice": "Reports के मुताबिक कमज़ोर rupee ने भी चिंता बढ़ाई है।", "shot": {"type": "chain", "items": ["WEAK RUPEE", "COSTLIER IMPORTS", "INFLATION RISK"]}},
+    {"id": "s6l5", "cap": "Aur isse bahar se aane wala saamaan mehenga padta hai.", "voice": "और इससे बाहर से आने वाला सामान महंगा पड़ता है।", "shot": null}
+   ]},
+  {"id": "next", "tab": "NEXT", "headline": "Market holiday on Friday for Christmas", "sub": "25 December ko trading band", "src": "SOURCE: NSE · BSE HOLIDAY LIST", "photo": "bse",
+   "lines": [
+    {"id": "s7l1", "cap": "Friday, 25 December ko Christmas par share market band rahega.", "voice": "Friday, 25 December को Christmas पर share market बंद रहेगा।", "shot": {"type": "dates", "items": [{"date": "FRI 25 DEC", "title": "MARKET HOLIDAY", "sub": "Christmas"}]}},
+    {"id": "s7l3", "cap": "Yaani is hafte Friday ko trading nahin hogi.", "voice": "यानी इस हफ़्ते Friday को trading नहीं होगी।", "shot": null},
+    {"id": "s7l2", "cap": "Tab tak crude aur US bond yields se judi khabron par nazar rahegi.", "voice": "तब तक crude और US bond yields से जुड़ी खबरों पर नज़र रहेगी।", "shot": {"type": "title", "kicker": "WHAT TO WATCH", "title": "CRUDE AND US YIELDS", "sub": "Aaj ke do bade pressure points"}}
+   ]},
+  {"id": "close", "tab": "THE CLOSE", "headline": "Sensex and Nifty end in the red", "sub": "Lagatar doosre din giraavat", "src": "SOURCE: BUSINESS STANDARD · BUSINESS TODAY", "photo": "dalal",
+   "lines": [
+    {"id": "c1", "cap": "Nifty 50 aaj 0.38% girkar 25,465.20 par band hua.", "voice": "Nifty 50 आज 0.38% गिरकर 25,465.20 पर बंद हुआ।", "shot": {"type": "board", "rows": [{"name": "NIFTY 50", "level": "25,465.20", "pct": -0.38}, {"name": "SENSEX", "level": "82,831.56", "pct": -0.54}, {"name": "MIDCAP 100", "level": "", "pct": -0.63}, {"name": "SMALLCAP 100", "level": "", "pct": -1.15}]}},
+    {"id": "c2", "cap": "Sensex 446 points neeche 82,831.56 par raha, yaani dono laal nishaan mein.", "voice": "Sensex 446 points नीचे 82,831.56 पर रहा, यानी दोनों लाल निशान में।", "shot": null},
+    {"id": "c3", "cap": "Midcap aur smallcap index bhi aaj neeche hi band hue.", "voice": "Midcap और smallcap index भी आज नीचे ही बंद हुए।", "shot": null},
+    {"id": "c4", "cap": "Aur dono bade index ke liye yeh lagatar doosri giraavat rahi.", "voice": "और दोनों बड़े index के लिए यह लगातार दूसरी गिरावट रही।", "shot": null}
+   ]}
+ ],
+ "outro": {"id": "z1", "cap": "Aaj low se recovery ke baad bhi bazaar giraavat ke saath band hua.", "voice": "आज low से recovery के बाद भी बाज़ार गिरावट के साथ बंद हुआ।"},
+ "ask": {"cap": "Aaj ki giraavat mein aapko sabse badi wajah kya lagi, crude ya US bond yields? Comment mein batao!", "voice": "आज की गिरावट में आपको सबसे बड़ी वजह क्या लगी, crude या US bond yields? Comment में बताओ!"},
+ "titles": [
+  "Stock Market Today: 22 Dec 2026, Second Day of Fall 📉",
+  "Sensex Nifty Today: 22 Dec 2026, Recovery From Day's Low 📊",
+  "Share Market Closing: 22 Dec 2026, Crude Pressure 🛢️"
+ ],
+ "thumbnail_texts": ["DOOSRE DIN GIRAAVAT", "LOW SE RECOVERY", "CRUDE KA DABAV"],
+ "pinned_comment": "What do you think weighed more on the market today: crude oil or US bond yields? 🤔",
+ "tags": "stock market today, sensex nifty today, share market closing, market wrap, nifty 50, sensex, crude oil, us bond yields, pharma stocks, fii data, smallcap, midcap, share market hindi, stickbiz brief",
+ "description_intro": "📉 Dalal Street par doosre din bhi bikvali, lekin din ke low se sambhla bazaar! Poori closing bell kahani yahan 👇",
+ "summary": [
+  "📉 Sensex aur Nifty lagatar doosre din laal nishaan mein band hue",
+  "🔄 Din ke low se bazaar ne kaafi nuksaan ghata liya",
+  "🛢️ Mehenga crude aur oonchi US bond yields pressure points rahe",
+  "💊 Pharma aur healthcare girte bazaar mein bhi upar rahe",
+  "🏦 Monday ko FII net sellers rahe the",
+  "🎄 25 December ko Christmas par market band rahega"
+ ],
+ "sources": [
+  {"publisher": "Moneycontrol", "title": "Live: Nifty below 25,400 on expiry day; IT sector 2027 outlook | Closing Bell", "link": "https://www.moneycontrol.com/news/videos/business/markets/live-nifty-below-25-400-on-expiry-day-it-sector-2027-outlook-closing-bell-14109391.html"},
+  {"publisher": "Business Standard", "title": "Stock Market LIVE: Sensex falls for 2nd day, down 446 pts; Nifty at 25,465; Airtel, banks top drags", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"},
+  {"publisher": "Hindu BusinessLine", "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade", "link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-14-paise-to-9254-against-us-dollar-in-early-trade/article71843823.ece"},
+  {"publisher": "CNBCTV18", "title": "Stock market investors lose ₹8 lakh crore in two days - Check the biggest losers", "link": "https://www.cnbctv18.com/market/rs8-lakh-crore-market-cap-loss-two-days-sensex-nifty-biggest-stock-losers-waaree-energies-psu-banks-20058923.htm"},
+  {"publisher": "Business Today", "title": "BT Closing Bell: Sensex, Nifty extend losses but pare sharp intraday declines; what experts say", "link": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-but-pare-sharp-intraday-declines-what-experts-say-575063-2026-12-22"},
+  {"publisher": "India Today", "title": "Sensex sheds 470 points, Nifty ends near 25,440 amid investor caution", "link": "https://www.indiatoday.in/business/market/story/stock-market-closing-sensex-sheds-470-points-nifty-ends-near-25440-amid-investor-caution-3066673-2026-12-22"}
+ ]
+}
