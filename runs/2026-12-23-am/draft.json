@@ -1,0 +1,99 @@
+{
+ "hook": {"cap": "Singur mein ab ₹45,000 crore ka plan!", "voice": "Singur में अब ₹45,000 crore का plan!",
+  "head": ["₹45,000 CR PLAN", "IN SINGUR"], "kicker": "Today's big story",
+  "scene": {"type": "hook", "value": "₹45,000 CR", "icon": "factory", "tone": "up", "label": "JSW × SINGUR EV HUB", "tape": "BIG STORY · JSW EV"}},
+ "stories": [
+  {"id": "jsw", "tag": "JSW × SINGUR", "headline": "EV hub at Nano site",
+   "cap": "Tata Nano wali zameen par JSW ka EV hub. Bengal sarkar ne proposal accept kiya.",
+   "voice": "Tata Nano वाली ज़मीन पर JSW का EV hub। Bengal सरकार ने proposal accept किया।",
+   "beats": [
+    {"at": null, "head": ["NANO SITE", "NEW EV HUB"], "kicker": "JSW's proposal", "tone": "up",
+     "note": "About *₹25,000 crore* comes first, in the project's early phase, led by an *EV plant.*",
+     "scene": {"type": "flow", "from": {"icon": "office_building", "label": "JSW GROUP"}, "to": {"icon": "factory", "label": "SINGUR EV HUB"}, "chip": "₹45,000 CR"}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "JSW Group proposes EV manufacturing hub in Singur, plans ₹45,000 crore investment", "link": "https://www.thehindubusinessline.com/companies/jsw-group-proposes-ev-manufacturing-hub-in-singur-plans-rs-45000-crore-investment/article71846187.ece"},
+    {"publisher": "Mint Companies", "title": "The wheel comes full circle in Singur with JSW’s EV plans", "link": "https://www.livemint.com/companies/news/the-wheel-comes-full-circle-in-singur-with-jsw-s-ev-plans-11797944033084.html"}
+   ],
+   "summary": {"emoji": "🏭", "line": "JSW Group proposes a ₹45,000 crore EV hub and industrial park at Singur; West Bengal has accepted it."}},
+  {"id": "sme", "tag": "SEBI × SME IPO", "headline": "SME IPO entry halved",
+   "cap": "SEBI ne SME IPO ki minimum application ₹2 lakh se ₹1 lakh ki. Single share trading bhi hogi.",
+   "voice": "SEBI ने SME IPO की minimum application ₹2 lakh से ₹1 lakh की। Single share trading भी होगी।",
+   "beats": [
+    {"at": null, "head": ["SME IPO ENTRY", "NOW ₹1 LAKH"], "kicker": "SEBI board decision", "tone": "neutral",
+     "note": "Approved, not live yet: the new framework needs *notification* and a *transition period.*",
+     "scene": {"type": "compare", "icon": "classical_building", "left": {"label": "EARLIER", "value": "₹2 LAKH", "tone": "neutral"}, "right": {"label": "APPROVED", "value": "₹1 LAKH", "tone": "up"}}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "SEBI halves SME IPO entry size, allows trading in single shares", "link": "https://www.thehindubusinessline.com/markets/stock-markets/sebi-halves-sme-ipo-entry-size-allows-trading-in-single-shares/article71845605.ece"},
+    {"publisher": "Mint Markets", "title": "SEBI resets SME IPO rules: ₹1 lakh minimum application, single-share trading, eligibility - What changes for investors?", "link": "https://www.livemint.com/market/stock-market-news/sebi-resets-sme-ipo-rules-1-lakh-minimum-application-single-share-trading-eligibility-what-changes-for-investors-11797946707000.html"},
+    {"publisher": "Economic Times", "title": "SEBI cuts SME IPO entry bar to ₹1 lakh from ₹2 lakh", "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-board-meeting-minimum-application-size-for-sme-ipos-cut-to-rs-1-lakh-from-rs-2-lakh/articleshow/136951807.cms"}
+   ],
+   "summary": {"emoji": "🏛️", "line": "SEBI approves cutting the SME IPO minimum application from ₹2 lakh to ₹1 lakh and allows single-share trading."}},
+  {"id": "market", "tag": "SENSEX × CRUDE", "headline": "Crude keeps pressure on",
+   "cap": "Kal Sensex 446 points gira. Mehenga crude aur high US bond yields bhaari pade.",
+   "voice": "कल Sensex 446 points गिरा। महंगा crude और high US bond yields भारी पड़े।",
+   "beats": [
+    {"at": null, "head": ["SENSEX", "DOWN 446"], "kicker": "Tuesday's close", "tone": "down",
+     "note": "Sensex closed at *82,831* and Nifty at *25,465*, the *second fall* in a row.",
+     "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "-446", "tone": "down", "label": "SENSEX ON TUESDAY"}},
+    {"at": "Mehenga crude aur", "head": ["BRENT CRUDE", "ABOVE $90"], "kicker": "Why it fell", "tone": "down",
+     "note": "*Attacks on oil tankers* near the Strait of Hormuz kept *crude prices high.*",
+     "scene": {"type": "icons", "items": [{"icon": "oil_drum", "label": "CRUDE ABOVE $90"}, {"icon": "chart_decreasing", "label": "MARKET PRESSURE"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "Sensex today | Stock Market Live", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece"},
+    {"publisher": "Mint Markets", "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues", "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-23-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797986657848.html"}
+   ],
+   "summary": {"emoji": "📉", "line": "Sensex fell 446 points to 82,831 on Tuesday as costly crude and high US bond yields weighed."}},
+  {"id": "wallst", "tag": "WALL STREET", "headline": "Chip bill hits Nasdaq",
+   "cap": "Raat ko US ka Nasdaq 1.1% gira. China par AI chip sakhti wala bill wajah bana.",
+   "voice": "रात को US का Nasdaq 1.1% गिरा। China पर AI chip सख़्ती वाला bill वजह बना।",
+   "beats": [
+    {"at": null, "head": ["NASDAQ", "FALLS 1.1%"], "kicker": "Overnight in the US", "tone": "down",
+     "note": "US lawmakers passed the bill, but it is *not law* until *President Trump signs* it.",
+     "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "-1.1%", "tone": "down", "label": "NASDAQ COMPOSITE"}}
+   ],
+   "sources": [
+    {"publisher": "Mint Markets", "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues", "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-23-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797986657848.html"},
+    {"publisher": "Yahoo Finance", "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs", "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html"}
+   ],
+   "summary": {"emoji": "🇺🇸", "line": "Nasdaq fell 1.1% as a US bill tightening AI chip exports to China hit chip stocks."}},
+  {"id": "rbi", "tag": "RBI RULES", "headline": "Bank risk staff pay rule",
+   "cap": "RBI ka naya rule: banks ke risk aur audit staff ki salary profit se link nahi hogi.",
+   "voice": "RBI का नया rule: banks के risk और audit staff की salary profit से link नहीं होगी।",
+   "beats": [
+    {"at": null, "head": ["RBI'S NEW", "PAY RULE"], "kicker": "From 1 April 2027", "tone": "neutral",
+     "note": "The aim is to keep *risk, compliance and audit* teams *independent* of business targets.",
+     "scene": {"type": "icons", "items": [{"icon": "bank", "label": "BANKS"}, {"icon": "shield", "label": "INDEPENDENT CHECKS"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "RBI tightens oversight of lenders' risk, compliance and audit functions", "link": "https://www.business-standard.com/finance/news/rbi-extends-deadline-for-aifis-to-implement-control-norms-to-july-2027-126122200870_1.html"},
+    {"publisher": "Hindu BusinessLine", "title": "RBI brings risk, audit and compliance under one regulation", "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-brings-risk-audit-and-compliance-under-one-regulation/article71845980.ece"},
+    {"publisher": "Economic Times", "title": "RBI bars lenders linking risk staff pay to profits", "link": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-bars-lenders-from-linking-risk-compliance-officers-pay-to-profitability/articleshow/136950323.cms"}
+   ],
+   "summary": {"emoji": "🏦", "line": "RBI bars linking the pay of banks' risk, compliance and audit staff to financial performance, from April 2027."}},
+  {"id": "intel", "tag": "INTEL × CHINA", "headline": "Intel's China chip chance",
+   "cap": "China mein Intel ko bada mauka. Reuters ke mutabik 2 million se zyada chips ke commitments mile.",
+   "voice": "China में Intel को बड़ा मौका। Reuters के मुताबिक 2 million से ज़्यादा chips के commitments मिले।",
+   "beats": [
+    {"at": null, "head": ["INTEL'S", "CHINA CHANCE"], "kicker": "As Nvidia struggles", "tone": "neutral",
+     "note": "ByteDance, Alibaba and Tencent are among buyers, but *no firm orders* have been placed yet.",
+     "scene": {"type": "bignum", "icon": "package", "value": "2 MILLION+", "tone": "up", "label": "CHIPS COMMITTED"}}
+   ],
+   "sources": [
+    {"publisher": "SCMP Tech", "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters", "link": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"},
+    {"publisher": "Business Standard", "title": "Intel secures major AI chip commitments in China as Nvidia falters", "link": "https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html"},
+    {"publisher": "Mint Companies", "title": "ByteDance, Tencent, Alibaba among firms to purchase Intel’s Crescent Island chip amid growing Nvidia scrutiny: Report", "link": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"}
+   ],
+   "summary": {"emoji": "💻", "line": "Reuters reports Chinese tech giants have committed to over 2 million Intel AI chips; no firm orders yet."}}
+ ],
+ "ask": {"cap": "JSW ke Singur plan par kya raay hai? Comment mein batao!",
+  "voice": "JSW के Singur plan पर क्या राय है? Comment में बताओ!"},
+ "ticker": ["JSW proposes ₹45,000 crore EV hub at Singur", "SEBI approves ₹1 lakh minimum for SME IPOs", "Sensex fell 446 points to 82,831 on Tuesday", "Nasdaq slid 1.1% on AI chip export bill", "RBI delinks bank risk staff pay from performance", "Intel gets China AI chip commitments: Reuters"],
+ "titles": ["JSW's ₹45,000 Cr EV Hub in Singur 🏭", "Singur EV Plant: JSW Plans ₹45,000 Crore ⚡", "JSW Singur Project: EV Hub at Nano Site 🚗"],
+ "thumbnail_texts": ["₹45,000 CR SINGUR", "JSW AT NANO SITE", "SINGUR IS BACK?"],
+ "pinned_comment": "What do you think about JSW's Singur plan? 🏭 Tell us in the comments!",
+ "tags": "jsw singur,singur ev plant,jsw ev,tata nano singur,sme ipo,sebi new rules,sensex today,nifty today,crude oil price,nasdaq,rbi new rules,intel china,finance shorts,stock market news,business news hindi,stickbiz brief",
+ "description_intro": "Singur's ₹45,000 crore EV plan, SEBI's SME IPO change and more in one fast brief 🏭📉"
+}
