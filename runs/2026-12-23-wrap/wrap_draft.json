@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-23",
+ "date_label": "WED 23 DEC 2026",
+ "hook": [
+  {"id": "h1", "cap": "Din ki girawat ke baad market ne zabardast wapsi ki.", "voice": "दिन की गिरावट के बाद market ने ज़बरदस्त वापसी की।", "shot": {"type": "title", "kicker": "WEDNESDAY TURNAROUND", "title": "FROM EARLY LOSSES TO GAINS", "sub": "Sensex aur Nifty dono hare nishaan mein"}},
+  {"id": "h2", "cap": "Nifty Smallcap 100 mein 1.22% ki tezi rahi, lekin IT index phisla.", "voice": "Nifty Smallcap 100 में 1.22% की तेज़ी रही, लेकिन IT index फिसला।", "shot": {"type": "bignum", "kicker": "NIFTY SMALLCAP 100", "value": "+1.22%", "label": "ON THE DAY", "tone": "up"}}
+ ],
+ "intro": {"id": "i1", "cap": "Namaskar, aap dekh rahe hain StickBiz Brief, aur aaj hai Wednesday, 23 December ka market wrap.", "voice": "नमस्कार, आप देख रहे हैं StickBiz Brief, और आज है Wednesday, 23 December का market wrap।"},
+ "rundown": [
+  {"title": "LATE RECOVERY", "sub": "Indices bounce back from the day's lows", "tag": "MARKETS"},
+  {"title": "CRUDE COOLS", "sub": "Lower oil prices bring some relief", "tag": "CRUDE"},
+  {"title": "SMALLCAPS SHINE", "sub": "Broader market beats the big indices", "tag": "BROADER"},
+  {"title": "REALTY UP, IT DOWN", "sub": "A mixed day across sectors and stocks", "tag": "SECTORS"},
+  {"title": "THE CLOSE", "sub": "Nifty 25,526 · Sensex 82,965", "tag": "INDICES"}
+ ],
+ "sections": [
+  {"id": "turn", "tab": "MARKETS", "headline": "A volatile day ends with gains", "sub": "Neeche se sambhla bazaar", "src": "SOURCE: BUSINESS STANDARD · ZEE", "photo": "dalal", "lines": [
+   {"id": "m1", "cap": "Indian market ne Wednesday ko utaar-chadhaav bhara session dekha.", "voice": "Indian market ने Wednesday को उतार-चढ़ाव भरा session देखा।", "shot": {"type": "title", "kicker": "THE BIG STORY", "title": "A SHARP RECOVERY", "sub": "Din ke nichle level se wapsi"}},
+   {"id": "m2", "cap": "Din ki kamzori ke baad neeche ke levels se recovery aayi.", "voice": "दिन की कमज़ोरी के बाद नीचे के levels से recovery आई।", "shot": null},
+   {"id": "m3", "cap": "Aakhir mein Sensex aur Nifty dono badhat ke saath band hue.", "voice": "आख़िर में Sensex और Nifty दोनों बढ़त के साथ बंद हुए।", "shot": {"type": "chain", "items": ["EARLY LOSSES", "BUYING AT LOWS", "CLOSE IN GREEN"]}},
+   {"id": "m4", "cap": "Nifty ne 25,500 ka level dobara paar kar liya.", "voice": "Nifty ने 25,500 का level दोबारा पार कर लिया।", "shot": {"type": "bignum", "kicker": "NIFTY 50", "value": "25,500+", "label": "LEVEL RECLAIMED", "tone": "up"}},
+   {"id": "m5", "cap": "Lekin bade indices ki badhat seemit hi rahi.", "voice": "लेकिन बड़े indices की बढ़त सीमित ही रही।", "shot": null},
+   {"id": "m6", "cap": "Yaani wapsi achhi thi, par closing mein tezi halki dikhi.", "voice": "यानी वापसी अच्छी थी, पर closing में तेज़ी हल्की दिखी।", "shot": null},
+   {"id": "m7", "cap": "Sensex 30 aur Nifty 50 bade shares se milkar bante hain.", "voice": "Sensex 30 और Nifty 50 बड़े shares से मिलकर बनते हैं।", "shot": null}
+  ]},
+  {"id": "crude", "tab": "CRUDE", "headline": "Cooler crude helps the mood", "sub": "Tel ke daam ghate, market ko raahat", "src": "SOURCE: ZEE · BUSINESS STANDARD", "photo": null, "lines": [
+   {"id": "c1", "cap": "Reports ke mutabik crude oil ke daam mein girawat se raahat mili.", "voice": "Reports के मुताबिक crude oil के दाम में गिरावट से राहत मिली।", "shot": {"type": "chain", "items": ["CRUDE DOWN", "WORRY EASES", "MARKET RECOVERS"]}},
+   {"id": "c2", "cap": "Neeche ke daamon par kharidari ne bhi market ko sambhala.", "voice": "नीचे के दामों पर ख़रीदारी ने भी market को सँभाला।", "shot": null},
+   {"id": "c3", "cap": "India apni zaroorat ka bada hissa tel bahar se kharidta hai.", "voice": "India अपनी ज़रूरत का बड़ा हिस्सा तेल बाहर से ख़रीदता है।", "shot": {"type": "title", "kicker": "WHY IT MATTERS", "title": "INDIA IMPORTS ITS OIL", "sub": "Mehnga tel, zyada import bill"}},
+   {"id": "c4", "cap": "Isliye mehnga crude import bill aur mehngai dono par dabaav daalta hai.", "voice": "इसलिए महँगा crude import bill और महँगाई दोनों पर दबाव डालता है।", "shot": {"type": "chain", "items": ["CRUDE UP", "IMPORT BILL UP", "INFLATION PRESSURE"]}},
+   {"id": "c5", "cap": "Companies ki laagat par bhi iska asar pad sakta hai.", "voice": "Companies की लागत पर भी इसका असर पड़ सकता है।", "shot": null},
+   {"id": "c6", "cap": "Jab daam ghatte hain, yeh chinta kuch kam hoti hai.", "voice": "जब दाम घटते हैं, यह चिंता कुछ कम होती है।", "shot": null},
+   {"id": "c7", "cap": "Isi wajah se market crude ke har utaar-chadhaav par nazar rakhta hai.", "voice": "इसी वजह से market crude के हर उतार-चढ़ाव पर नज़र रखता है।", "shot": null}
+  ]},
+  {"id": "broad", "tab": "BROADER", "headline": "Smallcaps outrun the big indices", "sub": "Chhote shares mein zyada dum", "src": "SOURCE: BUSINESS STANDARD · ZEE", "photo": null, "lines": [
+   {"id": "b1", "cap": "Nifty Smallcap 100 index 1.22% chadha, jo bade indices se kaafi behtar hai.", "voice": "Nifty Smallcap 100 index 1.22% चढ़ा, जो बड़े indices से काफ़ी बेहतर है।", "shot": {"type": "compare", "title": "BROADER MARKET · DAY", "left": {"label": "SMALLCAP 100", "value": 1.22}, "right": {"label": "MIDCAP 100", "value": 0.30}}},
+   {"id": "b2", "cap": "Nifty Midcap 100 mein 0.30% ki halki badhat rahi.", "voice": "Nifty Midcap 100 में 0.30% की हल्की बढ़त रही।", "shot": null},
+   {"id": "b3", "cap": "Matlab aaj asli raunak chhoti companies ke shares mein dikhi.", "voice": "मतलब आज असली रौनक छोटी companies के shares में दिखी।", "shot": {"type": "title", "kicker": "BROADER MARKET", "title": "SMALLCAPS LEAD THE DAY", "sub": "Midcap mein halki badhat"}},
+   {"id": "b6", "cap": "Yeh index bade indices ke bahar wali companies ka haal dikhate hain.", "voice": "यह index बड़े indices के बाहर वाली companies का हाल दिखाते हैं।", "shot": null},
+   {"id": "b4", "cap": "Smallcap shares mein utaar-chadhaav aam taur par zyada tez hota hai.", "voice": "Smallcap shares में उतार-चढ़ाव आम तौर पर ज़्यादा तेज़ होता है।", "shot": null},
+   {"id": "b5", "cap": "Isliye ek din ki tezi ko poora trend maan lena theek nahi.", "voice": "इसलिए एक दिन की तेज़ी को पूरा trend मान लेना ठीक नहीं।", "shot": null}
+  ]},
+  {"id": "sectors", "tab": "SECTORS", "headline": "Realty leads, IT drags", "sub": "Sectors mein mila-jula din", "src": "SOURCE: BUSINESS STANDARD · ZEE", "photo": "dlf", "lines": [
+   {"id": "s1", "cap": "Aaj Nifty Realty sabse aage raha.", "voice": "आज Nifty Realty सबसे आगे रहा।", "shot": {"type": "doc", "head": "SECTOR PICTURE · DAY", "lines": ["Realty: top gainer", "IT: biggest drag"], "source": "Reports: Business Standard, Zee"}},
+   {"id": "s2", "cap": "Doosri taraf Nifty IT mein sabse zyada kamzori dikhi.", "voice": "दूसरी तरफ़ Nifty IT में सबसे ज़्यादा कमज़ोरी दिखी।", "shot": {"type": "stamp", "text": "IT UNDER PRESSURE", "tone": "down"}},
+   {"id": "s3", "cap": "Yaani market upar gaya, lekin technology shares saath nahi de paaye.", "voice": "यानी market ऊपर गया, लेकिन technology shares साथ नहीं दे पाए।", "shot": null},
+   {"id": "s7", "cap": "Yaani har sector ki chaal aaj ek jaisi nahi thi.", "voice": "यानी हर sector की चाल आज एक जैसी नहीं थी।", "shot": null},
+   {"id": "s4", "cap": "Nifty Bank bhi nichle level se sambhalkar hare nishaan mein band hua.", "voice": "Nifty Bank भी निचले level से सँभलकर हरे निशान में बंद हुआ।", "shot": {"type": "title", "kicker": "BANKS", "title": "NIFTY BANK ENDS HIGHER", "sub": "Din ke low se wapsi"}},
+   {"id": "s5", "cap": "Bank shares ka index mein bada weight hota hai.", "voice": "Bank shares का index में बड़ा weight होता है।", "shot": null},
+   {"id": "s6", "cap": "Isliye unki wapsi se poore market ko sahara milta hai.", "voice": "इसलिए उनकी वापसी से पूरे market को सहारा मिलता है।", "shot": null}
+  ]},
+  {"id": "movers", "tab": "MOVERS", "headline": "Eternal shines, Tech Mahindra slips", "sub": "Kaun chadha, kaun gira", "src": "SOURCE: CNBCTV18 · ZEE", "photo": null, "lines": [
+   {"id": "v1", "cap": "Bade shares mein Eternal kareeb 3% ki tezi ke saath chamka.", "voice": "बड़े shares में Eternal करीब 3% की तेज़ी के साथ चमका।", "shot": {"type": "bignum", "kicker": "ETERNAL · DAY", "value": "~3%", "label": "UP", "tone": "up"}},
+   {"id": "v3", "cap": "Tech Mahindra aaj girne walon mein aage ke naamon mein raha.", "voice": "Tech Mahindra आज गिरने वालों में आगे के नामों में रहा।", "shot": {"type": "doc", "head": "AMONG THE LOSERS", "lines": ["Tech Mahindra", "Max Healthcare", "Coal India"], "source": "Reports: Business Standard, CNBCTV18"}},
+   {"id": "v4", "cap": "Max Healthcare aur Coal India par bhi bikwali ka dabaav raha.", "voice": "Max Healthcare और Coal India पर भी बिकवाली का दबाव रहा।", "shot": null},
+   {"id": "v5", "cap": "Auto company Maruti Suzuki ka share bhi laal nishaan mein raha.", "voice": "Auto company Maruti Suzuki का share भी लाल निशान में रहा।", "shot": {"type": "title", "kicker": "ALSO IN THE RED", "title": "MARUTI SUZUKI", "sub": "Auto share mein girawat"}},
+   {"id": "v7", "cap": "Index ki chaal ke andar har share ki apni kahani hoti hai.", "voice": "Index की चाल के अंदर हर share की अपनी कहानी होती है।", "shot": null},
+   {"id": "v6", "cap": "Yeh din ki chaal hai, kisi share par salah nahi.", "voice": "यह दिन की चाल है, किसी share पर सलाह नहीं।", "shot": null}
+  ]},
+  {"id": "next", "tab": "NEXT", "headline": "Christmas holiday on Friday", "sub": "25 December ko market band", "src": "SOURCE: NSE · BSE HOLIDAY LIST", "photo": "nse", "lines": [
+   {"id": "n1", "cap": "Christmas ki wajah se Friday, 25 December ko market band rahega.", "voice": "Christmas की वजह से Friday, 25 December को market बंद रहेगा।", "shot": {"type": "dates", "items": [{"date": "FRI 25 DEC", "title": "MARKET HOLIDAY", "sub": "Christmas"}]}},
+   {"id": "n5", "cap": "Us din NSE aur BSE par equity trading nahi hogi.", "voice": "उस दिन NSE और BSE पर equity trading नहीं होगी।", "shot": null},
+   {"id": "n2", "cap": "Phir weekend ki regular chhutti aa jaati hai.", "voice": "फिर weekend की regular छुट्टी आ जाती है।", "shot": null},
+   {"id": "n3", "cap": "Yaani is hafte trading ke liye Thursday ka din bacha hai.", "voice": "यानी इस हफ़्ते trading के लिए Thursday का दिन बचा है।", "shot": {"type": "title", "kicker": "THIS WEEK", "title": "THURSDAY, THEN A LONG BREAK", "sub": "Friday se Sunday tak band"}},
+   {"id": "n4", "cap": "Isliye zaroori market kaam chhutti dekhkar plan karein.", "voice": "इसलिए ज़रूरी market काम छुट्टी देखकर plan करें।", "shot": null}
+  ]},
+  {"id": "close", "tab": "THE CLOSE", "headline": "Sensex and Nifty end in the green", "sub": "Aaj ki closing bell", "src": "SOURCE: BUSINESS STANDARD · ZEE", "photo": "bse", "lines": [
+   {"id": "k1", "cap": "Nifty 50 aaj 0.24% chadhkar 25,526 par, aur Sensex 133.77 points upar 82,965.33 par, hare nishaan mein band hue.", "voice": "Nifty 50 आज 0.24% चढ़कर 25,526 पर, और Sensex 133.77 points ऊपर 82,965.33 पर, हरे निशान में बंद हुए।", "shot": {"type": "board", "rows": [{"name": "NIFTY 50", "level": "25,526", "pct": 0.24}, {"name": "SENSEX", "level": "82,965.33", "pct": 0.16}, {"name": "NIFTY MIDCAP 100", "level": "", "pct": 0.30}, {"name": "NIFTY SMALLCAP 100", "level": "", "pct": 1.22}]}},
+   {"id": "k2", "cap": "Sensex mein 0.16% aur Nifty mein 60.80 points ki badhat darj hui.", "voice": "Sensex में 0.16% और Nifty में 60.80 points की बढ़त दर्ज हुई।", "shot": null},
+   {"id": "k3", "cap": "Aaj percent ke hisaab se smallcap ki chhalaang sabse badi rahi.", "voice": "आज percent के हिसाब से smallcap की छलाँग सबसे बड़ी रही।", "shot": null}
+  ]}
+ ],
+ "outro": {"id": "o1", "cap": "Aaj neeche se wapsi, smallcap mein dum aur IT mein dabaav raha.", "voice": "आज नीचे से वापसी, smallcap में दम और IT में दबाव रहा।"},
+ "ask": {"cap": "Aaj aapko kis baat ne chaunkaya, market ki wapsi ya smallcap ki tezi? Comment mein batao!", "voice": "आज आपको किस बात ने चौंकाया, market की वापसी या smallcap की तेज़ी? Comment में बताओ!"},
+ "titles": [
+  "Stock Market Today: 23 Dec 2026, Sensex Nifty Recover 📈",
+  "Sensex Nifty Today: Smallcaps Jump, IT Slips | 23 Dec 2026 📊",
+  "Share Market Closing: 23 Dec 2026, A Comeback From Day's Low 🔥"
+ ],
+ "thumbnail_texts": ["LATE COMEBACK", "SMALLCAPS SHINE", "NIFTY BACK UP"],
+ "pinned_comment": "What surprised you more today, the market recovery or the smallcap rally? 🤔",
+ "tags": "stock market today, sensex today, nifty today, share market closing, market wrap, closing bell, 23 dec 2026, nifty 50, smallcap, it stocks, realty stocks, crude oil, share market news hindi, stickbiz brief",
+ "description_intro": "📈 Girawat se wapsi! Dekhiye 23 December 2026 ko Sensex aur Nifty kaise sambhle.",
+ "summary": [
+  "📈 Sensex aur Nifty din ki kamzori se ubharkar badhat ke saath band hue",
+  "🛢️ Reports ke mutabik crude mein narmi se raahat mili",
+  "🚀 Smallcap index bade indices se aage raha",
+  "🏗️ Realty sabse aage, IT sabse peeche",
+  "🗓️ 25 December ko Christmas par market band"
+ ],
+ "sources": [
+  {"publisher": "The Economic Times", "title": "Stock Market Live Updates: Sensex recovers over 700 pts from day's low, turns positive; Nifty above 25,500", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms"},
+  {"publisher": "Business Standard", "title": "Stock Market Close: Sensex ends volatile trade 134 pts up, Nifty at 25,526; small-cap pack jumps 1%", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"},
+  {"publisher": "CNBCTV18", "title": "Sensex, Nifty erase losses in final hour: 7 stocks that drove today's market action", "link": "https://www.cnbctv18.com/market/sensex-nifty-market-close-december-23-2026-nifty-reclaims-25500-jbm-auto-olectra-bosch-eternal-cipla-financial-stocks-solar-stocks-20059654.htm"},
+  {"publisher": "Zee Business", "title": "Closing Bell: D-Street bounces back as crude oil falls from $93; Sensex, Nifty recover sharply", "link": "https://www.zeebiz.com/market-news/news-closing-bell-d-street-bounces-back-as-crude-oil-falls-from-93-sensex-nifty-recover-sharply-407564"}
+ ]
+}
