@@ -1,0 +1,308 @@
+{
+ "title": "Why May China Ban Rare Earth Exports? Explained 🌏 | StickBiz Brief | 23 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "23 DEC 2026 · 9 PM",
+ "ticker": [
+  "China weighs rare earth export curbs after the US chip bill"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN ONE LINE",
+   "headline": "In one line",
+   "broll": "outro",
+   "cap": "Ek line mein: US ke chip curbs ke jawab mein China rare earths rokne ki soch raha hai.",
+   "tts": "एक line में: US के chip curbs के जवाब में China rare earths रोकने की सोच रहा है।",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "scroll",
+        "text": "US tightens chip curbs"
+       },
+       {
+        "icon": "warning",
+        "text": "China threatens to hit back"
+       },
+       {
+        "icon": "gem_stone",
+        "text": "Rare earths could be stopped"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "China's rare earth threat",
+   "broll": "hook",
+   "cap": "China rare earths par ban kyun soch raha hai?",
+   "tts": "China rare earths पर ban क्यों सोच रहा है?",
+   "beats": [
+    {
+     "head": [
+      "WHY MAY CHINA",
+      "BAN RARE EARTHS?"
+     ],
+     "kicker": "Today's big question",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "BAN?",
+      "icon": "gem_stone",
+      "tone": "down",
+      "label": "CHINA × US CHIP FIGHT",
+      "tape": "BIG STORY · CHINA × US"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "rareearth",
+   "tag": "CHINA × US",
+   "headline": "China's rare earth threat",
+   "broll": "stocks",
+   "cap": "China ab rare earth export rokne tak ki soch raha hai. Yeh woh khaas minerals hain jo US ki army aur industries ko chahiye. Kahani shuru hui US ke AI chips China pahunchne ke khulaason se. Isliye US Congress ne sakht chip export bill pass kar diya. China ne kaha, US nahi ruka toh jawab milega. Rare earth magnets par woh pehle bhi curbs laga chuka hai. Lekin kamaal ki baat to yeh hai ki Trump khud is bill se khush nahi. Unke hisaab se isse bada trade war chhid sakta hai. Iska matlab, US-China trade truce khatre mein pad sakta hai. Chip shares pehle hi gir chuke hain.",
+   "tts": "China अब rare earth export रोकने तक की सोच रहा है। ये वो ख़ास minerals हैं जो US की army और industries को चाहिए। कहानी शुरू हुई US के AI chips China पहुँचने के खुलासों से। इसलिए US Congress ने सख़्त chip export bill pass कर दिया। China ने कहा, US नहीं रुका तो जवाब मिलेगा। Rare earth magnets पर वो पहले भी curbs लगा चुका है। लेकिन कमाल की बात तो ये है कि Trump ख़ुद इस bill से ख़ुश नहीं। उनके हिसाब से इससे बड़ा trade war छिड़ सकता है। इसका मतलब, US-China trade truce ख़तरे में पड़ सकता है। Chip shares पहले ही गिर चुके हैं।",
+   "beats": [
+    {
+     "head": [
+      "CHINA MAY",
+      "BAN EXPORTS?"
+     ],
+     "kicker": "The threat",
+     "tone": "down",
+     "note": "Rare earths are special minerals that matter to the *US military* and *many industries.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "gem_stone",
+        "label": "RARE EARTHS"
+       },
+       {
+        "icon": "shield",
+        "label": "US MILITARY"
+       },
+       {
+        "icon": "factory",
+        "label": "INDUSTRIES"
+       }
+      ],
+      "arrows": false
+     }
+    },
+    {
+     "head": [
+      "IT STARTS WITH",
+      "AI CHIPS"
+     ],
+     "kicker": "Reason 1",
+     "tone": "neutral",
+     "note": "Advanced US chips were found to have been *diverted to China.*",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI CHIPS REACH CHINA"
+       }
+      ]
+     },
+     "at": "Kahani shuru hui"
+    },
+    {
+     "head": [
+      "US CONGRESS",
+      "TIGHTENS RULES"
+     ],
+     "kicker": "Reason 2",
+     "tone": "neutral",
+     "note": "The bill also targets *chip-making equipment* and presses allies to *follow the US curbs.*",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI CHIPS REACH CHINA"
+       },
+       {
+        "icon": "scroll",
+        "label": "US PASSES CHIP CURBS"
+       }
+      ]
+     },
+     "at": "Isliye US Congress"
+    },
+    {
+     "head": [
+      "CHINA WARNS:",
+      "WE'LL HIT BACK"
+     ],
+     "kicker": "So…",
+     "tone": "down",
+     "note": "China has used rare earth *export curbs* before, during earlier fights over *tariffs and technology.*",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI CHIPS REACH CHINA"
+       },
+       {
+        "icon": "scroll",
+        "label": "US PASSES CHIP CURBS"
+       },
+       {
+        "icon": "gem_stone",
+        "label": "CHINA WEIGHS RARE EARTH BAN"
+       }
+      ]
+     },
+     "at": "China ne kaha"
+    },
+    {
+     "head": [
+      "TRUMP ISN'T",
+      "HAPPY EITHER"
+     ],
+     "kicker": "The twist",
+     "tone": "neutral",
+     "note": "Trump can *approve or veto* the bill. He warns it may spark a *large-scale trade war.*",
+     "scene": {
+      "type": "clip",
+      "image": "trump",
+      "label": "DONALD TRUMP",
+      "credit": "Photo: Public domain"
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "TRADE TRUCE",
+      "AT RISK?"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "China has *not announced a final ban* yet, but *chip stocks* have already felt the heat.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "balance_scale",
+        "label": "US–CHINA FIGHT"
+       },
+       {
+        "icon": "handshake",
+        "label": "TRADE TRUCE"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "CHIP SHARES"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Iska matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "The Guardian",
+     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "Trump reportedly warns AI chip export curbs risk 'large-scale trade war'",
+     "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "'We'll see': Trump on bill seeking curbs on AI chip exports to China",
+     "link": "https://www.business-standard.com/world-news/we-ll-see-trump-on-bill-seeking-curbs-on-ai-chip-exports-to-china-126122300235_1.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Trump warns of trade war after China chip curbs",
+     "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-warns-against-china-chip-curbs-says-it-could-send-us-stocks-down-very-substantially/articleshow/136976944.cms"
+    },
+    {
+     "publisher": "South China Morning Post",
+     "title": "'New Cold War' in AI? How US chip bill could threaten trade truce",
+     "link": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response"
+    }
+   ],
+   "bg": {
+    "image": "trump",
+    "credit": "Photo: Public domain"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Is chip ladai par aapki kya raay hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। इस chip लड़ाई पर आपकी क्या राय है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "What do you think about this US-China chip fight? 🤔"
+}

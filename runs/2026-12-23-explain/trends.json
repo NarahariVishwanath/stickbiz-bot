@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "ओप्पो रेनो",
+  "canara bank",
+  "csptcl admit card",
+  "बिजनौर",
+  "gill kohli rohit odi rankings",
+  "meryl streep",
+  "h-1b వీసా",
+  "brian moynihan",
+  "ಹ್ಯಾರಿಸ್ ರೌಫ್",
+  "রাজস্থান রয়্যালস"
+ ],
+ "top_news": [
+  "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
+  "'Never take that loyalty for granted': Tata chief Chandrasekaran spells out five priorities for...",
+  "Gold And Silver Rate Live Updates On December 23: MCX Gold Price Rises, Silver Flat; Check City-wise 18K, 24K, 22K Gold Prices Today",
+  "ACC approves Tarun Chhabra's appointment as BSNL CMD",
+  "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2%",
+  "More than a year after, a $300 billion deal from OpenAI made founder Larry Ellison world's richest man, O",
+  "SAT grants relief to Franklin Templeton, sets aside over ₹500 cr refund",
+  "Rs 1 lakh crore in 45 days: Why FII dollars are chasing this one sector on Dalal Street",
+  "Stock Market Highlights, Sensex Today: Sensex, Nifty Close Flat, Oil Prices Slide Marginally",
+  "Emkay sees 15% upside in Nifty by December 2027, sets target at 29,500"
+ ],
+ "tags": [
+  "rare earth ban",
+  "china rare earth export ban",
+  "global market news",
+  "trump",
+  "finance explained",
+  "us china trade war",
+  "chip export curbs",
+  "business news hinglish",
+  "rare earths explained",
+  "ai chips",
+  "china news",
+  "nvidia",
+  "semiconductor",
+  "stickbiz brief"
+ ],
+ "why": {
+  "rare earth ban": "story tag, hype 7.3",
+  "china rare earth export ban": "story tag, hype 4.8",
+  "global market news": "story tag, hype 3.0",
+  "trump": "story tag, hype 2.0",
+  "finance explained": "story tag, hype 2.0",
+  "us china trade war": "story tag, hype 1.7",
+  "chip export curbs": "story tag, hype 1.3",
+  "business news hinglish": "story tag, hype 0.5",
+  "rare earths explained": "story tag, hype 0.3",
+  "ai chips": "story tag, hype 0.0",
+  "china news": "story tag, hype 0.0",
+  "nvidia": "story tag, hype 0.0",
+  "semiconductor": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#RareEarthBan",
+  "#ChinaRareEarthExportBan",
+  "#GlobalMarketNews",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
