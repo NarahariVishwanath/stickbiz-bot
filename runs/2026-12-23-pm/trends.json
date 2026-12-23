@@ -1,0 +1,78 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "cat result",
+  "oicl ao recruitment notification",
+  "భారతీయ రిజర్వ్ బ్యాంక్",
+  "राशन कार्ड",
+  "অ্যান্টিবায়োটিক",
+  "williams f1",
+  "ഗൗതം ഗംഭീര്",
+  "ఆంధ్రప్రదేశ్ వార్తలు",
+  "সরকার",
+  "weihnachten"
+ ],
+ "top_news": [
+  "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+  "ACC approves Tarun Chhabra's appointment as BSNL CMD",
+  "Sensex turns green after rising 500 pts from day’s low, Nifty reclaims 25,450: 3 key reasons behind...",
+  "SEBI board decides to scrap additional disclosure framework for FPIs; all you need to know",
+  "Stocks stumble as sweeping US chip curbs revive AI doubts",
+  "Zomato, Swiggy are looting customers at checkout, says Raghav Chadha, explains how",
+  "OYO parent PRISM to prepay Rs 2,500 crore of Term Loan B debt, may refinance remaining amount",
+  "Singur back on West Bengal industrial map, JSW to invest ₹25,000 crore in EV plant",
+  "Ananya Birla's Svatantra Microfin shares list at 2% premium on BSE, NSE over IPO price",
+  "Rupee logs worst drop in nearly three weeks troubled by outflows, dollar"
+ ],
+ "tags": [
+  "market close",
+  "sensex today",
+  "stock market today",
+  "indian bank",
+  "nifty today",
+  "finance shorts",
+  "petrol diesel price",
+  "share market today",
+  "business news hindi",
+  "it stocks",
+  "rupee vs dollar",
+  "bsnl",
+  "nayara energy",
+  "vedanta aluminium buyback",
+  "stickbiz brief"
+ ],
+ "why": {
+  "market close": "lead story tag, hype 3.5",
+  "sensex today": "lead story tag, hype 3.0",
+  "stock market today": "story tag, hype 7.5",
+  "indian bank": "story tag, hype 7.0",
+  "nifty today": "story tag, hype 6.0",
+  "finance shorts": "story tag, hype 5.0",
+  "petrol diesel price": "story tag, hype 4.7",
+  "share market today": "story tag, hype 4.0",
+  "business news hindi": "story tag, hype 4.0",
+  "it stocks": "story tag, hype 2.0",
+  "rupee vs dollar": "story tag, hype 1.0",
+  "bsnl": "story tag, hype 1.0",
+  "nayara energy": "story tag, hype 0.0",
+  "vedanta aluminium buyback": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#MarketClose",
+  "#SensexToday",
+  "#IndianBank",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

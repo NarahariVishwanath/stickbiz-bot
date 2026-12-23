@@ -1,0 +1,84 @@
+{
+ "hook": {"cap": "Sensex subah gira, lekin close tak palat gaya!", "voice": "Sensex सुबह गिरा, लेकिन close तक पलट गया!",
+  "head": ["SENSEX FALLS,", "THEN BOUNCES"], "kicker": "Today's market",
+  "scene": {"type": "hook", "value": "+43", "icon": "chart_increasing", "tone": "up", "label": "SENSEX AT CLOSE", "tape": "MARKET CLOSE · TODAY"}},
+ "stories": [
+  {"id": "market", "tag": "MARKET CLOSE", "headline": "Sensex ends slightly up",
+   "cap": "Sensex 43 points upar close hua. Nifty flat raha, aur IT shares sabse zyada gire.",
+   "voice": "Sensex 43 points ऊपर close हुआ। Nifty flat रहा, और IT shares सबसे ज़्यादा गिरे।",
+   "beats": [{"at": null, "head": ["SENSEX +43", "IT DRAGS"], "kicker": "Closing bell", "tone": "neutral",
+     "note": "The market *recovered morning losses*, but *IT stocks* stayed the *biggest drag*.",
+     "scene": {"type": "clip", "image": "bse", "label": "SENSEX +43 POINTS"}}],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Stock Market LIVE: Sensex up only 43 points, Nifty at 25,460 in closing auction session", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"},
+    {"publisher": "Economic Times Markets", "title": "Stock Market Live Updates: Sensex trades choppy, Nifty below 25,450; IT stocks decline", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms"},
+    {"publisher": "Hindu BusinessLine", "title": "Sensex today | Stock Market Live: Sensex up 40 pts, Nifty trades below 25,460", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece"}
+   ],
+   "summary": {"emoji": "📊", "line": "Sensex ended about 43 points higher and Nifty was nearly flat, with IT stocks the weakest."}},
+  {"id": "fuel", "tag": "NAYARA ENERGY", "headline": "Nayara cuts fuel prices",
+   "cap": "Nayara Energy ne petrol ₹5 aur diesel ₹3 sasta kiya. Lekin sarkari companies ke rate wahi hain.",
+   "voice": "Nayara Energy ने petrol ₹5 और diesel ₹3 सस्ता किया। लेकिन सरकारी companies के rate वही हैं।",
+   "beats": [{"at": null, "head": ["PETROL ₹5", "CHEAPER"], "kicker": "At Nayara pumps", "tone": "up",
+     "note": "The *private fuel retailer* is *rolling back* its October hike as *global oil rates eased*.",
+     "scene": {"type": "compare", "icon": "oil_drum", "left": {"label": "PETROL / LITRE", "value": "−₹5", "tone": "up"}, "right": {"label": "DIESEL / LITRE", "value": "−₹3", "tone": "up"}}}],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3 as global rates ease", "link": "https://www.business-standard.com/markets/commodities/nayara-energy-cuts-petrol-price-by-5-diesel-by-3-as-global-rates-ease-126122300093_1.html"},
+    {"publisher": "Mint Companies", "title": "Nayara Energy slashes petrol prices by ₹5 a litre, diesel by ₹3 across 7,000 outlets as crude oil rates ease", "link": "https://www.livemint.com/companies/news/nayara-energy-slashes-petrol-prices-by-rs-5-a-litre-diesel-by-rs-3-across-7-000-outlets-as-crude-oil-rates-ease-11798000881016.html"},
+    {"publisher": "Hindu BusinessLine", "title": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3", "link": "https://www.thehindubusinessline.com/companies/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847590.ece"}
+   ],
+   "summary": {"emoji": "⛽", "line": "Private retailer Nayara Energy cut petrol by ₹5 and diesel by ₹3 a litre; state retailers kept rates unchanged."}},
+  {"id": "rupee", "tag": "RUPEE", "headline": "Rupee slips near 93",
+   "cap": "Rupee subah 13 paise girkar 92.95 per dollar hua. Wajah: videshi investors ki bikwali aur crude.",
+   "voice": "Rupee सुबह 13 paise गिरकर 92.95 per dollar हुआ। वजह: विदेशी investors की बिकवाली और crude।",
+   "beats": [{"at": null, "head": ["RUPEE AT", "92.95"], "kicker": "Early trade", "tone": "down",
+     "note": "Foreign investors are *pulling money out*, and *costly crude* adds to *import bill* worries.",
+     "scene": {"type": "clip", "image": "rupee_notes", "label": "92.95 PER DOLLAR"}}],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Rupee falls 13 paise to 92.95 against US dollar during early trade", "link": "https://www.business-standard.com/finance/news/rupee-falls-13-paise-to-92-95-against-us-dollar-during-early-trade-126122300139_1.html"},
+    {"publisher": "Economic Times Markets", "title": "Rupee falls 13 paise to 92.95 against US dollar in early trade", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-13-paise-to-92-95-against-us-dollar-in-early-trade/articleshow/136969271.cms"},
+    {"publisher": "Hindu BusinessLine", "title": "Rupee falls 13 paise to 92.95 against US dollar in early trade", "link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-13-paise-to-9295-against-us-dollar-in-early-trade/article71847692.ece"}
+   ],
+   "summary": {"emoji": "💱", "line": "The rupee fell 13 paise to 92.95 per dollar in early trade amid foreign selling and volatile crude."}},
+  {"id": "indianbank", "tag": "INDIAN BANK", "headline": "Net banking is back",
+   "cap": "Indian Bank ki internet banking phir chalu ho gayi. Bank ne ise security maintenance bataya.",
+   "voice": "Indian Bank की internet banking फिर चालू हो गई। Bank ने इसे security maintenance बताया।",
+   "beats": [{"at": null, "head": ["NET BANKING", "IS BACK"], "kicker": "Indian Bank", "tone": "up",
+     "note": "The bank calls the outage *precautionary*, as *cyber fraud cases* rise across banking.",
+     "scene": {"type": "icons", "items": [{"icon": "bank", "label": "INDIAN BANK"}, {"icon": "shield", "label": "SECURITY CHECK"}, {"icon": "check_mark_button", "label": "RESTORED"}], "arrows": true}}],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "Indian Bank restores internet banking after precautionary security maintenance", "link": "https://www.thehindubusinessline.com/money-and-banking/indian-bank-restores-internet-banking-after-precautionary-security-maintenance/article71848429.ece"},
+    {"publisher": "Business Standard", "title": "Indian Bank restores internet banking after security maintenance outage", "link": "https://www.business-standard.com/industry/banking/indian-bank-yet-to-restore-internet-baking-outage-impacts-12-mn-customers-126122300326_1.html"}
+   ],
+   "summary": {"emoji": "🏦", "line": "Indian Bank restored internet banking and said the break was precautionary security maintenance."}},
+  {"id": "vedanta", "tag": "VEDANTA ALUMINIUM", "headline": "₹3,400 crore buyback",
+   "cap": "Vedanta Aluminium ₹3,400 crore ka buyback karegi, ₹425 per share par. Record date 29 December hai.",
+   "voice": "Vedanta Aluminium ₹3,400 crore का buyback करेगी, ₹425 per share पर। Record date 29 December है।",
+   "beats": [{"at": null, "head": ["₹3,400 CR", "BUYBACK"], "kicker": "Vedanta Aluminium", "tone": "up",
+     "note": "In a buyback, a company *buys its own shares*; here, *up to 8 crore shares* by *tender offer*.",
+     "scene": {"type": "flow", "from": {"icon": "factory", "label": "VEDANTA ALUMINIUM"}, "to": {"icon": "briefcase", "label": "SHAREHOLDERS"}, "chip": "₹3,400 CR"}}],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Vedanta Aluminium shares surge nearly 3% on ₹3,400-crore buyback bonanza", "link": "https://www.business-standard.com/markets/news/vedanta-aluminium-shares-surge-nearly-3-on-3-400-crore-buyback-bonanza-126122300288_1.html"},
+    {"publisher": "Economic Times Markets", "title": "Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as record date", "link": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-announces-rs-3400-crore-share-buyback-fixes-december-29-as-record-date/articleshow/136949130.cms"}
+   ],
+   "summary": {"emoji": "🏭", "line": "Vedanta Aluminium will buy back shares worth up to ₹3,400 crore at ₹425 each; record date 29 December."}},
+  {"id": "bsnl", "tag": "BSNL", "headline": "BSNL gets a new chief",
+   "cap": "Aur BSNL ke naye boss honge Nokia India ke former head Tarun Chhabra.",
+   "voice": "और BSNL के नए boss होंगे Nokia India के former head Tarun Chhabra।",
+   "beats": [{"at": null, "head": ["BSNL'S", "NEW BOSS"], "kicker": "Three-year term", "tone": "neutral",
+     "note": "He is the *first industry executive* picked to lead the *state-owned telecom company*.",
+     "scene": {"type": "flow", "from": {"icon": "mobile_phone", "label": "NOKIA INDIA"}, "to": {"icon": "satellite", "label": "BSNL"}, "chip": "NEW CMD"}}],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Govt appoints former Nokia India Country Head Tarun Chhabra as new BSNL CMD", "link": "https://www.business-standard.com/companies/news/govt-appoints-former-nokia-india-country-head-tarun-chhabra-as-new-bsnl-cmd-126122300364_1.html"},
+    {"publisher": "Hindu BusinessLine", "title": "Nokia’s ex-country head Tarun Chhabra appointed CMD of BSNL, first industry executive to head PSU", "link": "https://www.thehindubusinessline.com/news/nokias-ex-country-head-tarun-chhabra-appointed-cmd-of-bsnl-first-industry-executive-to-head-psu/article71848232.ece"},
+    {"publisher": "Mint Companies", "title": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years", "link": "https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html"}
+   ],
+   "summary": {"emoji": "📡", "line": "Former Nokia India head Tarun Chhabra is BSNL's new chairman and managing director for three years."}}
+ ],
+ "ask": {"cap": "Aaj ka market aapko kaisa laga? Comment mein batao!", "voice": "आज का market आपको कैसा लगा? Comment में बताओ!"},
+ "ticker": ["Sensex ends about 43 points higher, Nifty nearly flat", "Nayara cuts petrol by ₹5 and diesel by ₹3 a litre", "Rupee at 92.95 per dollar in early trade", "Indian Bank restores internet banking", "Vedanta Aluminium plans ₹3,400 crore buyback", "Tarun Chhabra named BSNL chairman and MD"],
+ "titles": ["Stock Market Today: Sensex Recovers, Ends 43 Up 📈", "Sensex, Nifty Today: Flat Close After Early Fall 📊", "Share Market Today 23 Dec: IT Stocks Drag 📉"],
+ "thumbnail_texts": ["SENSEX BOUNCES", "MARKET TODAY", "IT STOCKS DRAG"],
+ "pinned_comment": "How did today's market feel to you? Tell us below 👇",
+ "tags": "stock market today,sensex today,nifty today,share market today,market close,it stocks,rupee vs dollar,petrol diesel price,nayara energy,vedanta aluminium buyback,indian bank,bsnl,finance shorts,business news hindi,stickbiz brief",
+ "description_intro": "Sensex bounced back from early losses 📈 plus fuel prices, the rupee, a buyback and more ⚡"
+}
