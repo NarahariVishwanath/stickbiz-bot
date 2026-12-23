@@ -386,6 +386,7 @@ night out of the free 10,000 a day (each Short upload uses ~1,600), so it never 
 - Explainer recap rows written as plain text are turned into proper rows (`write.py tidy`); they used to crash the review page.
 - If the script could not be built, `review.py` stops the run: you get the phone alert instead of a review page that cannot post.
 - `produce.yml` alerts your phone when the voice, render or posting job fails.
+- A failed phone alert (ntfy) is retried once and then only logged; it never stops a post (23 Dec 2026: it skipped the 4 PM Short).
 - "You've hit your 5-hour limit" in the log = the Claude subscription is used up; later timer tries run after it resets.
 
 ## Changing things

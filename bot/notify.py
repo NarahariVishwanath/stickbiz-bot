@@ -3,7 +3,7 @@
     python bot/notify.py "<title>" <message-file-or-text> [--click URL] [--action "Label|URL"]... [--tags x,y] [--priority 4]
 Topic from the NTFY_TOPIC secret (optional NTFY_SERVER, default https://ntfy.sh).
 """
-import os, sys, urllib.request
+import os, sys, time, urllib.request
 from pathlib import Path
 
 
@@ -22,9 +22,18 @@ def send(title, message, click=None, actions=(), tags="", priority=3):
         headers["Tags"] = tags
     if actions:
         headers["Actions"] = "; ".join(f"view, {label}, {url}" for label, url in actions).encode("utf-8")
-    req = urllib.request.Request(f"{server}/{topic}", data=message.encode("utf-8"), headers=headers, method="POST")
-    with urllib.request.urlopen(req, timeout=20) as r:
-        print("ntfy:", r.status, title)
+    # 23 Dec 2026: an ntfy hiccup made this script fail, which skipped the 4 PM post. A phone alert must never stop a
+    # post: try twice, then only warn.
+    for attempt in (1, 2):
+        try:
+            req = urllib.request.Request(f"{server}/{topic}", data=message.encode("utf-8"), headers=headers, method="POST")
+            with urllib.request.urlopen(req, timeout=20) as r:
+                print("ntfy:", r.status, title)
+            return
+        except Exception as e:
+            print(f"::warning::phone alert failed (try {attempt}/2): {e}", flush=True)
+            if attempt == 1:
+                time.sleep(5)
 
 
 if __name__ == "__main__":
