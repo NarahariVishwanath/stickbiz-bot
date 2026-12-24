@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-24",
+ "date_label": "THU 24 DEC 2026",
+ "hook": [
+  {"id": "h1", "cap": "Nifty 50 aaj 246 points gir gaya.", "voice": "Nifty 50 आज 246 points गिर गया।", "shot": {"type": "bignum", "kicker": "NIFTY 50 · TODAY", "value": "-246", "label": "POINTS DOWN", "tone": "down"}}
+ ],
+ "intro": {"id": "i1", "cap": "Namaskar, aap dekh rahe hain StickBiz Brief, aur aaj hai Thursday, 24 December ka market wrap.", "voice": "नमस्कार, आप देख रहे हैं StickBiz Brief, और आज है Thursday, 24 December का market wrap।"},
+ "rundown": [
+  {"title": "HOLIDAY TOMORROW", "sub": "Christmas, 25 December", "tag": "HOLIDAY"},
+  {"title": "READING THE INDEX", "sub": "Points aur percent ka farq", "tag": "EXPLAINER"},
+  {"title": "MARKET BREADTH", "sub": "Index ke peeche ki tasveer", "tag": "EXPLAINER"},
+  {"title": "BIG MONEY FLOWS", "sub": "Flows data kaise padhein", "tag": "EXPLAINER"},
+  {"title": "THE CLOSE", "sub": "Nifty 25,280", "tag": "INDICES"}
+ ],
+ "sections": [
+  {"id": "holiday", "tab": "HOLIDAY", "headline": "Market holiday on 25 December", "sub": "Christmas par NSE band rahega", "src": "SOURCE: NSE HOLIDAY LIST", "photo": "nse",
+   "lines": [
+    {"id": "s1l1", "cap": "Kal 25 December ko Christmas par NSE band rahega.", "voice": "कल 25 December को Christmas पर NSE बंद रहेगा।", "shot": {"type": "dates", "items": [{"date": "FRI 25 DEC", "title": "MARKET HOLIDAY", "sub": "Christmas"}]}},
+    {"id": "s1l2", "cap": "Isliye kal shares mein koi trading nahi hogi, weekend ke baad bazaar khulega.", "voice": "इसलिए कल shares में कोई trading नहीं होगी, weekend के बाद बाज़ार खुलेगा।", "shot": null},
+    {"id": "s1l3", "cap": "Aaj ke kam figures do sources se confirm ho paaye, isliye yeh wrap chhota hai.", "voice": "आज के कम figures दो sources से confirm हो पाए, इसलिए यह wrap छोटा है।", "shot": {"type": "title", "kicker": "TODAY'S EDITION", "title": "A SHORTER WRAP", "sub": "Sirf cross-checked figures"}}
+   ]},
+  {"id": "index", "tab": "EXPLAINER", "headline": "Index points and percentage moves", "sub": "Points se poori baat pata nahi chalti", "src": "STICKBIZ EXPLAINER", "photo": "nse",
+   "lines": [
+    {"id": "s2l1", "cap": "Nifty 50, NSE par listed 50 badi companies ka index hai.", "voice": "Nifty 50, NSE पर listed 50 बड़ी companies का index है।", "shot": {"type": "title", "kicker": "EXPLAINER", "title": "WHAT IS NIFTY 50?", "sub": "NSE ki badi companies ka index"}},
+    {"id": "s2l2", "cap": "Isliye zyada weightage wale shares index ko zyada hilate hain, baaki shares kam.", "voice": "इसलिए ज़्यादा weightage वाले shares index को ज़्यादा हिलाते हैं, बाक़ी shares कम।", "shot": null},
+    {"id": "s2l3", "cap": "Points batate hain ki index kitna upar ya neeche gaya.", "voice": "Points बताते हैं कि index कितना ऊपर या नीचे गया।", "shot": {"type": "chain", "items": ["POINTS MOVE", "COMPARE WITH LEVEL", "PERCENT MOVE"]}},
+    {"id": "s2l4", "cap": "Yeh percent batata hai ki badlav index ke level ke muqable kitna bada tha.", "voice": "यह percent बताता है कि बदलाव index के level के मुक़ाबले कितना बड़ा था।", "shot": null},
+    {"id": "s2l5", "cap": "Isliye alag-alag samay ki girawat compare karte waqt percent dekhna behtar hai.", "voice": "इसलिए अलग-अलग समय की गिरावट compare करते वक़्त percent देखना बेहतर है।", "shot": null}
+   ]},
+  {"id": "breadth", "tab": "BREADTH", "headline": "What market breadth tells you", "sub": "Kitne shares chadhe, kitne gire", "src": "STICKBIZ EXPLAINER", "photo": null,
+   "lines": [
+    {"id": "s3l1", "cap": "Market breadth batati hai ki kitne shares chadhe aur kitne gire.", "voice": "Market breadth बताती है कि कितने shares चढ़े और कितने गिरे।", "shot": {"type": "title", "kicker": "EXPLAINER", "title": "MARKET BREADTH", "sub": "Advances aur declines"}},
+    {"id": "s3l2", "cap": "Kuch din index upar hota hai, lekin zyada shares neeche hote hain.", "voice": "कुछ दिन index ऊपर होता है, लेकिन ज़्यादा shares नीचे होते हैं।", "shot": null},
+    {"id": "s3l3", "cap": "Yeh tab ho sakta hai jab kuch bhaari shares index ko sambhaal lete hain.", "voice": "यह तब हो सकता है जब कुछ भारी shares index को संभाल लेते हैं।", "shot": {"type": "chain", "items": ["HEAVY SHARES UP", "INDEX HOLDS UP", "MANY SHARES DOWN"]}},
+    {"id": "s3l4", "cap": "Isliye index ke saath breadth dekhne se poori tasveer samajh aati hai.", "voice": "इसलिए index के साथ breadth देखने से पूरी तस्वीर समझ आती है।", "shot": null}
+   ]},
+  {"id": "flows", "tab": "FLOWS", "headline": "How to read institutional flows data", "sub": "Provisional aur final data alag hote hain", "src": "STICKBIZ EXPLAINER", "photo": null,
+   "lines": [
+    {"id": "s4l1", "cap": "Bazaar mein videshi aur desi, dono tarah ke bade sansthagat niveshak hote hain.", "voice": "बाज़ार में विदेशी और देसी, दोनों तरह के बड़े संस्थागत निवेशक होते हैं।", "shot": {"type": "title", "kicker": "EXPLAINER", "title": "BIG MONEY FLOWS", "sub": "Videshi aur desi institutions"}},
+    {"id": "s4l2", "cap": "Aise desi niveshakon mein mutual funds aur insurance companies aati hain.", "voice": "ऐसे देसी निवेशकों में mutual funds और insurance companies आती हैं।", "shot": null},
+    {"id": "s4l3", "cap": "Yahan net buying ka matlab hai ki kharid, bikri se zyada rahi.", "voice": "यहाँ net buying का मतलब है कि ख़रीद, बिक्री से ज़्यादा रही।", "shot": {"type": "doc", "head": "HOW TO READ", "lines": ["Net buying: more bought", "Net selling: more sold", "Early data is provisional"], "source": "StickBiz explainer"}},
+    {"id": "s4l4", "cap": "Closing ke baad aane wala data provisional hota hai, antim figures baad mein aate hain.", "voice": "Closing के बाद आने वाला data provisional होता है, अंतिम figures बाद में आते हैं।", "shot": null},
+    {"id": "s4l5", "cap": "Sirf ek din ke flows se lamba trend tay nahi hota.", "voice": "सिर्फ़ एक दिन के flows से लंबा trend तय नहीं होता।", "shot": null}
+   ]},
+  {"id": "close", "tab": "CLOSE", "headline": "Nifty 50 ends the day lower", "sub": "Aaj laal nishaan mein closing", "src": "SOURCE: CNBCTV18 · MONEYCONTROL", "photo": "nse",
+   "lines": [
+    {"id": "c1", "cap": "Nifty 50 aaj 246 points girkar 25,280 par, laal nishaan mein band hua.", "voice": "Nifty 50 आज 246 points गिरकर 25,280 पर, लाल निशान में बंद हुआ।", "shot": {"type": "board", "rows": [{"name": "NIFTY 50", "level": "25,280", "pct": ""}]}}
+   ]}
+ ],
+ "outro": {"id": "z1", "cap": "Aaj Nifty 50 laal nishaan mein band hua.", "voice": "आज Nifty 50 लाल निशान में बंद हुआ।"},
+ "ask": {"cap": "Aaj ki girawat par aapki kya raay hai? Comment mein batao!", "voice": "आज की गिरावट पर आपकी क्या राय है? Comment में बताओ!"},
+ "titles": [
+  "Stock Market Today: Nifty Falls 246 Points 📉 | 24 Dec 2026",
+  "Share Market Closing: Nifty Ends in the Red 📉 | 24 Dec 2026",
+  "Sensex Nifty Today: A Red Day Before Christmas 🎄 | 24 Dec 2026"
+ ],
+ "thumbnail_texts": ["NIFTY -246", "RED THURSDAY", "HOLIDAY TOMORROW"],
+ "pinned_comment": "What do you think about today's fall in the Nifty? 📉",
+ "tags": "stock market today, share market today, nifty today, nifty 50, market closing, closing bell, share market news, stock market news, market wrap, indian stock market, market holiday, stickbiz brief",
+ "description_intro": "📉 Nifty 50 closed lower today, a day before the Christmas market holiday.",
+ "summary": [
+  "📉 Nifty 50 fell 246 points to 25,280",
+  "🔴 The index ended the day in the red",
+  "🎄 NSE is closed on 25 December for Christmas",
+  "📝 Short edition with explainers: few of today's figures could be cross-checked"
+ ],
+ "sources": [
+  {"publisher": "CNBCTV18", "title": "Sensex Today | Stock Market Live Updates: Nifty down 250 points; market at day's low", "link": "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-psu-banks-bel-eicher-hyundai-keystone-max-india-rpel-share-price-liveblog-20059910.htm"},
+  {"publisher": "Moneycontrol", "title": "FII SEBI", "link": "https://www.moneycontrol.com/markets/fii-dii-data/fii-sebi/"}
+ ]
+}
