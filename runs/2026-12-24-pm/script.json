@@ -1,0 +1,383 @@
+{
+ "title": "Stock Market Today: Sensex Falls 842 Points 📉 | StickBiz Brief | 24 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "24 DEC 2026 · 4 PM",
+ "ticker": [
+  "Sensex ends 842 points lower, Nifty under 25,300",
+  "Carlsberg India debuts at a 20% premium",
+  "UPI merchant fee deferred, payment stocks slip",
+  "OYO moves to prepay ₹2,500 crore of debt",
+  "Rupee at 92.71 a dollar in early trade"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Sensex sinks 842 points",
+   "broll": "hook",
+   "cap": "Christmas se pehle Sensex 842 points dhadaam!",
+   "tts": "Christmas से पहले Sensex आठ सौ बयालीस points धड़ाम!",
+   "beats": [
+    {
+     "head": [
+      "SENSEX CRASHES",
+      "BEFORE XMAS"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "-842",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "SENSEX CLOSING FALL",
+      "tape": "BIG STORY · MARKET FALL"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "MARKET CLOSE",
+   "headline": "Sensex sinks 842 points",
+   "broll": "stocks",
+   "cap": "Sensex 842 points girkar band hua, Nifty 25,300 ke neeche. IT, FMCG, auto shares aur US Fed ke darr ne giraya.",
+   "tts": "Sensex आठ सौ बयालीस points गिरकर बंद हुआ, Nifty पच्चीस हज़ार तीन सौ के नीचे। IT, FMCG, auto shares और US Fed के डर ने गिराया।",
+   "beats": [
+    {
+     "head": [
+      "SENSEX -842",
+      "WHAT HIT IT?"
+     ],
+     "kicker": "Closing bell",
+     "tone": "down",
+     "note": "Selling ahead of the *Christmas holiday* left Nifty *below 25,300* at the close.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "-842",
+      "tone": "down",
+      "label": "SENSEX POINTS"
+     }
+    },
+    {
+     "head": [
+      "IT, FMCG, AUTO",
+      "AND FED FEAR"
+     ],
+     "kicker": "Why it fell",
+     "tone": "down",
+     "note": "Traders fear *more US rate hikes*, which can pull foreign money away from *markets like India*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "IT"
+       },
+       {
+        "icon": "package",
+        "label": "FMCG"
+       },
+       {
+        "icon": "automobile",
+        "label": "AUTO"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "IT, FMCG, auto"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Stock Market LIVE: Sensex plunges 842 points, Nifty at 25,264 in closing auction session",
+     "link": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Stock Market Live Updates: Sensex slides over 750 pts, Nifty below 25,300; IT, FMCG & auto stock struggle",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Sensex tumbles over 700 pts, Nifty below 25,300. 5 factors weighing on D-St ahead of Christmas",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-market-falling-today-sensex-slides-over-650-pts-nifty-below-25350-5-factors-weighing-on-d-st-ahead-of-christmas/articleshow/137003720.cms"
+    }
+   ],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "carlsberg",
+   "tag": "IPO LISTING",
+   "headline": "Carlsberg lists 20% higher",
+   "broll": "stocks",
+   "cap": "Carlsberg India 20% premium par list hua. ₹425 ka share BSE par ₹510 par khula.",
+   "tts": "Carlsberg India बीस percent premium पर list हुआ। चार सौ पच्चीस रुपये का share BSE पर पाँच सौ दस रुपये पर खुला।",
+   "beats": [
+    {
+     "head": [
+      "CARLSBERG",
+      "+20% DEBUT"
+     ],
+     "kicker": "Listing day",
+     "tone": "up",
+     "note": "The IPO was a *pure offer for sale* by the Danish parent and drew bids for about *65 times* the shares.",
+     "scene": {
+      "type": "compare",
+      "icon": "party_popper",
+      "left": {
+       "label": "IPO PRICE",
+       "value": "₹425",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "BSE OPEN",
+       "value": "₹510",
+       "tone": "up"
+      }
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Carlsberg India shares makes strong D-Street debut, lists at 20% premium",
+     "link": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Carlsberg India debut to set tone for liquor makers’ IPO wave",
+     "link": "https://www.thehindubusinessline.com/companies/carlsberg-india-debut-to-set-tone-for-liquor-makers-ipo-wave/article71851396.ece"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Carlsberg Share Price Live: Carlsberg shares decline ahead of market close, trades at ₹502 level",
+     "link": "https://www.thehindubusinessline.com/markets/carlsberg-share-price-carlsberg-ipo-listing-live-updates-dec-24/article71848268.ece"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "upi",
+   "tag": "UPI FEE DELAY",
+   "headline": "Paytm, Pine Labs slip",
+   "broll": "stocks",
+   "cap": "UPI merchant fee tal gayi, toh Paytm aur Pine Labs ke shares gire. Yeh fee customers ke liye thi hi nahi.",
+   "tts": "UPI merchant fee टल गई, तो Paytm और Pine Labs के shares गिरे। यह fee customers के लिए थी ही नहीं।",
+   "beats": [
+    {
+     "head": [
+      "UPI FEE",
+      "PUSHED BACK"
+     ],
+     "kicker": "Payment stocks",
+     "tone": "down",
+     "note": "The fee on merchants, called *MDR*, is *deferred* with *no new date*, so expected income has to wait.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "mobile_phone",
+        "label": "UPI FEE"
+       },
+       {
+        "icon": "hourglass_done",
+        "label": "DEFERRED"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "PAYTM, PINE LABS"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Paytm, Pine Labs fall up to 5% as Centre confirms UPI MDR rollout deferred",
+     "link": "https://www.business-standard.com/markets/news/payment-stocks-fall-up-to-5-6-as-centre-confirms-upi-mdr-rollout-deferred-126122400155_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Fintech shares slide as UPI MDR stays on hold",
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "UPI MDR rollout decision deferred: Paytm, Pine Labs, Mobikwik shares crash up to 6%; what experts flagged",
+     "link": "https://www.livemint.com/market/stock-market-news/upi-mdr-rollout-decision-deferred-paytm-pine-labs-mobikwik-shares-crash-up-to-6-what-experts-flagged-11798087066412.html"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "oyo",
+   "tag": "OYO DEBT PLAN",
+   "headline": "OYO to prepay ₹2,500 cr",
+   "broll": "stocks",
+   "cap": "OYO ke shares uchhle, kyunki company kam se kam ₹2,500 crore ka karz jaldi chukayegi.",
+   "tts": "OYO के shares उछले, क्योंकि company कम से कम दो हज़ार पाँच सौ करोड़ रुपये का कर्ज़ जल्दी चुकाएगी।",
+   "beats": [
+    {
+     "head": [
+      "OYO JUMPS",
+      "DEBT CUT PLAN"
+     ],
+     "kicker": "Parent: Oravel Stays",
+     "tone": "up",
+     "note": "The money comes from its *recent IPO*, and paying early should *lower interest costs*.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "money_bag",
+       "label": "IPO MONEY"
+      },
+      "to": {
+       "icon": "bank",
+       "label": "LENDERS"
+      },
+      "chip": "₹2,500 CR"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Volume shocker: OYO share price zooms 18%, up 37% against issue price",
+     "link": "https://www.business-standard.com/markets/news/volume-shocker-oyo-share-price-zooms-18-up-37-against-issue-price-126122400617_1.html"
+    },
+    {
+     "publisher": "Mint Markets",
+     "title": "OYO Hotels share price zooms 15%, up 31% from IPO level; should you buy more or book profit?",
+     "link": "https://www.livemint.com/market/stock-market-news/oyo-hotels-share-price-zooms-15-up-31-from-ipo-level-should-you-buy-more-or-book-profit-11798100836359.html"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "rupee",
+   "tag": "RUPEE",
+   "headline": "Rupee gains as oil cools",
+   "broll": "stocks",
+   "cap": "Sasta crude, toh rupee subah 92.71 tak mazboot hua.",
+   "tts": "सस्ता crude, तो rupee सुबह ninety-two point seven one तक मज़बूत हुआ।",
+   "beats": [
+    {
+     "head": [
+      "RUPEE UP",
+      "OIL COOLS"
+     ],
+     "kicker": "Early trade",
+     "tone": "up",
+     "note": "Brent crude fell about *3.5%* after Trump signalled *no immediate action* against Iran.",
+     "scene": {
+      "type": "compare",
+      "icon": "oil_drum",
+      "left": {
+       "label": "RUPEE PER $",
+       "value": "92.71",
+       "tone": "up"
+      },
+      "right": {
+       "label": "BRENT FALL",
+       "value": "3.5%",
+       "tone": "down"
+      }
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Rupee rises 8 paise to 92.71 against US dollar as crude oil prices fall",
+     "link": "https://www.business-standard.com/finance/news/rupee-rises-8-paise-to-92-71-against-us-dollar-as-crude-oil-prices-fall-126122400186_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
+     "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
+     "link": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851511.ece"
+    }
+   ],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Aaj ki giraavat ka aap par asar pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। आज की गिरावट का आप पर असर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Did today's market fall affect your portfolio? 📉 Tell us in the comments!"
+}
