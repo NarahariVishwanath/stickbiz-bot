@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "नोएडा",
+  "आईसीसी",
+  "rodri barcelona",
+  "toyota ebella discount",
+  "ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ",
+  "दिव्या अग्रवाल",
+  "christmas song",
+  "girish kathpalia",
+  "t20 match",
+  "city"
+ ],
+ "top_news": [
+  "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers",
+  "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+  "Smart glasses face growing global privacy pushback",
+  "Cyber Attacks Put PSU Banks' Security Under Scanner",
+  "Payment stocks today: One MobiKwik, Paytm, Pine Labs shares fall up to 6.5% as UPI MDR rollout deferred",
+  "FM Nirmala Sitharaman to table Banking Corporate Governance Reforms Bill, 2026, today",
+  "Godrej Foods bets on portfolio expansion, smaller packs to gain market share",
+  "Gold Rate Today December 24: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+  "Banks seek to expand cyber insurance as AI risks mount",
+  "Tata Group is building a cyber shield as AI threats increase, says chairman N Chandrasekaran"
+ ],
+ "tags": [
+  "finance shorts",
+  "business news hindi",
+  "gst amendment bill",
+  "nirmala sitharaman",
+  "lok sabha gst bill",
+  "gst new rules",
+  "gst explained",
+  "gst",
+  "gst news today",
+  "gst arrest power",
+  "gst council",
+  "gst notice",
+  "india economy",
+  "stickbiz brief"
+ ],
+ "why": {
+  "finance shorts": "story tag, hype 4.0",
+  "business news hindi": "story tag, hype 3.5",
+  "gst amendment bill": "story tag, hype 1.0",
+  "nirmala sitharaman": "story tag, hype 1.0",
+  "lok sabha gst bill": "story tag, hype 0.8",
+  "gst new rules": "story tag, hype 0.5",
+  "gst explained": "story tag, hype 0.5",
+  "gst": "story tag, hype 0.0",
+  "gst news today": "story tag, hype 0.0",
+  "gst arrest power": "story tag, hype 0.0",
+  "gst council": "story tag, hype 0.0",
+  "gst notice": "story tag, hype 0.0",
+  "india economy": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#FinanceShorts",
+  "#BusinessNewsHindi",
+  "#GstAmendmentBill",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

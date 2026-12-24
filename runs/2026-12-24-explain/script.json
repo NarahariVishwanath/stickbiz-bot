@@ -1,0 +1,279 @@
+{
+ "title": "Why Are GST Officers Losing Arrest Powers? Explained 🧾 | StickBiz Brief | 24 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "24 DEC 2026 · 9 PM",
+ "ticker": [
+  "Lok Sabha passes 3 GST bills; officers' arrest power set to go"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN ONE LINE",
+   "headline": "In one line",
+   "broll": "outro",
+   "cap": "Ek line mein: sarkar GST ke jhagde kam karke rules aasan banana chahti hai.",
+   "tts": "एक line में: सरकार GST के झगड़े कम करके rules आसान बनाना चाहती है।",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "classical_building",
+        "text": "GST Council suggests changes"
+       },
+       {
+        "icon": "scroll",
+        "text": "Lok Sabha passes 3 bills"
+       },
+       {
+        "icon": "handshake",
+        "text": "Aim: fewer disputes"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "GST arrest power to go",
+   "broll": "hook",
+   "cap": "GST officer ki arrest power kyun ja rahi hai?",
+   "tts": "GST officer की arrest power क्यों जा रही है?",
+   "beats": [
+    {
+     "head": [
+      "WHY IS GST ARREST",
+      "POWER GOING?"
+     ],
+     "kicker": "Today's big question",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "₹5 CR",
+      "icon": "balance_scale",
+      "tone": "up",
+      "label": "NEW GST CASE LIMIT",
+      "tape": "EXPLAINED · GST BILLS"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "transmission",
+    "credit": "Photo: Vis M · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "gst",
+   "tag": "GST LAW CHANGE",
+   "headline": "GST arrest power to go",
+   "broll": "stocks",
+   "cap": "GST ke kuch offences mein court case ki limit ₹1 crore se badhkar ₹5 crore hogi. Iski shuruaat GST Council se hui, jisne October mein yeh badlaav suggest kiye. Maqsad hai ki disputes kam hon aur rules follow karna aasan bane. Isliye Lok Sabha ne 3 bills pass kiye, jo officers ki arrest power hatate hain. Lekin kamaal ki baat to yeh hai ki sab kuch narm nahi hua. Kai saal wale ek hi notice ko 1 July 2017 se valid maana jayega. Aam businesses ke liye, ₹10,000 se kam tax par notice nahi aayega. Aur dhyan rahe, in bills mein GST rates nahi badle gaye hain.",
+   "tts": "GST के कुछ offences में court case की limit एक करोड़ रुपये से बढ़कर पाँच करोड़ रुपये होगी। इसकी शुरुआत GST Council से हुई, जिसने October में ये बदलाव suggest किए। मक़सद है कि disputes कम हों और rules follow करना आसान बने। इसलिए Lok Sabha ने तीन bills pass किए, जो officers की arrest power हटाते हैं। लेकिन कमाल की बात तो यह है कि सब कुछ नरम नहीं हुआ। कई साल वाले एक ही notice को एक July दो हज़ार सत्रह से valid माना जाएगा। आम businesses के लिए, दस हज़ार रुपये से कम tax पर notice नहीं आएगा। और ध्यान रहे, इन bills में GST rates नहीं बदले गए हैं।",
+   "beats": [
+    {
+     "head": [
+      "COURT CASE BAR",
+      "₹1 CR → ₹5 CR"
+     ],
+     "kicker": "The big number",
+     "tone": "up",
+     "note": "For *specified offences*, a case can be launched only above a *much higher* amount.",
+     "scene": {
+      "type": "compare",
+      "icon": "balance_scale",
+      "left": {
+       "label": "NOW",
+       "value": "₹1 CR",
+       "tone": "down"
+      },
+      "right": {
+       "label": "PROPOSED",
+       "value": "₹5 CR",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "WHO STARTED",
+      "THIS CHANGE?"
+     ],
+     "kicker": "Reason 1",
+     "tone": "neutral",
+     "note": "The bills carry out ideas from the *57th GST Council* meeting, held in *October*.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "GST COUNCIL SAYS CHANGE"
+       }
+      ]
+     },
+     "at": "Iski shuruaat"
+    },
+    {
+     "head": [
+      "LESS FIGHTING,",
+      "EASIER RULES"
+     ],
+     "kicker": "Reason 2",
+     "tone": "neutral",
+     "note": "The aim is to *cut disputes*, ease compliance and give taxpayers *more certainty*.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "GST COUNCIL SAYS CHANGE"
+       },
+       {
+        "icon": "handshake",
+        "label": "FEWER DISPUTES, EASY RULES"
+       }
+      ]
+     },
+     "at": "Maqsad hai"
+    },
+    {
+     "head": [
+      "ARREST POWER",
+      "TO BE REMOVED"
+     ],
+     "kicker": "So…",
+     "tone": "up",
+     "note": "The *3 bills* passed by Lok Sabha also drop a *minimum jail term* for some offences.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "GST COUNCIL SAYS CHANGE"
+       },
+       {
+        "icon": "handshake",
+        "label": "FEWER DISPUTES, EASY RULES"
+       },
+       {
+        "icon": "scroll",
+        "label": "NO ARREST POWER, HIGHER BAR"
+       }
+      ]
+     },
+     "at": "Isliye Lok Sabha"
+    },
+    {
+     "head": [
+      "NOT ALL",
+      "SOFT NEWS"
+     ],
+     "kicker": "The twist",
+     "tone": "down",
+     "note": "A *single notice* covering many years will be treated as valid, going back to *1 July 2017*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "warning",
+      "value": "2017",
+      "tone": "down",
+      "label": "OLD NOTICES MADE VALID"
+     },
+     "at": "Lekin kamaal"
+    },
+    {
+     "head": [
+      "SMALL AMOUNT?",
+      "NO NOTICE"
+     ],
+     "kicker": "What it means",
+     "tone": "up",
+     "note": "No *show-cause notice* below ₹10,000. These bills change *process, not tax rates*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "receipt",
+      "value": "₹10,000",
+      "tone": "up",
+      "label": "NO GST NOTICE BELOW THIS"
+     },
+     "at": "Aam businesses"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Lok Sabha passes 3 GST Bills to remove arrest powers, raise prosecution bar",
+     "link": "https://www.business-standard.com/finance/news/lok-sabha-passes-3-gst-bills-to-remove-arrest-powers-raise-prosecution-bar-126122401150_1.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Lok Sabha passes GST bills to boost ease of doing biz",
+     "link": "https://economictimes.indiatimes.com/news/economy/finance/lok-sabha-passes-three-gst-bills-removes-arrest-powers-of-tax-officers/articleshow/137011824.cms"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Kya isse businesses ko rahat milegi? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। क्या इससे businesses को राहत मिलेगी? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "Will this bring relief to businesses? 🤔 Tell us in the comments!"
+}

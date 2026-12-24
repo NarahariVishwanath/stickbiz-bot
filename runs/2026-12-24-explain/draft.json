@@ -1,0 +1,63 @@
+{
+ "question": "Why are GST officers losing arrest powers?",
+ "recap": {
+  "cap": "Ek line mein: sarkar GST ke jhagde kam karke rules aasan banana chahti hai.",
+  "voice": "एक line में: सरकार GST के झगड़े कम करके rules आसान बनाना चाहती है।",
+  "items": [
+   {"icon": "classical_building", "text": "GST Council suggests changes"},
+   {"icon": "scroll", "text": "Lok Sabha passes 3 bills"},
+   {"icon": "handshake", "text": "Aim: fewer disputes"}
+  ]
+ },
+ "hook": {
+  "cap": "GST officer ki arrest power kyun ja rahi hai?",
+  "voice": "GST officer की arrest power क्यों जा रही है?",
+  "head": ["WHY IS GST ARREST", "POWER GOING?"],
+  "kicker": "Today's big question",
+  "scene": {"type": "hook", "value": "₹5 CR", "icon": "balance_scale", "tone": "up", "label": "NEW GST CASE LIMIT", "tape": "EXPLAINED · GST BILLS"}
+ },
+ "stories": [
+  {
+   "id": "gst",
+   "tag": "GST LAW CHANGE",
+   "headline": "GST arrest power to go",
+   "cap": "GST ke kuch offences mein court case ki limit ₹1 crore se badhkar ₹5 crore hogi. Iski shuruaat GST Council se hui, jisne October mein yeh badlaav suggest kiye. Maqsad hai ki disputes kam hon aur rules follow karna aasan bane. Isliye Lok Sabha ne 3 bills pass kiye, jo officers ki arrest power hatate hain. Lekin kamaal ki baat to yeh hai ki sab kuch narm nahi hua. Kai saal wale ek hi notice ko 1 July 2017 se valid maana jayega. Aam businesses ke liye, ₹10,000 se kam tax par notice nahi aayega. Aur dhyan rahe, in bills mein GST rates nahi badle gaye hain.",
+   "voice": "GST के कुछ offences में court case की limit ₹1 crore से बढ़कर ₹5 crore होगी। इसकी शुरुआत GST Council से हुई, जिसने October में ये बदलाव suggest किए। मक़सद है कि disputes कम हों और rules follow करना आसान बने। इसलिए Lok Sabha ने 3 bills pass किए, जो officers की arrest power हटाते हैं। लेकिन कमाल की बात तो यह है कि सब कुछ नरम नहीं हुआ। कई साल वाले एक ही notice को 1 July 2017 से valid माना जाएगा। आम businesses के लिए, ₹10,000 से कम tax पर notice नहीं आएगा। और ध्यान रहे, इन bills में GST rates नहीं बदले गए हैं।",
+   "beats": [
+    {"at": null, "head": ["COURT CASE BAR", "₹1 CR → ₹5 CR"], "kicker": "The big number", "tone": "up",
+     "note": "For *specified offences*, a case can be launched only above a *much higher* amount.",
+     "scene": {"type": "compare", "icon": "balance_scale", "left": {"label": "NOW", "value": "₹1 CR", "tone": "down"}, "right": {"label": "PROPOSED", "value": "₹5 CR", "tone": "up"}}},
+    {"at": "Iski shuruaat", "head": ["WHO STARTED", "THIS CHANGE?"], "kicker": "Reason 1", "tone": "neutral",
+     "note": "The bills carry out ideas from the *57th GST Council* meeting, held in *October*.",
+     "scene": {"type": "chain", "items": [{"icon": "classical_building", "label": "GST COUNCIL SAYS CHANGE"}]}},
+    {"at": "Maqsad hai", "head": ["LESS FIGHTING,", "EASIER RULES"], "kicker": "Reason 2", "tone": "neutral",
+     "note": "The aim is to *cut disputes*, ease compliance and give taxpayers *more certainty*.",
+     "scene": {"type": "chain", "items": [{"icon": "classical_building", "label": "GST COUNCIL SAYS CHANGE"}, {"icon": "handshake", "label": "FEWER DISPUTES, EASY RULES"}]}},
+    {"at": "Isliye Lok Sabha", "head": ["ARREST POWER", "TO BE REMOVED"], "kicker": "So…", "tone": "up",
+     "note": "The *3 bills* passed by Lok Sabha also drop a *minimum jail term* for some offences.",
+     "scene": {"type": "chain", "items": [{"icon": "classical_building", "label": "GST COUNCIL SAYS CHANGE"}, {"icon": "handshake", "label": "FEWER DISPUTES, EASY RULES"}, {"icon": "scroll", "label": "NO ARREST POWER, HIGHER BAR"}]}},
+    {"at": "Lekin kamaal", "head": ["NOT ALL", "SOFT NEWS"], "kicker": "The twist", "tone": "down",
+     "note": "A *single notice* covering many years will be treated as valid, going back to *1 July 2017*.",
+     "scene": {"type": "bignum", "icon": "warning", "value": "2017", "tone": "down", "label": "OLD NOTICES MADE VALID"}},
+    {"at": "Aam businesses", "head": ["SMALL AMOUNT?", "NO NOTICE"], "kicker": "What it means", "tone": "up",
+     "note": "No *show-cause notice* below ₹10,000. These bills change *process, not tax rates*.",
+     "scene": {"type": "bignum", "icon": "receipt", "value": "₹10,000", "tone": "up", "label": "NO GST NOTICE BELOW THIS"}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Lok Sabha passes 3 GST Bills to remove arrest powers, raise prosecution bar", "link": "https://www.business-standard.com/finance/news/lok-sabha-passes-3-gst-bills-to-remove-arrest-powers-raise-prosecution-bar-126122401150_1.html"},
+    {"publisher": "Economic Times", "title": "Lok Sabha passes GST bills to boost ease of doing biz", "link": "https://economictimes.indiatimes.com/news/economy/finance/lok-sabha-passes-three-gst-bills-removes-arrest-powers-of-tax-officers/articleshow/137011824.cms"}
+   ],
+   "summary": {"emoji": "🧾", "line": "Lok Sabha passes 3 GST bills: arrest powers to go, case threshold up to ₹5 crore, no notices below ₹10,000."}
+  }
+ ],
+ "ask": {
+  "cap": "Kya isse businesses ko rahat milegi? Comment mein batao!",
+  "voice": "क्या इससे businesses को राहत मिलेगी? Comment में बताओ!"
+ },
+ "ticker": ["Lok Sabha passes 3 GST bills; officers' arrest power set to go"],
+ "titles": ["Why Are GST Officers Losing Arrest Powers? Explained 🧾", "GST Arrest Power Going? What The New Bills Say ⚖️", "GST New Rules Explained: ₹5 Crore Case Limit 🧾"],
+ "thumbnail_texts": ["NO GST ARREST?", "GST: ₹1 CR → ₹5 CR", "GST RULES CHANGE"],
+ "pinned_comment": "Will this bring relief to businesses? 🤔 Tell us in the comments!",
+ "tags": "gst,gst news today,gst amendment bill,gst arrest power,gst new rules,lok sabha gst bill,gst council,nirmala sitharaman,gst notice,gst explained,finance shorts,business news hindi,india economy,stickbiz brief",
+ "description_intro": "Why are GST officers losing the power to arrest? 🧾 The full chain, explained simply ⚖️"
+}
