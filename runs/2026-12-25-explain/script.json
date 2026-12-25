@@ -1,0 +1,291 @@
+{
+ "title": "Why Must Tata Power's Mundra Plant Keep Running? ⚡ | StickBiz Brief | 25 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "25 DEC 2026 · 9 PM",
+ "ticker": [
+  "Mundra plant running order extended till 31 May 2027"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN ONE LINE",
+   "headline": "In one line",
+   "broll": "outro",
+   "cap": "Ek line mein: bijli ki demand badhi hai, isliye sarkar Mundra plant chalwa rahi hai.",
+   "tts": "एक line में: बिजली की demand बढ़ी है, इसलिए सरकार Mundra plant चलवा रही है।",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "high_voltage",
+        "text": "Power demand surges"
+       },
+       {
+        "icon": "factory",
+        "text": "Coal plants work hard"
+       },
+       {
+        "icon": "classical_building",
+        "text": "Govt order till May 2027"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Mundra order extended",
+   "broll": "hook",
+   "cap": "Tata ka yeh plant sarkari order par kyun?",
+   "tts": "Tata का यह plant सरकारी order पर क्यों?",
+   "beats": [
+    {
+     "head": [
+      "WHY MUST TATA'S",
+      "PLANT KEEP RUNNING?"
+     ],
+     "kicker": "Tonight's big question",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "4,150 MW",
+      "icon": "high_voltage",
+      "tone": "neutral",
+      "label": "TATA POWER × MUNDRA",
+      "tape": "EXPLAINED · MUNDRA PLANT"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "bombay_house",
+    "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "mundra",
+   "tag": "TATA POWER MUNDRA",
+   "headline": "Mundra order extended",
+   "broll": "stocks",
+   "cap": "Tata Power ka 4,150 MW ka Mundra plant ab May 2027 tak sarkari order par chalega. Wajah yeh hai ki is saal bijli ki demand tezi se badhi hai. Isliye coal plants zyada capacity par chal rahe hain. Supply kam na pade, isliye sarkar ne Section 11 ka order badhaya hai, yaani khaas halaat mein plant chalwane ki power. Lekin kamaal ki baat yeh hai ki yahi plant 9 mahine band raha tha. Yeh imported coal par chalta hai, isliye iska kharcha badalta rehta hai. Iska matlab, 5 states ki bijli ke liye ise chalu rakhna zaroori maana gaya hai.",
+   "tts": "Tata Power का चार हज़ार एक सौ पचास MW का Mundra plant अब May दो हज़ार सत्ताईस तक सरकारी order पर चलेगा। वजह यह है कि इस साल बिजली की demand तेज़ी से बढ़ी है। इसलिए coal plants ज़्यादा capacity पर चल रहे हैं। Supply कम न पड़े, इसलिए सरकार ने Section ग्यारह का order बढ़ाया है, यानी ख़ास हालात में plant चलवाने की power। लेकिन कमाल की बात यह है कि यही plant नौ महीने बंद रहा था। यह imported coal पर चलता है, इसलिए इसका ख़र्चा बदलता रहता है। इसका मतलब, पाँच states की बिजली के लिए इसे चालू रखना ज़रूरी माना गया है।",
+   "beats": [
+    {
+     "head": [
+      "ORDER EXTENDED",
+      "TILL MAY 2027"
+     ],
+     "kicker": "The big number",
+     "tone": "neutral",
+     "note": "The Power Ministry added *five more months*, till *31 May 2027*, to its order for this *imported coal* plant in Gujarat.",
+     "scene": {
+      "type": "bignum",
+      "icon": "factory",
+      "value": "4,150 MW",
+      "tone": "neutral",
+      "label": "TATA POWER, MUNDRA"
+     }
+    },
+    {
+     "head": [
+      "DEMAND UP,",
+      "COAL RUNS HARD"
+     ],
+     "kicker": "Reason 1",
+     "tone": "neutral",
+     "note": "Demand has *surged this year* amid *El Nino* conditions, so coal plants are running at *high capacity*.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "high_voltage",
+        "label": "POWER DEMAND SURGES"
+       },
+       {
+        "icon": "factory",
+        "label": "COAL PLANTS RUN HARD"
+       }
+      ]
+     },
+     "at": "Wajah yeh hai"
+    },
+    {
+     "head": [
+      "SECTION 11",
+      "KICKS IN"
+     ],
+     "kicker": "Reason 2",
+     "tone": "neutral",
+     "note": "Section 11 of the *Electricity Act* lets the government direct power producers to run plants in *special situations*.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "high_voltage",
+        "label": "POWER DEMAND SURGES"
+       },
+       {
+        "icon": "factory",
+        "label": "COAL PLANTS RUN HARD"
+       },
+       {
+        "icon": "classical_building",
+        "label": "GOVT ORDERS PLANT TO RUN"
+       }
+      ]
+     },
+     "at": "Supply kam na"
+    },
+    {
+     "head": [
+      "SHUT FOR",
+      "9 MONTHS"
+     ],
+     "kicker": "The twist",
+     "tone": "down",
+     "note": "The plant was *shut from July 2025* and resumed operations only on *1 April 2026*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "locked",
+      "value": "9 MONTHS",
+      "tone": "down",
+      "label": "PLANT STAYED SHUT"
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "IMPORTED COAL",
+      "SHIFTING COSTS"
+     ],
+     "kicker": "The cost problem",
+     "tone": "down",
+     "note": "Using imported coal leaves generation costs exposed to *coal prices, shipping* and *currency swings*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "money_bag",
+        "label": "COAL PRICE"
+       },
+       {
+        "icon": "ship",
+        "label": "SHIPPING"
+       },
+       {
+        "icon": "dollar_banknote",
+        "label": "CURRENCY"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Yeh imported coal"
+    },
+    {
+     "head": [
+      "WHY IT",
+      "MATTERS"
+     ],
+     "kicker": "For 5 states",
+     "tone": "neutral",
+     "note": "It supplies *Gujarat, Maharashtra, Rajasthan, Haryana and Punjab*; the aim is *adequate power supply*.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "factory",
+       "label": "MUNDRA PLANT"
+      },
+      "to": {
+       "icon": "house",
+       "label": "5 STATES"
+      },
+      "chip": "POWER"
+     },
+     "at": "Iska matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Govt extends special operating norms for Tata Power's Mundra till May 2027",
+     "link": "https://www.business-standard.com/companies/news/govt-extends-special-operating-norms-for-tata-power-s-mundra-till-may-2027-126122500551_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "GoI extends special operating arrangement for Tata Power’s Mundra plant for 3rd time",
+     "link": "https://www.thehindubusinessline.com/companies/goi-extends-special-operating-arrangement-for-tata-powers-mundra-plant-for-3rd-time/article71855845.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Tata Power's Mundra plant to run at full capacity",
+     "link": "https://economictimes.indiatimes.com/industry/energy/power/govt-extends-order-for-tata-powers-mundra-plant-to-run-at-full-capacity-till-may-2027/articleshow/137034939.cms"
+    }
+   ],
+   "bg": {
+    "image": "coal_mine",
+    "credit": "Photo: Choti hussain · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Aapke yahan bijli cut badhe hain? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। आपके यहाँ बिजली cut बढ़े हैं? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "Have power cuts increased in your area this year? Tell us below ⚡👇"
+}

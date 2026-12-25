@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "rrb",
+  "അരി",
+  "ছুটির দিন",
+  "tejas mk2",
+  "kamal haasan",
+  "telugu movies",
+  "hail mary movie malayalam review",
+  "അജിത് അഗാര്ക്കര്",
+  "గుండెనిండా గుడిగంటలు",
+  "அசோக் மல்கோத்ரா"
+ ],
+ "top_news": [
+  "Bank of India suspends internet banking, mobile transactions and QR payments amid cyberattack attempts",
+  "'Chairman Planning To Flee India': SpiceJet Employees Write To Centre",
+  "After Fractal Analytics, Singapore's Straive files for Rs 3,000 crore IPO in India",
+  "Tata Projects CEO exits with hefty cheque; co says in line",
+  "‘Lots of problems’: Trump to sign AI chip bill despite warning of trade fallout with China",
+  "RBI banking rulebook 2026: 8 key updates on digital fraud, UPI, SMS alerts, ATMs and FDs; what's in store for New Year?",
+  "Rs 535 Crore In Expenses, Rs 45 Crore Revenue: Sarvam AI's Big Bet",
+  "Japan's SMBC eyes driver's seat at Yes Bank with 51% holding",
+  "TVS family feud spills into boardroom as Sundaram-Clayton director quits",
+  "EUR/USD Under Christmas Pressure: Could the Euro Hit Fresh Lows Before Year-End?"
+ ],
+ "tags": [
+  "finance shorts",
+  "explained in hindi",
+  "section 11 electricity act",
+  "tata power",
+  "tata power news",
+  "mundra power plant",
+  "power demand india",
+  "coal power plant",
+  "electricity supply",
+  "imported coal",
+  "el nino",
+  "power ministry",
+  "stickbiz brief"
+ ],
+ "why": {
+  "finance shorts": "story tag, hype 4.0",
+  "explained in hindi": "story tag, hype 3.0",
+  "section 11 electricity act": "story tag, hype 2.0",
+  "tata power": "story tag, hype 1.0",
+  "tata power news": "story tag, hype 1.0",
+  "mundra power plant": "story tag, hype 0.0",
+  "power demand india": "story tag, hype 0.0",
+  "coal power plant": "story tag, hype 0.0",
+  "electricity supply": "story tag, hype 0.0",
+  "imported coal": "story tag, hype 0.0",
+  "el nino": "story tag, hype 0.0",
+  "power ministry": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#FinanceShorts",
+  "#ExplainedInHindi",
+  "#Section11ElectricityAct",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
