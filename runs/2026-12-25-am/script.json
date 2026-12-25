@@ -1,0 +1,408 @@
+{
+ "title": "RBI Dollar Sale: $23.84 Billion in One Month 🏦 | StickBiz Brief | 25 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "25 DEC 2026 · 8 AM",
+ "ticker": [
+  "RBI net sold $23.84 billion in October",
+  "SEBI proposes wider PAN freeze for insiders",
+  "11 West Asian airlines to stay at Mumbai airport",
+  "US-China trade truce extended to 10 July",
+  "Sarvam AI FY26 loss at ₹366 crore",
+  "Dutch court bans sale of Meta smart glasses"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "RBI turns dollar seller",
+   "broll": "hook",
+   "cap": "RBI ne 1 mahine mein net $23.84 billion beche!",
+   "tts": "RBI ने एक महीने में net twenty-three point eight four billion dollars बेचे!",
+   "beats": [
+    {
+     "head": [
+      "RBI SOLD",
+      "$23.84 BILLION"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "$23.84 BN",
+      "icon": "bank",
+      "tone": "down",
+      "label": "RBI DOLLAR SALE",
+      "tape": "BIG STORY · RBI × RUPEE"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "rbi",
+   "tag": "RBI × RUPEE",
+   "headline": "RBI turns dollar seller",
+   "broll": "stocks",
+   "cap": "October mein RBI dollar ka net seller bana. Wajah, rupee par pressure.",
+   "tts": "October में RBI dollar का net seller बना। वजह, rupee पर pressure।",
+   "beats": [
+    {
+     "head": [
+      "WHY DID RBI",
+      "SELL DOLLARS?"
+     ],
+     "kicker": "October data",
+     "tone": "down",
+     "note": "A *strong dollar* and *costly crude oil* had pushed the rupee down in early October.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "bank",
+       "label": "RBI"
+      },
+      "to": {
+       "icon": "dollar_banknote",
+       "label": "FOREX MARKET"
+      },
+      "chip": "$23.84 BN NET"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "RBI net sold record $48.79 bn in October as rupee faces pressure",
+     "link": "https://www.business-standard.com/economy/news/rbi-net-sold-record-48-79-bn-in-october-as-rupee-faces-pressure-126122401409_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "RBI sells $23.8 billion net in spot forex market in October",
+     "link": "https://www.thehindubusinessline.com/markets/forex/rbi-sells-238-billion-net-in-spot-forex-market-in-october/article71854138.ece"
+    }
+   ],
+   "bg": {
+    "image": "rupee_notes",
+    "credit": "Photo: Monito - Money Transfer Comparison · CC BY 2.0"
+   }
+  },
+  {
+   "id": "sebi",
+   "tag": "SEBI × INSIDERS",
+   "headline": "SEBI's wider PAN freeze",
+   "broll": "stocks",
+   "cap": "SEBI ka proposal: har price-sensitive event par insiders ka PAN freeze ho. Shuruaat April 2027 se.",
+   "tts": "SEBI का proposal: हर price-sensitive event पर insiders का PAN freeze हो। शुरुआत April दो हज़ार सत्ताईस से।",
+   "beats": [
+    {
+     "head": [
+      "INSIDER TRADING",
+      "TIGHTER CURBS?"
+     ],
+     "kicker": "SEBI proposal",
+     "tone": "neutral",
+     "note": "It would cover events like *mergers and fundraising*, not just *results*. Comments are open till *14 January.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "briefcase",
+        "label": "COMPANY INSIDER"
+       },
+       {
+        "icon": "locked",
+        "label": "PAN FROZEN"
+       },
+       {
+        "icon": "shield",
+        "label": "FAIR TRADING"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SEBI proposes wider automated trading curbs to prevent insider trading",
+     "link": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-automated-trading-curbs-to-prevent-insider-trading/article71853473.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Sebi proposes tighter curbs on insider trading across all UPSI events",
+     "link": "https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms"
+    }
+   ],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "mumbai",
+   "tag": "MUMBAI AIRPORT",
+   "headline": "Foreign airlines stay",
+   "broll": "stocks",
+   "cap": "11 West Asian airlines Mumbai airport par hi rahengi. CM ke dakhal se Adani ka plan badla.",
+   "tts": "ग्यारह West Asian airlines Mumbai airport पर ही रहेंगी। CM के दख़ल से Adani का plan बदला।",
+   "beats": [
+    {
+     "head": [
+      "11 AIRLINES",
+      "STAY IN MUMBAI"
+     ],
+     "kicker": "Big U-turn",
+     "tone": "up",
+     "note": "Terminal 1 will now be rebuilt *in phases*, so fewer flights need to move to *Navi Mumbai.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "airplane",
+        "label": "11 AIRLINES"
+       },
+       {
+        "icon": "handshake",
+        "label": "CM STEPS IN"
+       },
+       {
+        "icon": "building_construction",
+        "label": "PHASED WORK"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Foreign carriers retain Mumbai airport slots after Maharashtra CM intervenes",
+     "link": "https://www.thehindubusinessline.com/companies/foreign-carriers-retain-mumbai-airport-slots-after-maharashtra-cm-intervenes/article71853527.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Foreign airlines' ops to continue at Mumbai Airport",
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/foreign-airlines-operations-to-continue-at-mumbai-airport/articleshow/137026547.cms"
+    },
+    {
+     "publisher": "Mint Companies",
+     "title": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
+     "link": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "truce",
+   "tag": "US × CHINA",
+   "headline": "Trade truce extended",
+   "broll": "stocks",
+   "cap": "US aur China ne trade truce 6 mahine badha diya. Tariff ki tension filhaal tali.",
+   "tts": "US और China ने trade truce छह महीने बढ़ा दिया। Tariff की tension फ़िलहाल टली।",
+   "beats": [
+    {
+     "head": [
+      "TRADE WAR",
+      "ON PAUSE"
+     ],
+     "kicker": "US and China",
+     "tone": "up",
+     "note": "The truce now runs till *10 July*, but friction over *chips and rare earths* is still there.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "handshake",
+        "label": "US × CHINA"
+       },
+       {
+        "icon": "calendar",
+        "label": "TILL 10 JULY"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "US, China agree to extend trade truce for 6 months",
+     "link": "https://economictimes.indiatimes.com/news/international/world-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/articleshow/137024591.cms"
+    },
+    {
+     "publisher": "Fortune",
+     "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
+     "link": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sarvam",
+   "tag": "SARVAM AI",
+   "headline": "AI startup's loss widens",
+   "broll": "stocks",
+   "cap": "AI startup Sarvam ka loss ₹366 crore pahuncha. Badi wajah, chips ka kharcha.",
+   "tts": "AI startup Sarvam का loss तीन सौ छियासठ करोड़ रुपये पहुँचा। बड़ी वजह, chips का खर्चा।",
+   "beats": [
+    {
+     "head": [
+      "AI IS COSTLY",
+      "₹366 CR LOSS"
+     ],
+     "kicker": "Sarvam AI, FY26",
+     "tone": "down",
+     "note": "Spending on *chips and infrastructure* hit about *₹340 crore*, while operating revenue was *₹45.1 crore.*",
+     "scene": {
+      "type": "compare",
+      "icon": "laptop",
+      "left": {
+       "label": "REVENUE",
+       "value": "₹45.1 CR",
+       "tone": "up"
+      },
+      "right": {
+       "label": "NET LOSS",
+       "value": "₹366 CR",
+       "tone": "down"
+      }
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sarvam AI’s FY26 net loss widens to ₹366 crore as GPU expenses surge 550%",
+     "link": "https://www.thehindubusinessline.com/companies/sarvam-ais-fy26-net-loss-widens-to-366-crore-as-gpu-expenses-surge-550/article71852877.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Sarvam AI loss widens to ₹366 cr in FY26; GPU, infra spend at ₹340 cr",
+     "link": "https://www.business-standard.com/technology/tech-news/sarvam-ai-loss-widens-to-366-cr-in-fy26-gpu-infra-spend-at-340-cr-126122400655_1.html"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+     "link": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/"
+    }
+   ],
+   "bg": {
+    "image": "nvidia_hq",
+    "credit": "Photo: Coolcaesar · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "meta",
+   "tag": "META GLASSES",
+   "headline": "Dutch ban on Meta glasses",
+   "broll": "stocks",
+   "cap": "Netherlands ki court ne Meta ke smart glasses ki sale ban kar di. Wajah, privacy ka khatra.",
+   "tts": "Netherlands की court ने Meta के smart glasses की sale ban कर दी। वजह, privacy का ख़तरा।",
+   "beats": [
+    {
+     "head": [
+      "META GLASSES",
+      "BANNED"
+     ],
+     "kicker": "Netherlands court",
+     "tone": "down",
+     "note": "Meta says it will *appeal*. From *18 January*, breaking the order can cost *€100,000 a day.*",
+     "scene": {
+      "type": "clip",
+      "image": "meta_hq",
+      "label": "META",
+      "credit": "Photo: LPS.1 · CC0"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "BBC Technology",
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "publisher": "CNBC Top News",
+     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+     "link": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+    },
+    {
+     "publisher": "TechCrunch",
+     "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+     "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    }
+   ],
+   "bg": {
+    "image": "meta_hq",
+    "credit": "Photo: LPS.1 · CC0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. RBI ka dollar bechna sahi kadam tha? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। RBI का dollar बेचना सही कदम था? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "Was selling dollars the right step by the RBI? Tell us in the comments 👇"
+}

@@ -1,0 +1,78 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "ઈશાન કિશન",
+  "ಇಶಾನ್ ಕಿಶನ್",
+  "weather at my location",
+  "பணம்",
+  "नमृता मल्ला",
+  "சாலை",
+  "बैंक ऑफ़ इंडिया",
+  "సంక్రాంతి",
+  "ശബരിമല",
+  "भजन"
+ ],
+ "top_news": [
+  "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+  "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+  "RBI bars exclusivity in cross-border remittances, allows UPI, cards to be linked to FASTags",
+  "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+  "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+  "Decoded: From cash glut to cash crunch in just 3 months for Indian banks",
+  "Sensex Today Tanks 786 Points | Nifty Below 25,300 | 2 Reasons Why Indian Share Markets Are Falling",
+  "‘Lots of problems’: Trump to sign AI chip bill despite warning of trade fallout with China",
+  "Ride hailing app Shoffr faces NCLT dispute as co-founder alleges exclusion, financial irregularities",
+  "FM Nirmala Sitharaman to table Banking Corporate Governance Reforms Bill, 2026, today"
+ ],
+ "tags": [
+  "rbi news",
+  "rupee news",
+  "indian rupee",
+  "rbi dollar sale",
+  "market news today",
+  "finance shorts",
+  "business news hindi",
+  "forex market",
+  "sebi news",
+  "us china trade",
+  "meta smart glasses",
+  "mumbai airport",
+  "insider trading",
+  "sarvam ai",
+  "stickbiz brief"
+ ],
+ "why": {
+  "rbi news": "lead story tag, hype 2.0",
+  "rupee news": "lead story tag, hype 2.0",
+  "indian rupee": "lead story tag, hype 2.0",
+  "rbi dollar sale": "lead story tag, hype 1.0",
+  "market news today": "story tag, hype 5.0",
+  "finance shorts": "story tag, hype 4.0",
+  "business news hindi": "story tag, hype 3.5",
+  "forex market": "story tag, hype 2.5",
+  "sebi news": "story tag, hype 2.0",
+  "us china trade": "story tag, hype 2.0",
+  "meta smart glasses": "story tag, hype 1.3",
+  "mumbai airport": "story tag, hype 0.5",
+  "insider trading": "story tag, hype 0.0",
+  "sarvam ai": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#RbiNews",
+  "#RupeeNews",
+  "#IndianRupee",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
