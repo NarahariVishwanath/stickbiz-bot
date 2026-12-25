@@ -1,0 +1,82 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "check cm kamal yojana online",
+  "देवेंद्र फडणवीस",
+  "तुला राशि आज का राशिफल",
+  "maldives bans christmas celebrations",
+  "ஜேக் பிரேசர்-மெக்கர்க்",
+  "ব্যাংক",
+  "क्रेडिट",
+  "mekedatu",
+  "pizza",
+  "हरिद्वार"
+ ],
+ "top_news": [
+  "Trump orders review of offshoring of American jobs through GCCs",
+  "From Bank of India to CSB Bank: Cyber incidents put banks’ digital security under scanner",
+  "Banks face margin squeeze as cheap deposit era ends",
+  "SpiceJet Crisis Deepens, Airports Authority Asks It To Vacate Offices: Sources",
+  "Yes Bank shares jump 9% to cross ₹20 for the first time in two months, still down YTD",
+  "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26",
+  "Trained but unallocated: Infosys employees face prolonged bench periods",
+  "MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards",
+  "TVS saga: Sebi says it may oust Sundaram-Clayton company secretary",
+  "Only 7 of 300 sectors set for a better credit outlook in 2027 as AI, debt risks mount: Fitch"
+ ],
+ "tags": [
+  "mumbai airport news",
+  "navi mumbai airport",
+  "adani airport",
+  "straive ipo",
+  "stock market holiday",
+  "finance shorts",
+  "meta smart glasses",
+  "business news today",
+  "tata power",
+  "devendra fadnavis",
+  "mundra plant",
+  "anand mahindra",
+  "ai and it services",
+  "ipo",
+  "new ipo",
+  "latest ipo news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "mumbai airport news": "lead story tag, hype 1.5",
+  "navi mumbai airport": "lead story tag, hype 1.0",
+  "adani airport": "lead story tag, hype 0.5",
+  "straive ipo": "story tag, hype 64.0",
+  "stock market holiday": "story tag, hype 8.0",
+  "finance shorts": "story tag, hype 4.0",
+  "meta smart glasses": "story tag, hype 1.3",
+  "business news today": "story tag, hype 1.0",
+  "tata power": "story tag, hype 0.5",
+  "devendra fadnavis": "story tag, hype 0.0",
+  "mundra plant": "story tag, hype 0.0",
+  "anand mahindra": "story tag, hype 0.0",
+  "ai and it services": "story tag, hype 0.0",
+  "ipo": "tag on competitors' top Shorts this week (8,361 views)",
+  "new ipo": "tag on competitors' top Shorts this week (8,361 views)",
+  "latest ipo news": "tag on competitors' top Shorts this week (1,946 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#MumbaiAirportNews",
+  "#NaviMumbaiAirport",
+  "#AdaniAirport",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "title": "Mumbai Airport News: Adani's Big U-Turn ✈️ | StickBiz Brief | 25 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "25 DEC 2026 · 4 PM",
+ "ticker": [
+  "Adani drops plan to move foreign airlines out of Mumbai airport, says CM",
+  "Dutch court halts sale of Meta smart glasses",
+  "Tata Power's Mundra plant order extended to May 2027",
+  "Anand Mahindra: AI will reshape IT services, not end them",
+  "NSE, BSE shut for Christmas; trading resumes 28 December",
+  "Straive files for ₹3,000 crore IPO"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Airlines stay in Mumbai",
+   "broll": "hook",
+   "cap": "Mumbai airport par Adani ka U-turn, 11 airlines ko rahat!",
+   "tts": "Mumbai airport पर Adani का U-turn, ग्यारह airlines को राहत!",
+   "beats": [
+    {
+     "head": [
+      "ADANI U-TURN",
+      "AT MUMBAI AIRPORT"
+     ],
+     "kicker": "Today's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "U-TURN",
+      "icon": "airplane",
+      "tone": "up",
+      "label": "ADANI × MUMBAI AIRPORT",
+      "tape": "BIG STORY · ADANI"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "airport",
+   "tag": "ADANI × AIRLINES",
+   "headline": "Airlines stay in Mumbai",
+   "broll": "stocks",
+   "cap": "CM Fadnavis ke mutabiq, 11 West Asia airlines ko ab Navi Mumbai nahi jaana hoga. Terminal 1 ab phases mein banega.",
+   "tts": "CM Fadnavis के मुताबिक़, ग्यारह West Asia airlines को अब Navi Mumbai नहीं जाना होगा। Terminal एक अब phases में बनेगा।",
+   "beats": [
+    {
+     "head": [
+      "NO SHIFT TO",
+      "NAVI MUMBAI"
+     ],
+     "kicker": "Adani changes plan",
+     "tone": "up",
+     "note": "Maharashtra's Chief Minister announced it, but airlines still *await formal word*.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "airplane",
+       "label": "11 AIRLINES"
+      },
+      "to": {
+       "icon": "office_building",
+       "label": "STAY IN MUMBAI"
+      },
+      "chip": "PLAN REVERSED"
+     }
+    },
+    {
+     "head": [
+      "TERMINAL 1",
+      "IN PHASES"
+     ],
+     "kicker": "The new plan",
+     "tone": "neutral",
+     "note": "Rebuilding in parts keeps *a portion of the terminal open* during the work.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "building_construction",
+        "label": "REBUILD IN PARTS"
+       },
+       {
+        "icon": "airplane",
+        "label": "FLIGHTS CONTINUE"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Terminal 1 ab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Foreign airlines' ops to continue at Mumbai Airport",
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/foreign-airlines-operations-to-continue-at-mumbai-airport/articleshow/137026547.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
+     "link": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "meta",
+   "tag": "META × NETHERLANDS",
+   "headline": "Smart glasses sale halted",
+   "broll": "stocks",
+   "cap": "Netherlands ki court ne Meta ke smart glasses ki sale rok di hai. Wajah hai privacy ka khatra.",
+   "tts": "Netherlands की court ने Meta के smart glasses की sale रोक दी है। वजह है privacy का ख़तरा।",
+   "beats": [
+    {
+     "head": [
+      "META GLASSES",
+      "SALE HALTED"
+     ],
+     "kicker": "Dutch court order",
+     "tone": "down",
+     "note": "Meta disagrees and will *appeal*; breaking the order can cost *€100,000 a day*.",
+     "scene": {
+      "type": "clip",
+      "image": "meta_hq",
+      "label": "META",
+      "credit": "Photo: LPS.1 · CC0"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Netherlands orders Meta to halt smart glasses sales over privacy risks",
+     "link": "https://www.business-standard.com/world-news/netherlands-orders-meta-to-halt-smart-glasses-sales-over-privacy-risks-126122500101_1.html"
+    },
+    {
+     "publisher": "BBC",
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "bg": {
+    "image": "meta_hq",
+    "credit": "Photo: LPS.1 · CC0"
+   }
+  },
+  {
+   "id": "mundra",
+   "tag": "TATA POWER",
+   "headline": "Mundra order extended",
+   "broll": "stocks",
+   "cap": "Tata Power ka Mundra plant May 2027 tak full capacity par chalega. Sarkar ne demand dekhkar order badhaya hai.",
+   "tts": "Tata Power का Mundra plant May दो हज़ार सत्ताईस तक full capacity पर चलेगा। सरकार ने demand देखकर order बढ़ाया है।",
+   "beats": [
+    {
+     "head": [
+      "FULL POWER",
+      "TILL MAY 2027"
+     ],
+     "kicker": "Tata Power, Mundra",
+     "tone": "neutral",
+     "note": "An emergency clause in the *Electricity Act* lets the government *direct power plants* to run.",
+     "scene": {
+      "type": "clip",
+      "image": "coal_plant",
+      "label": "COAL-FIRED POWER",
+      "credit": "Photo: Rosehubwiki, Kuber Patel · CC BY-SA 4.0"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Govt extends Tata Power's Mundra plant full-capacity order until May 2027",
+     "link": "https://www.business-standard.com/industry/news/govt-extends-tata-power-s-mundra-plant-full-capacity-order-until-may-2027-126122500257_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "GoI extends special operating arrangement for Tata Power's Mundra plant for 3rd time",
+     "link": "https://www.thehindubusinessline.com/companies/goi-extends-special-operating-arrangement-for-tata-powers-mundra-plant-for-3rd-time/article71855845.ece"
+    }
+   ],
+   "bg": {
+    "image": "coal_plant",
+    "credit": "Photo: Rosehubwiki, Kuber Patel · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "mahindra",
+   "tag": "ANAND MAHINDRA × AI",
+   "headline": "AI will reshape IT",
+   "broll": "stocks",
+   "cap": "Anand Mahindra bole, AI se IT services khatam nahi hongi, badlengi. India ka mauka badh sakta hai.",
+   "tts": "Anand Mahindra बोले, AI से IT services ख़त्म नहीं होंगी, बदलेंगी। India का मौक़ा बढ़ सकता है।",
+   "beats": [
+    {
+     "head": [
+      "WILL AI END",
+      "IT SERVICES?"
+     ],
+     "kicker": "Anand Mahindra says no",
+     "tone": "up",
+     "note": "He expects old *business models to change* and sees strength in India's *technology talent*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI ARRIVES"
+       },
+       {
+        "icon": "gear",
+        "label": "IT REINVENTS"
+       },
+       {
+        "icon": "seedling",
+        "label": "NEW CHANCES"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "AI to transform IT services, create bigger opportunities for India: Anand Mahindra",
+     "link": "https://www.thehindubusinessline.com/info-tech/ai-to-transform-it-services-create-bigger-opportunities-for-india-anand-mahindra/article71855902.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "AI will reshape IT services, not make them disappear: Anand Mahindra",
+     "link": "https://www.business-standard.com/companies/news/anand-mahindra-new-year-letter-2027-ai-it-services-electric-vehicles-126122500305_1.html"
+    }
+   ],
+   "bg": {
+    "video": "ai_datacenter",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "holiday",
+   "tag": "MARKET HOLIDAY",
+   "headline": "Markets shut for Christmas",
+   "broll": "stocks",
+   "cap": "Christmas par aaj NSE aur BSE band hain. Ab trading Monday, 28 December ko hogi.",
+   "tts": "Christmas पर आज NSE और BSE बंद हैं। अब trading Monday, अट्ठाईस December को होगी।",
+   "beats": [
+    {
+     "head": [
+      "MARKET SHUT",
+      "TODAY"
+     ],
+     "kicker": "Christmas holiday",
+     "tone": "neutral",
+     "note": "*MCX*, India's commodity exchange, is also *closed for the whole day*.",
+     "scene": {
+      "type": "compare",
+      "icon": "calendar",
+      "left": {
+       "label": "TODAY",
+       "value": "CLOSED",
+       "tone": "down"
+      },
+      "right": {
+       "label": "REOPENS",
+       "value": "28 DEC",
+       "tone": "up"
+      }
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Are BSE and NSE closed today for Christmas?",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/are-bse-and-nse-closed-today-for-christmas-see-full-stock-market-holiday-list-for-2027/articleshow/137030932.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Stock market holiday: BSE, NSE closed today for Christmas?",
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "straive",
+   "tag": "STRAIVE IPO",
+   "headline": "₹3,000 crore IPO filing",
+   "broll": "stocks",
+   "cap": "Straive ne ₹3,000 crore ke IPO papers file kiye hain. Koi naya share nahi, purane investors bechenge.",
+   "tts": "Straive ने तीन हज़ार करोड़ रुपये के IPO papers file किए हैं। कोई नया share नहीं, पुराने investors बेचेंगे।",
+   "beats": [
+    {
+     "head": [
+      "₹3,000 CRORE",
+      "IPO FILED"
+     ],
+     "kicker": "Straive draft papers",
+     "tone": "neutral",
+     "note": "It is a pure *offer for sale*: *EQT-backed shareholders* are the sellers.",
+     "scene": {
+      "type": "bignum",
+      "icon": "clipboard",
+      "value": "₹3,000 CR",
+      "tone": "neutral",
+      "label": "OFFER FOR SALE"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "EQT-backed AI services firm Straive files for ₹3,000 crore IPO in India",
+     "link": "https://www.business-standard.com/companies/news/eqt-backed-ai-services-firm-straive-files-for-3-000-crore-ipo-in-india-126122500181_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Straive files draft papers for ₹3,000-cr IPO",
+     "link": "https://www.thehindubusinessline.com/markets/straive-files-draft-papers-for-3000-cr-ipo/article71855862.ece"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Kya Adani ka yeh U-turn sahi hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। क्या Adani का यह U-turn सही है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Is Adani's U-turn at Mumbai airport the right call? ✈️ Tell us below!"
+}
