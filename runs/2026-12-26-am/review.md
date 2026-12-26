@@ -120,7 +120,7 @@ Trump's new jobs order, India's fighter jet bid and a big IPO filing: today's mo
 
 👉 Follow StickBiz Brief for daily market news! 🔔
 
-#TrumpOffshoringOrder #ItJobsIndia #QuestGlobalIpo #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
+#ItJobsIndia #TrumpOffshoringOrder #QuestGlobalIpo #StockMarket #Nifty #Sensex #MarketNews #Shorts #StickBizBrief
 ```
 
 </details>
