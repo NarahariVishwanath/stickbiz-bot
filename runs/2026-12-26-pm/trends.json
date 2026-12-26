@@ -1,0 +1,80 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "india women's national cricket team",
+  "oppo a7 ultra battery specs",
+  "भूमि पेडनेकर",
+  "கிரிக்கெட்",
+  "sta vs sco",
+  "alanna panday",
+  "open ai",
+  "vamshi paidipally",
+  "रामदेव",
+  "western sydney wanderers fc vs newcastle jets"
+ ],
+ "top_news": [
+  "Gold rate in Bengaluru today, 26 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers",
+  "Rs 92-cr Bank Of Maharashtra fraud: Police examine nearly 60k accounts; question 30",
+  "SpiceJet Employees Write To Centre, Accuse Chairman Of Financial Irregularities",
+  "India becomes world's third-largest renewable energy producer as capacity crosses 309 GW",
+  "Approved H-1B visa petitions and denial rates for new hirings by Amazon, Google, TCS, Infosys, Tesla and",
+  "Bank of India suspends internet banking, mobile transactions and QR payments amid cyberattack attempts",
+  "Trump plans to sign bill restricting China's access to AI chips, risking fresh trade tensions",
+  "KFC, Pizza Hut India operator Devyani's finance chief resigns",
+  "CNG Car Sales November 2026: Volumes Surge 21% To 1.14 Lakh Units",
+  "Sensex Today Tanks 786 Points | Nifty Below 25,300 | 2 Reasons Why Indian Share Markets Are Falling"
+ ],
+ "tags": [
+  "tcs news",
+  "straive ipo",
+  "finance shorts",
+  "market news today",
+  "business news hindi",
+  "infosys news",
+  "indian it sector",
+  "h1b visa news",
+  "h-1b fee",
+  "bis standard",
+  "coal production",
+  "fiscal deficit",
+  "grasim industries",
+  "ipo",
+  "new ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "tcs news": "lead story tag, hype 1.0",
+  "straive ipo": "story tag, hype 54.5",
+  "finance shorts": "story tag, hype 6.0",
+  "market news today": "story tag, hype 5.0",
+  "business news hindi": "story tag, hype 3.5",
+  "infosys news": "story tag, hype 1.0",
+  "indian it sector": "story tag, hype 1.0",
+  "h1b visa news": "story tag, hype 0.5",
+  "h-1b fee": "story tag, hype 0.0",
+  "bis standard": "story tag, hype 0.0",
+  "coal production": "story tag, hype 0.0",
+  "fiscal deficit": "story tag, hype 0.0",
+  "grasim industries": "story tag, hype 0.0",
+  "ipo": "tag on competitors' top Shorts this week (6,546 views)",
+  "new ipo": "tag on competitors' top Shorts this week (6,546 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#TcsNews",
+  "#StraiveIpo",
+  "#FinanceShorts",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

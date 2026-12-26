@@ -1,0 +1,394 @@
+{
+ "title": "H-1B Visa News: TCS Registrations Fall 95% 🛂 | StickBiz Brief | 26 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "26 DEC 2026 · 4 PM",
+ "ticker": [
+  "TCS H-1B registrations fall 95%, Infosys 91%",
+  "BIS standard bars BPA, PVC in kids' tableware",
+  "Coal target of over 1,100 MT for 2027 faces safety test",
+  "EY: fiscal deficit may be close to 4% in FY28",
+  "Straive files papers for ₹3,000 crore IPO",
+  "Grasim to raise up to ₹1,380 crore from ADB"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "H-1B sign-ups crash",
+   "broll": "hook",
+   "cap": "America mein TCS ke H-1B registrations 95% gir gaye!",
+   "tts": "America में TCS के H-1B registrations पचानवे percent गिर गए!",
+   "beats": [
+    {
+     "head": [
+      "H-1B SHOCK",
+      "TCS DOWN 95%"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "-95%",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "TCS × H-1B VISA",
+      "tape": "BIG STORY · H-1B"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "h1b",
+   "tag": "H-1B × INDIAN IT",
+   "headline": "H-1B sign-ups crash",
+   "broll": "stocks",
+   "cap": "US visa fee ke baad TCS ke H-1B registrations 95%, Infosys ke 91% gire. Par approvals badhe.",
+   "tts": "US visa fee के बाद TCS के H-1B registrations पचानवे percent, Infosys के इक्यानवे percent गिरे। पर approvals बढ़े।",
+   "beats": [
+    {
+     "head": [
+      "VISA SIGN-UPS",
+      "CRASH"
+     ],
+     "kicker": "US H-1B visa",
+     "tone": "down",
+     "note": "The fall is in *FY27 registrations*, after a *$100,000 fee* on new H-1B visa holders.",
+     "scene": {
+      "type": "compare",
+      "icon": "airplane",
+      "left": {
+       "label": "TCS",
+       "value": "-95%",
+       "tone": "down"
+      },
+      "right": {
+       "label": "INFOSYS",
+       "value": "-91%",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "YET APPROVALS",
+      "WENT UP"
+     ],
+     "kicker": "FY26 data",
+     "tone": "up",
+     "note": "Infosys got *2,108* first-time approvals against 263, mostly from *older filings* that took long.",
+     "scene": {
+      "type": "clip",
+      "video": "office_team",
+      "label": "INDIAN IT",
+      "credit": "Video: Pexels"
+     },
+     "at": "Par approvals badhe"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations fall 90%",
+     "link": "https://www.business-standard.com/industry/news/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-fall-90-126122600268_1.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Infosys, TCS H-1B registrations plunge over 90%",
+     "link": "https://economictimes.indiatimes.com/nri/work/infosys-tcs-see-us-h-1b-approvals-rise-but-registrations-plunge-after-100000-fee/articleshow/137058073.cms"
+    }
+   ],
+   "bg": {
+    "video": "office_team",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "bis",
+   "tag": "KIDS' SAFETY RULE",
+   "headline": "BPA, PVC out for kids",
+   "broll": "stocks",
+   "cap": "Bachchon ke plastic bartanon ke naye BIS standard mein BPA aur PVC par rok.",
+   "tts": "बच्चों के plastic बर्तनों के नए BIS standard में BPA और PVC पर रोक।",
+   "beats": [
+    {
+     "head": [
+      "KIDS' PLASTIC",
+      "NEW RULE"
+     ],
+     "kicker": "Bureau of Indian Standards",
+     "tone": "neutral",
+     "note": "It covers *plates, cups, straws and spoons*, and limits *lead* and other harmful metals.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "shield",
+        "label": "KIDS' SAFETY"
+       },
+       {
+        "icon": "cross_mark",
+        "label": "NO BPA, PVC"
+       }
+      ],
+      "arrows": false
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "BPA, PVC barred in new BIS standard for children's plastic tableware",
+     "link": "https://www.thehindubusinessline.com/news/bpa-pvc-barred-in-new-bis-standard-for-childrens-plastic-tableware/article71858386.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "BIS issues new standard for kids' plastic products",
+     "link": "https://economictimes.indiatimes.com/news/india/bis-bans-bpa-and-pvc-in-new-standard-for-childrens-plastic-feeding-products/articleshow/137048731.cms"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "coal",
+   "tag": "COAL 2027",
+   "headline": "Coal target, safety test",
+   "broll": "stocks",
+   "cap": "Coal ka 2027 target 1,100 million tonnes se zyada, par safety par sawaal.",
+   "tts": "Coal का दो हज़ार सत्ताईस target एक हज़ार एक सौ million tonnes से ज़्यादा, पर safety पर सवाल।",
+   "beats": [
+    {
+     "head": [
+      "BIG COAL",
+      "BIG QUESTION"
+     ],
+     "kicker": "Target for 2027",
+     "tone": "down",
+     "note": "A blast at a West Bengal mine on *13 December* killed at least *42 workers*.",
+     "scene": {
+      "type": "clip",
+      "image": "coal_mine",
+      "label": "MINE SAFETY",
+      "credit": "Photo: Choti hussain · CC BY-SA 4.0"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Safety concerns shadow over 1,100-MT coal production target for 2027 after West Bengal mine blast",
+     "link": "https://www.thehindubusinessline.com/news/safety-concerns-shadow-over-1100-mt-coal-production-target-for-2027-after-west-bengal-mine-blast/article71858571.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Safety concerns shadow India's 1,100-MT coal production target for 2027",
+     "link": "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html"
+    }
+   ],
+   "bg": {
+    "image": "coal_mine",
+    "credit": "Photo: Choti hussain · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "fiscal",
+   "tag": "FISCAL DEFICIT",
+   "headline": "Deficit may shrink",
+   "broll": "stocks",
+   "cap": "EY ke mutabik fiscal deficit 4.3% se ghatkar kareeb 4% ho sakta hai.",
+   "tts": "EY के मुताबिक fiscal deficit four point three percent से घटकर क़रीब चार percent हो सकता है।",
+   "beats": [
+    {
+     "head": [
+      "GOVT'S GAP",
+      "MAY SHRINK"
+     ],
+     "kicker": "EY report",
+     "tone": "up",
+     "note": "*FY27 to FY28* view. Risk: *higher subsidy bills* or weak tax collections could upset the target.",
+     "scene": {
+      "type": "compare",
+      "icon": "balance_scale",
+      "left": {
+       "label": "FY27",
+       "value": "4.3%",
+       "tone": "down"
+      },
+      "right": {
+       "label": "FY28",
+       "value": "~4%",
+       "tone": "up"
+      }
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
+     "link": "https://www.thehindubusinessline.com/economy/indias-fiscal-deficit-seen-narrowing-to-4-41-in-fy28-debt-ratio-to-fall/article71858399.ece"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "FY27 fiscal deficit target of 4.3% achievable; may fall to 4% in FY28: EY",
+     "link": "https://www.business-standard.com/economy/news/fy27-fiscal-deficit-target-of-4-3-achievable-may-fall-to-4-in-fy28-ey-126122500385_1.html"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "straive",
+   "tag": "STRAIVE IPO",
+   "headline": "Straive files for IPO",
+   "broll": "stocks",
+   "cap": "Straive ne ₹3,000 crore ke IPO papers SEBI ko diye, company ko paisa nahi milega.",
+   "tts": "Straive ने तीन हज़ार करोड़ रुपये के IPO papers SEBI को दिए, company को पैसा नहीं मिलेगा।",
+   "beats": [
+    {
+     "head": [
+      "₹3,000 CR",
+      "IPO PLAN"
+     ],
+     "kicker": "Straive draft papers",
+     "tone": "neutral",
+     "note": "It is a pure *offer for sale*: investor *EQT's* firms sell shares and *get the money*.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "STRAIVE"
+      },
+      "to": {
+       "icon": "classical_building",
+       "label": "SEBI"
+      },
+      "chip": "₹3,000 CR IPO"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
+     "link": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "EQT-backed Straive files DRHP for ₹3,000 crore IPO; entire issue to be OFS",
+     "link": "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html"
+    }
+   ],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "grasim",
+   "tag": "GRASIM × ADB",
+   "headline": "Grasim's ADB fundraise",
+   "broll": "stocks",
+   "cap": "Aur Grasim ki ADB se ₹1,380 crore tak jutane ki taiyari.",
+   "tts": "और Grasim की ADB से एक हज़ार तीन सौ अस्सी करोड़ रुपये तक जुटाने की तैयारी।",
+   "beats": [
+    {
+     "head": [
+      "GRASIM TAPS",
+      "ADB"
+     ],
+     "kicker": "Aditya Birla Group",
+     "tone": "neutral",
+     "note": "Asian Development Bank would buy *NCDs*, a kind of debt that *does not turn into shares*.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "bank",
+       "label": "ADB"
+      },
+      "to": {
+       "icon": "factory",
+       "label": "GRASIM"
+      },
+      "chip": "₹1,380 CR"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Grasim Industries plans to raise up to ₹1,380 crore from ADB via NCD issue",
+     "link": "https://www.business-standard.com/companies/news/grasim-industries-plans-to-raise-up-to-1-380-crore-from-adb-via-ncd-issue-126122600317_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Grasim Industries to raise up to ₹1,380 crore via NCDs from ADB",
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/grasim-industries-to-raise-up-to-1380-crore-via-ncds-from-adb/article71858684.ece"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. H-1B fee se Indian IT par asar padega? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। H-1B fee से Indian IT पर असर पड़ेगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Will the H-1B fee affect Indian IT companies? Tell us in the comments 👇"
+}
