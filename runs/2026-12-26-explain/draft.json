@@ -1,0 +1,74 @@
+{
+ "question": "Why is SpiceJet grounded?",
+ "recap": {
+  "cap": "Ek line mein: paise ki tangi ne SpiceJet ko mushkil mein daal diya hai.",
+  "voice": "एक line में: पैसे की तंगी ने SpiceJet को मुश्किल में डाल दिया है।",
+  "items": [
+   {"icon": "chart_decreasing", "text": "Big loss in FY26"},
+   {"icon": "money_with_wings", "text": "Dues stay unpaid"},
+   {"icon": "airplane", "text": "Flights cancelled"}
+  ]
+ },
+ "hook": {
+  "cap": "SpiceJet ki flights band kyun hain?",
+  "voice": "SpiceJet की flights बंद क्यों हैं?",
+  "head": ["WHY IS SPICEJET", "GROUNDED?"],
+  "kicker": "Today's big question",
+  "scene": {"type": "hook", "value": "31 DEC", "icon": "airplane", "tone": "down", "label": "FLIGHTS CANCELLED TILL", "tape": "SPICEJET CASH CRISIS"}
+ },
+ "stories": [
+  {
+   "id": "spicejet",
+   "tag": "SPICEJET CRISIS",
+   "headline": "Why SpiceJet stopped",
+   "cap": "31 December tak SpiceJet ki scheduled flights cancel hain. Company ke mutabik badhti costs aur airspace restrictions ne mushkil badhayi. FY26 mein ₹1,842.77 crore ka loss hua, aur dues atak gaye. Isliye Airports Authority ne kuch airports par office khaali karne ko kaha. Lekin kamaal ki baat to yeh hai ki pichhle saal ₹58.07 crore ka profit tha. Ab ₹5,500 crore jutane ka plan hai, par paisa aana abhi baaki hai.",
+   "voice": "31 December तक SpiceJet की scheduled flights cancel हैं। Company के मुताबिक बढ़ती costs और airspace restrictions ने मुश्किल बढ़ाई। FY26 में ₹1,842.77 crore का loss हुआ, और dues अटक गए। इसलिए Airports Authority ने कुछ airports पर office खाली करने को कहा। लेकिन कमाल की बात तो यह है कि पिछले साल ₹58.07 crore का profit था। अब ₹5,500 crore जुटाने का plan है, पर पैसा आना अभी बाक़ी है।",
+   "beats": [
+    {"at": null, "head": ["NO FLIGHTS", "TILL 31 DEC"], "kicker": "The problem", "tone": "down",
+     "note": "Its *scheduled flights* are cancelled, and liabilities are estimated at *over ₹6,000 crore.*",
+     "scene": {"type": "bignum", "icon": "airplane", "value": "31 DEC", "tone": "down", "label": "FLIGHTS OFF TILL"}},
+    {"at": "Company ke mutabik", "head": ["COSTS UP,", "SKIES CURBED"], "kicker": "Reason 1", "tone": "down",
+     "note": "The airline blames *rising costs*, *global tensions* and *airspace restrictions.*",
+     "scene": {"type": "chain", "items": [{"icon": "up_arrow", "label": "COSTS AND CURBS RISE"}]}},
+    {"at": "FY26 mein", "head": ["A HUGE LOSS,", "BILLS PILE UP"], "kicker": "Reason 2", "tone": "down",
+     "note": "Its earlier auditor had *raised doubts* about whether the airline could *keep operating.*",
+     "scene": {"type": "chain", "items": [
+       {"icon": "up_arrow", "label": "COSTS AND CURBS RISE"},
+       {"icon": "chart_decreasing", "label": "BIG LOSS IN FY26"},
+       {"icon": "money_with_wings", "label": "DUES UNPAID"}]}},
+    {"at": "Isliye Airports", "head": ["OFFICES:", "PLEASE VACATE"], "kicker": "So...", "tone": "down",
+     "note": "The airport operator acted over *unpaid dues*. Plane owners also want *6 Boeing 737s deregistered.*",
+     "scene": {"type": "chain", "items": [
+       {"icon": "up_arrow", "label": "COSTS AND CURBS RISE"},
+       {"icon": "chart_decreasing", "label": "BIG LOSS IN FY26"},
+       {"icon": "money_with_wings", "label": "DUES UNPAID"},
+       {"icon": "office_building", "label": "AIRPORT OFFICES: VACATE"}]}},
+    {"at": "Lekin kamaal", "head": ["FROM PROFIT", "TO HEAVY LOSS"], "kicker": "The twist", "tone": "down",
+     "note": "In just *one year*, the airline swung from a *profit to a deep loss.*",
+     "scene": {"type": "compare", "icon": "bar_chart",
+       "left": {"label": "FY25 PROFIT", "value": "₹58.07 CR", "tone": "up"},
+       "right": {"label": "FY26 LOSS", "value": "₹1,842.77 CR", "tone": "down"}}},
+    {"at": "Ab ₹5,500", "head": ["RESCUE MONEY", "STILL AWAITED"], "kicker": "What it means", "tone": "neutral",
+     "note": "Staff are waiting for *salaries*, and *4.43 lakh shareholders* cannot trade the stock since 10 December.",
+     "scene": {"type": "icons", "items": [{"icon": "money_bag", "label": "₹5,500 CR PLAN"}, {"icon": "hourglass_done", "label": "STILL IN TALKS"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "SpiceJet denies fund diversion, says Ajay Singh invested over ₹500 crore", "link": "https://www.business-standard.com/companies/news/spicejet-denies-fund-diversion-says-ajay-singh-invested-over-500-crore-126122600566_1.html"},
+    {"publisher": "Hindu BusinessLine", "title": "SpiceJet denies fund diversion allegations, says efforts underway to revive airline", "link": "https://www.thehindubusinessline.com/economy/logistics/spicejet-denies-fund-diversion-allegations-says-efforts-underway-to-revive-airline/article71859024.ece"},
+    {"publisher": "Mint Companies", "title": "SpiceJet denies fund diversion, calls Ajay Singh property claims false", "link": "https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html"},
+    {"publisher": "Hindu BusinessLine", "title": "AAI asks crisis-hit SpiceJet to vacate office space at various airports", "link": "https://www.thehindubusinessline.com/economy/logistics/aai-asks-crisis-hit-spicejet-to-vacate-office-space-at-various-airports/article71857070.ece"}
+   ],
+   "summary": {"emoji": "✈️", "line": "SpiceJet has no scheduled flights till 31 December after a ₹1,842.77 crore FY26 loss; it denies diverting funds and is seeking fresh money."}
+  }
+ ],
+ "ask": {
+  "cap": "SpiceJet ke is crisis ka asar aap par pada? Comment mein batao!",
+  "voice": "SpiceJet के इस crisis का असर आप पर पड़ा? Comment में बताओ!"
+ },
+ "ticker": ["SpiceJet flights stay cancelled till 31 December"],
+ "titles": ["Why Is SpiceJet Grounded? Explained ✈️", "SpiceJet Crisis: Why Have Flights Stopped? 📉", "SpiceJet News: What Went Wrong? ✈️"],
+ "thumbnail_texts": ["SPICEJET GROUNDED", "WHY NO FLIGHTS?", "SPICEJET CRISIS"],
+ "pinned_comment": "Has the SpiceJet crisis affected you? Tell us in the comments ✈️",
+ "tags": "spicejet,spicejet news,spicejet crisis,why is spicejet grounded,spicejet flights cancelled,spicejet latest news,ajay singh,airline news india,aviation news,aai,business news hindi,finance explained,finance shorts,stickbiz brief",
+ "description_intro": "Why are SpiceJet's scheduled flights off? The cash crisis, explained in about a minute ✈️📉"
+}
