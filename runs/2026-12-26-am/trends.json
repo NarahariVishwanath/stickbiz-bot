@@ -1,0 +1,80 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "കാലാവസ്ഥ",
+  "முதலீடு",
+  "full moon supermoon 2026",
+  "మోసం",
+  "भारतीय महिला राष्ट्रीय क्रिकेट टीम",
+  "weather chandigarh",
+  "पाकिस्तान राष्ट्रीय क्रिकेट टीम",
+  "melbourne weather",
+  "சமீர் ரிஸ்வி",
+  "hardik pandya"
+ ],
+ "top_news": [
+  "SpiceJet Employees Write To Centre, Accuse Chairman Of Financial Irregularities",
+  "Govt weighs new law to regulate AI amid concerns over deepfakes, privacy",
+  "Bank of India suspends internet banking, mobile transactions and QR payments amid cyberattack attempts",
+  "‘Lots of problems’: Trump to sign AI chip bill despite warning of trade fallout with China",
+  "Sensex Today Tanks 786 Points | Nifty Below 25,300 | 2 Reasons Why Indian Share Markets Are Falling",
+  "Can Trump stop American companies from moving white-collar jobs abroad?",
+  "AI chatbots abandon safe medical advice when facing patient resistance",
+  "FM introduces banking reforms bill in LS to raise FDI limit in state-owned banks; referred to Standing Committee",
+  "Christmas 2026: Stock Markets, Banks Closed Today? Check Details",
+  "Only 7 of 300 sectors set for a better credit outlook in 2027 as AI, debt risks mount: Fitch"
+ ],
+ "tags": [
+  "trump offshoring order",
+  "it jobs india",
+  "quest global ipo",
+  "stock market shorts",
+  "finance shorts",
+  "bank of maharashtra cyber attack",
+  "us china chip war",
+  "amca fighter jet",
+  "gcc india",
+  "us india news",
+  "bharat forge",
+  "business news today",
+  "ipo review hindi",
+  "ipo review shorts",
+  "ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "trump offshoring order": "lead story tag, hype 1.0",
+  "it jobs india": "lead story tag, hype 1.0",
+  "quest global ipo": "story tag, hype 43.3",
+  "stock market shorts": "story tag, hype 12.0",
+  "finance shorts": "story tag, hype 5.0",
+  "bank of maharashtra cyber attack": "story tag, hype 4.8",
+  "us china chip war": "story tag, hype 1.7",
+  "amca fighter jet": "story tag, hype 0.3",
+  "gcc india": "story tag, hype 0.0",
+  "us india news": "story tag, hype 0.0",
+  "bharat forge": "story tag, hype 0.0",
+  "business news today": "story tag, hype 0.0",
+  "ipo review hindi": "tag on competitors' top Shorts this week (94,154 views)",
+  "ipo review shorts": "tag on competitors' top Shorts this week (89,505 views)",
+  "ipo": "tag on competitors' top Shorts this week (8,498 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#TrumpOffshoringOrder",
+  "#ItJobsIndia",
+  "#QuestGlobalIpo",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
