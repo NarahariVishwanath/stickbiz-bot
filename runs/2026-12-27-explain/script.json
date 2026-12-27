@@ -1,0 +1,295 @@
+{
+ "title": "Why Did FPIs Pull ₹1 Lakh Crore From India? 💸 | StickBiz Brief | 27 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "27 DEC 2026 · 9 PM",
+ "ticker": [
+  "FPIs pulled a net ₹1.06 lakh crore from Indian shares in 2026"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN ONE LINE",
+   "headline": "In one line",
+   "broll": "outro",
+   "cap": "Ek line mein: mehenge crude, kamzor rupee aur mehenge shares ne foreign paisa bahar kheencha.",
+   "tts": "एक line में: महंगे crude, कमज़ोर rupee और महंगे shares ने foreign पैसा बाहर खींचा।",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "text": "Crude oil gets costly"
+       },
+       {
+        "icon": "chart_decreasing",
+        "text": "Rupee weakens"
+       },
+       {
+        "icon": "money_with_wings",
+        "text": "Foreign money exits"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Why foreign money left",
+   "broll": "hook",
+   "cap": "India se itna foreign paisa kyun nikla?",
+   "tts": "India से इतना foreign पैसा क्यों निकला?",
+   "beats": [
+    {
+     "head": [
+      "WHY DID FPIs PULL",
+      "₹1 LAKH CRORE?"
+     ],
+     "kicker": "Money explained",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "₹1 LAKH CR",
+      "icon": "money_with_wings",
+      "tone": "down",
+      "label": "FOREIGN MONEY EXITS",
+      "tape": "EXPLAINED · FPI SELLING"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "fpi",
+   "tag": "FPI SELLING",
+   "headline": "Why foreign money left",
+   "broll": "stocks",
+   "cap": "2026 mein FPIs, yaani foreign investors, ne ₹1.06 lakh crore nikale. West Asia conflict se crude mehenga hua, aur US bond yields unchi rahi. Phir rupee dollar ke muqable 97 ke paas record low par pahuncha. Isse dollar mein kamaai ghatne lagi. Upar se shares mehenge the, aur AI rally paisa US, Taiwan aur South Korea le gayi. Lekin kamaal yeh hai ki November mein FPIs ne record ₹1.56 lakh crore lagaye. Rahat yeh ki Indian institutions ki khareed ne market ko sahara diya.",
+   "tts": "दो हज़ार छब्बीस में FPIs, यानी foreign investors, ने one point zero six lakh crore rupees निकाले। West Asia conflict से crude महंगा हुआ, और US bond yields ऊँची रहीं। फिर rupee dollar के मुक़ाबले सत्तानवे के पास record low पर पहुँचा। इससे dollar में कमाई घटने लगी। ऊपर से shares महंगे थे, और AI rally पैसा US, Taiwan और South Korea ले गई। लेकिन कमाल यह है कि November में FPIs ने record one point five six lakh crore rupees लगाए। राहत यह कि Indian institutions की ख़रीद ने market को सहारा दिया।",
+   "beats": [
+    {
+     "head": [
+      "FOREIGN MONEY",
+      "WALKS OUT"
+     ],
+     "kicker": "Till 24 December",
+     "tone": "down",
+     "note": "*Over ₹1 lakh crore* gone: FPIs, or *foreign portfolio investors*, are net sellers for a *second year*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_with_wings",
+      "value": "$11.2 BN",
+      "tone": "down",
+      "label": "NET FPI OUTFLOW, 2026"
+     }
+    },
+    {
+     "head": [
+      "CRUDE UP,",
+      "US YIELDS HIGH"
+     ],
+     "kicker": "Reason 1",
+     "tone": "down",
+     "note": "A *bond yield* is the return on government debt. High *US yields* pulled at global money.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "COSTLY CRUDE, HIGH US YIELDS"
+       }
+      ]
+     },
+     "at": "West Asia conflict"
+    },
+    {
+     "head": [
+      "RUPEE FALLS,",
+      "RETURNS SHRINK"
+     ],
+     "kicker": "Reason 2",
+     "tone": "down",
+     "note": "The rupee hit a *record low* near *97 per dollar*, so investors get *fewer dollars* back.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "COSTLY CRUDE, HIGH US YIELDS"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "WEAK RUPEE CUTS $ RETURNS"
+       }
+      ]
+     },
+     "at": "Phir rupee dollar"
+    },
+    {
+     "head": [
+      "COSTLY SHARES,",
+      "AI PULL"
+     ],
+     "kicker": "Reason 3",
+     "tone": "down",
+     "note": "*Slower company earnings* also hurt, while the *AI theme* was stronger in other markets.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "oil_drum",
+        "label": "COSTLY CRUDE, HIGH US YIELDS"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "WEAK RUPEE CUTS $ RETURNS"
+       },
+       {
+        "icon": "laptop",
+        "label": "AI MONEY GOES ELSEWHERE"
+       }
+      ]
+     },
+     "at": "Upar se shares"
+    },
+    {
+     "head": [
+      "THEN CAME",
+      "A U-TURN"
+     ],
+     "kicker": "The twist",
+     "tone": "up",
+     "note": "December has added another *₹31,958 crore* so far, so the *yearly outflow has shrunk* sharply.",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_increasing",
+      "left": {
+       "label": "NOVEMBER",
+       "value": "₹1,56,000 CR",
+       "tone": "up"
+      },
+      "right": {
+       "label": "DECEMBER SO FAR",
+       "value": "₹31,958 CR",
+       "tone": "up"
+      }
+     },
+     "at": "Lekin kamaal yeh"
+    },
+    {
+     "head": [
+      "WHO HELD",
+      "THE MARKET?"
+     ],
+     "kicker": "Why it matters",
+     "tone": "neutral",
+     "note": "Buying by *domestic institutions* softened the hit from *foreign selling*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "INDIAN FUNDS"
+       },
+       {
+        "icon": "shield",
+        "label": "CUSHION"
+       },
+       {
+        "icon": "bar_chart",
+        "label": "MARKET"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Rahat yeh ki"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
+     "link": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "FPIs pull out over ₹1 lakh crore from Indian equities in 2026",
+     "link": "https://www.thehindubusinessline.com/markets/fpis-pull-out-over-1-lakh-crore-from-indian-equities-in-2026/article71861423.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List",
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
+    }
+   ],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Foreign investors ki wapsi ke liye sabse zaroori kya hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Foreign investors की वापसी के लिए सबसे ज़रूरी क्या है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "What matters most for foreign investors to return? 🤔"
+}
