@@ -1,0 +1,421 @@
+{
+ "title": "H-1B Visa News: TCS Registrations Fall 95% 🛂 | StickBiz Brief | 27 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "27 DEC 2026 · 8 AM",
+ "ticker": [
+  "TCS H-1B registrations down 95%, Infosys down 91%",
+  "SpiceJet denies fund diversion; flights off till 31 December",
+  "Trump says he will sign AI chip export bill; China warns",
+  "SoftBank puts SB Energy IPO on hold",
+  "22 carat gold at ₹11,665 per gram in several places"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "H-1B registrations crash",
+   "broll": "hook",
+   "cap": "TCS ke H-1B registrations 95% gir gaye!",
+   "tts": "TCS के H-1B registrations पचानवे percent गिर गए!",
+   "beats": [
+    {
+     "head": [
+      "H-1B SHOCK",
+      "FOR INDIAN IT"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "-95%",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "TCS H-1B REGISTRATIONS",
+      "tape": "BIG STORY · H-1B"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "h1b",
+   "tag": "H-1B VISA",
+   "headline": "H-1B registrations crash",
+   "broll": "stocks",
+   "cap": "$100,000 H-1B fee ke baad TCS registrations 95%, Infosys ke 91% gire. Par Infosys approvals 263 se 2,108 hue.",
+   "tts": "एक लाख डॉलर H-1B fee के बाद TCS registrations पचानवे percent, Infosys के इक्यानवे percent गिरे। पर Infosys approvals दो सौ तिरसठ से दो हज़ार एक सौ आठ हुए।",
+   "beats": [
+    {
+     "head": [
+      "$100,000 FEE",
+      "BIG FALL"
+     ],
+     "kicker": "US visa rules",
+     "tone": "down",
+     "note": "These are registrations for the *next visa cycle*, after the US added a *$100,000 fee* in September 2025.",
+     "scene": {
+      "type": "compare",
+      "icon": "laptop",
+      "left": {
+       "label": "TCS",
+       "value": "-95%",
+       "tone": "down"
+      },
+      "right": {
+       "label": "INFOSYS",
+       "value": "-91%",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "BUT APPROVALS",
+      "JUMPED"
+     ],
+     "kicker": "FY26 new hires",
+     "tone": "up",
+     "note": "Most FY26 approvals were *cases filed in FY25* that saw *long processing times*.",
+     "scene": {
+      "type": "compare",
+      "icon": "check_mark_button",
+      "left": {
+       "label": "FY25",
+       "value": "263",
+       "tone": "down"
+      },
+      "right": {
+       "label": "FY26",
+       "value": "2,108",
+       "tone": "up"
+      }
+     },
+     "at": "Par Infosys approvals"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations fall 90%",
+     "link": "https://www.business-standard.com/industry/news/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-fall-90-126122600268_1.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Infosys, TCS H-1B registrations plunge over 90%",
+     "link": "https://economictimes.indiatimes.com/nri/work/infosys-tcs-see-us-h-1b-approvals-rise-but-registrations-plunge-after-100000-fee/articleshow/137058073.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
+     "link": "https://www.thehindubusinessline.com/info-tech/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71858633.ece"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "spicejet",
+   "tag": "SPICEJET",
+   "headline": "SpiceJet denies charges",
+   "broll": "stocks",
+   "cap": "SpiceJet ne fund diversion ke allegations galat bataye. Kaha, Ajay Singh ne ₹500 crore se zyada lagaye.",
+   "tts": "SpiceJet ने fund diversion के allegations गलत बताए। कहा, Ajay Singh ने पाँच सौ करोड़ रुपये से ज़्यादा लगाए।",
+   "beats": [
+    {
+     "head": [
+      "SPICEJET SAYS",
+      "NO DIVERSION"
+     ],
+     "kicker": "Airline responds",
+     "tone": "neutral",
+     "note": "A letter in public made the claims; SpiceJet says its *authenticity is not established*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "envelope",
+        "label": "LETTER CLAIMS"
+       },
+       {
+        "icon": "cross_mark",
+        "label": "AIRLINE DENIES"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "₹500 CR+",
+      "PUT IN"
+     ],
+     "kicker": "Promoter support",
+     "tone": "down",
+     "note": "But scheduled flights remain *suspended till 31 December* as the airline looks for *fresh investment*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "airplane",
+      "value": "₹500 CR+",
+      "tone": "neutral",
+      "label": "PROMOTER CONTRIBUTION"
+     },
+     "at": "Kaha, Ajay Singh"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "SpiceJet denies fund diversion, says Ajay Singh invested over ₹500 crore",
+     "link": "https://www.business-standard.com/companies/news/spicejet-denies-fund-diversion-says-ajay-singh-invested-over-500-crore-126122600566_1.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "SpiceJet denies fund diversion, calls Ajay Singh property claims false",
+     "link": "https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "SpiceJet hits back at claims over Ajay Singh's assets",
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-hits-back-at-fund-diversion-allegations-says-promoter-ajay-singh-pumped-in-over-rs-500-crore/articleshow/137060248.cms"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "chips",
+   "tag": "US × CHINA",
+   "headline": "New chip fight brewing",
+   "broll": "stocks",
+   "cap": "Trump China ke liye AI chip rules tight karne wala bill sign karenge. China ne palatwar ki warning di.",
+   "tts": "Trump China के लिए AI chip rules tight करने वाला bill sign करेंगे। China ने पलटवार की warning दी।",
+   "beats": [
+    {
+     "head": [
+      "AI CHIP BILL",
+      "TRUMP TO SIGN"
+     ],
+     "kicker": "US vs China",
+     "tone": "down",
+     "note": "The bill tightens *export controls* on advanced AI chips and *chipmaking equipment*.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "laptop",
+       "label": "US AI CHIPS"
+      },
+      "to": {
+       "icon": "locked",
+       "label": "CHINA"
+      },
+      "chip": "TIGHTER RULES"
+     }
+    },
+    {
+     "head": [
+      "CHINA WARNS",
+      "OF COUNTER-HIT"
+     ],
+     "kicker": "Trade tension",
+     "tone": "down",
+     "note": "China says the law would bring *chaos to global supply chains*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "CHINA WARNING"
+       },
+       {
+        "icon": "ship",
+        "label": "SUPPLY CHAINS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "China ne palatwar"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "China warns of 'chaos' if Trump signs AI chip export control Bill",
+     "link": "https://www.business-standard.com/world-news/china-warns-of-chaos-if-trump-signs-ai-chip-export-control-bill-126122500814_1.html"
+    },
+    {
+     "publisher": "BBC",
+     "title": "China warns of global economic chaos over US chip law",
+     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "bg": {
+    "image": "nvidia_hq",
+    "credit": "Photo: Coolcaesar · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "softbank",
+   "tag": "SOFTBANK",
+   "headline": "SB Energy IPO on hold",
+   "broll": "stocks",
+   "cap": "SoftBank ne SB Energy ka IPO roka. Isse $500 billion ke data centre plan ki funding atak sakti hai.",
+   "tts": "SoftBank ने SB Energy का IPO रोका। इससे पाँच सौ अरब डॉलर के data centre plan की funding अटक सकती है।",
+   "beats": [
+    {
+     "head": [
+      "SOFTBANK IPO",
+      "ON HOLD"
+     ],
+     "kicker": "SB Energy",
+     "tone": "down",
+     "note": "SB Energy wants to list only when *market conditions are right*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "office_building",
+        "label": "SB ENERGY"
+       },
+       {
+        "icon": "hourglass_done",
+        "label": "IPO WAITS"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "$500 BILLION",
+      "PLAN TESTED"
+     ],
+     "kicker": "AI data centres",
+     "tone": "down",
+     "note": "Nvidia's credit support of up to *$105 billion* depends on SB Energy *arranging finance* and finishing the build.",
+     "scene": {
+      "type": "clip",
+      "video": "ai_datacenter",
+      "label": "AI DATA CENTRE PUSH",
+      "credit": "Video: Pexels"
+     },
+     "at": "Isse $500 billion"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Masayoshi Son's $500 billion data centre bet tested by unit IPO pause",
+     "link": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "SoftBank hits pause on SB Energy IPO",
+     "link": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html"
+    }
+   ],
+   "bg": {
+    "video": "ai_datacenter",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "gold",
+   "tag": "GOLD RATE",
+   "headline": "Gold rate check",
+   "broll": "stocks",
+   "cap": "Saturday ko 22 carat gold kai jagah ₹11,665 per gram raha.",
+   "tts": "Saturday को बाईस carat gold कई जगह ग्यारह हज़ार छह सौ पैंसठ रुपये per gram रहा।",
+   "beats": [
+    {
+     "head": [
+      "22 CARAT GOLD",
+      "₹11,665/GRAM"
+     ],
+     "kicker": "Saturday's rate",
+     "tone": "neutral",
+     "note": "Prices *differ across cities and jewellery brands*, so check the rate *where you are*.",
+     "scene": {
+      "type": "clip",
+      "image": "gold",
+      "label": "22 CARAT · ₹11,665 / GRAM",
+      "credit": "Photo: Public domain"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Today's Gold Rate in India: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+     "link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-26-2026/article71858643.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
+     "link": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-26-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137054515.cms"
+    }
+   ],
+   "bg": {
+    "image": "gold",
+    "credit": "Photo: Public domain"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. H-1B fee ka Indian IT par kya asar hoga? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। H-1B fee का Indian IT पर क्या असर होगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "How do you think the H-1B fee will affect Indian IT? Tell us in the comments 👇"
+}

@@ -1,0 +1,80 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "দিলীপ ঘোষ",
+  "हवामान",
+  "today weather",
+  "ਮੌਸਮ",
+  "mallikarjun kharge",
+  "aaj ka mausam kaisa rahega",
+  "மிதமான மழை",
+  "roberto fernández",
+  "मुद्रा",
+  "કંપની"
+ ],
+ "top_news": [
+  "Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings",
+  "Beyond Hormuz: Energy beneath our seas and above our fields",
+  "BSE Revises Price Bands For 38 Stocks From Monday; Shalimar Paints, SJ Corporation On The List",
+  "Trump plans to sign bill restricting China's access to AI chips, risking fresh trade tensions",
+  "TVS' Norton Bikes To Officially Launch In India Next Month - 3 Models Incoming?",
+  "Your Weekend Brew: Sensex stumbles, FIIs up shorts & 6 stocks debut",
+  "Indian banks hit by fresh cyberattacks; here's how to protect your accounts",
+  "Call Centres To Corporate Brains: How India Became Top Overseas Employer For US Companies",
+  "SpiceJet denies fund diversion allegations, says Ajay Singh pumped in ₹500 crore for revival",
+  "India's fiscal deficit may fall to 4% of GDP in FY28, says EY"
+ ],
+ "tags": [
+  "us visa fee",
+  "finance shorts",
+  "gold rate today",
+  "business news hindi",
+  "infosys",
+  "market news",
+  "tcs",
+  "spicejet",
+  "china us chips",
+  "h1b visa",
+  "h1b news",
+  "indian it",
+  "softbank",
+  "ipo",
+  "new ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "us visa fee": "lead story tag, hype 0.5",
+  "finance shorts": "story tag, hype 4.0",
+  "gold rate today": "story tag, hype 2.5",
+  "business news hindi": "story tag, hype 2.5",
+  "infosys": "story tag, hype 2.0",
+  "market news": "story tag, hype 2.0",
+  "tcs": "story tag, hype 1.0",
+  "spicejet": "story tag, hype 1.0",
+  "china us chips": "story tag, hype 1.0",
+  "h1b visa": "story tag, hype 0.5",
+  "h1b news": "story tag, hype 0.0",
+  "indian it": "story tag, hype 0.0",
+  "softbank": "story tag, hype 0.0",
+  "ipo": "tag on competitors' top Shorts this week (8,629 views)",
+  "new ipo": "tag on competitors' top Shorts this week (6,619 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#UsVisaFee",
+  "#FinanceShorts",
+  "#GoldRateToday",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
