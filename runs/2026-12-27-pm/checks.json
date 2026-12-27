@@ -1,0 +1,9 @@
+{
+ "blocking": [
+  "[fpi] number “₹1.06 LAKH” is in 0 publisher(s) (none) — needs 2+, or remove it."
+ ],
+ "warnings": [
+  "[hook] slam number is long: '₹1.06 LAKH CR'",
+  "A bit long: about 60 s - aim for ~50 s."
+ ]
+}

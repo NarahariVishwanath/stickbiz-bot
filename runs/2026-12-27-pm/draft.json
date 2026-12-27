@@ -1,0 +1,89 @@
+{
+ "hook": {"cap": "₹1.06 lakh crore bahar, bikwali ka bada saal!", "voice": "₹1.06 lakh crore बाहर, बिकवाली का बड़ा साल!",
+  "head": ["₹1.06 LAKH CR", "PULLED OUT"], "kicker": "Foreign money in 2026",
+  "scene": {"type": "hook", "value": "₹1.06 LAKH CR", "icon": "money_with_wings", "tone": "down", "label": "FOREIGN INVESTORS", "tape": "BIG STORY · FPI MONEY"}},
+ "stories": [
+  {"id": "fpi", "tag": "FOREIGN MONEY", "headline": "FPIs sell again in 2026",
+   "cap": "Foreign investors ne 2026 mein shares se ₹1.06 lakh crore nikale. Lekin December mein ₹31,958 crore wapas aaye.",
+   "voice": "Foreign investors ने 2026 में shares से ₹1.06 lakh crore निकाले। लेकिन December में ₹31,958 crore वापस आए।",
+   "beats": [
+    {"at": null, "head": ["2ND YEAR", "OF SELLING"], "kicker": "Data till 24 December", "tone": "down", "note": "Costly *crude oil*, a *weaker rupee* and *high valuations* hurt sentiment.",
+     "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "₹1.06 LAKH CR", "tone": "down", "label": "NET EQUITY OUTFLOW"}},
+    {"at": "Lekin December mein", "head": ["BUYING IS", "BACK?"], "kicker": "December so far", "tone": "up", "note": "This follows *record buying* of ₹1.56 lakh crore in *November.*",
+     "scene": {"type": "compare", "icon": "money_bag", "left": {"label": "2026 SO FAR", "value": "−₹1.06 LAKH CR", "tone": "down"}, "right": {"label": "DECEMBER", "value": "+₹31,958 CR", "tone": "up"}}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027", "link": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html"},
+    {"publisher": "Hindu BusinessLine", "title": "FPIs pull out over ₹1 lakh crore from Indian equities in 2026", "link": "https://www.thehindubusinessline.com/markets/fpis-pull-out-over-1-lakh-crore-from-indian-equities-in-2026/article71861423.ece"}
+   ],
+   "summary": {"emoji": "📉", "line": "Foreign investors have pulled ₹1.06 lakh crore from Indian shares in 2026, though they bought ₹31,958 crore in December so far."}},
+  {"id": "tata", "tag": "TATA TRUSTS × SONS", "headline": "Tata fight back in court",
+   "cap": "Tata Trusts ne Tata Sons ke listing faisle ko court case mein jodne ki arzi di hai. Sunwai 11 January ko.",
+   "voice": "Tata Trusts ने Tata Sons के listing फ़ैसले को court case में जोड़ने की अर्ज़ी दी है। सुनवाई 11 January को।",
+   "beats": [
+    {"at": null, "head": ["TATA TRUSTS", "BACK IN COURT"], "kicker": "Tata Sons listing fight", "tone": "neutral", "note": "The Trusts want the *30 November* board decision on *listing* added to their case.",
+     "scene": {"type": "clip", "image": "bombay_house", "label": "TATA SONS DISPUTE"}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Tata Sons boardroom dispute: Trusts seek amendments to pending court suits", "link": "https://www.business-standard.com/companies/news/tata-sons-boardroom-dispute-trusts-seek-amendments-to-pending-court-suits-126122700075_1.html"},
+    {"publisher": "Mint", "title": "Tata Trusts seeks amendment to suits against Tata Sons, says report: Here's what it wants now", "link": "https://www.livemint.com/companies/news/tata-trusts-seeks-amendment-to-suits-against-tata-sons-says-report-heres-what-it-wants-now-11798334955320.html"}
+   ],
+   "summary": {"emoji": "⚖️", "line": "Tata Trusts have asked the Bombay High Court to add the 30 November listing decision to their case against Tata Sons; hearing on 11 January."}},
+  {"id": "budget", "tag": "BUDGET WISHLIST", "headline": "CII wants 2 TDS rates",
+   "cap": "Budget ke liye CII ki maang hai, TDS ke sirf 2 rates hon. Abhi 37 categories hain.",
+   "voice": "Budget के लिए CII की माँग है, TDS के सिर्फ़ 2 rates हों। अभी 37 categories हैं।",
+   "beats": [
+    {"at": null, "head": ["ONLY 2", "TDS RATES?"], "kicker": "Budget 2027-28 proposal", "tone": "neutral", "note": "TDS is *tax cut at source*. CII suggests rates like *1% and 5%*, plus faster *refunds.*",
+     "scene": {"type": "compare", "icon": "receipt", "left": {"label": "PAYMENT TYPES NOW", "value": "37", "tone": "down"}, "right": {"label": "PROPOSED RATES", "value": "2", "tone": "up"}}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "CII seeks time-bound disposal of tax appeals, 2 TDS rates in FY28 budget", "link": "https://www.business-standard.com/budget/news/cii-seeks-time-bound-disposal-of-tax-appeals-2-tds-rates-in-fy28-budget-126122700182_1.html"},
+    {"publisher": "Hindu BusinessLine", "title": "CII seeks time-bound disposal of tax appeals, rule-based refunds, two TDS rates in budget", "link": "https://www.thehindubusinessline.com/economy/cii-seeks-time-bound-disposal-of-tax-appeals-rule-based-refunds-two-tds-rates-in-budget/article71861223.ece"}
+   ],
+   "summary": {"emoji": "🧾", "line": "CII wants just two TDS rates, rule-based tax refunds and faster tax appeals in Budget 2027-28."}},
+  {"id": "fraud", "tag": "BANK CYBER FRAUD", "headline": "₹92 crore fraud probe",
+   "cap": "Bank of Maharashtra ke ₹92 crore cyber fraud mein ab mule accounts ki jaanch ho rahi hai.",
+   "voice": "Bank of Maharashtra के ₹92 crore cyber fraud में अब mule accounts की जाँच हो रही है।",
+   "beats": [
+    {"at": null, "head": ["₹92 CRORE", "WHERE DID IT GO?"], "kicker": "Pune police probe", "tone": "down", "note": "*Mule accounts* help fraudsters pass along *stolen money* and hide where it came from.",
+     "scene": {"type": "flow", "from": {"icon": "bank", "label": "BANK OF MAHA"}, "to": {"icon": "credit_card", "label": "MULE ACCOUNTS"}, "chip": "₹92 CR"}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "BoM cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids", "link": "https://www.business-standard.com/india-news/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids-126122700175_1.html"},
+    {"publisher": "Mint", "title": "Bank of Maharashtra’s ₹92 cr cyberattack: What's Pune auto driver’s connection to case? Details here", "link": "https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html"}
+   ],
+   "summary": {"emoji": "🚨", "line": "Police are tracing the money trail and mule accounts in the ₹92 crore Bank of Maharashtra cyber fraud."}},
+  {"id": "fta", "tag": "TRADE DEALS", "headline": "Export push from 5 January",
+   "cap": "5 January se sarkar exporters ko trade deals ka fayda samjhayegi.",
+   "voice": "5 January से सरकार exporters को trade deals का फ़ायदा समझाएगी।",
+   "beats": [
+    {"at": null, "head": ["TRADE DEALS", "NOW USE THEM"], "kicker": "Till 5 February", "tone": "up", "note": "Workshops in hubs like *Tirupur, Bhadohi and Ludhiana* will explain *tariff benefits.*",
+     "scene": {"type": "clip", "video": "shipping_containers", "label": "EXPORT OUTREACH"}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Govt plans nationwide FTA outreach from January 5 to boost export gains", "link": "https://www.business-standard.com/economy/news/govt-plans-nationwide-fta-outreach-from-january-5-to-boost-export-gains-126122700250_1.html"},
+    {"publisher": "Hindu BusinessLine", "title": "Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5", "link": "https://www.thehindubusinessline.com/economy/govt-to-draw-up-action-plan-to-boost-fta-utilisation-plans-month-long-outreach-from-jan-5/article71861502.ece"}
+   ],
+   "summary": {"emoji": "🚢", "line": "The Commerce Department plans export workshops from 5 January to 5 February to help businesses use India's trade deals."}},
+  {"id": "economy", "tag": "MANN KI BAAT", "headline": "PM: growth near 8%",
+   "cap": "PM Modi ke mutabik 2026 mein economy lagbhag 8% ki raftaar se badhi.",
+   "voice": "PM Modi के मुताबिक 2026 में economy लगभग 8% की रफ़्तार से बढ़ी।",
+   "beats": [
+    {"at": null, "head": ["8% GROWTH", "SAYS PM MODI"], "kicker": "Mann Ki Baat", "tone": "up", "note": "He put $860 billion at roughly *₹80 lakh crore* and pointed to new *free trade agreements.*",
+     "scene": {"type": "compare", "icon": "bar_chart", "left": {"label": "GROWTH (APPROX)", "value": "8%", "tone": "up"}, "right": {"label": "TOTAL EXPORTS", "value": "$860 BN", "tone": "up"}}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "2026 has been full of achievements for India: PM Modi in Mann Ki Baat", "link": "https://www.business-standard.com/india-news/2026-has-been-full-of-achievements-for-india-pm-modi-in-mann-ki-baat-126122700220_1.html"},
+    {"publisher": "Economic Times", "title": "2026 was a year of achievements for India: PM Modi", "link": "https://economictimes.indiatimes.com/news/politics-and-nation/pm-modi-calls-2026-a-year-of-achievements-for-india-citing-8-growth-and-860-billion-exports/articleshow/137077644.cms"}
+   ],
+   "summary": {"emoji": "🇮🇳", "line": "PM Modi said India's economy grew about 8% in 2026 and total exports stood at $860 billion."}}
+ ],
+ "ask": {"cap": "Foreign selling ka asar aapke portfolio par dikha? Comment mein batao!",
+  "voice": "Foreign selling का असर आपके portfolio पर दिखा? Comment में बताओ!"},
+ "ticker": ["FPIs pull ₹1.06 lakh crore from Indian shares in 2026", "Tata Trusts seek changes to court case; hearing on 11 January", "CII asks for just 2 TDS rates in Budget 2027-28", "Police trace money trail in ₹92 crore bank cyber fraud", "Export outreach on trade deals to run from 5 January", "PM Modi: economy grew about 8% in 2026"],
+ "titles": ["FPI Selling 2026: ₹1.06 Lakh Crore Pulled Out 📉", "FII Selling News: Is Foreign Money Coming Back? 💰", "Foreign Investors Pull ₹1.06 Lakh Crore in 2026 📊"],
+ "thumbnail_texts": ["₹1.06 LAKH CR OUT", "FPI EXIT 2026", "FOREIGN MONEY"],
+ "pinned_comment": "Did foreign selling affect your portfolio this year? Tell us in the comments 👇",
+ "tags": "fpi selling,fii selling,foreign investors,stock market india,business news today,tata sons,tata trusts,budget 2027,tds,bank of maharashtra,cyber fraud,exports,indian economy,finance shorts,hindi business news,stickbiz brief",
+ "description_intro": "Foreign money, a Tata court battle and a Budget wishlist: today's business news, fast ⚡📊"
+}
