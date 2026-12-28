@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-28",
+ "date_label": "MON 28 DEC 2026",
+ "hook": [
+  {"id": "h1", "cap": "Subah dabav mein dikha bazaar aakhir mein hare nishaan par band hua.", "voice": "सुबह दबाव में दिखा बाज़ार आख़िर में हरे निशान पर बंद हुआ।", "shot": {"type": "chain", "items": ["WEAK MORNING", "RECOVERY", "GREEN CLOSE"]}},
+  {"id": "h2", "cap": "Sensex aur Nifty ne subah ka poora nuksaan recover kar liya.", "voice": "Sensex और Nifty ने सुबह का पूरा नुकसान recover कर लिया।", "shot": {"type": "title", "kicker": "THE TURNAROUND", "title": "MORNING LOSSES WIPED OUT", "sub": "Sensex aur Nifty dono sambhle"}}
+ ],
+ "intro": {"id": "i1", "cap": "Namaskar, aap dekh rahe hain StickBiz Brief, aur aaj hai Monday, 28 December ka market wrap.", "voice": "नमस्कार, आप देख रहे हैं StickBiz Brief, और आज है Monday, 28 December का market wrap।"},
+ "rundown": [
+  {"title": "A SHARP RECOVERY", "sub": "Morning losses wiped out", "tag": "MARKETS"},
+  {"title": "STOCKS THAT LED", "sub": "Adani Ports and Dr Reddy's", "tag": "MOVERS"},
+  {"title": "FOREIGN FLOWS", "sub": "What FIIs did on Thursday", "tag": "FLOWS"},
+  {"title": "RUPEE AND WORLD", "sub": "Dollar, US yields and thin trade", "tag": "GLOBAL"},
+  {"title": "THE CLOSE", "sub": "Nifty above 25,350 · Sensex +340", "tag": "INDICES"}
+ ],
+ "sections": [
+  {
+   "id": "story", "tab": "MARKETS", "headline": "Markets recover after a weak morning", "sub": "Subah ki girawat ke baad hari closing", "src": "SOURCE: ET · BUSINESS STANDARD", "photo": "bse",
+   "lines": [
+    {"id": "s1l1", "cap": "Saal 2026 ke aakhri hafte ki shuruaat bazaar ne badhat ke saath ki.", "voice": "साल 2026 के आख़िरी हफ़्ते की शुरुआत बाज़ार ने बढ़त के साथ की।", "shot": {"type": "title", "kicker": "FINAL WEEK OF 2026", "title": "A POSITIVE START", "sub": "Somvaar ko dono bade index upar"}},
+    {"id": "s1l2", "cap": "Lekin din ki shuruaat itni mazboot nahi thi.", "voice": "लेकिन दिन की शुरुआत इतनी मज़बूत नहीं थी।", "shot": null},
+    {"id": "s1l3", "cap": "Subah ke karobaar mein bikvaali ka dabav saaf dikh raha tha.", "voice": "सुबह के कारोबार में बिकवाली का दबाव साफ़ दिख रहा था।", "shot": {"type": "doc", "head": "MORNING TRADE", "lines": ["Early selling pressure", "Weak mood on the Street", "Losses recovered later"], "source": "Reports: Hindu BusinessLine, Zee, ET"}},
+    {"id": "s1l4", "cap": "Baad mein bazaar sambhla aur saari shuruaati girawat mit gayi.", "voice": "बाद में बाज़ार सँभला और सारी शुरुआती गिरावट मिट गई।", "shot": null},
+    {"id": "s1l5", "cap": "Aakhir tak Sensex aur Nifty dono plus mein aa gaye.", "voice": "आख़िर तक Sensex और Nifty दोनों plus में आ गए।", "shot": null},
+    {"id": "s1l6", "cap": "Final aankde closing auction session ke baad saamne aaye.", "voice": "Final आँकड़े closing auction session के बाद सामने आए।", "shot": {"type": "title", "kicker": "HOW THE DAY ENDED", "title": "CLOSING AUCTION SESSION", "sub": "Final closing isi ke baad"}},
+    {"id": "s1l7", "cap": "Isliye screen par dopahar aur final closing ke number alag dikh sakte hain.", "voice": "इसलिए screen पर दोपहर और final closing के number अलग दिख सकते हैं।", "shot": null}
+   ]
+  },
+  {
+   "id": "movers", "tab": "MOVERS", "headline": "Adani Ports and Dr Reddy's among top gainers", "sub": "Nifty 50 ke sabse tez shares mein do naam", "src": "SOURCE: ET · BUSINESS STANDARD", "photo": "dalal",
+   "lines": [
+    {"id": "s2l1", "cap": "Nifty 50 ke top gainers mein Adani Ports shaamil raha.", "voice": "Nifty 50 के top gainers में Adani Ports शामिल रहा।", "shot": {"type": "title", "kicker": "NIFTY 50 · TOP GAINERS", "title": "ADANI PORTS", "sub": "Din ke sabse aage rahe shares mein"}},
+    {"id": "s2l2", "cap": "Dr Reddy's ke share mein bhi achchhi tezi rahi.", "voice": "Dr Reddy's के share में भी अच्छी तेज़ी रही।", "shot": {"type": "title", "kicker": "NIFTY 50 · TOP GAINERS", "title": "DR REDDY'S", "sub": "Pharma se bada naam"}},
+    {"id": "s2l3", "cap": "Yeh dono share subah ke karobaar mein bhi upar chal rahe the.", "voice": "यह दोनों share सुबह के कारोबार में भी ऊपर चल रहे थे।", "shot": {"type": "doc", "head": "STRONG FROM THE MORNING", "lines": ["Adani Ports rose early", "Dr Reddy's rose early", "Both among top gainers"], "source": "Reports: Zee, ET, Business Standard"}},
+    {"id": "s2l4", "cap": "Yaani kamzor shuruaat ke beech bhi in dono mein mazbooti dikhi.", "voice": "यानी कमज़ोर शुरुआत के बीच भी इन दोनों में मज़बूती दिखी।", "shot": null},
+    {"id": "s2l5", "cap": "Yeh sirf aaj ki chaal hai, koi salah nahi.", "voice": "यह सिर्फ़ आज की चाल है, कोई सलाह नहीं।", "shot": null}
+   ]
+  },
+  {
+   "id": "flows", "tab": "FLOWS", "headline": "FIIs were net sellers on Thursday", "sub": "Pichhle session mein videshi bikvaali", "src": "SOURCE: HINDU BUSINESSLINE · ZEE", "photo": "nse",
+   "lines": [
+    {"id": "s3l1", "cap": "FII, yaani videshi niveshak, Thursday ko share bechne wale rahe.", "voice": "FII, यानी विदेशी निवेशक, Thursday को share बेचने वाले रहे।", "shot": {"type": "title", "kicker": "FII · THURSDAY", "title": "NET SELLERS", "sub": "Videshi niveshakon ki bikvaali"}},
+    {"id": "s3l2", "cap": "Yeh aankda aaj ka nahi, pichhle trading session ka hai.", "voice": "यह आँकड़ा आज का नहीं, पिछले trading session का है।", "shot": null},
+    {"id": "s3l3", "cap": "Thursday ke baad Christmas ki chhutti aa gayi thi.", "voice": "Thursday के बाद Christmas की छुट्टी आ गई थी।", "shot": {"type": "title", "kicker": "HOLIDAY BREAK", "title": "CHRISTMAS BREAK", "sub": "Thursday tha pichhla trading session"}},
+    {"id": "s3l4", "cap": "FII ki kharid aur bikri par bazaar ki kaafi nazar rehti hai.", "voice": "FII की खरीद और बिक्री पर बाज़ार की काफ़ी नज़र रहती है।", "shot": null},
+    {"id": "s3l5", "cap": "Aaj ke flows ke aankde is bulletin mein shaamil nahi hain.", "voice": "आज के flows के आँकड़े इस bulletin में शामिल नहीं हैं।", "shot": null}
+   ]
+  },
+  {
+   "id": "rupee", "tab": "RUPEE", "headline": "Rupee stays under pressure from a firm dollar", "sub": "Thursday ko bhi rupee kamzor hua tha", "src": "SOURCE: HINDU BUSINESSLINE · ZEE", "photo": "rupee_notes",
+   "lines": [
+    {"id": "s4l1", "cap": "Currency market mein rupee par dabav bana hua hai.", "voice": "Currency market में rupee पर दबाव बना हुआ है।", "shot": {"type": "title", "kicker": "CURRENCY", "title": "RUPEE UNDER PRESSURE", "sub": "Dollar ke mukable kamzori"}},
+    {"id": "s4l2", "cap": "Thursday ko bhi rupee dollar ke mukable kamzor hokar band hua tha.", "voice": "Thursday को भी rupee dollar के मुक़ाबले कमज़ोर होकर बंद हुआ था।", "shot": null},
+    {"id": "s4l3", "cap": "Aaj subah dollar index kareeb 106 par tha.", "voice": "आज सुबह dollar index क़रीब 106 पर था।", "shot": {"type": "bignum", "kicker": "DOLLAR INDEX · MORNING", "value": "106", "label": "AROUND THIS MARK", "tone": "neutral"}},
+    {"id": "s4l4", "cap": "Yeh index badi currencies ke mukable dollar ki taakat batata hai.", "voice": "यह index बड़ी currencies के मुक़ाबले dollar की ताक़त बताता है।", "shot": null},
+    {"id": "s4l5", "cap": "Dollar mazboot ho, toh rupee jaisi currencies par dabav aa sakta hai.", "voice": "Dollar मज़बूत हो, तो rupee जैसी currencies पर दबाव आ सकता है।", "shot": {"type": "chain", "items": ["STRONG DOLLAR", "RUPEE PRESSURE"]}}
+   ]
+  },
+  {
+   "id": "global", "tab": "GLOBAL", "headline": "US yields and thin holiday trade in focus", "sub": "Bahar se savdhani ke do sanket", "src": "SOURCE: BUSINESS STANDARD · BUSINESSLINE", "photo": "nyse",
+   "lines": [
+    {"id": "s5l1", "cap": "Reports ke mutabik US mein oonchi bond yields chinta ka vishay hain.", "voice": "Reports के मुताबिक US में ऊँची bond yields चिंता का विषय हैं।", "shot": {"type": "doc", "head": "GLOBAL CUES", "lines": ["US bond yields are high", "Holiday season trade is thin"], "source": "Reports: Business Standard, BusinessLine"}},
+    {"id": "s5l2", "cap": "Wahan yields oonchi hon, toh videshi paisa US bonds ki taraf khinch sakta hai.", "voice": "वहाँ yields ऊँची हों, तो विदेशी पैसा US bonds की तरफ़ खिंच सकता है।", "shot": {"type": "chain", "items": ["HIGH US YIELDS", "BONDS ATTRACT", "LESS RISK APPETITE"]}},
+    {"id": "s5l3", "cap": "Saal ke aakhir mein chhuttiyon ke kaaran global bhagidari bhi halki hai.", "voice": "साल के आख़िर में छुट्टियों के कारण global भागीदारी भी हल्की है।", "shot": {"type": "title", "kicker": "YEAR-END SEASON", "title": "THIN HOLIDAY TRADE", "sub": "Kam bhagidari, savdhan mahaul"}},
+    {"id": "s5l4", "cap": "Aise kam karobaar mein chhoti khabar ka asar bhi bada dikh sakta hai.", "voice": "ऐसे कम कारोबार में छोटी ख़बर का असर भी बड़ा दिख सकता है।", "shot": null}
+   ]
+  },
+  {
+   "id": "close", "tab": "THE CLOSE", "headline": "Sensex and Nifty end in the green", "sub": "Sensex 340 points upar, Nifty 25,350 ke paar", "src": "SOURCE: ET · BUSINESS STANDARD", "photo": "bse",
+   "lines": [
+    {"id": "c1", "cap": "Sensex aaj 340 points chadha aur Nifty 25,350 ke upar, dono hare nishaan mein band hue.", "voice": "Sensex आज 340 points चढ़ा और Nifty 25,350 के ऊपर, दोनों हरे निशान में बंद हुए।", "shot": {"type": "board", "rows": [{"name": "SENSEX", "level": "+340 PTS"}, {"name": "NIFTY 50", "level": "25,350+"}]}},
+    {"id": "c2", "cap": "Subah ki kamzori ke baad yeh closing ek saaf recovery dikhati hai.", "voice": "सुबह की कमज़ोरी के बाद यह closing एक साफ़ recovery दिखाती है।", "shot": null}
+   ]
+  }
+ ],
+ "outro": {"id": "z1", "cap": "Subah ki kamzori ke baad bazaar sambhla aur hare nishaan mein din khatam kiya.", "voice": "सुबह की कमज़ोरी के बाद बाज़ार सँभला और हरे निशान में दिन ख़त्म किया।"},
+ "ask": {"cap": "Saal ke aakhri hafte mein aapki nazar kis par hai: FII flows, rupee ya global khabrein? Comment mein batao!", "voice": "साल के आख़िरी हफ़्ते में आपकी नज़र किस पर है: FII flows, rupee या global ख़बरें? Comment में बताओ!"},
+ "titles": [
+  "Stock Market Today: Morning Losses Wiped Out 📈 | 28 Dec 2026",
+  "Sensex Nifty Today: Sensex Up 340 Points After Weak Start 🔔 28 Dec 2026",
+  "Share Market Closing: Green Finish in Final Week 📊 | 28 Dec 2026"
+ ],
+ "thumbnail_texts": ["SHARP RECOVERY", "SENSEX +340", "RED TO GREEN"],
+ "pinned_comment": "What are you watching in the final week of the year: FII flows, the rupee or global news? 🤔",
+ "tags": "stock market today, sensex nifty today, share market closing, market wrap, nifty 50, sensex, adani ports, dr reddys, fii data, rupee vs dollar, share market news hindi, 28 december 2026, stickbiz brief",
+ "description_intro": "Weak morning, green finish! 📈 Here is how the final week of 2026 began on Dalal Street 🔔",
+ "summary": [
+  "📈 Sensex and Nifty recovered their morning losses and closed in the green",
+  "🏆 Adani Ports and Dr Reddy's were among the top Nifty 50 gainers",
+  "💸 FIIs were net sellers in the previous session, on Thursday",
+  "💱 The rupee remains under pressure as the dollar stays firm",
+  "🌍 High US bond yields and thin holiday trade are keeping the mood careful"
+ ],
+ "sources": [
+  {"publisher": "The Economic Times", "title": "Stock Market Highlights: Sensex settles 340 pts higher post CAS, Nifty above 25,350; Adani Ports, DRL rise 2% each", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms"},
+  {"publisher": "Business Standard", "title": "Stock Market Close: Sensex ends 340 pts higher, Nifty at 25,391; bank & realty shares outshine", "link": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"},
+  {"publisher": "The Hindu BusinessLine", "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade", "link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71863945.ece"},
+  {"publisher": "Zee Business", "title": "Stock Market Today: Sensex opens flat, Nifty holds 25,280; PSU Banks drag", "link": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-opens-flat-nifty-holds-25280-psu-banks-drag-407727"}
+ ]
+}
