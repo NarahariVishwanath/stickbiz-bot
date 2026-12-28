@@ -1,0 +1,98 @@
+{
+ "hook": {"cap": "Yes Bank ka control ab Japan ke haath mein?", "voice": "Yes Bank का control अब Japan के हाथ में?",
+  "head": ["YES BANK", "JAPAN'S NEXT?"], "kicker": "Today's big story",
+  "scene": {"type": "hook", "value": "51%", "icon": "bank", "tone": "up", "label": "YES BANK × SMBC", "tape": "BIG STORY · YES BANK"}},
+ "stories": [
+  {"id": "yesbank", "tag": "YES BANK × SMBC", "headline": "Japan eyes Yes Bank",
+   "cap": "Reports ke mutabik Japan ka SMBC 51% se zyada stake chahta hai. 30 December ko board fundraise par sochega.",
+   "voice": "Reports के मुताबिक Japan का SMBC 51% से ज़्यादा stake चाहता है। 30 December को board fundraise पर सोचेगा।",
+   "beats": [
+    {"at": null, "head": ["JAPAN WANTS", "CONTROL?"], "kicker": "Reports say", "tone": "up",
+     "note": "SMBC is already the *single largest shareholder*; a majority stake would need *regulatory approvals.*",
+     "scene": {"type": "flow", "from": {"icon": "bank", "label": "SMBC JAPAN"}, "to": {"icon": "bank", "label": "YES BANK"}, "chip": "24.99% → 51%+"}},
+    {"at": "30 December ko", "head": ["BOARD MEETS", "30 DECEMBER"], "kicker": "Next big date", "tone": "neutral",
+     "note": "The board will consider raising *fresh capital* through *equity* or similar securities.",
+     "scene": {"type": "icons", "items": [{"icon": "calendar", "label": "30 DECEMBER"}, {"icon": "money_bag", "label": "FUNDRAISE"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Yes Bank board to weigh equity fundraise amid reports of SMBC stake hike", "link": "https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html"},
+    {"publisher": "Mint", "title": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake", "link": "https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html"},
+    {"publisher": "Economic Times", "title": "It's a Yes? Japan's SMFG eyes a Rs 74,000 cr India bet", "link": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-set-to-acquire-indias-yes-bank-in-rs-74000-crore-deal/articleshow/137081130.cms"}
+   ],
+   "summary": {"emoji": "🏦", "line": "Reports say Japan's SMBC wants to lift its Yes Bank stake from 24.99% to above 51%; the board weighs a fundraise on 30 December."}},
+  {"id": "market", "tag": "MARKET LAST WEEK", "headline": "Foreign selling hits",
+   "cap": "Pichhle hafte Nifty 1.74% gira. FIIs yaani foreign investors ne ₹13,805 crore ke shares beche.",
+   "voice": "पिछले हफ़्ते Nifty 1.74% गिरा। FIIs यानी foreign investors ने ₹13,805 crore के shares बेचे।",
+   "beats": [
+    {"at": null, "head": ["NIFTY DOWN", "1.74% IN A WEEK"], "kicker": "Before the open", "tone": "down",
+     "note": "Costly *crude oil* and steady *foreign selling* kept the mood weak last week.",
+     "scene": {"type": "compare", "icon": "chart_decreasing", "left": {"label": "NIFTY WEEK", "value": "-1.74%", "tone": "down"}, "right": {"label": "FII SELLING", "value": "₹13,805 CR", "tone": "down"}}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Oil prices, foreign investors' trading activity may drive markets this week", "link": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html"},
+    {"publisher": "Mint", "title": "What will move Indian stock markets this week?", "link": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"},
+    {"publisher": "Economic Times", "title": "Rupee likely to navigate global storms with resilience in 2027", "link": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-navigate-global-storms-with-resilience-in-2027/articleshow/137094292.cms"}
+   ],
+   "summary": {"emoji": "📉", "line": "Nifty fell 1.74% last week, while foreign investors sold shares worth ₹13,805 crore."}},
+  {"id": "chips", "tag": "US × CHINA CHIPS", "headline": "Chip curbs become law",
+   "cap": "Udhar Trump AI chip export bill sign nahi karenge, phir bhi woh law banega. US futures phisal gaye.",
+   "voice": "उधर Trump AI chip export bill sign नहीं करेंगे, फिर भी वो law बनेगा। US futures फिसल गए।",
+   "beats": [
+    {"at": null, "head": ["NO SIGNATURE", "STILL A LAW"], "kicker": "US vs China", "tone": "down",
+     "note": "The law tightens *chip exports to China*, and Beijing has warned of *countermeasures.*",
+     "scene": {"type": "icons", "items": [{"icon": "scroll", "label": "CHIP BILL"}, {"icon": "locked", "label": "TIGHTER EXPORTS"}, {"icon": "warning", "label": "CHINA WARNS"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "CNBC", "title": "Trump says he will let export-control bill become law without his signature", "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"},
+    {"publisher": "BBC", "title": "Trump says he will not sign bill that puts tight limits on AI chip exports", "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"},
+    {"publisher": "Yahoo Finance", "title": "U.S. stock futures dip as Trump lets China AI chip bill become law", "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-trump-001202155.html"}
+   ],
+   "summary": {"emoji": "🤖", "line": "Trump will let the AI chip export bill become law without signing it; US stock futures slipped."}},
+  {"id": "rupee", "tag": "RUPEE 2027", "headline": "Rupee outlook for 2027",
+   "cap": "Rupee aakhri baar 92.83 par band hua. 2027 mein iske tike rehne ki umeed hai.",
+   "voice": "Rupee आख़िरी बार 92.83 पर बंद हुआ। 2027 में इसके टिके रहने की उम्मीद है।",
+   "beats": [
+    {"at": null, "head": ["RUPEE AT", "92.83"], "kicker": "What analysts expect", "tone": "neutral",
+     "note": "Analysts still flag risks like *volatile crude oil* and possible *US rate hikes.*",
+     "scene": {"type": "clip", "image": "rupee_notes", "label": "₹92.83 PER DOLLAR"}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Volatile ride ahead, but rupee set to navigate with more resilience in 2027", "link": "https://www.business-standard.com/finance/news/volatile-ride-ahead-but-rupee-set-to-navigate-with-more-resilience-in-2027-126122700304_1.html"},
+    {"publisher": "Hindu BusinessLine", "title": "Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027", "link": "https://www.thehindubusinessline.com/markets/forex/volatile-ride-ahead-but-rupee-set-to-navigate-global-turbulence-with-more-resilience-in-2027/article71861547.ece"}
+   ],
+   "summary": {"emoji": "💵", "line": "The rupee closed at 92.83 a dollar on 24 December; analysts expect resilience in 2027 despite risks."}},
+  {"id": "iip", "tag": "FACTORY DATA", "headline": "IIP data due today",
+   "cap": "Aaj November ka IIP data aayega, yaani factory output ka haal.",
+   "voice": "आज November का IIP data आएगा, यानी factory output का हाल।",
+   "beats": [
+    {"at": null, "head": ["IIP DATA", "DUE TODAY"], "kicker": "Watch today", "tone": "neutral",
+     "note": "It is a key *domestic cue* this week, along with *crude oil* and *foreign fund flows.*",
+     "scene": {"type": "icons", "items": [{"icon": "factory", "label": "FACTORY OUTPUT"}, {"icon": "bar_chart", "label": "NOVEMBER IIP"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Business Standard", "title": "Oil prices, foreign investors' trading activity may drive markets this week", "link": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html"},
+    {"publisher": "Mint", "title": "What will move Indian stock markets this week?", "link": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"}
+   ],
+   "summary": {"emoji": "🏭", "line": "India's November industrial production (IIP) data is due today."}},
+  {"id": "fed", "tag": "US FED MINUTES", "headline": "Fed minutes this week",
+   "cap": "Is hafte US Fed ke minutes se agli rate hike ke sanket mil sakte hain.",
+   "voice": "इस हफ़्ते US Fed के minutes से अगली rate hike के संकेत मिल सकते हैं।",
+   "beats": [
+    {"at": null, "head": ["ANOTHER", "RATE HIKE?"], "kicker": "US Fed minutes", "tone": "neutral",
+     "note": "The Fed *raised rates in December*; the minutes may show how soon it could *move again.*",
+     "scene": {"type": "clip", "image": "fed_eccles", "label": "US FEDERAL RESERVE"}}
+   ],
+   "sources": [
+    {"publisher": "Mint", "title": "What will move Indian stock markets this week?", "link": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"},
+    {"publisher": "CNBC", "title": "2 big things we're watching in the stock market in the week ahead", "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"}
+   ],
+   "summary": {"emoji": "🇺🇸", "line": "US Fed meeting minutes due this week may offer clues on the next rate hike."}}
+ ],
+ "ask": {"cap": "Yes Bank par Japan ka control sahi? Comment mein batao!", "voice": "Yes Bank पर Japan का control सही? Comment में बताओ!"},
+ "ticker": ["Japan's SMBC reportedly eyes majority in Yes Bank", "Nifty fell 1.74% last week", "US AI chip export bill set to become law", "Rupee closed at 92.83 a dollar on 24 December", "November IIP data due today", "US Fed minutes due this week"],
+ "titles": ["Yes Bank News: Japan's SMBC Eyes 51% Stake 🏦", "Yes Bank Share News: Japan Wants Control? 🇯🇵", "Yes Bank Board Meets 30 December: Why? 👀"],
+ "thumbnail_texts": ["JAPAN EYES 51%", "YES BANK NEWS", "NEW OWNER?"],
+ "pinned_comment": "Would Japanese control be good for Yes Bank? Tell us below 👇",
+ "tags": "yes bank news,yes bank smbc deal,smbc,nifty today,stock market today,sensex nifty,fii selling,rupee vs dollar,iip data,us fed minutes,ai chip export bill,business news hindi,finance shorts,stickbiz brief",
+ "description_intro": "Japan may be eyeing control of Yes Bank 🏦 plus 5 more money stories for your morning ⚡"
+}

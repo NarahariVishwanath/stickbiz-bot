@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "weather",
+  "ayushman card",
+  "weather chandigarh",
+  "যানবাহনের ধাক্কা",
+  "warriors vs timberwolves",
+  "ट्वेंटी-20 आंतरराष्ट्रीय",
+  "திருமணம்",
+  "weather near me",
+  "avengers doomsday day 11 earnings",
+  "अमर उजाला"
+ ],
+ "top_news": [
+  "U.S. stock futures dip as Trump lets China AI chip bill become law",
+  "Axis Bank says it detected cybersecurity incident but no impact on operations",
+  "Japan's SMFG set to acquire controlling stake in YES Bank in ₹74,000 crore deal, board meeting on December 30",
+  "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
+  "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l",
+  "Which banks faced cyberattacks recently? | Central banks urged people to keep cash at home | Inshorts",
+  "Saraswat Bank suspends online banking services after cyber incident, says no customer accounts affected",
+  "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
+  "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+  "Stocks to watch for Dec 28: YES Bank, Rail Vikas Nigam, IREDA, Bharat Forge and more"
+ ],
+ "tags": [
+  "yes bank news",
+  "yes bank smbc deal",
+  "smbc",
+  "stock market today",
+  "nifty today",
+  "finance shorts",
+  "sensex nifty",
+  "business news hindi",
+  "ai chip export bill",
+  "fii selling",
+  "us fed minutes",
+  "rupee vs dollar",
+  "iip data",
+  "stickbiz brief"
+ ],
+ "why": {
+  "yes bank news": "lead story tag, hype 5.5",
+  "yes bank smbc deal": "lead story tag, hype 3.0",
+  "smbc": "lead story tag, hype 0.0",
+  "stock market today": "story tag, hype 8.5",
+  "nifty today": "story tag, hype 3.0",
+  "finance shorts": "story tag, hype 3.0",
+  "sensex nifty": "story tag, hype 2.0",
+  "business news hindi": "story tag, hype 2.0",
+  "ai chip export bill": "story tag, hype 1.7",
+  "fii selling": "story tag, hype 1.5",
+  "us fed minutes": "story tag, hype 0.5",
+  "rupee vs dollar": "story tag, hype 0.0",
+  "iip data": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#YesBankNews",
+  "#YesBankSmbcDeal",
+  "#Smbc",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
