@@ -1,0 +1,306 @@
+{
+ "title": "Why Is Nifty's 10-Year Winning Run at Risk? 📉 | StickBiz Brief | 28 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "28 DEC 2026 · 9 PM",
+ "ticker": [
+  "Nifty's 10-year winning run at risk, index over 3% down in 2026"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN ONE LINE",
+   "headline": "In one line",
+   "broll": "outro",
+   "cap": "Ek line mein: dollar mazboot, foreign paisa dheema, aur AI wala sahara kamzor.",
+   "tts": "एक line में: dollar मज़बूत, foreign पैसा धीमा, और AI वाला सहारा कमज़ोर।",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "dollar_banknote",
+        "text": "Strong US dollar"
+       },
+       {
+        "icon": "money_with_wings",
+        "text": "Foreign money slows"
+       },
+       {
+        "icon": "shield",
+        "text": "AI hedge fades"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Nifty's long run at risk",
+   "broll": "hook",
+   "cap": "Nifty ki 10 saal ki jeet khatre mein kyun?",
+   "tts": "Nifty की दस साल की जीत ख़तरे में क्यों?",
+   "beats": [
+    {
+     "head": [
+      "WHY IS NIFTY'S",
+      "10-YEAR RUN AT RISK?"
+     ],
+     "kicker": "Today's money question",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "10 YEARS",
+      "icon": "warning",
+      "tone": "down",
+      "label": "NIFTY WINNING RUN",
+      "tape": "EXPLAINED · NIFTY 2026"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "streak",
+   "tag": "NIFTY STREAK",
+   "headline": "Nifty's long run at risk",
+   "broll": "stocks",
+   "cap": "10 saal se Nifty har saal upar band hua, lekin is saal 3% se zyada neeche hai. November mein duniya ke AI stocks se paisa nikla, toh India ko fayda mila. Ab India ka yeh AI wala sahara kamzor pad raha hai. Upar se US mein interest rate aur badhne ki ummeed se dollar mazboot hai. Isliye foreign investors ka paisa ab dheema aa raha hai. Lekin kamaal ki baat yeh hai ki yeh duniya ke sabse lambe winning runs mein se ek hai. Aapke liye matlab: January se dekhein toh Nifty index fund abhi minus mein ho sakta hai.",
+   "tts": "दस साल से Nifty हर साल ऊपर बंद हुआ, लेकिन इस साल तीन percent से ज़्यादा नीचे है। November में दुनिया के AI stocks से पैसा निकला, तो India को फ़ायदा मिला। अब India का यह AI वाला सहारा कमज़ोर पड़ रहा है। ऊपर से US में interest rate और बढ़ने की उम्मीद से dollar मज़बूत है। इसलिए foreign investors का पैसा अब धीमा आ रहा है। लेकिन कमाल की बात यह है कि यह दुनिया के सबसे लंबे winning runs में से एक है। आपके लिए मतलब: January से देखें तो Nifty index fund अभी minus में हो सकता है।",
+   "beats": [
+    {
+     "head": [
+      "10 YEARS UP",
+      "NOW 3% DOWN"
+     ],
+     "kicker": "The problem",
+     "tone": "down",
+     "note": "Only a *few days* are left in 2026 to protect a *decade-long* run of yearly gains.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "-3%",
+      "tone": "down",
+      "label": "NIFTY THIS YEAR (OVER)"
+     }
+    },
+    {
+     "head": [
+      "AI TURMOIL",
+      "HELPED INDIA"
+     ],
+     "kicker": "First, the rally",
+     "tone": "up",
+     "note": "November was Nifty's *best month since 2020*, helped by *foreign buying* and strong company earnings.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI STOCKS IN TURMOIL"
+       },
+       {
+        "icon": "chart_increasing",
+        "label": "MONEY COMES TO INDIA"
+       }
+      ]
+     },
+     "at": "November mein duniya"
+    },
+    {
+     "head": [
+      "THE AI HEDGE",
+      "IS FADING"
+     ],
+     "kicker": "Reason 1",
+     "tone": "down",
+     "note": "A *hedge* is a safer place to park money. India's appeal as an *escape from AI swings* is weakening.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI STOCKS IN TURMOIL"
+       },
+       {
+        "icon": "chart_increasing",
+        "label": "MONEY COMES TO INDIA"
+       },
+       {
+        "icon": "shield",
+        "label": "THAT APPEAL FADES"
+       }
+      ]
+     },
+     "at": "Ab India ka"
+    },
+    {
+     "head": [
+      "DOLLAR GETS",
+      "STRONGER"
+     ],
+     "kicker": "Reason 2",
+     "tone": "down",
+     "note": "Expected *US rate hikes* support the dollar, and *slower foreign inflows* mean less support for Indian shares.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "MORE US RATE HIKES SEEN"
+       },
+       {
+        "icon": "dollar_banknote",
+        "label": "DOLLAR GETS STRONGER"
+       },
+       {
+        "icon": "money_with_wings",
+        "label": "FOREIGN INFLOWS SLOW"
+       }
+      ]
+     },
+     "at": "Upar se US"
+    },
+    {
+     "head": [
+      "A RARE RUN",
+      "WORLDWIDE"
+     ],
+     "kicker": "The twist",
+     "tone": "neutral",
+     "note": "This is *one of the longest* winning streaks among the world's stock markets.",
+     "scene": {
+      "type": "clip",
+      "image": "nse",
+      "label": "A RARE WINNING RUN",
+      "credit": "Photo: 312user · CC BY-SA 4.0"
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "WHAT IT MEANS",
+      "FOR YOU"
+     ],
+     "kicker": "Your money",
+     "tone": "neutral",
+     "note": "An *index fund* simply copies the Nifty. Your own return depends on *when you invested*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "SINCE JANUARY"
+       },
+       {
+        "icon": "chart_decreasing",
+        "label": "NIFTY IN MINUS"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Aapke liye matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "India's decade-long stock winning streak at risk as AI hedge fades",
+     "link": "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "D-Street's decade-long winning run at risk as AI hedge fades",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex rises 340 pts, Nifty ends at 25,390 in choppy year-end trade",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-28-december-2026/article71861759.ece"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Stock Market Highlights: Sensex settles 340 pts higher",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Rupee falls to over one-month closing low amid strong demand for dollar",
+     "link": "https://www.business-standard.com/finance/news/rupee-falls-to-over-one-month-closing-low-amid-strong-demand-for-dollar-126122800881_1.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "Gold slips as Fed rate-hike bets dampen appeal",
+     "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Nifty ke kamzor saal ki badi wajah kya lagti hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Nifty के कमज़ोर साल की बड़ी वजह क्या लगती है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "What do you think has been the biggest reason for Nifty's weak year? 🤔"
+}
