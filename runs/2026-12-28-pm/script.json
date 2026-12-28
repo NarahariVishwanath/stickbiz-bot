@@ -1,0 +1,412 @@
+{
+ "title": "Axis Bank Cyber Incident: Is Your Money Safe? 🛡️ | StickBiz Brief | 28 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "28 DEC 2026 · 4 PM",
+ "ticker": [
+  "Axis Bank flags cyber incident, says services unaffected",
+  "SpiceJet tells staff it will not shut down",
+  "Nifty 50 down over 3% in December",
+  "Anjali Labtech lists nearly 50% above IPO price",
+  "8,936 complaints against loan apps in April-November"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Axis flags cyber incident",
+   "broll": "hook",
+   "cap": "Axis Bank mein cyber incident! Aapka paisa safe?",
+   "tts": "Axis Bank में cyber incident! आपका पैसा safe?",
+   "beats": [
+    {
+     "head": [
+      "AXIS BANK",
+      "CYBER ALERT"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "AXIS BANK",
+      "icon": "warning",
+      "tone": "down",
+      "label": "CYBERSECURITY INCIDENT",
+      "tape": "BIG STORY · AXIS BANK"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "axis",
+   "tag": "AXIS BANK",
+   "headline": "Axis flags cyber incident",
+   "broll": "stocks",
+   "cap": "Bank ke mutabik banking aur payment services normal hain. Jaanch abhi jaari hai.",
+   "tts": "Bank के मुताबिक़ banking और payment services normal हैं। जाँच अभी जारी है।",
+   "beats": [
+    {
+     "head": [
+      "SERVICES",
+      "RUNNING"
+     ],
+     "kicker": "What the bank says",
+     "tone": "neutral",
+     "note": "Several Indian banks have reported *cyber incidents* in *recent weeks*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "bank",
+        "label": "AXIS BANK"
+       },
+       {
+        "icon": "mobile_phone",
+        "label": "BANKING NORMAL"
+       },
+       {
+        "icon": "credit_card",
+        "label": "PAYMENTS NORMAL"
+       }
+      ],
+      "arrows": false
+     }
+    },
+    {
+     "head": [
+      "FULL CHECK",
+      "STILL ON"
+     ],
+     "kicker": "Why it matters",
+     "tone": "down",
+     "note": "The early finding shows *no impact on operations*, but a *detailed assessment* is under way.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "shield",
+        "label": "CYBER INCIDENT"
+       },
+       {
+        "icon": "magnifying_glass_tilted_left",
+        "label": "DETAILED CHECK"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Jaanch abhi jaari"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/axis-bank-detects-cybersecurity-incident-says-banking-services-remain-unaffected/article71863876.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected",
+     "link": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "spicejet",
+   "tag": "SPICEJET",
+   "headline": "SpiceJet says no shutdown",
+   "broll": "stocks",
+   "cap": "SpiceJet ke Ajay Singh bole, airline band nahi hogi. Flights 31 December tak cancel hain.",
+   "tts": "SpiceJet के Ajay Singh बोले, airline बंद नहीं होगी। Flights इकतीस December तक cancel हैं।",
+   "beats": [
+    {
+     "head": [
+      "SPICEJET",
+      "NOT SHUTTING?"
+     ],
+     "kicker": "Promise to staff",
+     "tone": "neutral",
+     "note": "The airline says it is talking to *several investors* and is waiting for more *government-backed loan money*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "airplane",
+        "label": "SPICEJET"
+       },
+       {
+        "icon": "handshake",
+        "label": "INVESTOR TALKS"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "FLIGHTS OFF",
+      "TILL 31 DEC"
+     ],
+     "kicker": "The trouble",
+     "tone": "down",
+     "note": "Salaries are running *more than six months late*, which led staff to *hold protests*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "calendar",
+      "value": "31 DEC",
+      "tone": "down",
+      "label": "FLIGHTS CANCELLED TILL"
+     },
+     "at": "Flights 31 December"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "SpiceJet in talks with investors, no shutdown plans: CMD Ajay Singh",
+     "link": "https://www.business-standard.com/companies/news/spicejet-in-talks-with-investors-no-shutdown-plans-cmd-ajay-singh-126122800431_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "SpiceJet in talks with multiple investors, Ajay Singh assures staff airline will not shut down",
+     "link": "https://www.thehindubusinessline.com/economy/logistics/spicejet-in-talks-with-multiple-investors-ajay-singh-assures-staff-airline-will-not-shut-down/article71864448.ece"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "nifty",
+   "tag": "NIFTY 50",
+   "headline": "Nifty's yearly streak risk",
+   "broll": "stocks",
+   "cap": "Nifty December mein 3% se zyada gira hai. Lagataar 11ve saal ki badhat ab khatre mein hai.",
+   "tts": "Nifty December में तीन percent से ज़्यादा गिरा है। लगातार 11वें साल की बढ़त अब ख़तरे में है।",
+   "beats": [
+    {
+     "head": [
+      "NIFTY DOWN",
+      "3%+ IN DEC"
+     ],
+     "kicker": "Year-end pressure",
+     "tone": "down",
+     "note": "A *stronger dollar* and *slowing foreign inflows* are adding pressure.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "3%+",
+      "tone": "down",
+      "label": "NIFTY FALL IN DECEMBER"
+     }
+    },
+    {
+     "head": [
+      "11TH YEARLY",
+      "GAIN AT RISK"
+     ],
+     "kicker": "Long winning run",
+     "tone": "down",
+     "note": "The index needs a rally of *more than 3%* before year-end to *keep the streak alive*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "calendar",
+        "label": "11TH YEAR"
+       },
+       {
+        "icon": "hourglass_done",
+        "label": "TIME RUNNING OUT"
+       }
+      ],
+      "arrows": true
+     },
+     "at": "Lagataar 11ve saal"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "India's decade-long stock winning streak at risk as AI hedge fades",
+     "link": "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "D-Street's decade-long winning run at risk as AI hedge fades",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "anjali",
+   "tag": "IPO LISTING",
+   "headline": "Anjali Labtech debuts big",
+   "broll": "stocks",
+   "cap": "Lab-grown diamond company Anjali Labtech ki listing, IPO price se kareeb 50% upar hui!",
+   "tts": "Lab-grown diamond company Anjali Labtech की listing, IPO price से क़रीब पचास percent ऊपर हुई!",
+   "beats": [
+    {
+     "head": [
+      "DIAMOND IPO",
+      "UP NEARLY 50%"
+     ],
+     "kicker": "Market debut today",
+     "tone": "up",
+     "note": "The *₹1,100 crore* IPO had been subscribed *103.27 times* before the listing.",
+     "scene": {
+      "type": "bignum",
+      "icon": "gem_stone",
+      "value": "50%",
+      "tone": "up",
+      "label": "PREMIUM AT LISTING"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "Anjali Labtech makes stellar debut, lists at 50% premium over IPO price",
+     "link": "https://www.business-standard.com/markets/news/anjali-labtech-makes-stellar-debut-lists-at-50-premium-over-ipo-price-126122800172_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Anjali Labtech share price & IPO listing live",
+     "link": "https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece"
+    }
+   ],
+   "bg": {
+    "video": "order_book",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "loanapps",
+   "tag": "LOAN APPS",
+   "headline": "Loan app complaints jump",
+   "broll": "stocks",
+   "cap": "April se November tak loan apps ki 8,936 shikayatein aayi. RBI 8 NBFC licence radd kar chuka hai.",
+   "tts": "April से November तक loan apps की आठ हज़ार नौ सौ छत्तीस शिकायतें आईं। RBI आठ NBFC licence रद्द कर चुका है।",
+   "beats": [
+    {
+     "head": [
+      "LOAN APPS",
+      "8,936 COMPLAINTS"
+     ],
+     "kicker": "Told in Lok Sabha",
+     "tone": "down",
+     "note": "The whole of the previous financial year had only *2,298 complaints* on RBI's *Sachet portal*.",
+     "scene": {
+      "type": "compare",
+      "icon": "mobile_phone",
+      "left": {
+       "label": "FY26",
+       "value": "2,298",
+       "tone": "up"
+      },
+      "right": {
+       "label": "APR-NOV 2026",
+       "value": "8,936",
+       "tone": "down"
+      }
+     }
+    },
+    {
+     "head": [
+      "8 NBFCs",
+      "LOSE LICENCE"
+     ],
+     "kicker": "Action taken",
+     "tone": "neutral",
+     "note": "NBFCs are *non-bank lenders*; the action was over *rule violations* and fraud linked to *outsourced firms*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "cross_mark",
+      "value": "8",
+      "tone": "down",
+      "label": "NBFC LICENCES REVOKED"
+     },
+     "at": "RBI 8 NBFC"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Business Standard",
+     "title": "RBI's SACHET portal gets 8,936 complaints against digital lending apps: FM",
+     "link": "https://www.business-standard.com/finance/news/rbi-s-sachet-portal-gets-8-936-complaints-against-digital-lending-apps-fm-126122800368_1.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Digital lending app complaints rise to 8,936 till November, eight NBFCs lose licences: FM",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/digital-lending-app-complaints-rise-to-8936-till-november-eight-nbfcs-lose-licences-fm/article71864368.ece"
+    }
+   ],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Online banking karte waqt aapko darr lagta hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Online banking करते वक़्त आपको डर लगता है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Do you feel worried while using online banking? Tell us below 👇"
+}
