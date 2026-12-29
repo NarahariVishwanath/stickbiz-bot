@@ -1,0 +1,97 @@
+{
+ "hook": {"cap": "SpiceJet mein salary atki, aur ab gambhir aarop!", "voice": "SpiceJet में salary अटकी, और अब गंभीर आरोप!",
+  "head": ["SPICEJET IN", "DEEP CRISIS"], "kicker": "Airline under pressure",
+  "scene": {"type": "hook", "value": "31 DEC", "icon": "airplane", "tone": "down", "label": "SPICEJET FLIGHTS PAUSED", "tape": "BIG STORY · SPICEJET"}},
+ "stories": [
+  {"id": "spicejet", "tag": "SPICEJET CRISIS", "headline": "SpiceJet crisis deepens",
+   "cap": "SpiceJet ki scheduled flights 31 December tak band hain, salary bhi baaki. Fund diversion ke aarop company ne nakaare hain.",
+   "voice": "SpiceJet की scheduled flights 31 December तक बंद हैं, salary भी बाकी। Fund diversion के आरोप company ने नकारे हैं।",
+   "beats": [
+    {"at": null, "head": ["FLIGHTS OFF", "SALARY STUCK"], "kicker": "SpiceJet crisis", "tone": "down",
+     "note": "All scheduled flights are *suspended till 31 December* while staff wait for *unpaid salaries.*",
+     "scene": {"type": "bignum", "icon": "airplane", "value": "31 DEC", "tone": "down", "label": "FLIGHTS SUSPENDED TILL"}},
+    {"at": "Fund diversion ke", "head": ["FUNDS DIVERTED?", "COMPANY SAYS NO"], "kicker": "The allegations", "tone": "neutral",
+     "note": "Employees allege money was *diverted*; SpiceJet has *strongly denied* any misuse of funds.",
+     "scene": {"type": "icons", "items": [{"icon": "megaphone", "label": "STAFF ALLEGE"}, {"icon": "cross_mark", "label": "COMPANY DENIES"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "SpiceJet crisis: Ajay Singh willing to step aside to save the airline", "link": "https://www.thehindubusinessline.com/companies/spicejet-crisis-ajay-singh-willing-to-step-aside-to-save-the-airline/article71865207.ece"},
+    {"publisher": "Mint", "title": "Net worth ₹9,000 crore: SpiceJet MD Ajay Singh accused of leading lavish lifestyle amid airline crisis", "link": "https://www.livemint.com/companies/net-worth-9-000-crore-spicejet-md-ajay-singh-accused-of-leading-lavish-lifestyle-amid-airline-crisis-reports-11798443859332.html"}
+   ],
+   "summary": {"emoji": "✈️", "line": "SpiceJet's scheduled flights stay suspended till 31 December amid unpaid salaries; the airline denies fund diversion allegations."}},
+  {"id": "cuba", "tag": "US × CUBA", "headline": "US action jolts markets",
+   "cap": "US ne Cuba par military strike ki, aur Wall Street phisal gaya. Nasdaq 0.4% neeche close hua.",
+   "voice": "US ने Cuba पर military strike की, और Wall Street फिसल गया। Nasdaq 0.4% नीचे close हुआ।",
+   "beats": [
+    {"at": null, "head": ["US STRIKES CUBA", "WALL ST SLIPS"], "kicker": "Overnight in the US", "tone": "down",
+     "note": "Tech shares fell as investors worried about *rising tensions* and *new AI chip curbs* on China.",
+     "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "−0.4%", "tone": "down", "label": "NASDAQ AT CLOSE"}}
+   ],
+   "sources": [
+    {"publisher": "Yahoo Finance", "title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh", "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-subdued-cuba-011211746.html"},
+    {"publisher": "Mint", "title": "Stock market outlook today, Dec 29", "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-29-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798505112199.html"},
+    {"publisher": "The Motley Fool", "title": "Stock Market Today, Dec. 28: Stocks Slip", "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"}
+   ],
+   "summary": {"emoji": "🇺🇸", "line": "US struck military targets in Cuba, and the Nasdaq ended 0.4% lower."}},
+  {"id": "chips", "tag": "AI CHIP LAW", "headline": "US chip curbs on China",
+   "cap": "Trump AI chip export bill sign nahi karenge, phir bhi woh law banega. China ne jawabi action ki chetavani di hai.",
+   "voice": "Trump AI chip export bill sign नहीं करेंगे, फिर भी वो law बनेगा। China ने जवाबी action की चेतावनी दी है।",
+   "beats": [
+    {"at": null, "head": ["NO SIGNATURE", "STILL A LAW"], "kicker": "US vs China", "tone": "down",
+     "note": "The bill *tightens AI chip exports* to China, and Trump says he will *let it become law.*",
+     "scene": {"type": "flow", "from": {"icon": "scroll", "label": "US CHIP BILL"}, "to": {"icon": "classical_building", "label": "LAW"}, "chip": "NOT SIGNED"}}
+   ],
+   "sources": [
+    {"publisher": "CNBC", "title": "Trump to let export-control bill become law without his signature", "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"},
+    {"publisher": "BBC", "title": "Trump says he will not sign bill that puts tight limits on AI chip exports", "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"}
+   ],
+   "summary": {"emoji": "🔌", "line": "Trump will not sign the AI chip export bill but will let it become law; China has warned of retaliation."}},
+  {"id": "gold", "tag": "GOLD", "headline": "Gold under pressure",
+   "cap": "Gold phir phisla, kyunki dollar mazboot hai aur US Fed ke rate badhane ka darr hai.",
+   "voice": "Gold फिर फिसला, क्योंकि dollar मज़बूत है और US Fed के rate बढ़ाने का डर है।",
+   "beats": [
+    {"at": null, "head": ["GOLD SLIPS", "FED FEAR"], "kicker": "Precious metals", "tone": "down",
+     "note": "Higher interest rates make *gold less attractive*, because gold itself *pays no interest.*",
+     "scene": {"type": "clip", "image": "gold", "label": "GOLD UNDER PRESSURE"}}
+   ],
+   "sources": [
+    {"publisher": "Mint", "title": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects", "link": "https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html"},
+    {"publisher": "Economic Times", "title": "Gold slips as Fed rate-hike bets dampen appeal", "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms"},
+    {"publisher": "The Motley Fool", "title": "Stock Market Today, Dec. 28: Stocks Slip", "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"}
+   ],
+   "summary": {"emoji": "🥇", "line": "Gold fell on a stronger dollar and expectations of more US Fed rate hikes."}},
+  {"id": "anjali", "tag": "IPO LISTING", "headline": "Anjali LabTech debut",
+   "cap": "Anjali LabTech pehle din ₹539 ke IPO price se kareeb 55% upar close hua.",
+   "voice": "Anjali LabTech पहले दिन ₹539 के IPO price से करीब 55% ऊपर close हुआ।",
+   "beats": [
+    {"at": null, "head": ["BIG DEBUT", "UP ABOUT 55%"], "kicker": "IPO listing", "tone": "up",
+     "note": "The Surat company works in *lab-grown diamonds*, and its shares listed at *₹807.40* on NSE.",
+     "scene": {"type": "compare", "icon": "gem_stone", "left": {"label": "IPO PRICE", "value": "₹539", "tone": "neutral"}, "right": {"label": "NSE LISTING", "value": "₹807.40", "tone": "up"}}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "Anjali LabTech gives 55% return on Day 1 of listing itself", "link": "https://www.thehindubusinessline.com/markets/anjali-labtech-gives-55-return-on-day-1-of-listing-itself/article71865093.ece"},
+    {"publisher": "Mint", "title": "IPO Listing Today: Anjali LabTech shares up 55% from issue price band", "link": "https://www.livemint.com/market/stock-market-news/ipo-listing-today-anjali-labtech-shares-up-55-from-issue-price-band-should-investors-book-profits-or-hold-11798452532321.html"}
+   ],
+   "summary": {"emoji": "💎", "line": "Anjali LabTech listed at ₹807.40 on NSE against ₹539 and ended its first day about 55% higher."}},
+  {"id": "kirloskar", "tag": "KIRLOSKAR FEUD", "headline": "Kirloskar family fight",
+   "cap": "Kirloskar Industries, Sanjay Kirloskar ko dobara MD banane ke khilaaf vote karegi. Bhaiyon ki ladai tez!",
+   "voice": "Kirloskar Industries, Sanjay Kirloskar को दोबारा MD बनाने के ख़िलाफ़ vote करेगी। भाइयों की लड़ाई तेज़!",
+   "beats": [
+    {"at": null, "head": ["BROTHER VS", "BROTHERS"], "kicker": "Kirloskar Brothers", "tone": "down",
+     "note": "Kirloskar Industries, the *largest shareholder*, points to *no succession plan* and high *legal costs.*",
+     "scene": {"type": "icons", "items": [{"icon": "ballot_box_with_ballot", "label": "VOTE AGAINST"}, {"icon": "briefcase", "label": "MD RE-APPOINTMENT"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Mint", "title": "Kirloskar family dispute: Brothers move to oust Sanjay as KBL managing director", "link": "https://www.livemint.com/companies/news/kirloskar-brothers-sanjay-kirloskar-md-reappointment-atul-rahul-kil-vote-11798453715270.html"},
+    {"publisher": "Hindu BusinessLine", "title": "Kirloskar Industries opposes another term for Sanjay Kirloskar at KBL", "link": "https://www.thehindubusinessline.com/companies/kirloskar-industries-opposes-another-term-for-sanjay-kirloskar-at-kbl/article71865311.ece"}
+   ],
+   "summary": {"emoji": "⚖️", "line": "Kirloskar Industries will vote against Sanjay Kirloskar's reappointment as MD of Kirloskar Brothers."}}
+ ],
+ "ask": {"cap": "Kya SpiceJet is sankat se nikal payegi? Comment mein batao!", "voice": "क्या SpiceJet इस संकट से निकल पाएगी? Comment में बताओ!"},
+ "ticker": ["SpiceJet flights stay suspended till 31 December", "Nasdaq falls 0.4% after US strike on Cuba", "US AI chip export bill to become law without Trump's signature", "Gold slips as US Fed rate hike fears grow", "Anjali LabTech ends debut day about 55% above IPO price", "Kirloskar Industries to vote against Sanjay Kirloskar as MD"],
+ "titles": ["SpiceJet Crisis: Flights Off, Salaries Stuck ✈️", "SpiceJet News Today: Funds Diverted? ⚠️", "SpiceJet Flights Suspended Till 31 December ✈️"],
+ "thumbnail_texts": ["SPICEJET CRISIS", "FLIGHTS OFF", "SALARY STUCK"],
+ "pinned_comment": "Can SpiceJet come out of this crisis? ✈️ Tell us in the comments!",
+ "tags": "spicejet news,spicejet crisis,spicejet salary,stock market news,wall street today,nasdaq,us cuba strike,ai chip export bill,gold price today,anjali labtech listing,kirloskar family dispute,finance shorts,business news,stickbiz brief",
+ "description_intro": "SpiceJet under pressure, a Cuba shock for Wall Street and gold slipping ✈️📉 Today's money news, fast!"
+}
