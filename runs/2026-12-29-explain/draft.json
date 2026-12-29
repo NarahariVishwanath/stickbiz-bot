@@ -1,0 +1,64 @@
+{
+ "question": "Why is crude oil back near $91?",
+ "recap": {
+  "cap": "Ek line mein: Hormuz mein ships par attacks se oil supply ka darr badh gaya hai.",
+  "voice": "एक line में: Hormuz में ships पर attacks से oil supply का डर बढ़ गया है।",
+  "items": [
+   {"icon": "ship", "text": "Ships attacked"},
+   {"icon": "oil_drum", "text": "Supply fear, costly crude"},
+   {"icon": "chart_decreasing", "text": "Pressure on India"}
+  ]
+ },
+ "hook": {
+  "cap": "Crude oil phir $91 ke paas kyun pahuncha?",
+  "voice": "Crude oil फिर $91 के पास क्यों पहुँचा?",
+  "head": ["WHY IS CRUDE", "NEAR $91?"],
+  "kicker": "Explained",
+  "scene": {"type": "hook", "value": "$91", "icon": "oil_drum", "tone": "down", "label": "BRENT CRUDE OIL", "tape": "EXPLAINED · CRUDE OIL"}
+ },
+ "stories": [
+  {
+   "id": "crude",
+   "tag": "CRUDE OIL",
+   "headline": "Why crude is near $91",
+   "cap": "Brent crude, yaani duniya ka oil benchmark, ab $91 ke kareeb hai. Wajah hai Strait of Hormuz, jahan Monday ko 2 tankers par hamla hua. Isse Gulf se oil supply rukne ka darr badha. India bahar se oil khareedta hai, toh mehenga crude import bill badhata hai. Lekin kamaal ki baat to yeh hai ki samundar ka yeh tension Dalal Street tak pahunch gaya. Sensex 0.41% gira, aur 16 mein se 14 bade sectors laal nishaan mein band hue. Aam logon ke liye khatra yeh hai ki crude mehenga raha toh mehngai badh sakti hai.",
+   "voice": "Brent crude, यानी दुनिया का oil benchmark, अब $91 के करीब है। वजह है Strait of Hormuz, जहाँ Monday को 2 tankers पर हमला हुआ। इससे Gulf से oil supply रुकने का डर बढ़ा। India बाहर से oil ख़रीदता है, तो महँगा crude import bill बढ़ाता है। लेकिन कमाल की बात तो यह है कि समुंदर का यह tension Dalal Street तक पहुँच गया। Sensex 0.41% गिरा, और 16 में से 14 बड़े sectors लाल निशान में बंद हुए। आम लोगों के लिए ख़तरा यह है कि crude महँगा रहा तो महँगाई बढ़ सकती है।",
+   "beats": [
+    {"at": null, "head": ["BRENT CRUDE", "NEAR $91"], "kicker": "The big number", "tone": "down",
+     "note": "Brent is the *global oil benchmark*, and it rose about *0.9%* on Tuesday.",
+     "scene": {"type": "bignum", "icon": "oil_drum", "value": "$91", "tone": "down", "label": "BRENT PER BARREL"}},
+    {"at": "Wajah hai Strait", "head": ["ATTACKS NEAR", "HORMUZ"], "kicker": "Reason 1", "tone": "down",
+     "note": "*Two tankers* were hit near Oman on Monday while crossing the *Strait of Hormuz*.",
+     "scene": {"type": "chain", "items": [{"icon": "ship", "label": "SHIPS ATTACKED"}]}},
+    {"at": "Isse Gulf se", "head": ["SUPPLY FEAR", "PUSHES PRICE"], "kicker": "Reason 2", "tone": "down",
+     "note": "The worry is that *oil supplies from the Gulf* could be disrupted.",
+     "scene": {"type": "chain", "items": [{"icon": "ship", "label": "SHIPS ATTACKED"}, {"icon": "oil_drum", "label": "SUPPLY FEAR, COSTLY CRUDE"}]}},
+    {"at": "India bahar se", "head": ["INDIA PAYS", "A BIGGER BILL"], "kicker": "So…", "tone": "down",
+     "note": "India *imports oil*, so costlier crude adds pressure to its *import bill*.",
+     "scene": {"type": "chain", "items": [{"icon": "ship", "label": "SHIPS ATTACKED"}, {"icon": "oil_drum", "label": "SUPPLY FEAR, COSTLY CRUDE"}, {"icon": "money_with_wings", "label": "INDIA'S IMPORT BILL RISES"}]}},
+    {"at": "Lekin kamaal ki", "head": ["DALAL STREET", "FEELS IT"], "kicker": "The twist", "tone": "down",
+     "note": "Nifty fell *0.46%*. High *US bond yields* also added to the pressure.",
+     "scene": {"type": "compare", "icon": "chart_decreasing", "left": {"label": "SENSEX FALL", "value": "0.41%", "tone": "down"}, "right": {"label": "SECTORS DOWN", "value": "14/16", "tone": "down"}}},
+    {"at": "Aam logon ke", "head": ["WHAT IT MEANS", "FOR YOU"], "kicker": "Why it matters", "tone": "neutral",
+     "note": "If oil stays costly, it can *push up inflation* in India.",
+     "scene": {"type": "icons", "items": [{"icon": "oil_drum", "label": "COSTLY CRUDE"}, {"icon": "money_with_wings", "label": "INFLATION RISK"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "Sensex today | Stock Market Highlights, December 29", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece"},
+    {"publisher": "Mint", "title": "360 ONE WAM, Divis Lab, KFin Tech shares: market close report", "link": "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html"},
+    {"publisher": "Economic Times", "title": "Oil edges up as Hormuz attacks stoke supply concern", "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"}
+   ],
+   "summary": {"emoji": "🛢️", "line": "Attacks on ships near the Strait of Hormuz revived supply fears, taking Brent near $91 and adding pressure on Indian markets."}
+  }
+ ],
+ "ask": {
+  "cap": "Mehenge crude ka asar aap par padega? Comment mein batao!",
+  "voice": "महँगे crude का असर आप पर पड़ेगा? Comment में बताओ!"
+ },
+ "ticker": ["Brent crude near $91 as Hormuz attacks revive supply fears"],
+ "titles": ["Why Is Crude Oil Back Near $91? Explained 🛢️", "Crude Oil Price: Why Is Brent Near $91? 📈", "Why Are Oil Prices High? India Impact 🛢️🇮🇳"],
+ "thumbnail_texts": ["WHY IS OIL UP?", "CRUDE NEAR $91", "OIL SHOCK: WHY?"],
+ "pinned_comment": "Will costlier crude oil affect you? Tell us in the comments 🛢️👇",
+ "tags": "crude oil,crude oil price today,brent crude,why is oil price rising,strait of hormuz,oil supply,india import bill,inflation,sensex today,stock market today,finance explained,finance shorts,india economy,hinglish news,stickbiz brief",
+ "description_intro": "Why is crude oil back near $91, and why should India care? The full chain in under a minute 🛢️🇮🇳"
+}

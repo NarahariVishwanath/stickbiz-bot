@@ -1,0 +1,78 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "ispl",
+  "sbi po result",
+  "ஓய்வூதியம்",
+  "ಕಾವೇರಿ",
+  "जलवायु परिवर्तन",
+  "neet ug · 2027",
+  "ટ્રેન",
+  "বাস",
+  "പി. വിജയന്",
+  "रक्षा मंत्रालय"
+ ],
+ "top_news": [
+  "Rupee hits over one-month low, recovers to end little changed",
+  "Stock Market Today Highlights, December 29: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields",
+  "Nine banks hit by cyber attacks in December, digital services and customer data at risk",
+  "Dutch fund to lead US class action against HDFC Bank over MSRDC payments",
+  "'Today's Your Last Working Day': 4 am Emails That Shook Oracle, Meta Staff",
+  "Sensex rises 400 pts from day’s low, Nifty reclaims 25,400: Positive global cues among key factors...",
+  "SpiceJet co-founder Ajay Singh offers to exit embattled airline he once rescued",
+  "IPO market to see another big year in 2027, bankers expect QIP momentum to sustain",
+  "5 online scams that commonly target smartphone users",
+  "India's Vedanta group's aluminium and oil units' finance chiefs resign"
+ ],
+ "tags": [
+  "stock market today",
+  "crude oil price today",
+  "why is oil price rising",
+  "finance shorts",
+  "sensex today",
+  "finance explained",
+  "crude oil",
+  "oil supply",
+  "strait of hormuz",
+  "india economy",
+  "brent crude",
+  "india import bill",
+  "inflation",
+  "hinglish news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "stock market today": "story tag, hype 9.5",
+  "crude oil price today": "story tag, hype 5.3",
+  "why is oil price rising": "story tag, hype 5.3",
+  "finance shorts": "story tag, hype 5.0",
+  "sensex today": "story tag, hype 3.0",
+  "finance explained": "story tag, hype 2.5",
+  "crude oil": "story tag, hype 2.0",
+  "oil supply": "story tag, hype 1.5",
+  "strait of hormuz": "story tag, hype 1.0",
+  "india economy": "story tag, hype 1.0",
+  "brent crude": "story tag, hype 0.5",
+  "india import bill": "story tag, hype 0.5",
+  "inflation": "story tag, hype 0.0",
+  "hinglish news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#CrudeOilPriceToday",
+  "#WhyIsOilPriceRising",
+  "#FinanceShorts",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
