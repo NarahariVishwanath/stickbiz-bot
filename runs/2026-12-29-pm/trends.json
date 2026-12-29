@@ -1,0 +1,78 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "उत्तर प्रदेश",
+  "new covid variant pj 2.1",
+  "jee main",
+  "harry brook",
+  "kagiso rabada",
+  "ಬೆಳ್ಳಿ",
+  "నీహారిక కొణిదెల",
+  "pf withdrawal via upi atm",
+  "best tamil movies 2026",
+  "ടിനി ടോം"
+ ],
+ "top_news": [
+  "Sensex falls 800 pts from day's high, Nifty below 25,200: 5 key reasons behind market decline",
+  "End power struggle by January 15 or face action: Ultimatum to Tata Trusts",
+  "After Axis Bank, Bandhan Bank Reports Cyberattack. Services Hit? Key Details",
+  "Rupee hits over one-month low as oil firms, corporates step up dollar buying",
+  "Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia",
+  "Wall Street ends lower as Cuba attack dampens risk appetite By Reuters",
+  "China’s Economy: Barely Growing in 2026, Same or Worse in 2027",
+  "Four blind spots for investors in Indian stocks in 2027",
+  "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services",
+  "BSE to levy additional exposure margin of 15% in equity derivatives segment"
+ ],
+ "tags": [
+  "nifty today",
+  "market close today",
+  "sensex today",
+  "stock market today",
+  "finance shorts",
+  "yes bank news",
+  "share market news",
+  "smfg yes bank",
+  "tata trusts",
+  "bse margin",
+  "us fed",
+  "cuba news",
+  "f&o news",
+  "business news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "nifty today": "lead story tag, hype 3.0",
+  "market close today": "lead story tag, hype 2.5",
+  "sensex today": "lead story tag, hype 2.0",
+  "stock market today": "story tag, hype 8.0",
+  "finance shorts": "story tag, hype 5.0",
+  "yes bank news": "story tag, hype 4.0",
+  "share market news": "story tag, hype 3.0",
+  "smfg yes bank": "story tag, hype 3.0",
+  "tata trusts": "story tag, hype 2.0",
+  "bse margin": "story tag, hype 1.5",
+  "us fed": "story tag, hype 1.0",
+  "cuba news": "story tag, hype 1.0",
+  "f&o news": "story tag, hype 0.0",
+  "business news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#NiftyToday",
+  "#MarketCloseToday",
+  "#SensexToday",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

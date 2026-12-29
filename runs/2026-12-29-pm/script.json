@@ -1,0 +1,366 @@
+{
+ "title": "Stock Market Today: Sensex, Nifty Close in Red 📉 | StickBiz Brief | 29 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "29 DEC 2026 · 4 PM",
+ "ticker": [
+  "Sensex and Nifty close lower as oil prices rise",
+  "Japan's SMFG reportedly eyes 51% of Yes Bank",
+  "Tata Trusts told to settle disputes or face legal action",
+  "BSE adds 15% margin on select F&O stocks",
+  "Cuba cuts ties with US after military strikes",
+  "83% odds seen of a January US rate hike"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Sensex ends lower",
+   "broll": "hook",
+   "cap": "Market mein aaj bikwali, Sensex aur Nifty laal!",
+   "tts": "Market में आज बिकवाली, Sensex और Nifty लाल!",
+   "beats": [
+    {
+     "head": [
+      "SENSEX SLIPS",
+      "WHAT HAPPENED?"
+     ],
+     "kicker": "Today's close",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "RED CLOSE",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "SENSEX AT CLOSE",
+      "tape": "MARKET CLOSE · TODAY"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "market",
+   "tag": "MARKET CLOSE",
+   "headline": "Sensex ends lower",
+   "broll": "stocks",
+   "cap": "Sensex aur Nifty aaj laal nishaan mein close hue. Upar se oil ke daam bhi badhe.",
+   "tts": "Sensex और Nifty आज लाल निशान में close हुए। ऊपर से oil के दाम भी बढ़े।",
+   "beats": [
+    {
+     "head": [
+      "MARKET IN RED",
+      "SENSEX, NIFTY DOWN"
+     ],
+     "kicker": "Closing bell",
+     "tone": "down",
+     "note": "Both indices traded *lower*, while *higher oil prices* added to the worry.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_decreasing",
+      "value": "RED",
+      "tone": "down",
+      "label": "SENSEX AND NIFTY TODAY"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Stock Market Live Updates: Sensex tumbles over 600 pts, Nifty below 25,200",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Sensex today: Stock Market Live",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+     "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "yesbank",
+   "tag": "YES BANK × SMFG",
+   "headline": "Japan eyes Yes Bank",
+   "broll": "stocks",
+   "cap": "Reports ke mutabik Japan ka SMFG, Yes Bank mein stake 24.99% se 51% karna chahta hai.",
+   "tts": "Reports के मुताबिक Japan का SMFG, Yes Bank में stake twenty-four point nine nine percent से इक्यावन percent करना चाहता है।",
+   "beats": [
+    {
+     "head": [
+      "JAPAN WANTS",
+      "YES BANK?"
+     ],
+     "kicker": "Big banking deal",
+     "tone": "neutral",
+     "note": "SMFG says it is *considering* buying more shares, so the deal is *not final* yet.",
+     "scene": {
+      "type": "compare",
+      "icon": "bank",
+      "left": {
+       "label": "SMFG STAKE NOW",
+       "value": "24.99%",
+       "tone": "down"
+      },
+      "right": {
+       "label": "REPORTED PLAN",
+       "value": "51%",
+       "tone": "up"
+      }
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Yes Bank shares slips after rally on SMFG stake reports",
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-slips-after-rally-on-smfg-stake-reports/article71867645.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "SMBC to raise Yes Bank stake above 51%",
+     "link": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "tata",
+   "tag": "TATA TRUSTS",
+   "headline": "Warning for Tata Trusts",
+   "broll": "stocks",
+   "cap": "Tata Trusts ko regulator ki warning: jhagda suljhao, warna legal action. Meeting 4 January ko.",
+   "tts": "Tata Trusts को regulator की warning: झगड़ा सुलझाओ, वरना legal action। Meeting चार January को।",
+   "beats": [
+    {
+     "head": [
+      "TATA TRUSTS",
+      "GET A WARNING"
+     ],
+     "kicker": "Maharashtra regulator",
+     "tone": "down",
+     "note": "The Charity Commissioner wants trustees to *settle differences* through talks, or face *legal action*.",
+     "scene": {
+      "type": "clip",
+      "image": "bombay_house",
+      "label": "MEETING: 4 JAN",
+      "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Tata trusts likely to discuss Charities Commissioner letter at Jan 4 meet",
+     "link": "https://www.thehindubusinessline.com/companies/tata-trusts-likely-to-discuss-charities-commissioner-letter-at-jan-4-meet/article71867958.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Tata Trusts to meet on 4 January after Charity Commissioner sets deadline",
+     "link": "https://www.livemint.com/companies/news/tata-trusts-to-meet-on-january-4-after-maharashtra-charity-commissioner-sets-deadline-to-resolve-disputes-11798527920984.html"
+    }
+   ],
+   "bg": {
+    "image": "bombay_house",
+    "credit": "Photo: AroundTheGlobe · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "bse",
+   "tag": "F&O MARGIN",
+   "headline": "BSE adds 15% margin",
+   "broll": "stocks",
+   "cap": "BSE 1 January se kuch F&O stocks par 15% extra margin lega.",
+   "tts": "BSE एक January से कुछ F&O stocks पर पंद्रह percent extra margin लेगा।",
+   "beats": [
+    {
+     "head": [
+      "F&O TRADERS",
+      "PAY MORE"
+     ],
+     "kicker": "From 1 January",
+     "tone": "down",
+     "note": "For futures and options where the *top 10 clients* hold over *20%* of the market-wide limit.",
+     "scene": {
+      "type": "bignum",
+      "icon": "money_bag",
+      "value": "+15%",
+      "tone": "down",
+      "label": "EXTRA MARGIN ON BSE"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "BSE to levy 15% additional margin on select equity derivatives from January 1",
+     "link": "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-select-equity-derivatives-from-january-1/article71868173.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "BSE to charge 15% additional exposure margin on 22 F&O stocks from January 1",
+     "link": "https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cuba",
+   "tag": "US × CUBA",
+   "headline": "US strikes on Cuba",
+   "broll": "stocks",
+   "cap": "US ne Cuba par military strikes kiye, Cuba ne diplomatic ties tod diye.",
+   "tts": "US ने Cuba पर military strikes किए, Cuba ने diplomatic ties तोड़ दिए।",
+   "beats": [
+    {
+     "head": [
+      "US STRIKES",
+      "CUBA"
+     ],
+     "kicker": "Global tension",
+     "tone": "down",
+     "note": "The US says it targeted Cuba's *drone and missile* programme.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "airplane",
+        "label": "US STRIKES"
+       },
+       {
+        "icon": "cross_mark",
+        "label": "TIES CUT"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC",
+     "title": "Trump says Cuba posed direct threat after U.S. attacks island",
+     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+     "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html"
+    }
+   ],
+   "bg": {
+    "video": "order_book",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "fed",
+   "tag": "US FED",
+   "headline": "Rate hike bets at 83%",
+   "broll": "stocks",
+   "cap": "US mein January rate hike ke 83% chances hain. Fed minutes kal aayenge.",
+   "tts": "US में January rate hike के तिरासी percent chances हैं। Fed minutes कल आएंगे।",
+   "beats": [
+    {
+     "head": [
+      "ANOTHER US",
+      "RATE HIKE?"
+     ],
+     "kicker": "Watch the Fed",
+     "tone": "neutral",
+     "note": "The Fed raised rates this month to *4.00%–4.25%*; its minutes may give *clues* on what's next.",
+     "scene": {
+      "type": "bignum",
+      "icon": "dollar_banknote",
+      "value": "83%",
+      "tone": "neutral",
+      "label": "ODDS OF A JANUARY HIKE"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC",
+     "title": "Treasury yields rise as investors await Fed Minutes",
+     "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Gold inches higher as investors await Fed minutes for rate clues",
+     "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues/articleshow/137125640.cms"
+    }
+   ],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Aaj ki girawat ka aap par asar pada? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। आज की गिरावट का आप पर असर पड़ा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Did today's fall affect your portfolio? Tell us in the comments 👇"
+}
