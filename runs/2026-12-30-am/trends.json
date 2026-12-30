@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "pat cummins",
+  "வானிலை",
+  "dear lottery sambad",
+  "കാലാവസ്ഥ",
+  "शुक्र ग्रह",
+  "రుతుపవనం",
+  "టీవీ9 - తెలుగు",
+  "बिटकॉइन",
+  "ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿ",
+  "తెలంగాణ రాష్ట్ర పోలీస్"
+ ],
+ "top_news": [
+  "Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions",
+  "Google Says Gemini AI Models' Code Stolen. Hacker Used Employee Credential",
+  "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation",
+  "Elon Musk, Sam Altman among 5 tech titans summoned for US Congress hearing on AI regulation",
+  "Top 10 Electric Cars In Nov 2026 – Punch, Nexon, XEV 9S, Windsor, Syros",
+  "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
+  "Gold News: Dollar Pauses, but 10-Year Yield Above 5% Keeps Buyers in Check",
+  "Rupee hits over one-month low, recovers to end little changed",
+  "Nine banks hit by cyber attacks in December, digital services and customer data at risk",
+  "China submits draft AI bill to top legislature for first review, Xinhua reports"
+ ],
+ "tags": [
+  "jio insurance",
+  "jio allianz",
+  "irdai",
+  "stock market news",
+  "finance shorts",
+  "jio financial",
+  "google gemini",
+  "vedanta",
+  "general insurance",
+  "bse",
+  "f&o margin",
+  "wall street",
+  "business news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "jio insurance": "lead story tag, hype 0.0",
+  "jio allianz": "lead story tag, hype 0.0",
+  "irdai": "lead story tag, hype 0.0",
+  "stock market news": "story tag, hype 7.5",
+  "finance shorts": "story tag, hype 4.0",
+  "jio financial": "story tag, hype 2.0",
+  "google gemini": "story tag, hype 1.0",
+  "vedanta": "story tag, hype 1.0",
+  "general insurance": "story tag, hype 0.0",
+  "bse": "story tag, hype 0.0",
+  "f&o margin": "story tag, hype 0.0",
+  "wall street": "story tag, hype 0.0",
+  "business news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#JioInsurance",
+  "#JioAllianz",
+  "#Irdai",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

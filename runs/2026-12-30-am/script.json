@@ -1,0 +1,354 @@
+{
+ "title": "Jio Insurance News: IRDAI Clears Jio Allianz 🛡️ | StickBiz Brief | 30 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "30 DEC 2026 · 8 AM",
+ "ticker": [
+  "Jio Allianz gets IRDAI licence for general insurance",
+  "BSE adds 15% margin on 22 F&O stocks from 1 January",
+  "Wall Street ends lower as tech shares slip",
+  "Google says Gemini model code was stolen",
+  "Two Vedanta group CFOs resign"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Jio Allianz gets licence",
+   "broll": "hook",
+   "cap": "Jio ab general insurance bechega, IRDAI ne de di haan!",
+   "tts": "Jio अब general insurance बेचेगा, IRDAI ने दे दी हाँ!",
+   "beats": [
+    {
+     "head": [
+      "JIO ENTERS",
+      "INSURANCE"
+     ],
+     "kicker": "This morning's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "50:50",
+      "icon": "shield",
+      "tone": "up",
+      "label": "JIO × ALLIANZ",
+      "tape": "BIG STORY · JIO × ALLIANZ"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "lic",
+    "credit": "Photo: PIYUSH P PUJARI · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "jio",
+   "tag": "JIO × ALLIANZ",
+   "headline": "Jio Allianz gets licence",
+   "broll": "stocks",
+   "cap": "Jio Financial aur Allianz ki 50:50 company ko licence mil gaya. Ab India mein 30 general insurers ho gaye.",
+   "tts": "Jio Financial और Allianz की पचास: पचास company को licence मिल गया। अब India में तीस general insurers हो गए।",
+   "beats": [
+    {
+     "head": [
+      "IRDAI SAYS",
+      "YES TO JIO"
+     ],
+     "kicker": "Jio × Allianz",
+     "tone": "up",
+     "note": "The insurance regulator has cleared the venture to sell *general insurance* in India.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "classical_building",
+       "label": "IRDAI"
+      },
+      "to": {
+       "icon": "shield",
+       "label": "JIO ALLIANZ"
+      },
+      "chip": "LICENCE"
+     }
+    },
+    {
+     "head": [
+      "NOW 30",
+      "PLAYERS"
+     ],
+     "kicker": "More competition",
+     "tone": "neutral",
+     "note": "General insurance covers things like *motor, property and travel* risks.",
+     "scene": {
+      "type": "bignum",
+      "icon": "office_building",
+      "value": "30",
+      "tone": "up",
+      "label": "GENERAL INSURERS IN INDIA"
+     },
+     "at": "Ab India mein"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Jio Financial gets Irdai nod to start general insurance business with Allianz",
+     "link": "https://www.livemint.com/companies/news/jio-financial-gets-irdai-nod-to-start-general-insurance-business-with-allianz-11798554500103.html"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+     "link": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "IRDAI grants registration to Jio Allianz General Insurance to commence business",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/irdai-grants-registration-to-jio-allianz-general-insurance-to-commence-business/article71869801.ece"
+    }
+   ],
+   "bg": {
+    "image": "telecom_tower",
+    "credit": "Photo: Kailash Mohankar · CC BY 3.0"
+   }
+  },
+  {
+   "id": "margin",
+   "tag": "BSE F&O",
+   "headline": "Extra margin on 22 stocks",
+   "broll": "stocks",
+   "cap": "1 January se BSE 22 F&O stocks par 15% extra margin lagayega. Matlab in trades mein zyada paisa rakhna padega.",
+   "tts": "एक January से BSE बाईस F&O stocks पर पंद्रह percent extra margin लगाएगा। मतलब इन trades में ज़्यादा पैसा रखना पड़ेगा।",
+   "beats": [
+    {
+     "head": [
+      "22 F&O STOCKS",
+      "15% EXTRA"
+     ],
+     "kicker": "From 1 January",
+     "tone": "down",
+     "note": "It applies where the *top 10 clients* hold over 20% of the permitted positions. LIC is on the list.",
+     "scene": {
+      "type": "bignum",
+      "icon": "warning",
+      "value": "15%",
+      "tone": "down",
+      "label": "EXTRA MARGIN · 22 STOCKS"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "BSE to levy 15% additional margin on 22 F&O stocks from January 1",
+     "link": "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-22-fo-stocks-from-january-1/article71868928.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "F&O trading: BSE to charge 15% additional exposure margin on 22 futures and options stocks from January 1 | List",
+     "link": "https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "wallst",
+   "tag": "US MARKETS",
+   "headline": "Wall Street ends lower",
+   "broll": "stocks",
+   "cap": "Raat ko Wall Street gira, tech aur chip shares par dabav raha. Ab nazar US Fed ke meeting minutes par hai.",
+   "tts": "रात को Wall Street गिरा, tech और chip shares पर दबाव रहा। अब नज़र US Fed के meeting minutes पर है।",
+   "beats": [
+    {
+     "head": [
+      "WALL STREET",
+      "ENDS LOWER"
+     ],
+     "kicker": "Overnight cue",
+     "tone": "down",
+     "note": "Worries about *AI spending* and *rising bond yields* hurt the mood on Tuesday.",
+     "scene": {
+      "type": "clip",
+      "image": "nyse",
+      "label": "WALL STREET",
+      "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Yahoo Finance",
+     "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "US Stock Market Highlights: US stocks end lower as AI concerns and rising Treasury yields weigh",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms"
+    }
+   ],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "google",
+   "tag": "GOOGLE GEMINI",
+   "headline": "Gemini code stolen",
+   "broll": "stocks",
+   "cap": "Google ke 2 Gemini AI models ka code hacker ne chura liya. Company ke mutabik user data tak pahunch ke sanket nahi.",
+   "tts": "Google के दो Gemini AI models का code hacker ने चुरा लिया। Company के मुताबिक user data तक पहुँच के संकेत नहीं।",
+   "beats": [
+    {
+     "head": [
+      "GEMINI CODE",
+      "STOLEN"
+     ],
+     "kicker": "Cyber attack",
+     "tone": "down",
+     "note": "The hacker got in by exploiting an *employee credential* to enter a *cloud testing* system.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "locked",
+        "label": "STAFF LOGIN"
+       },
+       {
+        "icon": "laptop",
+        "label": "TEST CLOUD"
+       },
+       {
+        "icon": "warning",
+        "label": "CODE COPIED"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Google Gemini AI models hit by cyberattack, code copies stolen",
+     "link": "https://www.thehindubusinessline.com/info-tech/google-gemini-ai-models-hit-by-cyberattack-code-copies-stolen/article71870171.ece"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Google says hacker stole code of two Gemini AI models in data breach",
+     "link": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html"
+    }
+   ],
+   "bg": {
+    "video": "ai_datacenter",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "vedanta",
+   "tag": "VEDANTA",
+   "headline": "Two CFOs resign",
+   "broll": "stocks",
+   "cap": "Vedanta group ki 2 companies ke CFO ne resign kar diya. Dono ne group ke bahar ke career mauke ko wajah bataya.",
+   "tts": "Vedanta group की दो companies के CFO ने resign कर दिया। दोनों ने group के बाहर के career मौके को वजह बताया।",
+   "beats": [
+    {
+     "head": [
+      "VEDANTA",
+      "2 CFOs QUIT"
+     ],
+     "kicker": "Top-level exits",
+     "tone": "neutral",
+     "note": "The exits are at *Vedanta Aluminium Metal* and *Vedanta Oil and Gas.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "factory",
+        "label": "ALUMINIUM"
+       },
+       {
+        "icon": "oil_drum",
+        "label": "OIL AND GAS"
+       }
+      ],
+      "arrows": false
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Two Vedanta Group companies announce CFO resignations",
+     "link": "https://www.thehindubusinessline.com/companies/two-vedanta-group-companies-announce-cfo-resignations/article71869382.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Who is Rahul Arora? All about Vedanta Aluminium's new interim CFO with over 18 years of experience in finance",
+     "link": "https://www.livemint.com/companies/people/who-is-rahul-arora-vedanta-aluminiums-new-interim-cfo-has-over-18-years-of-finance-experience-11798524777153.html"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Kya aap Jio se insurance lena chahenge? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। क्या आप Jio से insurance लेना चाहेंगे? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "Would you like to buy insurance from Jio? 🛡️ Tell us in the comments!"
+}
