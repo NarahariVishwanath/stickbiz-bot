@@ -1,0 +1,350 @@
+{
+ "title": "Sagar Defence IPO Listing: Gains Gone in Hours 📉 | StickBiz Brief | 30 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "30 DEC 2026 · 4 PM",
+ "ticker": [
+  "Sagar Defence slips below ₹98 issue price on debut day",
+  "SEBI tightens ad rules for online bond platforms",
+  "Rupee at 93.65 per dollar in early trade",
+  "Honasa to lift Fang Oral owner stake to 51% for ₹85 crore",
+  "US Fed December meeting minutes due today"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Listing gains wiped out",
+   "broll": "hook",
+   "cap": "7% upar listing, aur kuch ghanton mein gains gayab!",
+   "tts": "सात percent ऊपर listing, और कुछ घंटों में gains ग़ायब!",
+   "beats": [
+    {
+     "head": [
+      "LISTED 7% UP",
+      "THEN IT SLIPPED"
+     ],
+     "kicker": "Today's big listing",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "+7%",
+      "icon": "chart_decreasing",
+      "tone": "down",
+      "label": "SAGAR DEFENCE IPO",
+      "tape": "BIG STORY · LISTING DAY"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sagar",
+   "tag": "SAGAR DEFENCE IPO",
+   "headline": "Listing gains wiped out",
+   "broll": "stocks",
+   "cap": "Sagar Defence 7% upar, ₹105 par list hua. Phir woh ₹98 ke issue price se neeche fisla.",
+   "tts": "Sagar Defence सात percent ऊपर, एक सौ पाँच रुपये पर list हुआ। फिर वो अट्ठानवे रुपये के issue price से नीचे फिसला।",
+   "beats": [
+    {
+     "head": [
+      "SAGAR DEFENCE",
+      "LISTS AT ₹105"
+     ],
+     "kicker": "Listing day",
+     "tone": "up",
+     "note": "That was a *premium of about 7%* over the IPO price on both BSE and NSE.",
+     "scene": {
+      "type": "bignum",
+      "icon": "chart_increasing",
+      "value": "₹105",
+      "tone": "up",
+      "label": "LISTING PRICE"
+     }
+    },
+    {
+     "head": [
+      "GAINS GONE",
+      "BELOW ₹98"
+     ],
+     "kicker": "Within hours",
+     "tone": "down",
+     "note": "Brokerages had already flagged its *expensive valuation*.",
+     "scene": {
+      "type": "compare",
+      "icon": "chart_decreasing",
+      "left": {
+       "label": "LISTED AT",
+       "value": "₹105",
+       "tone": "up"
+      },
+      "right": {
+       "label": "ISSUE PRICE",
+       "value": "₹98",
+       "tone": "down"
+      }
+     },
+     "at": "Phir woh"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times",
+     "title": "Sagar Defence shares wipe out listing gains, tumble 10%. Did valuation concerns bite?",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sagar-defence-shares-wipe-out-listing-gains-tumble-10-did-valuation-concerns-bite/articleshow/137162647.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "IPO Listing LIVE: Supreet Chemicals, Sagar Defence, Krishna Buildspace Shares Debut at Premium",
+     "link": "https://www.thehindubusinessline.com/markets/supreet-chemicals-sagar-defence-engineering-krishna-buildspace-ipo-listing-and-share-live-updates-dec-30/article71871333.ece"
+    },
+    {
+     "publisher": "Mint",
+     "title": "IPO Listings Today: Sagar Defence vs Krishna Buildspace vs Supreet Chemicals",
+     "link": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-sagar-defence-vs-krishna-buildspace-vs-supreet-chemicals-check-gains-discount-vs-share-price-band-11798616761734.html"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "bonds",
+   "tag": "SEBI × BOND ADS",
+   "headline": "Risk warning on bond ads",
+   "broll": "stocks",
+   "cap": "SEBI ka naya rule: online bond ads ko fixed returns par risk warning deni hogi.",
+   "tts": "SEBI का नया rule: online bond ads को fixed returns पर risk warning देनी होगी।",
+   "beats": [
+    {
+     "head": [
+      "FIXED RETURNS?",
+      "READ THE RISK"
+     ],
+     "kicker": "SEBI's new ad code",
+     "tone": "neutral",
+     "note": "Starts *8 April 2027*. Ads for a specific bond must also show its *credit rating*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "classical_building",
+        "label": "SEBI"
+       },
+       {
+        "icon": "megaphone",
+        "label": "BOND ADS"
+       },
+       {
+        "icon": "warning",
+        "label": "RISK WARNING"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "SEBI's new advertisement code for online bond platforms explained",
+     "link": "https://www.livemint.com/market/bonds/sebi-issues-new-advertisement-code-for-online-bond-platforms-explained-what-it-means-for-retail-investors-key-takeaways-11798620717252.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Sebi tightens advertising rules for online bond platforms",
+     "link": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms"
+    }
+   ],
+   "bg": {
+    "image": "sebi_bhavan",
+    "credit": "Photo: Jimmy vikas · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rupee",
+   "tag": "RUPEE WATCH",
+   "headline": "Rupee slips to 93.65",
+   "broll": "stocks",
+   "cap": "Subah ke trade mein rupee 2 paise girkar 93.65 per dollar par aaya, wajah global tension.",
+   "tts": "सुबह के trade में rupee दो paise गिरकर ninety-three point six five per dollar पर आया, वजह global tension।",
+   "beats": [
+    {
+     "head": [
+      "RUPEE AT",
+      "93.65"
+     ],
+     "kicker": "Early trade",
+     "tone": "down",
+     "note": "Tensions in the *Middle East* and between the *US and Cuba* are lifting demand for the dollar.",
+     "scene": {
+      "type": "bignum",
+      "icon": "dollar_banknote",
+      "value": "93.65",
+      "tone": "down",
+      "label": "RUPEE PER DOLLAR"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Rupee falls 2 paise to 93.65 against dollar as geopolitical tensions weigh",
+     "link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-2-paise-to-9365-against-dollar-as-geopolitical-tensions-weigh/article71871312.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
+     "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms"
+    }
+   ],
+   "bg": {
+    "image": "rbi",
+    "credit": "Photo: Sailko · CC BY 3.0"
+   }
+  },
+  {
+   "id": "honasa",
+   "tag": "MAMAEARTH PARENT",
+   "headline": "Honasa takes control",
+   "broll": "stocks",
+   "cap": "Mamaearth ki parent Honasa ₹85 crore mein Fang Oral ke owner mein stake 51% karegi.",
+   "tts": "Mamaearth की parent Honasa पचासी करोड़ रुपये में Fang Oral के owner में stake इक्यावन percent करेगी।",
+   "beats": [
+    {
+     "head": [
+      "MAMAEARTH FIRM",
+      "TAKES CONTROL"
+     ],
+     "kicker": "₹85 crore deal",
+     "tone": "up",
+     "note": "It is buying *26% more* of the oral care business, which will become a *subsidiary*.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "HONASA"
+      },
+      "to": {
+       "icon": "package",
+       "label": "FANG ORAL"
+      },
+      "chip": "₹85 CR"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Inc42",
+     "title": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control",
+     "link": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Mamaearth parent Honasa to take control of Fang Oral with ₹85-crore stake purchase",
+     "link": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "fed",
+   "tag": "US FED MINUTES",
+   "headline": "Fed minutes due today",
+   "broll": "stocks",
+   "cap": "Aaj raat US Fed ke minutes se interest rate ka signal mil sakta hai.",
+   "tts": "आज रात US Fed के minutes से interest rate का signal मिल सकता है।",
+   "beats": [
+    {
+     "head": [
+      "FED MINUTES",
+      "TONIGHT"
+     ],
+     "kicker": "Global watch",
+     "tone": "neutral",
+     "note": "At its December meeting the US central bank *raised rates* to a range of *4% to 4.25%*.",
+     "scene": {
+      "type": "bignum",
+      "icon": "bank",
+      "value": "4-4.25%",
+      "tone": "neutral",
+      "label": "US FED RATE"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC",
+     "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes",
+     "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "U.S. stock futures tick higher ahead of Fed minutes",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html"
+    }
+   ],
+   "bg": {
+    "image": "nyse",
+    "credit": "Photo: Arild Vågen · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Listing day par aisi girawat pehle dekhi hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Listing day पर ऐसी गिरावट पहले देखी है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "Have you ever seen a fall like this on an IPO listing day? 📉 Tell us in the comments!"
+}
