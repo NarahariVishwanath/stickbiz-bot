@@ -1,0 +1,296 @@
+{
+ "title": "How Will Japan's SMBC Control Yes Bank? 🏦 | StickBiz Brief | 30 Dec 2026",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "30 DEC 2026 · 9 PM",
+ "ticker": [
+  "Yes Bank board clears plan for Japan's SMBC to reach a 62% stake"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "brief",
+   "tag": "IN ONE LINE",
+   "headline": "In one line",
+   "broll": "outro",
+   "cap": "Ek line mein: naye shares aur merger se Japan ki SMBC 62% hissa lena chahti hai.",
+   "tts": "एक line में: नए shares और merger से Japan की SMBC बासठ percent हिस्सा लेना चाहती है।",
+   "beats": [
+    {
+     "head": [
+      "IN ONE",
+      "LINE"
+     ],
+     "kicker": "The takeaway",
+     "tone": "neutral",
+     "scene": {
+      "type": "recap",
+      "items": [
+       {
+        "icon": "money_bag",
+        "text": "SMBC puts in fresh money"
+       },
+       {
+        "icon": "office_building",
+        "text": "Its India branches merge in"
+       },
+       {
+        "icon": "crown",
+        "text": "SMBC gets control"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Japan's Yes Bank plan",
+   "broll": "hook",
+   "cap": "Yes Bank ka control Japan ke paas kaise?",
+   "tts": "Yes Bank का control Japan के पास कैसे?",
+   "beats": [
+    {
+     "head": [
+      "HOW WILL JAPAN",
+      "CONTROL YES BANK?"
+     ],
+     "kicker": "Today's big deal",
+     "tone": "neutral",
+     "scene": {
+      "type": "hook",
+      "value": "62%",
+      "icon": "bank",
+      "tone": "neutral",
+      "label": "YES BANK × SMBC",
+      "tape": "BIG DEAL · YES BANK"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "yesbank",
+   "tag": "YES BANK × SMBC",
+   "headline": "Japan's Yes Bank plan",
+   "broll": "stocks",
+   "cap": "SMBC ka Yes Bank mein hissa 24.9% se 62% tak ja sakta hai. Pehle, SMBC ₹53,180 crore tak ke naye shares khareedegi. Phir public se 26% tak shares ka open offer aayega. Iske baad SMBC promoter yaani main owner banegi, aur board mein majority uski hogi. Lekin kamaal ki baat yeh hai ki uski 4 India branches bhi Yes Bank mein mil jayengi, ₹16,748 crore ke shares ke badle. Iska matlab bank ki net worth double se zyada ho sakti hai, par shareholders aur regulators ki manzoori baaki hai.",
+   "tts": "SMBC का Yes Bank में हिस्सा twenty-four point nine percent से बासठ percent तक जा सकता है। पहले, SMBC तिरपन हज़ार एक सौ अस्सी करोड़ रुपये तक के नए shares ख़रीदेगी। फिर public से छब्बीस percent तक shares का open offer आएगा। इसके बाद SMBC promoter यानी main owner बनेगी, और board में majority उसकी होगी। लेकिन कमाल की बात ये है कि उसकी चार India branches भी Yes Bank में मिल जाएंगी, सोलह हज़ार सात सौ अड़तालीस करोड़ रुपये के shares के बदले। इसका मतलब bank की net worth double से ज़्यादा हो सकती है, पर shareholders और regulators की मंज़ूरी बाकी है।",
+   "beats": [
+    {
+     "head": [
+      "FROM 24.9%",
+      "TO 62%?"
+     ],
+     "kicker": "The big number",
+     "tone": "neutral",
+     "note": "SMBC is *Sumitomo Mitsui Banking Corporation*, a Japanese bank that *already owns* part of Yes Bank.",
+     "scene": {
+      "type": "compare",
+      "icon": "bank",
+      "left": {
+       "label": "STAKE NOW",
+       "value": "24.9%",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "TARGET STAKE",
+       "value": "62%",
+       "tone": "up"
+      }
+     }
+    },
+    {
+     "head": [
+      "FRESH MONEY",
+      "₹53,180 CR"
+     ],
+     "kicker": "Step 1",
+     "tone": "up",
+     "note": "Yes Bank's board *approved the plan* on Wednesday. New shares are priced at *₹22.1 each*.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "money_bag",
+        "label": "SMBC BUYS NEW SHARES"
+       }
+      ]
+     },
+     "at": "Pehle, SMBC"
+    },
+    {
+     "head": [
+      "THEN AN",
+      "OPEN OFFER"
+     ],
+     "kicker": "Step 2",
+     "tone": "neutral",
+     "note": "An open offer lets *public shareholders* choose to *sell shares* to SMBC, also at *₹22.1*.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "money_bag",
+        "label": "SMBC BUYS NEW SHARES"
+       },
+       {
+        "icon": "clipboard",
+        "label": "OPEN OFFER: UP TO 26%"
+       }
+      ]
+     },
+     "at": "Phir public"
+    },
+    {
+     "head": [
+      "SMBC GETS",
+      "CONTROL"
+     ],
+     "kicker": "So…",
+     "tone": "neutral",
+     "note": "SMBC can name *most directors* for as long as its holding stays *above 50%*.",
+     "scene": {
+      "type": "chain",
+      "items": [
+       {
+        "icon": "money_bag",
+        "label": "SMBC BUYS NEW SHARES"
+       },
+       {
+        "icon": "clipboard",
+        "label": "OPEN OFFER: UP TO 26%"
+       },
+       {
+        "icon": "crown",
+        "label": "SMBC BECOMES PROMOTER"
+       }
+      ]
+     },
+     "at": "Iske baad"
+    },
+    {
+     "head": [
+      "BRANCHES",
+      "FOR SHARES"
+     ],
+     "kicker": "The twist",
+     "tone": "neutral",
+     "note": "So the *₹69,928 crore* deal is not only cash: SMBC's *India branch business* is part of it too.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "office_building",
+       "label": "SMBC BRANCHES"
+      },
+      "to": {
+       "icon": "bank",
+       "label": "YES BANK"
+      },
+      "chip": "₹16,748 CR"
+     },
+     "at": "Lekin kamaal ki"
+    },
+    {
+     "head": [
+      "A BIGGER BANK,",
+      "IF APPROVED"
+     ],
+     "kicker": "What it means",
+     "tone": "up",
+     "note": "Yes Bank says it would become India's *fifth-largest private bank* by total assets after the deal.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "money_bag",
+        "label": "BIGGER NET WORTH"
+       },
+       {
+        "icon": "bank",
+        "label": "IF APPROVED"
+       }
+      ],
+      "arrows": false
+     },
+     "at": "Iska matlab"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint",
+     "title": "Yes Bank clears Sumitomo investment; Japanese lender to own 62% stake",
+     "link": "https://www.livemint.com/companies/news/yes-bank-smfg-smbc-sumitomo-investment-deal-majority-stake-open-offer-india-11798548416883.html"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Japan’s SMBC to up stake in YES BANK from 24.90% to 62%",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/japans-smbcto-up-stake-in-yes-bank-from-2490-to-62/article71872487.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Japan ka control aapko kaisa lagta hai? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Japan का control आपको कैसा लगता है? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "explain",
+ "ask_en": "How do you see a Japanese bank taking control of Yes Bank? 🏦 Tell us in the comments!"
+}

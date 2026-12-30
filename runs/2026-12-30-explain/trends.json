@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "பொங்கல்",
+  "fast ds extension",
+  "పే కమిషన్",
+  "fraud",
+  "salary",
+  "वेदांत सहवाग",
+  "dhurandhar 2",
+  "বাঘ",
+  "ஷாருக் கான்",
+  "robert pattinson"
+ ],
+ "top_news": [
+  "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+  "Stock Market Highlights, Dec 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
+  "Charity office lifts ban on Tata trust board meets, orders revamp",
+  "\"We Milk Them Like Cows\": Gucci Owner's CEO Calls Rich Customers 'Crazies' In Leaked Video",
+  "Nifty eyes 30,000; Sensex may cross 1,00,000 milestone in 2027: Analysts",
+  "Jio Financial Services flags cyber incident at Jio Payments Bank",
+  "RBI puts payment firms through cyber stress test with 60-point checklist",
+  "Netizens react to Infosys salary hike: ‘4% in this economy… God, please save us’",
+  "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
+  "Rupee hits over one-month low, recovers to end little changed"
+ ],
+ "tags": [
+  "finance shorts",
+  "yes bank",
+  "yes bank news",
+  "japan bank in india",
+  "yes bank smbc deal",
+  "yes bank open offer",
+  "sumitomo mitsui",
+  "banking news",
+  "explained",
+  "smbc",
+  "private banks",
+  "business news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "finance shorts": "story tag, hype 5.0",
+  "yes bank": "story tag, hype 4.0",
+  "yes bank news": "story tag, hype 4.0",
+  "japan bank in india": "story tag, hype 2.5",
+  "yes bank smbc deal": "story tag, hype 2.2",
+  "yes bank open offer": "story tag, hype 2.0",
+  "sumitomo mitsui": "story tag, hype 1.0",
+  "banking news": "story tag, hype 1.0",
+  "explained": "story tag, hype 1.0",
+  "smbc": "story tag, hype 0.0",
+  "private banks": "story tag, hype 0.0",
+  "business news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#FinanceShorts",
+  "#YesBank",
+  "#YesBankNews",
+  "#Explained",
+  "#StockMarket",
+  "#Finance",
+  "#MoneyMatters",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
