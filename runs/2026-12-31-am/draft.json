@@ -1,0 +1,121 @@
+{
+  "hook": {
+    "cap": "Saal ke aakhri din se pehle Sensex 636 points gira!",
+    "voice": "साल के आख़िरी दिन से पहले Sensex 636 points गिरा!",
+    "head": ["SENSEX DOWN", "636 POINTS"],
+    "kicker": "Last session of 2026 today",
+    "scene": {"type": "hook", "value": "−636", "icon": "chart_decreasing", "tone": "down", "label": "SENSEX ON WEDNESDAY", "tape": "BIG STORY · SENSEX"}
+  },
+  "stories": [
+    {
+      "id": "market",
+      "tag": "SENSEX & NIFTY",
+      "headline": "Late selling hits market",
+      "cap": "HDFC Bank, ICICI Bank aur Reliance ke dabaav mein Sensex 636 points gira, Nifty 25,078 par band hua. Aaj 2026 ka aakhri session hai.",
+      "voice": "HDFC Bank, ICICI Bank और Reliance के दबाव में Sensex 636 points गिरा, Nifty 25,078 पर बंद हुआ। आज 2026 का आख़िरी session है।",
+      "beats": [
+        {"at": null, "head": ["NIFTY CLOSES", "AT 25,078"], "kicker": "Wednesday's close", "tone": "down",
+         "note": "Early gains vanished as *HDFC Bank, ICICI Bank and Reliance* pulled the market down.",
+         "scene": {"type": "bignum", "icon": "chart_decreasing", "value": "25,078", "tone": "down", "label": "NIFTY 50 CLOSE"}},
+        {"at": "Aaj 2026", "head": ["FINAL SESSION", "OF 2026"], "kicker": "Today", "tone": "neutral",
+         "note": "Investors are also reacting to the *US Federal Reserve minutes* released overnight.",
+         "scene": {"type": "clip", "image": "bse", "label": "DALAL STREET TODAY"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains", "link": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"},
+        {"publisher": "Mint", "title": "Stock market outlook today, Dec 31", "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-31-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-taiwan-cues-11798677959486.html"},
+        {"publisher": "Economic Times", "title": "Stock Market Highlights: Sensex tumbles 636 pts", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms"}
+      ],
+      "summary": {"emoji": "📉", "line": "Sensex lost 636 points and Nifty ended at 25,078 on Wednesday; today is the last session of 2026."}
+    },
+    {
+      "id": "fed",
+      "tag": "US FED",
+      "headline": "More US rate hikes ahead?",
+      "cap": "US Fed ke minutes ne 2027 mein aur rate hikes ka signal diya. Wall Street lagataar teesre din gira.",
+      "voice": "US Fed के minutes ने 2027 में और rate hikes का signal दिया। Wall Street लगातार तीसरे दिन गिरा।",
+      "beats": [
+        {"at": null, "head": ["FED SIGNALS", "MORE HIKES"], "kicker": "Overnight from the US", "tone": "down",
+         "note": "Minutes, the *meeting record*, show officials still *worried about inflation.*",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "US FED"}, {"icon": "up_arrow", "label": "MORE HIKES"}, {"icon": "chart_decreasing", "label": "WALL STREET"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Economic Times", "title": "Fed isn't done yet: Minutes flag more rate hikes", "link": "https://economictimes.indiatimes.com/news/international/world-news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/articleshow/137185329.cms"},
+        {"publisher": "Mint", "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027", "link": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html"},
+        {"publisher": "Yahoo Finance", "title": "Is The Stock Market Open On New Year's Eve?", "link": "https://stocktwits.com/news-articles/markets/equity/is-stock-market-open-new-year-eve-nyse-nasdaq-trading-hours-2027/cN3GYYLRaXd"}
+      ],
+      "summary": {"emoji": "🇺🇸", "line": "US Fed minutes point to more rate hikes in 2027, and Wall Street fell for a third straight day."}
+    },
+    {
+      "id": "yesbank",
+      "tag": "YES BANK × SMBC",
+      "headline": "Japan's SMBC takes charge",
+      "cap": "Yes Bank board ne Japan ki SMBC ka ₹53,180 crore tak ka investment approve kiya. Stake 62% ho sakta hai.",
+      "voice": "Yes Bank board ने Japan की SMBC का ₹53,180 crore तक का investment approve किया। Stake 62% हो सकता है।",
+      "beats": [
+        {"at": null, "head": ["₹53,180 CR", "FROM JAPAN"], "kicker": "Yes Bank deal", "tone": "up",
+         "note": "It still needs approval from *shareholders and regulators* before SMBC gets *majority control.*",
+         "scene": {"type": "flow", "from": {"icon": "bank", "label": "SMBC, JAPAN"}, "to": {"icon": "bank", "label": "YES BANK"}, "chip": "₹53,180 CR"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Japan's SMBC to raise Yes Bank stake to 62%", "link": "https://www.livemint.com/companies/news/yes-bank-smfg-smbc-sumitomo-investment-deal-majority-stake-open-offer-india-11798548416883.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Japan's SMBC to up stake in YES BANK", "link": "https://www.thehindubusinessline.com/money-and-banking/japans-smbcto-up-stake-in-yes-bank-from-2490-to-62/article71872487.ece"}
+      ],
+      "summary": {"emoji": "🏦", "line": "Yes Bank's board cleared up to ₹53,180 crore from Japan's SMBC, which targets a 62% stake, subject to approvals."}
+    },
+    {
+      "id": "tata",
+      "tag": "TATA TRUSTS",
+      "headline": "Regulator wants records",
+      "cap": "Charity Commissioner ne Neville Tata ki appointment ke records maange hain. Jhagda suljhane ki deadline 15 January hai.",
+      "voice": "Charity Commissioner ने Neville Tata की appointment के records माँगे हैं। झगड़ा सुलझाने की deadline 15 January है।",
+      "beats": [
+        {"at": null, "head": ["TATA TRUSTS", "UNDER WATCH"], "kicker": "Maharashtra regulator steps in", "tone": "down",
+         "note": "Two trustees have *filed complaints*, and the full records are due by *18 January.*",
+         "scene": {"type": "clip", "image": "bombay_house", "label": "TATA TRUSTS DISPUTE"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Charity Commissioner seeks records of Neville Tata's appointment on Tata Trusts", "link": "https://www.thehindubusinessline.com/companies/charity-commissioner-seeks-records-of-neville-tatas-appointment-on-tata-trusts/article71873107.ece"},
+        {"publisher": "Economic Times", "title": "Tata Trusts row deepens over Neville Tata records", "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/charity-commissioner-seeks-full-records-of-sdtt-meeting-in-neville-tata-appointment-dispute/articleshow/137168691.cms"}
+      ],
+      "summary": {"emoji": "⚖️", "line": "Maharashtra's Charity Commissioner sought records on Neville Tata's appointment and wants disputes settled by 15 January."}
+    },
+    {
+      "id": "gold",
+      "tag": "GOLD",
+      "headline": "Gold's rough year",
+      "cap": "Aur international gold 2013 ke baad apne sabse kharab saal ki taraf hai. Oonche rates ne iski chamak ghata di.",
+      "voice": "और international gold 2013 के बाद अपने सबसे ख़राब साल की तरफ़ है। ऊँचे rates ने इसकी चमक घटा दी।",
+      "beats": [
+        {"at": null, "head": ["GOLD'S WORST", "YEAR SINCE 2013"], "kicker": "Global gold price", "tone": "down",
+         "note": "Gold pays *no interest*, so higher rates and a *stronger dollar* make it less attractive.",
+         "scene": {"type": "clip", "image": "gold", "label": "WORST SINCE 2013"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027", "link": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html"},
+        {"publisher": "Economic Times", "title": "Gold holds steady as markets await Fed minutes for rate clues", "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"}
+      ],
+      "summary": {"emoji": "🪙", "line": "International gold is heading for its worst year since 2013 as higher interest rates weigh on it."}
+    }
+  ],
+  "ask": {
+    "cap": "Aapke portfolio ke liye 2026 kaisa raha? Comment mein batao!",
+    "voice": "आपके portfolio के लिए 2026 कैसा रहा? Comment में बताओ!"
+  },
+  "ticker": [
+    "Sensex lost 636 points; Nifty closed at 25,078",
+    "US Fed minutes point to more rate hikes in 2027",
+    "Yes Bank board clears up to ₹53,180 crore from SMBC",
+    "Charity Commissioner seeks Neville Tata appointment records",
+    "Gold heads for its worst year since 2013"
+  ],
+  "titles": [
+    "Stock Market Today: Why Sensex Fell 636 Points 📉",
+    "Sensex, Nifty News: Last Session of 2026 Today 📊",
+    "Share Market Today: Nifty at 25,078 Before Year-End 📉"
+  ],
+  "thumbnail_texts": ["SENSEX −636", "LAST DAY OF 2026", "NIFTY AT 25,078"],
+  "pinned_comment": "How was 2026 for your portfolio? 📊 Tell us in the comments!",
+  "tags": "stock market today,sensex today,nifty today,share market news,market news today,business news hindi,finance shorts,us fed minutes,yes bank news,smbc,tata trusts,gold price,last trading day 2026,stickbiz brief",
+  "description_intro": "Sensex slid 636 points just before the final session of 2026 📉 Here is your quick morning market recap ⚡"
+}

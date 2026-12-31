@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "कोहरा",
+  "அமைச்சர்",
+  "2026",
+  "ന്യൂസ്",
+  "నందమూరి బాలకృష్ణ",
+  "రిజర్వేషన్లు",
+  "ചൈന",
+  "கப்பல்",
+  "காவல்துறை அதிகாரி",
+  "31 december 2026"
+ ],
+ "top_news": [
+  "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+  "Tata Trusts row: Charity commissioner seeks full records of Neville Tata's appointment as trustee",
+  "Google says hackers stole code from Gemini AI models",
+  "Stock Market Highlights, Dec 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
+  "The worst hacks, breaches, and cyberattacks of 2026",
+  "RBI puts payment firms through cyber stress test with 60-point checklist",
+  "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:395a5347c094b:0",
+  "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
+  "Anthropic was running what is being called 'spyware' on Claude users' computers and phones; collecting se",
+  "Trade Setup for December 31: Top 15 things to know before the opening bell"
+ ],
+ "tags": [
+  "market news today",
+  "nifty today",
+  "sensex today",
+  "stock market today",
+  "share market news",
+  "last trading day 2026",
+  "gold price",
+  "finance shorts",
+  "us fed minutes",
+  "yes bank news",
+  "business news hindi",
+  "tata trusts",
+  "smbc",
+  "stickbiz brief"
+ ],
+ "why": {
+  "market news today": "lead story tag, hype 5.0",
+  "nifty today": "lead story tag, hype 4.0",
+  "sensex today": "lead story tag, hype 2.0",
+  "stock market today": "story tag, hype 11.0",
+  "share market news": "story tag, hype 10.0",
+  "last trading day 2026": "story tag, hype 9.2",
+  "gold price": "story tag, hype 8.0",
+  "finance shorts": "story tag, hype 4.0",
+  "us fed minutes": "story tag, hype 3.5",
+  "yes bank news": "story tag, hype 3.5",
+  "business news hindi": "story tag, hype 2.0",
+  "tata trusts": "story tag, hype 2.0",
+  "smbc": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#NiftyToday",
+  "#SensexToday",
+  "#LastTradingDay2026",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
