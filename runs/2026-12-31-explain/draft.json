@@ -1,0 +1,64 @@
+{
+  "question": "Why did copper prices suddenly jump?",
+  "recap": {
+    "cap": "Ek line mein: US ke naye tariff ne copper ki supply ka darr badha diya.",
+    "voice": "एक line में: US के नए tariff ने copper की supply का डर बढ़ा दिया।",
+    "items": [
+      {"icon": "classical_building", "text": "US puts a new tariff on copper"},
+      {"icon": "package", "text": "Fear of less supply elsewhere"},
+      {"icon": "chart_increasing", "text": "Copper prices jump"}
+    ]
+  },
+  "hook": {
+    "cap": "Copper achanak itna mehenga kyun hua?",
+    "voice": "Copper अचानक इतना महँगा क्यों हुआ?",
+    "head": ["WHY DID COPPER", "SUDDENLY JUMP?"],
+    "kicker": "Today's big money question",
+    "scene": {"type": "hook", "value": "+9%", "icon": "chart_increasing", "tone": "up", "label": "LONDON COPPER", "tape": "COPPER × US TARIFF"}
+  },
+  "stories": [
+    {
+      "id": "copper",
+      "tag": "COPPER × US TARIFF",
+      "headline": "Why copper jumped",
+      "cap": "London mein copper 1 din mein 9% tak uchhla. Wajah hai Trump ka order: 1 January se refined copper import par 15% tariff, aur 2028 se 30%. Isse darr hai ki US ke bahar copper kam pad sakta hai, isliye daam bhaage. Lekin kamaal ki baat to yeh hai ki India mein cable aur wire companies ke shares chadh gaye. Par copper wiring, plumbing aur gaadiyon mein lagta hai, toh mehenga raha to laagat badh sakti hai.",
+      "voice": "London में copper 1 दिन में 9% तक उछला। वजह है Trump का order: 1 January से refined copper import पर 15% tariff, और 2028 से 30%। इससे डर है कि US के बाहर copper कम पड़ सकता है, इसलिए दाम भागे। लेकिन कमाल की बात तो यह है कि India में cable और wire companies के shares चढ़ गए। पर copper wiring, plumbing और गाड़ियों में लगता है, तो महँगा रहा तो लागत बढ़ सकती है।",
+      "beats": [
+        {"at": null, "head": ["COPPER UP", "9% IN A DAY"], "kicker": "The big jump", "tone": "up",
+         "note": "The jump in *London prices* came right after a *late announcement* from the White House.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "9%", "tone": "up", "label": "LONDON COPPER, AT ITS PEAK"}},
+        {"at": "Wajah hai", "head": ["TRUMP'S TARIFF", "15%, THEN 30%"], "kicker": "Reason 1", "tone": "down",
+         "note": "A tariff is a *tax on imports*. The US may still offer *relief to some countries* after talks.",
+         "scene": {"type": "chain", "items": [{"icon": "classical_building", "label": "US TAXES COPPER IMPORTS"}]}},
+        {"at": "Isse darr", "head": ["LESS COPPER", "FOR OTHERS?"], "kicker": "So…", "tone": "neutral",
+         "note": "Traders worry that *other countries* may get *less metal*, and that fear is *pushing rates up*.",
+         "scene": {"type": "chain", "items": [{"icon": "classical_building", "label": "US TAXES COPPER IMPORTS"},
+                                              {"icon": "package", "label": "SUPPLY FEAR OUTSIDE US"},
+                                              {"icon": "chart_increasing", "label": "COPPER PRICE JUMPS"}]}},
+        {"at": "Lekin kamaal", "head": ["INDIA'S CABLE", "SHARES RISE"], "kicker": "The twist", "tone": "up",
+         "note": "Investors *bought these stocks* on Thursday as the *metal got costlier*.",
+         "scene": {"type": "clip", "video": "cable_factory", "label": "CABLE AND WIRE MAKERS"}},
+        {"at": "Par copper", "head": ["WHAT IT MEANS", "COSTS MAY RISE"], "kicker": "For you", "tone": "down",
+         "note": "Copper is a *big cost* for makers. The question is how much of a rise they can *pass on*.",
+         "scene": {"type": "icons", "items": [{"icon": "high_voltage", "label": "WIRING"}, {"icon": "house", "label": "PLUMBING"}, {"icon": "automobile", "label": "CARS"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "CNBC Top News", "title": "Copper prices surge as Trump puts 15% tariff on refined product", "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"},
+        {"publisher": "Mint Markets", "title": "RR Kabel shares rally 5% after Trump's tariff order", "link": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Trump imposes additional tariffs on refined copper imports; India impact negligible", "link": "https://www.thehindubusinessline.com/economy/trump-imposes-additional-tariffs-on-refined-copper-imports-india-impact-negligible/article71877191.ece"},
+        {"publisher": "Hindu BusinessLine", "title": "Sensex, Nifty snap 10-year winning run", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece"}
+      ],
+      "summary": {"emoji": "🔌", "line": "A new US duty of 15% on refined copper sparked supply worries, lifting global prices and Indian cable stocks."}
+    }
+  ],
+  "ask": {
+    "cap": "Mehenge copper ka asar kis par padega? Comment mein batao!",
+    "voice": "महँगे copper का असर किस पर पड़ेगा? Comment में बताओ!"
+  },
+  "ticker": ["Copper jumps in London as US sets a 15% tariff on refined imports"],
+  "titles": ["Why Are Copper Prices Jumping? Explained 📈", "Copper Price Today: Why the Sudden Jump? 🔌", "How a Trump Tariff Lifted Copper Prices 🏭"],
+  "thumbnail_texts": ["WHY COPPER JUMPED?", "COPPER +9%", "TARIFF SHOCK"],
+  "pinned_comment": "Who do you think will feel costlier copper the most? 🔌",
+  "tags": "copper price today,why copper price is rising,copper tariff,trump tariff,us copper tariff,copper news,commodity market,cable stocks,wire industry,metal prices,explained in hindi,finance shorts,business news hindi,stickbiz brief",
+  "description_intro": "Copper just took a big leap 📈 Here is the simple chain behind it 🔌"
+}
