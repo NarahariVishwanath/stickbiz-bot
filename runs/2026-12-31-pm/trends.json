@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "mark chapman",
+  "पाकिस्तान",
+  "மாணவர்",
+  "വി ഡി സതീശന്",
+  "अशीम कुमार घोष",
+  "మైక్రోసాఫ్ట్",
+  "jason gillespie",
+  "आगरा",
+  "राजमार्ग",
+  "ಗಣಿಗಾರಿಕೆ"
+ ],
+ "top_news": [
+  "Sensex rebounds 400 points from day’s low, Nifty above 25,150: 3 key reasons behind markets paring...",
+  "Trump signs legislation to ban Chinese cars through at least 2042",
+  "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+  "Rs Logs Longest Losing Streak Since 2001",
+  "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
+  "ICICI Bank app down: Thousands of users say unable to login; share screenshot with message ‘DDOS Attack D",
+  "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
+  "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+  "Stock market outlook today, Dec 31: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Taiwan cues",
+  "Walmart brings back Sriram Venkataraman as Flipkart group CFO"
+ ],
+ "tags": [
+  "nifty today",
+  "stock market today",
+  "share market news",
+  "gold price today",
+  "copper price today",
+  "market closing",
+  "yes bank news",
+  "finance shorts",
+  "sensex today",
+  "smbc yes bank deal",
+  "flipkart news",
+  "business news india",
+  "hinglish news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "nifty today": "lead story tag, hype 4.0",
+  "stock market today": "story tag, hype 16.0",
+  "share market news": "story tag, hype 12.5",
+  "gold price today": "story tag, hype 8.0",
+  "copper price today": "story tag, hype 5.5",
+  "market closing": "story tag, hype 5.0",
+  "yes bank news": "story tag, hype 4.0",
+  "finance shorts": "story tag, hype 4.0",
+  "sensex today": "story tag, hype 3.0",
+  "smbc yes bank deal": "story tag, hype 2.8",
+  "flipkart news": "story tag, hype 1.0",
+  "business news india": "story tag, hype 0.0",
+  "hinglish news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#NiftyToday",
+  "#GoldPriceToday",
+  "#CopperPriceToday",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

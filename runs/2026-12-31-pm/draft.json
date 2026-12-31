@@ -1,0 +1,132 @@
+{
+  "hook": {
+    "cap": "Saal ke aakhri din market mein zordaar tezi!",
+    "voice": "साल के आख़िरी दिन market में ज़ोरदार तेज़ी!",
+    "head": ["YEAR ENDS", "IN GREEN!"],
+    "kicker": "Last session of 2026",
+    "scene": {"type": "hook", "value": "25,200+", "icon": "chart_increasing", "tone": "up", "label": "NIFTY ON THE LAST DAY", "tape": "MARKET CLOSE · TODAY"}
+  },
+  "stories": [
+    {
+      "id": "market",
+      "tag": "MARKET CLOSE",
+      "headline": "Green finish for the year",
+      "cap": "Sensex aur Nifty tezi ke saath band hue, Nifty 25,200 ke paar. Banking aur metal shares ne diya sahara.",
+      "voice": "Sensex और Nifty तेज़ी के साथ बंद हुए, Nifty 25,200 के पार। Banking और metal shares ने दिया सहारा।",
+      "beats": [
+        {"at": null, "head": ["NIFTY ABOVE", "25,200"], "kicker": "Closing bell", "tone": "up",
+         "note": "Both *Sensex and Nifty* ended higher in the *final session* of the year.",
+         "scene": {"type": "bignum", "icon": "chart_increasing", "value": "25,200+", "tone": "up", "label": "NIFTY 50"}},
+        {"at": "Banking aur metal", "head": ["BANKS, METALS", "LEND SUPPORT"], "kicker": "What helped", "tone": "up",
+         "note": "Buying in *banking* and *metal* shares helped lift the market.",
+         "scene": {"type": "icons", "items": [{"icon": "bank", "label": "BANKS"}, {"icon": "factory", "label": "METALS"}], "arrows": false}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Nifty tops 25,200, Sensex up 542 points", "link": "https://www.thehindubusinessline.com/markets/nifty-tops-25200-sensex-up-542-points/article71875861.ece"},
+        {"publisher": "Economic Times Markets", "title": "Stock Market Live Updates: Sensex surges over 600 pts, Nifty above 25,250; metals, FMCG shine", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms"}
+      ],
+      "summary": {"emoji": "📈", "line": "Sensex and Nifty finished the last session of 2026 higher, with Nifty above 25,200."}
+    },
+    {
+      "id": "yesbank",
+      "tag": "YES BANK × SMBC",
+      "headline": "Japan's SMBC takes charge",
+      "cap": "Japan ki SMBC Yes Bank mein ₹53,180 crore tak lagayegi. Uski hissedari lagbhag 62% ho sakti hai.",
+      "voice": "Japan की SMBC Yes Bank में ₹53,180 crore तक लगाएगी। उसकी हिस्सेदारी लगभग 62% हो सकती है।",
+      "beats": [
+        {"at": null, "head": ["JAPAN'S BIG", "BANK BET"], "kicker": "Yes Bank deal", "tone": "up",
+         "note": "The *fresh equity* could take Yes Bank's net worth to about *₹1.2 lakh crore*.",
+         "scene": {"type": "flow", "from": {"icon": "bank", "label": "SMBC JAPAN"}, "to": {"icon": "office_building", "label": "YES BANK"}, "chip": "₹53,180 CR"}},
+        {"at": "Uski hissedari", "head": ["STAKE MAY", "HIT 62%"], "kicker": "From 24.9%", "tone": "neutral",
+         "note": "The deal still needs *shareholder* and *regulatory* approvals.",
+         "scene": {"type": "compare", "icon": "bank", "left": {"label": "STAKE NOW", "value": "24.9%", "tone": "neutral"}, "right": {"label": "AFTER DEAL", "value": "62%", "tone": "up"}}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Japan’s SMBC to raise Yes Bank stake to 62% with ₹53,180 crore investment", "link": "https://www.livemint.com/companies/news/yes-bank-smfg-smbc-sumitomo-investment-deal-majority-stake-open-offer-india-11798548416883.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Yes Bank shares slip 5% after SMBC deal announcement", "link": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-shares-drop-over-8-as-investors-book-profits-after-smbc-deal/article71875513.ece"},
+        {"publisher": "Economic Times Markets", "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal", "link": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms"}
+      ],
+      "summary": {"emoji": "🏦", "line": "Japan's SMBC plans to invest up to ₹53,180 crore in Yes Bank and lift its stake to about 62%, subject to approvals."}
+    },
+    {
+      "id": "copper",
+      "tag": "COPPER TARIFF",
+      "headline": "US duty lifts copper",
+      "cap": "America ne refined copper par 15% tariff ka ailaan kiya, aur daam uchal gaye. Yeh 1 January se lagu hoga.",
+      "voice": "America ने refined copper पर 15% tariff का ऐलान किया, और दाम उछल गए। यह 1 January से लागू होगा।",
+      "beats": [
+        {"at": null, "head": ["COPPER", "JUMPS"], "kicker": "US tariff move", "tone": "up",
+         "note": "President Trump signed off the *import duty*, and copper prices *jumped sharply* on Thursday.",
+         "scene": {"type": "clip", "video": "cable_factory", "label": "15% US TARIFF"}},
+        {"at": "Yeh 1 January", "head": ["30% DUTY", "COMES NEXT"], "kicker": "The timeline", "tone": "neutral",
+         "note": "The duty is set to *double to 30%* from January 2028.",
+         "scene": {"type": "compare", "icon": "coin", "left": {"label": "FROM 2027", "value": "15%", "tone": "neutral"}, "right": {"label": "FROM 2028", "value": "30%", "tone": "down"}}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Polycab shares jump 9% as US tariff lifts copper prices", "link": "https://www.thehindubusinessline.com/markets/stock-markets/polycab-shares-jump-9-as-us-tariff-lifts-copper-prices/article71875759.ece"},
+        {"publisher": "Mint", "title": "MCX copper rate today: Prices up 7% per kg after Donald Trump's fresh tariff announcement - What investors should know", "link": "https://www.livemint.com/market/commodities/mcx-copper-rate-today-prices-up-7-per-kg-after-donald-trumps-fresh-tariff-announcement-what-investors-should-know-11798694208934.html"}
+      ],
+      "summary": {"emoji": "🔌", "line": "Copper prices jumped after the US announced a 15% duty on refined copper from 1 January 2027, rising to 30% in 2028."}
+    },
+    {
+      "id": "gold",
+      "tag": "GOLD",
+      "headline": "Gold's rough year",
+      "cap": "Gold 2013 ke baad ki sabse badi saalana girawat ki taraf hai. US mein aur rate hike ke sanket ne dabaav badhaya.",
+      "voice": "Gold 2013 के बाद की सबसे बड़ी सालाना गिरावट की तरफ़ है। US में और rate hike के संकेत ने दबाव बढ़ाया।",
+      "beats": [
+        {"at": null, "head": ["WORST YEAR", "SINCE 2013"], "kicker": "Gold check", "tone": "down",
+         "note": "This year's slide puts bullion on course for its *steepest annual fall* in *over a decade*.",
+         "scene": {"type": "clip", "image": "gold", "label": "BIG YEARLY FALL"}},
+        {"at": "US mein aur", "head": ["FED SIGNALS", "MORE HIKES"], "kicker": "Why it fell", "tone": "down",
+         "note": "US Federal Reserve officials see *more rate hikes* ahead as *inflation* stays high.",
+         "scene": {"type": "icons", "items": [{"icon": "up_arrow", "label": "US RATES"}, {"icon": "down_arrow", "label": "GOLD APPEAL"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Economic Times Markets", "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook", "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms"},
+        {"publisher": "CNBC Technology", "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk", "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"},
+        {"publisher": "Guardian Business", "title": "Fed officials see further rate hikes amid US inflation concern, minutes show", "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"},
+        {"publisher": "CNBC Top News", "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show", "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"}
+      ],
+      "summary": {"emoji": "🪙", "line": "Gold is heading for its weakest year since 2013 as the US Federal Reserve signals more rate hikes."}
+    },
+    {
+      "id": "flipkart",
+      "tag": "FLIPKART",
+      "headline": "CFO is staying on",
+      "cap": "Flipkart ke CFO Sriram Venkataraman ab company nahi chhodenge. March mein unke jaane ka ailaan hua tha.",
+      "voice": "Flipkart के CFO Sriram Venkataraman अब company नहीं छोड़ेंगे। March में उनके जाने का ऐलान हुआ था।",
+      "beats": [
+        {"at": null, "head": ["FLIPKART CFO", "STAYS BACK"], "kicker": "A U-turn", "tone": "up",
+         "note": "The reversal comes after *many senior leaders* left the *Walmart-owned* company.",
+         "scene": {"type": "clip", "video": "ecommerce_warehouse", "label": "FLIPKART"}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Flipkart retains Sriram Venkataraman as group CFO, reversing March exit plan", "link": "https://www.livemint.com/companies/flipkart-exits-cfo-sriram-venkataraman-walmart-ecommerce-india-online-retail-11798703630621.html"},
+        {"publisher": "Hindu BusinessLine", "title": "Flipkart Group CFO Sriram Venkataraman to stay on, months after exit announcement", "link": "https://www.thehindubusinessline.com/companies/flipkart-group-cfo-sriram-venkataraman-to-stay-on-months-after-exit-announcement/article71876157.ece"},
+        {"publisher": "Economic Times", "title": "Flipkart’s Venkataraman to continue as group CFO", "link": "https://economictimes.indiatimes.com/tech/technology/flipkarts-sriram-venkataraman-to-continue-as-group-cfo/articleshow/137192593.cms"}
+      ],
+      "summary": {"emoji": "🛒", "line": "Flipkart is keeping Sriram Venkataraman as group CFO, reversing the exit announced in March."}
+    }
+  ],
+  "ask": {
+    "cap": "Naye saal mein market se aapko kya umeed hai? Comment mein batao!",
+    "voice": "नए साल में market से आपको क्या उम्मीद है? Comment में बताओ!"
+  },
+  "ticker": [
+    "Sensex, Nifty end 2026 higher; Nifty above 25,200",
+    "SMBC to invest up to ₹53,180 crore in Yes Bank",
+    "Copper jumps as US sets 15% tariff on refined metal",
+    "Gold heads for its weakest year since 2013",
+    "Flipkart CFO Sriram Venkataraman to stay on"
+  ],
+  "titles": [
+    "Stock Market Today: Nifty Ends 2026 Above 25,200 📈",
+    "Sensex, Nifty Close Higher on Last Day of 2026 🎉",
+    "Share Market News Today: Year Ends in Green 📈"
+  ],
+  "thumbnail_texts": ["NIFTY 25,200+", "GREEN FINISH!", "BYE BYE 2026"],
+  "pinned_comment": "What do you expect from the market in the new year? Tell us below 👇",
+  "tags": "stock market today,share market news,sensex today,nifty today,market closing,yes bank news,smbc yes bank deal,copper price today,gold price today,flipkart news,business news india,finance shorts,hinglish news,stickbiz brief",
+  "description_intro": "Markets sign off 2026 in green 📈 Plus Yes Bank's Japan deal, a copper jump, gold's rough year and a Flipkart U-turn."
+}
