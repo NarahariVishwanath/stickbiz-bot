@@ -1,0 +1,89 @@
+{
+ "date": "2027-01-01",
+ "date_label": "FRI 1 JAN 2027",
+ "hook": [
+  {"id": "h1", "cap": "2027 ke pehle trading day par market ka karobar seemit daayre mein raha.", "voice": "2027 के पहले trading day पर market का कारोबार सीमित दायरे में रहा।", "shot": {"type": "title", "kicker": "FIRST SESSION OF 2027", "title": "A CHOPPY, RANGE-BOUND START", "sub": "Benchmarks saal ke pehle din"}}
+ ],
+ "intro": {"id": "i1", "cap": "Namaskar, aap dekh rahe hain StickBiz Brief, aur aaj hai Friday, 2027 ke pehle trading day ka market wrap.", "voice": "नमस्कार, आप देख रहे हैं StickBiz Brief, और आज है Friday, 2027 के पहले trading day का market wrap।"},
+ "rundown": [
+  {"title": "FIRST SESSION", "sub": "The opening trading day of 2027", "tag": "MARKETS"},
+  {"title": "CHOPPY TRADE", "sub": "Benchmarks stayed in a range", "tag": "TRADE"},
+  {"title": "ADANI PORTS FALLS", "sub": "Among the day's notable losers", "tag": "MOVERS"},
+  {"title": "SENSEX SLIPS", "sub": "A marginal fall at the bell", "tag": "SENSEX"},
+  {"title": "THE CLOSE", "sub": "Nifty near 25,300 · Sensex lower", "tag": "INDICES"}
+ ],
+ "sections": [
+  {
+   "id": "start", "tab": "MARKETS", "headline": "A range-bound start to 2027", "sub": "Saal ke pehle din bazaar ki chaal seemit", "src": "SOURCE: ET · MONEYCONTROL", "photo": "bse",
+   "lines": [
+    {"id": "s1l1", "cap": "Naye saal ka pehla session utaar-chadhaav wala raha.", "voice": "नए साल का पहला session उतार-चढ़ाव वाला रहा।", "shot": {"type": "title", "kicker": "THE DAY", "title": "CHOPPY TRADE ON DAY ONE", "sub": "Koi badi ek-tarfa chaal nahi"}},
+    {"id": "s1l2", "cap": "Benchmark indices ek seemit daayre ke andar hi ghoomte rahe.", "voice": "Benchmark indices एक सीमित दायरे के अंदर ही घूमते रहे।", "shot": null},
+    {"id": "s1l3", "cap": "Din bhar bazaar kisi ek taraf zyada door tak nahi gaya.", "voice": "दिन भर बाज़ार किसी एक तरफ़ ज़्यादा दूर तक नहीं गया।", "shot": {"type": "chain", "items": ["UPS AND DOWNS", "NARROW RANGE"]}}
+   ]
+  },
+  {
+   "id": "range", "tab": "TRADE", "headline": "What a range-bound day means", "sub": "Chhote utaar-chadhaav, badi chaal nahi", "src": "SOURCE: ET · MONEYCONTROL", "photo": "dalal",
+   "lines": [
+    {"id": "r1", "cap": "Market ke range-bound rehne ka matlab hai, bhaav ek chhote daayre mein ghoomna.", "voice": "Market के range-bound रहने का मतलब है, भाव एक छोटे दायरे में घूमना।", "shot": {"type": "title", "kicker": "SIMPLE MEANING", "title": "WHAT IS RANGE-BOUND?", "sub": "Chhota daayra, baar-baar utaar-chadhaav"}},
+    {"id": "r0", "cap": "Yaani upar aur neeche, dono taraf ki chaal seemit rehti hai.", "voice": "यानी ऊपर और नीचे, दोनों तरफ़ की चाल सीमित रहती है।", "shot": null},    {"id": "r2", "cap": "Aise din mein tezi aati hai, par zyada der tik nahi paati.", "voice": "ऐसे दिन में तेज़ी आती है, पर ज़्यादा देर टिक नहीं पाती।", "shot": {"type": "chain", "items": ["SMALL RISE", "SMALL DIP", "SMALL CHANGE"]}},
+    {"id": "r3", "cap": "Saath hi girawat aati hai, par woh bhi gehri nahi hoti.", "voice": "साथ ही गिरावट आती है, पर वह भी गहरी नहीं होती।", "shot": null},
+    {"id": "r4", "cap": "Isliye din ke ant mein index zyada door nahi pahunchta.", "voice": "इसलिए दिन के अंत में index ज़्यादा दूर नहीं पहुँचता।", "shot": null}
+   ]
+  },
+  {
+   "id": "movers", "tab": "MOVERS", "headline": "Adani Ports among the day's losers", "sub": "Share girne walon mein shaamil", "src": "SOURCE: ET · MONEYCONTROL", "photo": "forklift",
+   "lines": [
+    {"id": "s2l1", "cap": "Adani Ports ka share aaj girne walon mein pramukh raha.", "voice": "Adani Ports का share आज गिरने वालों में प्रमुख रहा।", "shot": {"type": "title", "kicker": "STOCK IN FOCUS", "title": "ADANI PORTS UNDER PRESSURE", "sub": "Din ke notable losers mein"}},
+    {"id": "s2l0", "cap": "Yeh naam un shares mein raha jinmein aaj bikvali dikhi.", "voice": "यह नाम उन shares में रहा जिनमें आज बिकवाली दिखी।", "shot": null},
+    {"id": "s2l2", "cap": "Ek share ki girawat aur poore index ki chaal alag cheezein hain.", "voice": "एक share की गिरावट और पूरे index की चाल अलग चीज़ें हैं।", "shot": {"type": "chain", "items": ["ONE STOCK", "ONE PART", "WHOLE INDEX"]}},
+    {"id": "s2l3", "cap": "Yeh index kai companies se banta hai, isliye sabka asar milkar dikhta hai.", "voice": "यह index कई companies से बनता है, इसलिए सबका असर मिलकर दिखता है।", "shot": null}
+   ]
+  },
+  {
+   "id": "index", "tab": "INDICES", "headline": "Reading Sensex and Nifty", "sub": "Do bade index, bazaar ka mota haal", "src": "SOURCE: ET · MONEYCONTROL", "photo": "bse",
+   "lines": [
+    {"id": "x1", "cap": "Sensex mein 30 badi companies shaamil hoti hain.", "voice": "Sensex में 30 बड़ी companies शामिल होती हैं।", "shot": {"type": "title", "kicker": "THE BASICS", "title": "SENSEX: 30 COMPANIES", "sub": "Large listed companies"}},
+    {"id": "x2", "cap": "Nifty 50 mein 50 badi companies ke share gine jaate hain.", "voice": "Nifty 50 में 50 बड़ी companies के share गिने जाते हैं।", "shot": {"type": "title", "kicker": "THE BASICS", "title": "NIFTY 50: 50 COMPANIES", "sub": "Large listed companies"}},
+    {"id": "x3", "cap": "Yeh dono index bazaar ka mota haal batate hain, har share ka nahi.", "voice": "यह दोनों index बाज़ार का मोटा हाल बताते हैं, हर share का नहीं।", "shot": {"type": "title", "kicker": "REMEMBER", "title": "AN INDEX IS NOT EVERY STOCK", "sub": "Har share ki chaal alag"}},
+    {"id": "x4", "cap": "Agar index neeche ho, tab bhi kuch shares upar band ho sakte hain.", "voice": "अगर index नीचे हो, तब भी कुछ shares ऊपर बंद हो सकते हैं।", "shot": null}
+   ]
+  },
+  {
+   "id": "context", "tab": "CONTEXT", "headline": "One session is only one day", "sub": "Ek din se poore saal ki tasveer nahi", "src": "SOURCE: ET · MONEYCONTROL", "photo": "dalal",
+   "lines": [
+    {"id": "y1", "cap": "Saal ka pehla din dhyaan zaroor kheenchta hai.", "voice": "साल का पहला दिन ध्यान ज़रूर खींचता है।", "shot": {"type": "title", "kicker": "PERSPECTIVE", "title": "ONE DAY IS NOT ONE YEAR", "sub": "2027 abhi shuru hua hai"}},
+    {"id": "y2", "cap": "Lekin ek session se poore saal ka andaaza nahi lagaya ja sakta.", "voice": "लेकिन एक session से पूरे साल का अंदाज़ा नहीं लगाया जा सकता।", "shot": null},
+    {"id": "y3", "cap": "Aaj ki halki chaal ko sirf aaj ke karobar ki tarah dekhiye.", "voice": "आज की हल्की चाल को सिर्फ़ आज के कारोबार की तरह देखिए।", "shot": {"type": "chain", "items": ["ONE SESSION", "ONE DATA POINT", "NOT A TREND"]}}
+   ]
+  },
+  {
+   "id": "close", "tab": "THE CLOSE", "headline": "Sensex slips, Nifty near 25,300", "sub": "Closing bell par halki kamzori", "src": "SOURCE: ET · MONEYCONTROL", "photo": "nse",
+   "lines": [
+    {"id": "c1", "cap": "Sensex aaj halki girawat ke saath laal nishaan mein band hua.", "voice": "Sensex आज हल्की गिरावट के साथ लाल निशान में बंद हुआ।", "shot": {"type": "board", "rows": [{"name": "SENSEX", "level": "LOWER"}, {"name": "NIFTY 50", "level": "~25,300"}]}},
+    {"id": "c2", "cap": "Nifty din ke ant mein kareeb 25,300 ke aaspaas raha.", "voice": "Nifty दिन के अंत में करीब 25,300 के आसपास रहा।", "shot": null},
+    {"id": "c3", "cap": "Yaani dono benchmarks mein badlav bada nahi, balki seemit raha.", "voice": "यानी दोनों benchmarks में बदलाव बड़ा नहीं, बल्कि सीमित रहा।", "shot": null}
+   ]
+  }
+ ],
+ "outro": {"id": "z1", "cap": "Saal ki shuruaat seemit karobar aur Sensex ki halki girawat se hui.", "voice": "साल की शुरुआत सीमित कारोबार और Sensex की हल्की गिरावट से हुई।"},
+ "ask": {"cap": "2027 ke pehle session mein aapne sabse zyada kya notice kiya? Comment mein batao!", "voice": "2027 के पहले session में आपने सबसे ज़्यादा क्या notice किया? Comment में बताओ!"},
+ "titles": [
+  "Stock Market Today: 2027 Starts Choppy 📉 | 1 Jan 2027",
+  "Sensex Nifty Today: Sensex Slips on Day One 🔔 | 1 Jan 2027",
+  "Share Market Closing: Nifty Near 25,300 📊 | 1 Jan 2027"
+ ],
+ "thumbnail_texts": ["CHOPPY START", "SENSEX SLIPS", "NIFTY NEAR 25,300"],
+ "pinned_comment": "What did you notice most in the first market session of 2027? 📊",
+ "tags": "stock market today, share market today, sensex today, nifty today, closing bell, market wrap, share market closing, sensex, nifty 50, adani ports, indian stock market, market news hindi, stickbiz brief",
+ "description_intro": "🔔 2027 ka pehla closing bell: choppy karobar aur Sensex mein halki girawat!",
+ "summary": [
+  "📅 2027 ke pehle trading day par karobar seemit daayre mein raha",
+  "📉 Sensex halki girawat ke saath band hua",
+  "📊 Nifty kareeb 25,300 ke aaspaas raha",
+  "🚢 Adani Ports girne walon mein shaamil raha"
+ ],
+ "sources": [
+  {"publisher": "The Economic Times", "title": "Stock Market Live Updates | Closing Bell: Sensex ends marginally lower, Nifty near 25,300 on 2027's 1st day; Adani Ports, SBI Life drop up to 3%", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms"},
+  {"publisher": "Moneycontrol", "title": "Sensex Today | Stock Market Highlights: Sensex ends 100 pts lower, Nifty near 25,300; PSU banks, oil & gas drag; FMCG, auto gain", "link": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-01-01-2027-alpha-liveblog-14114786.html"}
+ ]
+}
