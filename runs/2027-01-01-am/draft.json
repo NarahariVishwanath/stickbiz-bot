@@ -1,0 +1,126 @@
+{
+  "hook": {
+    "cap": "New Year par jhatka, crude oil lagbhag 6% uchhla!",
+    "voice": "New Year पर झटका, crude oil लगभग 6% उछला!",
+    "head": ["CRUDE OIL UP", "IRAN TENSION?"],
+    "kicker": "This morning's big story",
+    "scene": {"type": "hook", "value": "+6%", "icon": "oil_drum", "tone": "down", "label": "CRUDE OIL × IRAN", "tape": "BIG STORY · CRUDE OIL"}
+  },
+  "stories": [
+    {
+      "id": "crude",
+      "tag": "CRUDE OIL × IRAN",
+      "headline": "Crude jumps on Iran fears",
+      "cap": "Iran par naye US strikes ki reports se crude lagbhag 6% chadha. 2026 mein mehnge crude ne Indian market ko dabaya tha.",
+      "voice": "Iran पर नए US strikes की reports से crude लगभग 6% चढ़ा। 2026 में महंगे crude ने Indian market को दबाया था।",
+      "beats": [
+        {"at": null, "head": ["TRUMP WEIGHS", "IRAN STRIKES?"], "kicker": "Why oil jumped", "tone": "down",
+         "note": "Reports say Trump is *weighing new strikes* on Iran, raising *oil supply* worries.",
+         "scene": {"type": "icons", "items": [{"icon": "warning", "label": "IRAN TENSION"}, {"icon": "oil_drum", "label": "CRUDE UP ~6%"}], "arrows": true}},
+        {"at": "2026 mein mehnge", "head": ["WHY INDIA", "SHOULD CARE"], "kicker": "The India link", "tone": "down",
+         "note": "*Costly crude* was one of the reasons Indian markets *struggled in 2026.*",
+         "scene": {"type": "flow", "from": {"icon": "oil_drum", "label": "COSTLY CRUDE"}, "to": {"icon": "chart_decreasing", "label": "INDIAN MARKET"}, "chip": "PRESSURE"}}
+      ],
+      "sources": [
+        {"publisher": "The Guardian", "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran", "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"},
+        {"publisher": "Yahoo Finance", "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins", "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/"},
+        {"publisher": "Mint", "title": "Indian stock market ends decade-long winning streak in 2026", "link": "https://www.livemint.com/market/stock-market-news/indian-stock-market-ends-decade-long-winning-streak-in-2026-why-nifty-50-sensex-failed-to-extend-rally-into-11th-year-11798715731591.html"},
+        {"publisher": "Economic Times", "title": "Dalal Street ends decade-long winning streak in 2026", "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-street-ends-decade-long-winning-streak-in-2026/articleshow/137213027.cms"}
+      ],
+      "summary": {"emoji": "🛢️", "line": "Crude oil rose about 6% on Thursday as reports said Trump is weighing fresh strikes on Iran."}
+    },
+    {
+      "id": "cyber",
+      "tag": "BANK CYBER ATTACKS",
+      "headline": "Cyber cases more than double",
+      "cap": "2026 mein RBI-regulated firms ke 384 cyber incidents, double se zyada. Nuksaan ₹419 crore.",
+      "voice": "2026 में RBI-regulated firms के 384 cyber incidents, double से ज़्यादा। नुकसान ₹419 crore।",
+      "beats": [
+        {"at": null, "head": ["CYBER CASES", "MORE THAN DOUBLE"], "kicker": "Banks under attack", "tone": "down",
+         "note": "Government data given to Parliament shows cases *more than doubled* from *last year.*",
+         "scene": {"type": "bignum", "icon": "shield", "value": "384", "tone": "down", "label": "CYBER INCIDENTS IN 2026"}},
+        {"at": "Nuksaan ₹419", "head": ["MONEY LOST", "₹419 CRORE"], "kicker": "The damage", "tone": "down",
+         "note": "Banks like *Axis Bank* also reported incidents in *December.*",
+         "scene": {"type": "bignum", "icon": "money_with_wings", "value": "₹419 CR", "tone": "down", "label": "CYBER LOSSES IN 2026"}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "DCB Bank detects cybersecurity incident, says no financial impact on customers", "link": "https://www.thehindubusinessline.com/money-and-banking/dcb-bank-detects-cybersecurity-incident-says-no-financial-impact-on-customers/article71877373.ece"},
+        {"publisher": "Mint", "title": "Jio Payments Bank flags cyber incident; RBI issues advisory", "link": "https://www.livemint.com/companies/news/shut-down-within-32-minutes-jio-payments-bank-flags-cyber-incident-says-no-material-impact-rbi-issues-advisory-11798695053503.html"}
+      ],
+      "summary": {"emoji": "🛡️", "line": "RBI-regulated firms reported 384 cyber incidents in 2026, more than double, with ₹419 crore in losses."}
+    },
+    {
+      "id": "usfed",
+      "tag": "US MARKET × FED",
+      "headline": "Wall Street ends year lower",
+      "cap": "US mein Nasdaq lagbhag 1% gira. Aur Fed officials ko aur rate hikes ki zaroorat dikh rahi hai.",
+      "voice": "US में Nasdaq लगभग 1% गिरा। और Fed officials को और rate hikes की ज़रूरत दिख रही है।",
+      "beats": [
+        {"at": null, "head": ["WALL STREET", "ENDS IN RED"], "kicker": "Overnight in the US", "tone": "down",
+         "note": "US markets closed their *last session of 2026* on a *weak note.*",
+         "scene": {"type": "clip", "image": "nyse", "label": "NASDAQ DOWN ~1%"}},
+        {"at": "Aur Fed officials", "head": ["MORE US", "RATE HIKES?"], "kicker": "Fed meeting minutes", "tone": "down",
+         "note": "*Inflation is still high*, so *almost all* US Fed officials see more rate hikes as likely right.",
+         "scene": {"type": "icons", "items": [{"icon": "classical_building", "label": "US FED"}, {"icon": "up_arrow", "label": "MORE HIKES"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Mint", "title": "Stock market outlook today, Jan 1", "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-jan-1-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-cues-11798764324078.html"},
+        {"publisher": "Yahoo Finance", "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down", "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"},
+        {"publisher": "The Guardian", "title": "Fed officials see further rate hikes amid US inflation concern, minutes show", "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"},
+        {"publisher": "CNBC", "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show", "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"}
+      ],
+      "summary": {"emoji": "🇺🇸", "line": "Nasdaq fell about 1% on Thursday, and Fed minutes point to more interest rate hikes in 2027."}
+    },
+    {
+      "id": "copper",
+      "tag": "US COPPER TARIFF",
+      "headline": "US copper tariff kicks in",
+      "cap": "US ka refined copper imports par 15% tariff aaj se laagu.",
+      "voice": "US का refined copper imports पर 15% tariff आज से लागू।",
+      "beats": [
+        {"at": null, "head": ["COPPER TARIFF", "STARTS TODAY"], "kicker": "From 1 January", "tone": "down",
+         "note": "News of the tariff had pushed *London copper up as much as 9%* on Thursday.",
+         "scene": {"type": "bignum", "icon": "factory", "value": "15%", "tone": "down", "label": "US TARIFF ON REFINED COPPER"}}
+      ],
+      "sources": [
+        {"publisher": "CNBC", "title": "Copper prices jump the most since July 2025 after Trump's 15% tariff", "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"},
+        {"publisher": "Mint", "title": "RR Kabel shares rally 5% after Trump's tariff order", "link": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html"}
+      ],
+      "summary": {"emoji": "🔌", "line": "A 15% US tariff on refined copper imports starts on 1 January."}
+    },
+    {
+      "id": "aadhaar",
+      "tag": "AADHAAR UPDATE",
+      "headline": "Free Aadhaar email update",
+      "cap": "Aadhaar app se email update ab 31 December 2027 tak free hai.",
+      "voice": "Aadhaar app से email update अब 31 December 2027 तक free है।",
+      "beats": [
+        {"at": null, "head": ["AADHAAR EMAIL", "UPDATE FREE"], "kicker": "Useful for you", "tone": "up",
+         "note": "UIDAI extended the *₹75 fee waiver* by one year for updates through the *Aadhaar app.*",
+         "scene": {"type": "icons", "items": [{"icon": "mobile_phone", "label": "AADHAAR APP"}, {"icon": "envelope", "label": "EMAIL UPDATE"}, {"icon": "check_mark_button", "label": "FREE"}], "arrows": true}}
+      ],
+      "sources": [
+        {"publisher": "Hindu BusinessLine", "title": "Aadhaar email update remains free through mobile app until December 2027", "link": "https://www.thehindubusinessline.com/news/aadhaar-email-update-remains-free-through-mobile-app-until-december-2027/article71878326.ece"},
+        {"publisher": "Economic Times", "title": "Free email update facility for Aadhaar extended", "link": "https://economictimes.indiatimes.com/wealth/save/big-aadhaar-update-uidai-extends-free-email-update-facility-through-aadhaar-app-till-december-31-2027/articleshow/137198709.cms"}
+      ],
+      "summary": {"emoji": "📧", "line": "Updating your email through the Aadhaar app stays free until 31 December 2027, saving the ₹75 fee."}
+    }
+  ],
+  "ask": {"cap": "Mehnge crude ka asar aap par padta hai? Comment mein batao!", "voice": "महंगे crude का असर आप पर पड़ता है? Comment में बताओ!"},
+  "ticker": [
+    "Crude oil up about 6% on Iran strike reports",
+    "384 cyber incidents at RBI-regulated firms in 2026",
+    "Nasdaq falls about 1%; Fed signals more hikes",
+    "US 15% refined copper tariff starts 1 January",
+    "Aadhaar app email update free till December 2027"
+  ],
+  "titles": [
+    "Crude Oil Price Today: Oil Jumps 6% on Iran Fears 🛢️",
+    "Why Did Crude Oil Jump 6%? Iran Tension Explained 📈",
+    "Crude Oil News Today: Trump, Iran and a 6% Spike ⚠️"
+  ],
+  "thumbnail_texts": ["CRUDE UP 6%", "IRAN OIL SHOCK", "OIL SPIKES AGAIN"],
+  "pinned_comment": "Does costly crude oil affect you? Tell us in the comments 🛢️👇",
+  "tags": "crude oil price today,crude oil news,iran news,oil price,stock market news today,business news hindi,cyber attack banks,rbi,us market,fed rate hike,copper tariff,aadhaar update,finance shorts,stickbiz brief",
+  "description_intro": "Crude jumps, bank cyber cases double and more: your quick money news for 1 January 2027 🛢️🛡️"
+}

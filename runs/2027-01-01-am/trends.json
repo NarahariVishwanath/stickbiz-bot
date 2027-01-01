@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "sister",
+  "పవన్ కళ్యాణ్",
+  "pelicans vs lakers",
+  "திரைப்படம்",
+  "नुसरत भरूचा",
+  "കുട്ടി",
+  "hall ticket rrb ntpc admit card",
+  "वृंदा दिनेश",
+  "rte",
+  "हरियाणा"
+ ],
+ "top_news": [
+  "Modi’s first term saw lowest average growth since 1999, new government data show",
+  "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+  "The A to Z of 2026 stock market: The twists, turns and returns",
+  "How India’s top fund managers are positioned going into 2027",
+  "From UPI SMS Alerts To Tax Rules, Money Changes Coming In January 2027",
+  "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
+  "NPCI extends implementation of 30% market share cap on UPI apps by a year to December 2027",
+  "Small savings scheme interest rates Jan-Mar 2027: Will Finance Ministry announce PPF, SCSS, NSC rates by 31 December?",
+  "D-St rebounds on final day of 2026! Sensex jumps 700 points, Nifty above 25,300, but both end year in red.",
+  "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at T"
+ ],
+ "tags": [
+  "crude oil price today",
+  "crude oil news",
+  "iran news",
+  "stock market news today",
+  "us market",
+  "oil price",
+  "fed rate hike",
+  "copper tariff",
+  "finance shorts",
+  "business news hindi",
+  "rbi",
+  "cyber attack banks",
+  "aadhaar update",
+  "stickbiz brief"
+ ],
+ "why": {
+  "crude oil price today": "lead story tag, hype 4.7",
+  "crude oil news": "lead story tag, hype 2.5",
+  "iran news": "lead story tag, hype 2.0",
+  "stock market news today": "story tag, hype 13.5",
+  "us market": "story tag, hype 8.0",
+  "oil price": "story tag, hype 7.0",
+  "fed rate hike": "story tag, hype 4.0",
+  "copper tariff": "story tag, hype 3.0",
+  "finance shorts": "story tag, hype 3.0",
+  "business news hindi": "story tag, hype 2.0",
+  "rbi": "story tag, hype 1.0",
+  "cyber attack banks": "story tag, hype 0.7",
+  "aadhaar update": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#CrudeOilPriceToday",
+  "#CrudeOilNews",
+  "#IranNews",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}
