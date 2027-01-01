@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "icici bank holidays 2027",
+  "jr ntr dragon poster",
+  "hyderabad",
+  "பார்டர் கவாஸ்கர் டிராபி",
+  "డబ్బు",
+  "பறவைகள்",
+  "பென் ஸ்டோக்ஸ்",
+  "ബസ്",
+  "xavier bartlett",
+  "novak djokovic six kings slam"
+ ],
+ "top_news": [
+  "GST collections surge 24% to Rs 2.16 lakh crore in December",
+  "Nifty at 30,000, Sensex at 1 lakh: D-Street sets sights on new highs in 2027",
+  "Market Pulse: Key triggers to watch before the January 1 trading session",
+  "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
+  "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
+  "ATF price cut by ₹19.68 per litre; no change in LPG rates",
+  "Financial system resilient to rising cyber-threats: RBI governor Sanjay Malhotra",
+  "India's GDP grew in double digits in FY22 and FY23, shows new back series",
+  "Inside Tata Group's ₹687 crore CEO salary bill",
+  "Indian rupee falls for ninth year as oil, outflows test RBI defences"
+ ],
+ "tags": [
+  "maruti suzuki",
+  "zepto ipo",
+  "stock market today",
+  "auto sales december 2026",
+  "bank cyber attack",
+  "maruti december sales",
+  "sensex",
+  "nifty",
+  "finance shorts",
+  "rupee vs dollar",
+  "business news today",
+  "ipo",
+  "new ipo",
+  "stickbiz brief"
+ ],
+ "why": {
+  "maruti suzuki": "lead story tag, hype 0.0",
+  "zepto ipo": "story tag, hype 17.5",
+  "stock market today": "story tag, hype 13.0",
+  "auto sales december 2026": "story tag, hype 5.2",
+  "bank cyber attack": "story tag, hype 4.3",
+  "maruti december sales": "story tag, hype 3.0",
+  "sensex": "story tag, hype 2.0",
+  "nifty": "story tag, hype 2.0",
+  "finance shorts": "story tag, hype 2.0",
+  "rupee vs dollar": "story tag, hype 1.0",
+  "business news today": "story tag, hype 1.0",
+  "ipo": "tag on competitors' top Shorts this week (14,771 views)",
+  "new ipo": "tag on competitors' top Shorts this week (14,771 views)",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#MarutiSuzuki",
+  "#ZeptoIpo",
+  "#AutoSalesDecember2026",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

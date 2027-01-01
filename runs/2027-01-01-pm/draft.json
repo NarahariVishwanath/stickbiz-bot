@@ -1,0 +1,83 @@
+{
+ "hook": {"cap": "Maruti ka record saal, par December mein -19%?",
+  "voice": "Maruti का record साल, पर December में -19%?",
+  "head": ["MARUTI: RECORD", "YET DOWN 19%?"], "kicker": "Today's big story",
+  "scene": {"type": "hook", "value": "-19%", "icon": "automobile", "tone": "down", "label": "MARUTI DECEMBER SALES", "tape": "BIG STORY · MARUTI"}},
+ "stories": [
+  {"id": "maruti", "tag": "MARUTI SUZUKI", "headline": "Record year, weak December",
+   "cap": "Maruti ne 2026 mein record gaadiyan bechi. Par December mein supplier ki aag se sales 19% giri.",
+   "voice": "Maruti ने 2026 में record गाड़ियाँ बेचीं। पर December में supplier की आग से sales 19% गिरीं।",
+   "beats": [
+    {"at": null, "head": ["RECORD YEAR", "UP 17%"], "kicker": "Maruti in 2026", "tone": "up",
+     "note": "That is *17% more* than 2025, with *record sales* at home and record exports.",
+     "scene": {"type": "bignum", "icon": "automobile", "value": "+17%", "tone": "up", "label": "2026 SALES VS 2025"}},
+    {"at": "Par December mein", "head": ["DECEMBER", "DOWN 19%"], "kicker": "Supplier fire hit", "tone": "down",
+     "note": "A fire at a *parts supplier* disrupted production and left *factory stock at zero*.",
+     "scene": {"type": "compare", "icon": "factory", "left": {"label": "DEC 2025", "value": "2,17,854", "tone": "up"}, "right": {"label": "DEC 2026", "value": "1,76,153", "tone": "down"}}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "Maruti Suzuki posts record 27.43 lakh sales in 2026", "link": "https://www.thehindubusinessline.com/companies/maruti-suzuki-posts-record-2743-lakh-sales-in-2026/article71879643.ece"},
+    {"publisher": "Economic Times", "title": "Maruti Suzuki December sales fall 19%", "link": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/maruti-suzuki-december-2026-sales-fall-191-to-176-lakh-units-amid-supply-disruption/articleshow/137220305.cms"}
+   ],
+   "summary": {"emoji": "🚗", "line": "Maruti posted record sales in 2026, up 17%, but December sales fell 19% after a supplier fire"}},
+  {"id": "market", "tag": "MARKET CLOSE", "headline": "A quiet start to 2027",
+   "cap": "2027 ke pehle din Sensex halka neeche band hua, Nifty 25,300 ke paas.",
+   "voice": "2027 के पहले दिन Sensex हल्का नीचे बंद हुआ, Nifty 25,300 के पास।",
+   "beats": [
+    {"at": null, "head": ["FLAT START", "TO 2027"], "kicker": "Closing bell", "tone": "neutral",
+     "note": "*Auto and FMCG* shares found buyers, while *several other sectors* saw selling.",
+     "scene": {"type": "bignum", "icon": "bar_chart", "value": "25,300", "tone": "neutral", "label": "NIFTY CLOSES NEAR"}}
+   ],
+   "sources": [
+    {"publisher": "Economic Times", "title": "Stock Market Live Updates: Closing Bell", "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms"},
+    {"publisher": "Hindu BusinessLine", "title": "Sensex today: Stock Market Live Updates", "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece"}
+   ],
+   "summary": {"emoji": "📊", "line": "Sensex ended marginally lower and Nifty stayed near 25,300 on the first trading day of 2027"}},
+  {"id": "rupee", "tag": "RUPEE", "headline": "Rupee slips on oil",
+   "cap": "Mehenge tel aur mazboot dollar se rupee 93.46 se neeche fisla.",
+   "voice": "महँगे तेल और मज़बूत dollar से rupee 93.46 से नीचे फिसला।",
+   "beats": [
+    {"at": null, "head": ["RUPEE SLIPS", "IN 2027"], "kicker": "Oil and the dollar", "tone": "down",
+     "note": "India imports oil, so *costlier crude* means *more demand for dollars*.",
+     "scene": {"type": "icons", "items": [{"icon": "oil_drum", "label": "COSTLIER OIL"}, {"icon": "dollar_banknote", "label": "MORE DOLLARS"}, {"icon": "down_arrow", "label": "WEAKER RUPEE"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus", "link": "https://www.thehindubusinessline.com/markets/forex/rupee-drifts-lower-in-muted-trading-oil-prices-and-surging-dollar-in-focus/article71879281.ece"},
+    {"publisher": "Economic Times", "title": "Rupee starts 2027 in the red", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms"}
+   ],
+   "summary": {"emoji": "💵", "line": "The rupee weakened from 93.46 per dollar as costly oil and a strong dollar weighed"}},
+  {"id": "cyber", "tag": "BANK CYBER ALERT", "headline": "Cyber incidents at banks",
+   "cap": "December mein Saraswat Co-op Bank samet kai banks par cyber incidents hue.",
+   "voice": "December में Saraswat Co-op Bank समेत कई banks पर cyber incidents हुए।",
+   "beats": [
+    {"at": null, "head": ["BANKS FACE", "CYBER HEAT"], "kicker": "December incidents", "tone": "down",
+     "note": "Some lenders paused digital services as a *precaution* while they *checked the threats*.",
+     "scene": {"type": "icons", "items": [{"icon": "warning", "label": "CYBER INCIDENT"}, {"icon": "bank", "label": "BANKS"}, {"icon": "locked", "label": "SERVICES PAUSED"}], "arrows": true}}
+   ],
+   "sources": [
+    {"publisher": "Hindu BusinessLine", "title": "Cyber attacks: Co-op banks advised to suspend digital banking services pending security review", "link": "https://www.thehindubusinessline.com/money-and-banking/cyber-attacks-co-op-banks-advised-to-suspend-digital-banking-services-pending-security-review/article71879219.ece"},
+    {"publisher": "Economic Times", "title": "ICICI Bank restores digital banking services", "link": "https://economictimes.indiatimes.com/industry/banking/finance/icici-bank-restores-digital-banking-services-after-technical-glitch-disrupts-access-on-new-years-eve/articleshow/137216579.cms"}
+   ],
+   "summary": {"emoji": "🔐", "line": "Several banks, including Saraswat Co-op, reported cyber incidents in December and some paused digital services"}},
+  {"id": "zepto", "tag": "ZEPTO", "headline": "Fresh money before IPO",
+   "cap": "IPO se pehle Zepto ne purane investors se ₹444 crore jutaye.",
+   "voice": "IPO से पहले Zepto ने पुराने investors से ₹444 crore जुटाए।",
+   "beats": [
+    {"at": null, "head": ["ZEPTO RAISES", "₹444 CRORE"], "kicker": "Before the IPO", "tone": "neutral",
+     "note": "The quick-commerce firm raised it through a *pre-IPO placement* from *existing backers*.",
+     "scene": {"type": "flow", "from": {"icon": "briefcase", "label": "OLD INVESTORS"}, "to": {"icon": "package", "label": "ZEPTO"}, "chip": "₹444 CR"}}
+   ],
+   "sources": [
+    {"publisher": "Mint", "title": "Zepto raises ₹444 crore from existing backers in pre-IPO round", "link": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html"},
+    {"publisher": "Economic Times", "title": "Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore", "link": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms"}
+   ],
+   "summary": {"emoji": "📦", "line": "Zepto raised ₹444 crore from existing investors in a pre-IPO placement"}}
+ ],
+ "ask": {"cap": "Aapne 2026 mein koi nayi gaadi li? Comment mein batao!", "voice": "आपने 2026 में कोई नई गाड़ी ली? Comment में बताओ!"},
+ "ticker": ["Maruti's 2026 sales hit a record, up 17%", "Nifty ends near 25,300 on the first day of 2027", "Rupee weakens as oil and dollar stay strong", "Banks on alert after December cyber incidents", "Zepto raises ₹444 crore before its IPO"],
+ "titles": ["Maruti Sales: Record 2026, but December Down 19% 🚗", "Maruti December Sales Fall 19%: What Happened? 📉", "Maruti Suzuki Sales 2026: Record Year, Up 17% 🏆"],
+ "thumbnail_texts": ["MARUTI -19%", "RECORD YET DOWN?", "RECORD YEAR +17%"],
+ "pinned_comment": "Did you buy a new car in 2026? Tell us in the comments 🚗",
+ "tags": "maruti suzuki,maruti december sales,auto sales december 2026,stock market today,sensex,nifty,rupee vs dollar,bank cyber attack,zepto ipo,business news today,finance shorts,stickbiz brief",
+ "description_intro": "Maruti's record year ends with a weak December 🚗 plus market close, rupee, banks and Zepto 📊"
+}
