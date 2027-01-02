@@ -1,0 +1,76 @@
+{
+ "sources": {
+  "trends": 10,
+  "news": 40,
+  "youtube": 0,
+  "competitors": 12
+ },
+ "errors": {},
+ "top_trends": [
+  "उत्तर प्रदेश",
+  "bucks vs 76ers",
+  "उत्तराखंड",
+  "బియ్యం",
+  "சென்னை உயர் நீதிமன்றம்",
+  "सलमान खान",
+  "crude oil price",
+  "मेटा",
+  "al jazeera",
+  "बैंक ऑफ महाराष्ट्र"
+ ],
+ "top_news": [
+  "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
+  "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+  "Sensex rises 350 pts from day’s low, Nifty ends above 25,250: 3 key reasons behind market paring losses",
+  "Leaked video, CEO's apology and billions in market value lost: How Gucci's 'milk them like cows' controve",
+  "Gold Rate Today January 1: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+  "RBI appoints Reeny Ajith as Executive Director, to oversee International and Financial Markets Operations...",
+  "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
+  "Tata Trusts questions RBI’s jurisdiction over charitable trusts in response to draft NBFC norms",
+  "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks",
+  "What were A-to-Z events that shaped India's stock market in 2026? | SpaceX shares' debut also affected market | Inshorts"
+ ],
+ "tags": [
+  "upi news",
+  "upi record",
+  "rbi",
+  "cyber security banks",
+  "upi transactions december",
+  "npci",
+  "digital payments",
+  "copper tariff",
+  "canada tariff",
+  "trade war",
+  "zepto funding",
+  "business news today",
+  "india economy news",
+  "stickbiz brief"
+ ],
+ "why": {
+  "upi news": "lead story tag, hype 5.0",
+  "upi record": "lead story tag, hype 3.5",
+  "rbi": "story tag, hype 6.0",
+  "cyber security banks": "story tag, hype 3.0",
+  "upi transactions december": "story tag, hype 2.3",
+  "npci": "story tag, hype 1.0",
+  "digital payments": "story tag, hype 1.0",
+  "copper tariff": "story tag, hype 1.0",
+  "canada tariff": "story tag, hype 0.5",
+  "trade war": "story tag, hype 0.5",
+  "zepto funding": "story tag, hype 0.0",
+  "business news today": "story tag, hype 0.0",
+  "india economy news": "story tag, hype 0.0",
+  "stickbiz brief": "story tag, hype 0.0"
+ },
+ "hashtags": [
+  "#UpiNews",
+  "#UpiRecord",
+  "#Rbi",
+  "#StockMarket",
+  "#Nifty",
+  "#Sensex",
+  "#MarketNews",
+  "#Shorts",
+  "#StickBizBrief"
+ ]
+}

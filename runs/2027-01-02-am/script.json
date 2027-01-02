@@ -1,0 +1,364 @@
+{
+ "title": "UPI Record: 2,585 Crore Transactions in December 📱 | StickBiz Brief | 02 Jan 2027",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "02 JAN 2027 · 8 AM",
+ "ticker": [
+  "UPI logs a record 2,585 crore transactions in December",
+  "Zepto collects ₹444 crore from existing investors",
+  "Cyber threats put banks and RBI on alert",
+  "US puts a 15% tariff on refined copper imports",
+  "US tariff on Canadian vehicles goes up to 35%"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "UPI hits a new high",
+   "broll": "hook",
+   "cap": "UPI ka naya record, 2,585 crore payments!",
+   "tts": "UPI का नया record, दो हज़ार पाँच सौ पचासी करोड़ payments!",
+   "beats": [
+    {
+     "head": [
+      "UPI SMASHES",
+      "ITS RECORD"
+     ],
+     "kicker": "Today's big story",
+     "tone": "up",
+     "scene": {
+      "type": "hook",
+      "value": "2,585 CR",
+      "icon": "mobile_phone",
+      "tone": "up",
+      "label": "UPI IN DECEMBER",
+      "tape": "BIG STORY · UPI RECORD"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "upi",
+   "tag": "UPI RECORD",
+   "headline": "UPI hits a new high",
+   "broll": "stocks",
+   "cap": "December mein UPI se 2,585 crore transactions hue, 20% ki badhat. Yaani digital payment aur mazboot.",
+   "tts": "December में UPI से दो हज़ार पाँच सौ पचासी करोड़ transactions हुए, बीस percent की बढ़त। यानी digital payment और मज़बूत।",
+   "beats": [
+    {
+     "head": [
+      "2,585 CRORE",
+      "PAYMENTS"
+     ],
+     "kicker": "UPI in December",
+     "tone": "up",
+     "note": "That is a *new monthly high*, with volume *20% higher* than a year earlier.",
+     "scene": {
+      "type": "bignum",
+      "icon": "mobile_phone",
+      "value": "20%",
+      "tone": "up",
+      "label": "MORE THAN A YEAR AGO"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Inc42",
+     "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+     "link": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "UPI transactions hit record 25.85 billion in December",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/upi-transactions-hit-record-2585-billion-in-december/article71879523.ece"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "zepto",
+   "tag": "ZEPTO FUNDING",
+   "headline": "Zepto raises fresh money",
+   "broll": "stocks",
+   "cap": "Zepto ne listing se pehle purane investors se ₹444 crore uthaye. Price ₹30.63, pichhle round se sasta.",
+   "tts": "Zepto ने listing से पहले पुराने investors से चार सौ चवालीस करोड़ रुपये उठाए। Price thirty point six three rupees, पिछले round से सस्ता।",
+   "beats": [
+    {
+     "head": [
+      "ZEPTO RAISES",
+      "₹444 CRORE"
+     ],
+     "kicker": "Before its listing",
+     "tone": "neutral",
+     "note": "Glade Brook *led the round*, and the money *cuts the fresh issue* planned in its IPO.",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "briefcase",
+       "label": "INVESTORS"
+      },
+      "to": {
+       "icon": "delivery_truck",
+       "label": "ZEPTO"
+      },
+      "chip": "₹444 CRORE"
+     }
+    },
+    {
+     "head": [
+      "CHEAPER THAN",
+      "LAST ROUND"
+     ],
+     "kicker": "The price tag",
+     "tone": "down",
+     "note": "The new price is *lower* than what investors paid in the *2025 round*.",
+     "scene": {
+      "type": "compare",
+      "icon": "coin",
+      "left": {
+       "label": "EARLIER ROUND",
+       "value": "₹37.74",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "NOW",
+       "value": "₹30.63",
+       "tone": "down"
+      }
+     },
+     "at": "Price ₹30.63,"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Inc42",
+     "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+     "link": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore as company eyes IPO. Buy the dip?",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Zepto raises ₹444 crore from existing backers in pre-IPO round, listing remains elusive",
+     "link": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cyber",
+   "tag": "BANK CYBER RISK",
+   "headline": "Banks face cyber threats",
+   "broll": "stocks",
+   "cap": "Banks par cyber khatra badha, haal ke hafton mein ek darjan se zyada mamle.",
+   "tts": "Banks पर cyber ख़तरा बढ़ा, हाल के हफ़्तों में एक दर्जन से ज़्यादा मामले।",
+   "beats": [
+    {
+     "head": [
+      "BANKS UNDER",
+      "CYBER THREAT"
+     ],
+     "kicker": "RBI on alert",
+     "tone": "down",
+     "note": "RBI is *strengthening its defences* as attacks on the financial system get *more sophisticated*.",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "laptop",
+        "label": "AI TOOLS"
+       },
+       {
+        "icon": "warning",
+        "label": "SHARPER ATTACKS"
+       },
+       {
+        "icon": "shield",
+        "label": "RBI DEFENCE"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/article71881108.ece"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "RBI backs banks' resilience amid rising cyber threats",
+     "link": "https://economictimes.indiatimes.com/news/india/rbi-governor-sanjay-malhotra-says-cyber-safeguards-in-place-as-bank-outages-raise-concerns/articleshow/137224264.cms"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "copper",
+   "tag": "US COPPER TARIFF",
+   "headline": "US taxes copper imports",
+   "broll": "stocks",
+   "cap": "America ne refined copper par 15% tariff lagaya, 2028 mein yeh 30% hoga.",
+   "tts": "America ने refined copper पर पंद्रह percent tariff लगाया, दो हज़ार अट्ठाईस में यह तीस percent होगा।",
+   "beats": [
+    {
+     "head": [
+      "COPPER TAX",
+      "15% TO 30%"
+     ],
+     "kicker": "Trump's new tariff",
+     "tone": "down",
+     "note": "The US wants to *produce more at home*, but supply elsewhere could turn *tighter*.",
+     "scene": {
+      "type": "compare",
+      "icon": "factory",
+      "left": {
+       "label": "FROM 2027",
+       "value": "15%",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "FROM 2028",
+       "value": "30%",
+       "tone": "down"
+      }
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC",
+     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+     "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+     "publisher": "Mint",
+     "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
+     "link": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html"
+    }
+   ],
+   "bg": {
+    "video": "order_book",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "canada",
+   "tag": "CANADA AUTO TARIFF",
+   "headline": "US hits Canadian cars",
+   "broll": "stocks",
+   "cap": "Canada ki gaadiyon par US tariff 25% se badhkar 35%, trade war aur garam.",
+   "tts": "Canada की गाड़ियों पर US tariff पच्चीस percent से बढ़कर पैंतीस percent, trade war और गरम।",
+   "beats": [
+    {
+     "head": [
+      "CANADA CARS",
+      "NOW 35%"
+     ],
+     "kicker": "Trade war heats up",
+     "tone": "down",
+     "note": "Prime Minister Mark Carney calls the move *unjustified*, and the *auto supply chain* could feel the pain.",
+     "scene": {
+      "type": "compare",
+      "icon": "automobile",
+      "left": {
+       "label": "EARLIER",
+       "value": "25%",
+       "tone": "neutral"
+      },
+      "right": {
+       "label": "NEW RATE",
+       "value": "35%",
+       "tone": "down"
+      }
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Guardian",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    },
+    {
+     "publisher": "BBC",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "bg": {
+    "image": "maruti",
+    "credit": "Photo: Alishahessle · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Aap din mein kitni baar UPI use karte ho? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। आप दिन में कितनी बार UPI use करते हो? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "am",
+ "ask_en": "How many times a day do you use UPI? 📱"
+}
