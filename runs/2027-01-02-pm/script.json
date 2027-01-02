@@ -1,0 +1,429 @@
+{
+ "title": "Iran War News: US-Israel Strike Iran Again 💥 | StickBiz Brief | 02 Jan 2027",
+ "voice_provider": "elevenlabs",
+ "look": "newsroom",
+ "elevenlabs": {
+  "voice_id": "ZuwDzHyjerDGOsNEDssb",
+  "voice_name": "Shyam - Strong and Authoritative",
+  "model": "eleven_multilingual_v2",
+  "keep_model": true,
+  "language_code": "hi",
+  "tempo": 1.0,
+  "clear": true,
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.85,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.2
+  },
+  "_note": "1 Dec 2026: owner picked Shyam (option G2) - spoken text in Devanagari with names in English, native speed 1.2 = ElevenLabs max (owner, 6 Dec: option B after studying a 347K-sub finance Shorts channel), no speed-up afterwards, clear mix"
+ },
+ "date_label": "02 JAN 2027 · 4 PM",
+ "ticker": [
+  "US and Israel resume strikes; Iran hits back",
+  "Zepto raises ₹444 crore before its IPO",
+  "SpiceJet results pushed to 30 January",
+  "Vaishnaw warns Big Tech over online harm",
+  "Indian WhatsApp rival possible in 2027",
+  "BYD sells 4.6 million vehicles in 2026"
+ ],
+ "captions": false,
+ "gap": 0.2,
+ "lead_in": 0.25,
+ "music": {
+  "style": "warm",
+  "bpm": 112,
+  "level": 0.55,
+  "duck": 0.9
+ },
+ "quote": {},
+ "cold_open": false,
+ "segments": [
+  {
+   "id": "hook",
+   "tag": "BIG STORY",
+   "headline": "Fresh strikes on Iran",
+   "broll": "hook",
+   "cap": "Iran par US aur Israel ka phir bada hamla!",
+   "tts": "Iran पर US और Israel का फिर बड़ा हमला!",
+   "beats": [
+    {
+     "head": [
+      "IRAN UNDER",
+      "ATTACK AGAIN"
+     ],
+     "kicker": "Today's big story",
+     "tone": "down",
+     "scene": {
+      "type": "hook",
+      "value": "MOAB",
+      "icon": "warning",
+      "tone": "down",
+      "label": "US × ISRAEL × IRAN",
+      "tape": "BIG STORY · IRAN STRIKES"
+     }
+    }
+   ],
+   "refs": [],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "iran",
+   "tag": "US × IRAN",
+   "headline": "Fresh strikes on Iran",
+   "broll": "stocks",
+   "cap": "US-Israel ke naye hamlon ka Iran ne jawaab diya. US ne sabse bada non-nuclear bomb MOAB bhi giraya.",
+   "tts": "US-Israel के नए हमलों का Iran ने जवाब दिया। US ने सबसे बड़ा non-nuclear bomb MOAB भी गिराया।",
+   "beats": [
+    {
+     "head": [
+      "IRAN STRIKES",
+      "BACK"
+     ],
+     "kicker": "US × Israel × Iran",
+     "tone": "down",
+     "note": "Flights across the Middle East are *disrupted* as several countries *restrict airspace.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "warning",
+        "label": "FRESH STRIKES"
+       },
+       {
+        "icon": "shield",
+        "label": "IRAN HITS BACK"
+       },
+       {
+        "icon": "airplane",
+        "label": "FLIGHTS HIT"
+       }
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "head": [
+      "MOAB USED",
+      "ON IRAN"
+     ],
+     "kicker": "Biggest non-nuclear",
+     "tone": "down",
+     "note": "It hit an island near the *Strait of Hormuz*, a key route for *world oil supply.*",
+     "scene": {
+      "type": "bignum",
+      "icon": "oil_drum",
+      "value": "MOAB",
+      "tone": "down",
+      "label": "NEAR THE OIL ROUTE"
+     },
+     "at": "US ne sabse"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC Top News",
+     "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+     "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "Israel & Iran close airspace after US-Israeli strikes",
+     "link": "https://economictimes.indiatimes.com/nri/latest-updates/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-disrupt-middle-east-flights/articleshow/137242312.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "US drops ‘Mother of all Bombs’ amid fresh strikes over Iran: Report",
+     "link": "https://www.thehindubusinessline.com/news/world/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report/article71882571.ece"
+    }
+   ],
+   "bg": {
+    "image": "bse",
+    "credit": "Photo: BSEINDIA · CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "zepto",
+   "tag": "ZEPTO IPO",
+   "headline": "Zepto raises ₹444 crore",
+   "broll": "stocks",
+   "cap": "Zepto ne IPO se pehle ₹444 crore uthaye. Ab ₹8,010 crore wala fresh issue chhota hoga.",
+   "tts": "Zepto ने IPO से पहले चार सौ चवालीस करोड़ रुपये उठाए। अब आठ हज़ार दस करोड़ रुपये वाला fresh issue छोटा होगा।",
+   "beats": [
+    {
+     "head": [
+      "ZEPTO RAISES",
+      "₹444 CRORE"
+     ],
+     "kicker": "Before the IPO",
+     "tone": "up",
+     "note": "Glade Brook led this *pre-IPO placement*, which means shares sold *before the public offer.*",
+     "scene": {
+      "type": "flow",
+      "from": {
+       "icon": "briefcase",
+       "label": "10 INVESTORS"
+      },
+      "to": {
+       "icon": "package",
+       "label": "ZEPTO"
+      },
+      "chip": "₹444 CR"
+     }
+    },
+    {
+     "head": [
+      "FRESH ISSUE",
+      "GETS SMALLER"
+     ],
+     "kicker": "IPO size change",
+     "tone": "neutral",
+     "note": "The money raised now is *cut from the fresh issue*; the *listing timeline* is not final.",
+     "scene": {
+      "type": "bignum",
+      "icon": "scroll",
+      "value": "₹8,010 CR",
+      "tone": "down",
+      "label": "EARLIER FRESH ISSUE"
+     },
+     "at": "Ab ₹8,010 crore"
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint Markets",
+     "title": "Zepto's pre-IPO fundraising begins: Quick commerce startup raises ₹444 cr from 10 investors - Who are they? Full list",
+     "link": "https://www.livemint.com/market/ipo/zeptos-pre-ipo-fundraising-begins-quick-commerce-startup-raises-rs-444-cr-from-10-investors-who-are-they-full-list-11798878688909.html"
+    },
+    {
+     "publisher": "Inc42",
+     "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+     "link": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/"
+    }
+   ],
+   "bg": {
+    "image": "nse",
+    "credit": "Photo: 312user · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "spicejet",
+   "tag": "SPICEJET",
+   "headline": "SpiceJet delays results",
+   "broll": "stocks",
+   "cap": "Tangi se joojh rahi SpiceJet ke June results ab 30 January tak aayenge. Wajah hai naya auditor.",
+   "tts": "तंगी से जूझ रही SpiceJet के June results अब तीस January तक आएंगे। वजह है नया auditor।",
+   "beats": [
+    {
+     "head": [
+      "SPICEJET",
+      "DELAYS AGAIN"
+     ],
+     "kicker": "June quarter results",
+     "tone": "down",
+     "note": "The airline also faces *unpaid salaries* and is *struggling to raise funds.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "airplane",
+        "label": "SPICEJET"
+       },
+       {
+        "icon": "clipboard",
+        "label": "NEW AUDITOR"
+       },
+       {
+        "icon": "calendar",
+        "label": "30 JANUARY"
+       }
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Mint Companies",
+     "title": "Indias SpiceJet delays overdue June-quarter results amid funding crisis",
+     "link": "https://www.livemint.com/companies/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-11798749571447.html"
+    },
+    {
+     "publisher": "Economic Times Markets",
+     "title": "SpiceJet delays overdue June-quarter results amid funding crisis",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms"
+    }
+   ],
+   "bg": {
+    "video": "candle_screen",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "bigtech",
+   "tag": "BIG TECH WARNING",
+   "headline": "Warning to Big Tech",
+   "broll": "stocks",
+   "cap": "IT Minister Vaishnaw ki chetavni: online nuksaan par big tech par criminal aur financial action hoga.",
+   "tts": "IT Minister Vaishnaw की चेतावनी: online नुकसान पर big tech पर criminal और financial action होगा।",
+   "beats": [
+    {
+     "head": [
+      "BIG TECH",
+      "WARNED"
+     ],
+     "kicker": "Online safety",
+     "tone": "down",
+     "note": "The government's *consultation paper* wants complaints to go to the *platform first.*",
+     "scene": {
+      "type": "icons",
+      "items": [
+       {
+        "icon": "mobile_phone",
+        "label": "ONLINE HARM"
+       },
+       {
+        "icon": "balance_scale",
+        "label": "CRIMINAL CASE"
+       },
+       {
+        "icon": "money_with_wings",
+        "label": "MONEY PENALTY"
+       }
+      ],
+      "arrows": false
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Tech",
+     "title": "Big tech platforms could face criminal and financial consequences over online harm: Ashwini Vaishnaw",
+     "link": "https://economictimes.indiatimes.com/tech/technology/big-tech-platforms-could-face-criminal-and-financial-consequences-over-online-harm-ashwini-vaishnaw/articleshow/137241803.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Big tech platforms could face criminal and financial consequences over online harm: Union Minister Ashwini Vaishnaw",
+     "link": "https://www.thehindubusinessline.com/info-tech/big-tech-platforms-could-face-criminal-and-financial-consequences-over-online-harm-union-minister-ashwini-vaishnaw/article71882826.ece"
+    }
+   ],
+   "bg": {
+    "video": "order_book",
+    "credit": "Video: Pexels"
+   }
+  },
+  {
+   "id": "apps",
+   "tag": "MADE IN INDIA APP",
+   "headline": "A desi WhatsApp rival?",
+   "broll": "stocks",
+   "cap": "Unhe umeed hai ki WhatsApp-Telegram ka Indian alternative 2027 mein aa sakta hai.",
+   "tts": "उन्हें उम्मीद है कि WhatsApp-Telegram का Indian alternative दो हज़ार सत्ताईस में आ सकता है।",
+   "beats": [
+    {
+     "head": [
+      "DESI WHATSAPP",
+      "IN 2027?"
+     ],
+     "kicker": "Homegrown apps",
+     "tone": "up",
+     "note": "He says the government can *share development costs* and give firms *initial business.*",
+     "scene": {
+      "type": "clip",
+      "image": "whatsapp",
+      "label": "INDIAN RIVAL IN 2027?",
+      "credit": "Photo: Helar Lukats · CC BY-SA 4.0"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "Economic Times Tech",
+     "title": "Indian alternative to WhatsApp and Telegram could emerge in 2027: Ashwini Vaishnaw",
+     "link": "https://economictimes.indiatimes.com/tech/technology/indian-alternative-to-whatsapp-and-telegram-could-emerge-in-2027-ashwini-vaishnaw/articleshow/137242756.cms"
+    },
+    {
+     "publisher": "Hindu BusinessLine",
+     "title": "Indian alternative to WhatsApp and Telegram could emerge in 2027: Ashwini Vaishnaw",
+     "link": "https://www.thehindubusinessline.com/info-tech/indian-alternative-to-whatsapp-and-telegram-could-emerge-in-2027-ashwini-vaishnaw/article71882814.ece"
+    }
+   ],
+   "bg": {
+    "image": "whatsapp",
+    "credit": "Photo: Helar Lukats · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "byd",
+   "tag": "CHINA EV",
+   "headline": "BYD growth stalls",
+   "broll": "stocks",
+   "cap": "China ki BYD ki 2026 sales 4.6 million gaadiyon par lagbhag flat rahi. Yeh 6 saal ki sabse kamzor growth hai.",
+   "tts": "China की BYD की दो हज़ार छब्बीस sales four point six million गाड़ियों पर लगभग flat रही। यह छह साल की सबसे कमज़ोर growth है।",
+   "beats": [
+    {
+     "head": [
+      "BYD GROWTH",
+      "HITS THE BRAKES"
+     ],
+     "kicker": "World's top EV maker",
+     "tone": "down",
+     "note": "*Tough competition* at home and *rising trade barriers* abroad are squeezing growth.",
+     "scene": {
+      "type": "bignum",
+      "icon": "automobile",
+      "value": "4.6 MN",
+      "tone": "down",
+      "label": "VEHICLES SOLD IN 2026"
+     }
+    }
+   ],
+   "refs": [
+    {
+     "publisher": "CNBC Top News",
+     "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+     "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html"
+    },
+    {
+     "publisher": "Mint Companies",
+     "title": "BYD logs weakest sales growth in 6 years as China EV price war intensifies, overseas expansion slows",
+     "link": "https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html"
+    },
+    {
+     "publisher": "Economic Times",
+     "title": "BYD's global sales growth hits six-year low",
+     "link": "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms"
+    }
+   ],
+   "bg": {
+    "image": "dalal",
+    "credit": "Photo: Homieg340 · CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "close",
+   "tag": "YOUR TURN",
+   "headline": "Your turn",
+   "broll": "outro",
+   "cap": "Yeh sirf information ke liye hai, investment advice nahi. Iran war ka aap par kya asar padega? Comment mein batao! Aise aur market updates ke liye StickBiz Brief ko follow karo!",
+   "tts": "यह सिर्फ़ information के लिए है, investment advice नहीं। Iran war का आप पर क्या असर पड़ेगा? Comment में बताओ! ऐसे और market updates के लिए StickBiz Brief को follow करो!",
+   "beats": [
+    {
+     "head": [
+      "YOUR",
+      "TURN"
+     ],
+     "kicker": "Comment below",
+     "tone": "neutral"
+    }
+   ],
+   "refs": []
+  }
+ ],
+ "slot": "pm",
+ "ask_en": "How do you think the Iran war will affect you? 🤔"
+}
